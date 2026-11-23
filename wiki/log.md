@@ -1060,3 +1060,25 @@ All are full-length (durationSec 516/1098/519/759/932, none < 120s → not Short
 Bundle: 549 videos, 549 with detail (Missing: 0). zmd reindexed (1328 documents); detail pages retrievable via `zmd get` (spot-checked). Showcase gates pass for all 5 (`allVideoIds` membership, category assigned, `!HIDDEN_VIDEO_IDS.has(id)`, metadata present/non-short, bundle detail present) → each `WILL APPEAR`. `bun run build` passes in `homepage/`; all 5 transcripts + `wiki-bundle.json` + `books.json` emitted to `dist/`.
 
 Backward check: scanned all 549 public videos for missing transcripts/details — the only gap is 1PH7UB24xps (Architecting AKS Networking, Mar 2026), whose YouTube captions are unavailable (`NoCaptionTracks`; stub detail page from Apr 14 retained, recorded in `wiki/raw/transcripts/_failed.json`). No staged full videos remain hidden behind the 5 released.
+
+## [2026-11-23] ingest | Video Metadata Sync
+
+Synced 553 videos across 6 categories (korea=20, finance=64, kubernetes=116, development=316, security=28, programming=9).
+
+## [2026-11-23] ingest | Video Transcripts
+
+Exported 1 transcript files (single: TieF7B7Eakc) to `wiki/raw/transcripts`.
+
+## [2026-11-23] ingest | Release 4 new full videos (published Nov 20-23)
+
+Released 4 newest full videos (3 from `HIDDEN_VIDEO_IDS`, 1 public-but-unprocessed) so they appear on the showcase, with transcripts/detail wikis/books public per the zmd wiki workflow:
+- TieF7B7Eakc (Jiff vs Chrono in Rust, development, 2026-11-20) — rust/jiff
+- AvbeQaGFbRc (The Hidden Architecture of Localhost, development, 2026-11-21) — network/localhost/loopbacks
+- oy3TyFA7Rzk (The Zero Cost Kubernetes Playbook, kubernetes, 2026-11-22) — terraform/helm/curiosity
+- r_ZsUIfLLEY (2026 Cloud Economics Playbook, finance, 2026-11-23) — idp/curiosity/k8s
+
+All are full-length (durationSec 470/398/510/595, none < 120s → not Shorts). For each: raw transcript exported to `wiki/raw/transcripts/{id}.md` (5.8-9.8KB), public mirror byte-identical (`homepage/public/transcripts/{id}.md`), detail page complete (Summary, Key Takeaways, Topics Covered; `## Related Videos` auto-upserted by `generate-wiki.ts`), and placed in `books.json`. Book placement: TieF7B7Eakc → Internals Companion Ch6 (The Rust Architect's Toolkit, release/library siblings mizmm0BAH2w + cDNqrUa260k); AvbeQaGFbRc → Ch1 (The RFC Foundation, direct sibling OeBgces_2_0 Networking Fundamentals 0.0.0.0 vs 127.0.0.1); oy3TyFA7Rzk → Architect's Sketchbook Ch3 (The Enterprise AI Pipeline, terraform/helm siblings quD4pyCwKB4 + _sxPf3tHq3s); r_ZsUIfLLEY → Ch7 (The Architecture of Wealth, finance/curiosity cluster beside the portfolio + housing videos).
+
+Bundle: 553 videos, 553 with detail (Missing: 0). zmd reindexed (1336 documents); detail pages retrievable via `zmd get` (spot-checked). Showcase gates pass for all 4 (`allVideoIds` membership, category assigned, `!HIDDEN_VIDEO_IDS.has(id)`, metadata present/non-short, bundle detail present) → each `WILL APPEAR`. `bun run build` passes in `homepage/`; all 4 transcripts + `wiki-bundle.json` + `books.json` emitted to `dist/`.
+
+Backward check: scanned all 553 public videos for missing transcripts/details — the only gap is 1PH7UB24xps (Architecting AKS Networking, Mar 2026), whose YouTube captions are unavailable (`NoCaptionTracks`; stub detail page from Apr 14 retained, recorded in `wiki/raw/transcripts/_failed.json`). No staged full videos remain hidden behind the 3 released.

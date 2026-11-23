@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-19T08:06:41.286Z",
-  "totalVideos": 549,
+  "generatedAt": "2026-11-23T08:32:59.717Z",
+  "totalVideos": 553,
   "categories": [
     {
       "name": "korea",
@@ -1456,12 +1456,12 @@
         "korea",
         "development"
       ],
-      "videoCount": 63,
-      "totalViews": 1624,
+      "videoCount": 64,
+      "totalViews": 1636,
       "topTags": [
         {
           "tag": "curiosity",
-          "count": 43
+          "count": 44
         },
         {
           "tag": "ai",
@@ -1474,6 +1474,14 @@
         {
           "tag": "robotics",
           "count": 2
+        },
+        {
+          "tag": "idp",
+          "count": 1
+        },
+        {
+          "tag": "k8s",
+          "count": 1
         },
         {
           "tag": "subscription",
@@ -1974,7 +1982,7 @@
             {
               "id": "BZm2J9sLEp8",
               "title": "Global Gigawatt: The Engineering & Architecture of Mega-Scale Al Data Centers",
-              "views": 49,
+              "views": 50,
               "date": "2026-07-29T23:00:04Z",
               "category": "finance",
               "tags": [
@@ -2553,7 +2561,7 @@
             {
               "id": "BZm2J9sLEp8",
               "title": "Global Gigawatt: The Engineering & Architecture of Mega-Scale Al Data Centers",
-              "views": 49,
+              "views": 50,
               "date": "2026-07-29T23:00:04Z",
               "category": "finance",
               "tags": [
@@ -3037,6 +3045,77 @@
       ],
       "videos": [
         {
+          "id": "r_ZsUIfLLEY",
+          "title": "2026 Cloud Economics Playbook",
+          "views": 7,
+          "date": "2026-11-23T00:00:14Z",
+          "category": "finance",
+          "tags": [
+            "idp",
+            "curiosity",
+            "k8s"
+          ],
+          "detail": {
+            "summary": "This session is a 2026 cloud buyers guide for engineering leadership: optimizing baseline Kubernetes operations and high-performance ML workloads. It shows AWS/Azure within 5-10% on compute with egress as the real differentiator, specialist providers undercutting hyperscalers 2-4× on identical H100 silicon, and managed APIs winning inference below 60% utilization while raw VMs win above it — then walks base cluster math, the egress iceberg, GPU price spreads, training/inference decision trees, managed model ecosystems, self-host utilization economics, and the hybrid-by-default conclusion.",
+            "takeaways": [
+              "Stop optimizing the rounding error: three 4-vCPU nodes run ~$550-700/month on Azure and ~$600-750 on AWS (40-60% savings available via spot/reserved), but raw instance pricing barely differs — the financial risk hides elsewhere in the architecture.",
+              "Watch the egress iceberg: after the ~100 GB free tier, outbound transfer climbs to ~$78/month for 1 TB and ~$420 for 5 TB at typical rates — heavy cross-region or public traffic will eclipse the compute baseline entirely, so place clusters by data-flow volume.",
+              "Exploit the GPU silicon spread: identical H100 80 GB instances run as low as $1.70/hr on vast.ai/RunPod versus $11+/hr on Azure/GCP (up to 400% gap); an 8×H100 fine-tuning week creates a tens-of-thousands-of-dollars delta — specialist clouds for cost-sensitive training, hyperscalers for compliance and real-time endpoints.",
+              "Match the hyperscaler to the workload: AWS is the performance baseline (lowest on-demand NVIDIA, best multi-node EFA), Azure the spot optimizer (up to 80% discounts for checkpointed fault-tolerant jobs despite higher baselines), GCP the TPU alternative (committed-use up to 65%, XLA/TPU advantages) — with specialists at partial reliability/no SLAs and hyperscalers holding SOC 2/HIPAA compliance.",
+              "Pick the managed model path by gravity: Bedrock for multi-provider choice plus batch/caching discounts, Azure OpenAI/Foundry for GPT pricing with Microsoft 365/Entra/Power BI integration, Vertex AI for multimodal Gemini with BigQuery/GKE data gravity.",
+              "Respect the utilization equation: below 40% utilization, always-on GPUs burn cash and managed APIs win; above 60% sustained traffic, quantization + vLLM batching makes raw instance hours far cheaper than per-token billing — a T4 is ~$300/month and an H100 $5,000+, so idle GPU time is direct loss (and SageMaker adds 15-40%, Azure ML 20-25% platform tax).",
+              "Follow the 2026 decision tree: training/fine-tuning splits on compliance (AWS raw or Azure spot when mandatory; RunPod/Vast for 2-4× savings otherwise); inference splits at ~60% utilization (managed APIs below, self-hosted AWS multi-GPU or Azure enterprise agreements above) — with hybrid now standard: train on specialist GPU clouds, serve production inference on governed hyperscalers."
+            ],
+            "topics": [
+              "aws azure compute parity",
+              "egress cost iceberg",
+              "h100 price spread",
+              "hyperscaler vs specialist tradeoffs",
+              "bedrock azure openai vertex comparison",
+              "self-host utilization economics",
+              "managed orchestration markups",
+              "2026 hybrid decision tree"
+            ],
+            "related": [
+              {
+                "id": "l9UUqD2Bz2E",
+                "sharedTopics": [
+                  "price",
+                  "economics"
+                ]
+              },
+              {
+                "id": "Cmnangq7Ndw",
+                "sharedTopics": [
+                  "compute",
+                  "hybrid"
+                ]
+              },
+              {
+                "id": "M_NbzCCHFp0",
+                "sharedTopics": [
+                  "compute",
+                  "economics"
+                ]
+              },
+              {
+                "id": "ZUEwbQBJcjY",
+                "sharedTopics": [
+                  "cost",
+                  "economics"
+                ]
+              },
+              {
+                "id": "3DH2V55G1ck",
+                "sharedTopics": [
+                  "compute",
+                  "orchestration"
+                ]
+              }
+            ]
+          }
+        },
+        {
           "id": "7R_-sDPTi8k",
           "title": "Decoding the US Housing Market",
           "views": 32,
@@ -3244,7 +3323,7 @@
         {
           "id": "ZUEwbQBJcjY",
           "title": "The Economics of Global Cyber Risk",
-          "views": 19,
+          "views": 20,
           "date": "2026-10-23T23:00:24Z",
           "category": "finance",
           "tags": [
@@ -4451,7 +4530,7 @@
         {
           "id": "BZm2J9sLEp8",
           "title": "Global Gigawatt: The Engineering & Architecture of Mega-Scale Al Data Centers",
-          "views": 49,
+          "views": 50,
           "date": "2026-07-29T23:00:04Z",
           "category": "finance",
           "tags": [
@@ -4608,7 +4687,7 @@
         {
           "id": "md9nXDH1u7Q",
           "title": "Systematic Momentum Execution",
-          "views": 5,
+          "views": 7,
           "date": "2026-07-22T23:00:32Z",
           "category": "finance",
           "tags": [
@@ -4715,6 +4794,13 @@
                 ]
               },
               {
+                "id": "r_ZsUIfLLEY",
+                "sharedTopics": [
+                  "orchestration",
+                  "compute"
+                ]
+              },
+              {
                 "id": "Cmnangq7Ndw",
                 "sharedTopics": [
                   "compute"
@@ -4724,12 +4810,6 @@
                 "id": "M_NbzCCHFp0",
                 "sharedTopics": [
                   "compute"
-                ]
-              },
-              {
-                "id": "9z6mOWQgU84",
-                "sharedTopics": [
-                  "robotics"
                 ]
               }
             ]
@@ -6159,13 +6239,14 @@
                 ]
               },
               {
-                "id": "nnL78ZVifZU",
+                "id": "r_ZsUIfLLEY",
                 "sharedTopics": [
-                  "price"
+                  "price",
+                  "economics"
                 ]
               },
               {
-                "id": "md9nXDH1u7Q",
+                "id": "nnL78ZVifZU",
                 "sharedTopics": [
                   "price"
                 ]
@@ -6379,7 +6460,7 @@
         {
           "id": "_LrmdP64y6A",
           "title": "The Pomology Field Guide",
-          "views": 54,
+          "views": 55,
           "date": "2026-03-19T22:13:16Z",
           "category": "finance",
           "tags": [
@@ -7365,8 +7446,8 @@
         "security",
         "development"
       ],
-      "videoCount": 115,
-      "totalViews": 5003,
+      "videoCount": 116,
+      "totalViews": 5096,
       "topTags": [
         {
           "tag": "aks",
@@ -7417,6 +7498,10 @@
           "count": 5
         },
         {
+          "tag": "curiosity",
+          "count": 4
+        },
+        {
           "tag": "hybrid",
           "count": 4
         },
@@ -7434,10 +7519,6 @@
         },
         {
           "tag": "cloud",
-          "count": 3
-        },
-        {
-          "tag": "curiosity",
           "count": 3
         },
         {
@@ -7656,6 +7737,14 @@
                     ]
                   },
                   {
+                    "id": "oy3TyFA7Rzk",
+                    "sharedTopics": [
+                      "local",
+                      "arm",
+                      "terraform"
+                    ]
+                  },
+                  {
                     "id": "C6wLm6NRZW4",
                     "sharedTopics": [
                       "aks",
@@ -7674,13 +7763,6 @@
                     "sharedTopics": [
                       "zero",
                       "azure"
-                    ]
-                  },
-                  {
-                    "id": "0U-SUJCmKAU",
-                    "sharedTopics": [
-                      "aks",
-                      "zero"
                     ]
                   }
                 ]
@@ -8168,7 +8250,7 @@
             {
               "id": "3hSdKvqPcSE",
               "title": "Architecting AKS Node Auto-Provisioning",
-              "views": 64,
+              "views": 65,
               "date": "2026-02-25T23:24:20Z",
               "category": "kubernetes",
               "tags": [
@@ -8209,6 +8291,13 @@
                     ]
                   },
                   {
+                    "id": "oy3TyFA7Rzk",
+                    "sharedTopics": [
+                      "terraform",
+                      "cluster"
+                    ]
+                  },
+                  {
                     "id": "u_ooo1WDAc8",
                     "sharedTopics": [
                       "aks",
@@ -8217,12 +8306,6 @@
                   },
                   {
                     "id": "C6wLm6NRZW4",
-                    "sharedTopics": [
-                      "aks"
-                    ]
-                  },
-                  {
-                    "id": "C5HqbzLRYZ0",
                     "sharedTopics": [
                       "aks"
                     ]
@@ -8315,7 +8398,7 @@
             {
               "id": "rgY4KTMFOMs",
               "title": "Secure Web App with Azure AD/OAuth2 Proxy",
-              "views": 125,
+              "views": 127,
               "date": "2026-02-05T14:29:16Z",
               "category": "kubernetes",
               "tags": [
@@ -9166,7 +9249,7 @@
             {
               "id": "wT_Ki0KnL5I",
               "title": "Stateful Architectures at the Edge",
-              "views": 4,
+              "views": 38,
               "date": "2026-11-19T00:00:11Z",
               "category": "kubernetes",
               "tags": [
@@ -9239,7 +9322,7 @@
             {
               "id": "CxmIhfEWmNU",
               "title": "LiteBox Security Architecture",
-              "views": 376,
+              "views": 379,
               "date": "2026-11-04T00:00:24Z",
               "category": "kubernetes",
               "tags": [
@@ -10208,7 +10291,7 @@
             {
               "id": "sQz9WyN2s04",
               "title": "Architecting Multi-Rail Fabrics for On-Premise AI Inference",
-              "views": 159,
+              "views": 160,
               "date": "2026-09-04T23:00:12Z",
               "category": "kubernetes",
               "tags": [
@@ -10359,7 +10442,7 @@
             {
               "id": "WI8yUaPon0w",
               "title": "Architecting LLM Inference at Scale",
-              "views": 28,
+              "views": 30,
               "date": "2026-07-31T23:00:03Z",
               "category": "kubernetes",
               "tags": [
@@ -11274,7 +11357,7 @@
             {
               "id": "0QmlJNjUtGY",
               "title": "Migrating to RabbitMQ 4.4",
-              "views": 27,
+              "views": 28,
               "date": "2026-10-31T23:00:39Z",
               "category": "kubernetes",
               "tags": [
@@ -11350,7 +11433,7 @@
             {
               "id": "elpnbTmiuCs",
               "title": "The Blueprint of Distributed Consensus",
-              "views": 52,
+              "views": 53,
               "date": "2026-09-11T23:00:45Z",
               "category": "kubernetes",
               "tags": [
@@ -11499,7 +11582,7 @@
             {
               "id": "sZRIbxwHSCo",
               "title": "Engineering High-Performance Distributed Systems with Rust and AWS",
-              "views": 24,
+              "views": 30,
               "date": "2026-06-10T23:45:04Z",
               "category": "kubernetes",
               "tags": [
@@ -12221,7 +12304,7 @@
             {
               "id": "Ad_lLIeUN2w",
               "title": "Enterprise Data Security on a Lean Startup Budget",
-              "views": 12,
+              "views": 14,
               "date": "2026-11-17T00:00:20Z",
               "category": "kubernetes",
               "tags": [
@@ -12303,7 +12386,7 @@
             {
               "id": "CxmIhfEWmNU",
               "title": "LiteBox Security Architecture",
-              "views": 376,
+              "views": 379,
               "date": "2026-11-04T00:00:24Z",
               "category": "kubernetes",
               "tags": [
@@ -12603,7 +12686,7 @@
             {
               "id": "rgY4KTMFOMs",
               "title": "Secure Web App with Azure AD/OAuth2 Proxy",
-              "views": 125,
+              "views": 127,
               "date": "2026-02-05T14:29:16Z",
               "category": "kubernetes",
               "tags": [
@@ -13073,7 +13156,7 @@
             {
               "id": "CxmIhfEWmNU",
               "title": "LiteBox Security Architecture",
-              "views": 376,
+              "views": 379,
               "date": "2026-11-04T00:00:24Z",
               "category": "kubernetes",
               "tags": [
@@ -13449,7 +13532,7 @@
             {
               "id": "sZRIbxwHSCo",
               "title": "Engineering High-Performance Distributed Systems with Rust and AWS",
-              "views": 24,
+              "views": 30,
               "date": "2026-06-10T23:45:04Z",
               "category": "kubernetes",
               "tags": [
@@ -13694,7 +13777,7 @@
             {
               "id": "a8heWpae5p0",
               "title": "minikv: Distributed Systems Meets Data Science",
-              "views": 20,
+              "views": 24,
               "date": "2026-04-12T04:50:10Z",
               "category": "kubernetes",
               "tags": [
@@ -13944,7 +14027,7 @@
             {
               "id": "sQz9WyN2s04",
               "title": "Architecting Multi-Rail Fabrics for On-Premise AI Inference",
-              "views": 159,
+              "views": 160,
               "date": "2026-09-04T23:00:12Z",
               "category": "kubernetes",
               "tags": [
@@ -14381,7 +14464,7 @@
             {
               "id": "eI2DXGISpbk",
               "title": "BadgerDB: The Go-Native Key-Value Store",
-              "views": 109,
+              "views": 111,
               "date": "2026-02-13T00:09:38Z",
               "category": "kubernetes",
               "tags": [
@@ -15667,6 +15750,79 @@
           "name": "CI/CD & DevOps",
           "videos": [
             {
+              "id": "oy3TyFA7Rzk",
+              "title": "The Zero Cost Kubernetes Playbook",
+              "views": 20,
+              "date": "2026-11-22T00:00:21Z",
+              "category": "kubernetes",
+              "tags": [
+                "terraform",
+                "helm",
+                "curiosity"
+              ],
+              "detail": {
+                "summary": "This session is a 2026 strategic guide to mastering Kubernetes, Terraform, and Helm with zero cloud spend. It maps three paths (permanent infrastructure, zero-friction labs, infinite local control), compares free-tier providers and their credit-card gates, details Oracle Always Free's 4 OCPU / 24 GB ARM tier and GCP/Civo credit mechanics, then walks the local Kind + Terraform + Helm stack, the three-phase ascension track, and the build-local → test-in-browser → host-on-free-cloud workflow.",
+                "takeaways": [
+                  "Pick the path for the need: permanent infrastructure (multi-node, public IPs, identity verification) for long-lived clusters; zero-friction labs (5-minute spin-ups, guided scenarios, time-limited) for ephemeral testing; infinite control (Kind on your laptop) for unlimited Terraform/Helm practice at only local-compute cost.",
+                  "Clear the identity barrier knowingly: Civo, Play with Kubernetes, and Killer Coda need no credit card (GitHub/Docker logins, student exceptions); Oracle Always Free, Google Cloud, Civo, and IBM Cloud require one strictly as bot protection even on free tiers.",
+                  "Exploit Oracle Always Free: up to 4 OCPUs and 24 GB RAM on ARM — enough to self-manage K3s or OKE with free load balancers and storage — but always set billing alerts and stay strictly within Always Free shapes to avoid auto-charges.",
+                  "Stretch credits and permanent freebies: GCP's $300/90-day trial plus one permanently free zonal or autopilot control plane (~$74/month saved) with an E2-micro worker; Civo's $250 credit and free control plane with K3s clusters in under 90 seconds; IBM's 30-day single-node light plan for short tests.",
+                  "Build the infinite local sandbox in three steps: Kind or Minikube for the base cluster (5-10 minutes), Terraform's Kubernetes provider for namespaces/RBAC/deployments, then Terraform's Helm provider with the `helm_release` resource for complex applications.",
+                  "Follow the three-phase ascension track: (1) pure Helm mastery — install Nginx/Prometheus, author custom charts, practice values overrides, upgrades, rollbacks; (2) Terraform × Kubernetes — namespaces, config maps, services, and RBAC as code (HashiCorp's official tutorial as the primary reference); (3) Terraform × Helm — deploy charts through `helm_release` while keeping state tracked and passing values dynamically between variables and charts.",
+                  "Run the zero-overhead workflow: build locally with Kind/Terraform/Helm (no latency, no network), test ephemeral multi-node scenarios in browser labs like kublebs.com in five-minute bursts, then host the perfected code on a permanent Oracle Always Free 4-OCPU ARM cluster — Kubernetes mastery without unpredictable cloud bills."
+                ],
+                "topics": [
+                  "three zero-cost paths",
+                  "free-tier identity barriers",
+                  "oracle always free arm tier",
+                  "gcp and civo credits",
+                  "kind local cluster",
+                  "terraform kubernetes provider",
+                  "terraform helm_release",
+                  "build-test-host workflow"
+                ],
+                "related": [
+                  {
+                    "id": "u_ooo1WDAc8",
+                    "sharedTopics": [
+                      "arm",
+                      "local",
+                      "terraform"
+                    ]
+                  },
+                  {
+                    "id": "wvErp3B-75E",
+                    "sharedTopics": [
+                      "tier",
+                      "local",
+                      "provider"
+                    ]
+                  },
+                  {
+                    "id": "3hSdKvqPcSE",
+                    "sharedTopics": [
+                      "cluster",
+                      "terraform"
+                    ]
+                  },
+                  {
+                    "id": "4b-H6ZaoNUE",
+                    "sharedTopics": [
+                      "identity",
+                      "kubernetes"
+                    ]
+                  },
+                  {
+                    "id": "nJ10P-fRqZQ",
+                    "sharedTopics": [
+                      "identity",
+                      "terraform"
+                    ]
+                  }
+                ]
+              }
+            },
+            {
               "id": "JKXsba2_TgY",
               "title": "Architecting CDC Pipelines",
               "views": 22,
@@ -16483,6 +16639,14 @@
                     ]
                   },
                   {
+                    "id": "oy3TyFA7Rzk",
+                    "sharedTopics": [
+                      "local",
+                      "arm",
+                      "terraform"
+                    ]
+                  },
+                  {
                     "id": "C6wLm6NRZW4",
                     "sharedTopics": [
                       "aks",
@@ -16501,13 +16665,6 @@
                     "sharedTopics": [
                       "zero",
                       "azure"
-                    ]
-                  },
-                  {
-                    "id": "0U-SUJCmKAU",
-                    "sharedTopics": [
-                      "aks",
-                      "zero"
                     ]
                   }
                 ]
@@ -16840,7 +16997,7 @@
             {
               "id": "eI2DXGISpbk",
               "title": "BadgerDB: The Go-Native Key-Value Store",
-              "views": 109,
+              "views": 111,
               "date": "2026-02-13T00:09:38Z",
               "category": "kubernetes",
               "tags": [
@@ -17357,7 +17514,7 @@
             {
               "id": "rgY4KTMFOMs",
               "title": "Secure Web App with Azure AD/OAuth2 Proxy",
-              "views": 125,
+              "views": 127,
               "date": "2026-02-05T14:29:16Z",
               "category": "kubernetes",
               "tags": [
@@ -18193,9 +18350,82 @@
       ],
       "videos": [
         {
+          "id": "oy3TyFA7Rzk",
+          "title": "The Zero Cost Kubernetes Playbook",
+          "views": 20,
+          "date": "2026-11-22T00:00:21Z",
+          "category": "kubernetes",
+          "tags": [
+            "terraform",
+            "helm",
+            "curiosity"
+          ],
+          "detail": {
+            "summary": "This session is a 2026 strategic guide to mastering Kubernetes, Terraform, and Helm with zero cloud spend. It maps three paths (permanent infrastructure, zero-friction labs, infinite local control), compares free-tier providers and their credit-card gates, details Oracle Always Free's 4 OCPU / 24 GB ARM tier and GCP/Civo credit mechanics, then walks the local Kind + Terraform + Helm stack, the three-phase ascension track, and the build-local → test-in-browser → host-on-free-cloud workflow.",
+            "takeaways": [
+              "Pick the path for the need: permanent infrastructure (multi-node, public IPs, identity verification) for long-lived clusters; zero-friction labs (5-minute spin-ups, guided scenarios, time-limited) for ephemeral testing; infinite control (Kind on your laptop) for unlimited Terraform/Helm practice at only local-compute cost.",
+              "Clear the identity barrier knowingly: Civo, Play with Kubernetes, and Killer Coda need no credit card (GitHub/Docker logins, student exceptions); Oracle Always Free, Google Cloud, Civo, and IBM Cloud require one strictly as bot protection even on free tiers.",
+              "Exploit Oracle Always Free: up to 4 OCPUs and 24 GB RAM on ARM — enough to self-manage K3s or OKE with free load balancers and storage — but always set billing alerts and stay strictly within Always Free shapes to avoid auto-charges.",
+              "Stretch credits and permanent freebies: GCP's $300/90-day trial plus one permanently free zonal or autopilot control plane (~$74/month saved) with an E2-micro worker; Civo's $250 credit and free control plane with K3s clusters in under 90 seconds; IBM's 30-day single-node light plan for short tests.",
+              "Build the infinite local sandbox in three steps: Kind or Minikube for the base cluster (5-10 minutes), Terraform's Kubernetes provider for namespaces/RBAC/deployments, then Terraform's Helm provider with the `helm_release` resource for complex applications.",
+              "Follow the three-phase ascension track: (1) pure Helm mastery — install Nginx/Prometheus, author custom charts, practice values overrides, upgrades, rollbacks; (2) Terraform × Kubernetes — namespaces, config maps, services, and RBAC as code (HashiCorp's official tutorial as the primary reference); (3) Terraform × Helm — deploy charts through `helm_release` while keeping state tracked and passing values dynamically between variables and charts.",
+              "Run the zero-overhead workflow: build locally with Kind/Terraform/Helm (no latency, no network), test ephemeral multi-node scenarios in browser labs like kublebs.com in five-minute bursts, then host the perfected code on a permanent Oracle Always Free 4-OCPU ARM cluster — Kubernetes mastery without unpredictable cloud bills."
+            ],
+            "topics": [
+              "three zero-cost paths",
+              "free-tier identity barriers",
+              "oracle always free arm tier",
+              "gcp and civo credits",
+              "kind local cluster",
+              "terraform kubernetes provider",
+              "terraform helm_release",
+              "build-test-host workflow"
+            ],
+            "related": [
+              {
+                "id": "u_ooo1WDAc8",
+                "sharedTopics": [
+                  "arm",
+                  "local",
+                  "terraform"
+                ]
+              },
+              {
+                "id": "wvErp3B-75E",
+                "sharedTopics": [
+                  "tier",
+                  "local",
+                  "provider"
+                ]
+              },
+              {
+                "id": "3hSdKvqPcSE",
+                "sharedTopics": [
+                  "cluster",
+                  "terraform"
+                ]
+              },
+              {
+                "id": "4b-H6ZaoNUE",
+                "sharedTopics": [
+                  "identity",
+                  "kubernetes"
+                ]
+              },
+              {
+                "id": "nJ10P-fRqZQ",
+                "sharedTopics": [
+                  "identity",
+                  "terraform"
+                ]
+              }
+            ]
+          }
+        },
+        {
           "id": "wT_Ki0KnL5I",
           "title": "Stateful Architectures at the Edge",
-          "views": 4,
+          "views": 38,
           "date": "2026-11-19T00:00:11Z",
           "category": "kubernetes",
           "tags": [
@@ -18268,7 +18498,7 @@
         {
           "id": "Ad_lLIeUN2w",
           "title": "Enterprise Data Security on a Lean Startup Budget",
-          "views": 12,
+          "views": 14,
           "date": "2026-11-17T00:00:20Z",
           "category": "kubernetes",
           "tags": [
@@ -18350,7 +18580,7 @@
         {
           "id": "QaqZcVKUcBQ",
           "title": "Powering Open Infrastructure for Autonomous Agents",
-          "views": 59,
+          "views": 61,
           "date": "2026-11-12T00:00:31Z",
           "category": "kubernetes",
           "tags": [
@@ -18428,7 +18658,7 @@
         {
           "id": "wvErp3B-75E",
           "title": "Amp Orbs: The Architectural Blueprint",
-          "views": 50,
+          "views": 54,
           "date": "2026-11-08T00:00:21Z",
           "category": "kubernetes",
           "tags": [
@@ -18485,18 +18715,19 @@
                 ]
               },
               {
+                "id": "oy3TyFA7Rzk",
+                "sharedTopics": [
+                  "local",
+                  "tier",
+                  "provider"
+                ]
+              },
+              {
                 "id": "QaqZcVKUcBQ",
                 "sharedTopics": [
                   "agent",
                   "substrate",
                   "gvisor"
-                ]
-              },
-              {
-                "id": "_sxPf3tHq3s",
-                "sharedTopics": [
-                  "helm",
-                  "deployment"
                 ]
               }
             ]
@@ -18505,7 +18736,7 @@
         {
           "id": "ki9Da8R7f5o",
           "title": "OpenTelemetry eBPF Instrumentation v1.0",
-          "views": 38,
+          "views": 40,
           "date": "2026-11-07T00:00:30Z",
           "category": "kubernetes",
           "tags": [
@@ -18576,7 +18807,7 @@
         {
           "id": "CxmIhfEWmNU",
           "title": "LiteBox Security Architecture",
-          "views": 376,
+          "views": 379,
           "date": "2026-11-04T00:00:24Z",
           "category": "kubernetes",
           "tags": [
@@ -18648,7 +18879,7 @@
         {
           "id": "0QmlJNjUtGY",
           "title": "Migrating to RabbitMQ 4.4",
-          "views": 27,
+          "views": 28,
           "date": "2026-10-31T23:00:39Z",
           "category": "kubernetes",
           "tags": [
@@ -19184,7 +19415,7 @@
         {
           "id": "elpnbTmiuCs",
           "title": "The Blueprint of Distributed Consensus",
-          "views": 52,
+          "views": 53,
           "date": "2026-09-11T23:00:45Z",
           "category": "kubernetes",
           "tags": [
@@ -19562,7 +19793,7 @@
         {
           "id": "sQz9WyN2s04",
           "title": "Architecting Multi-Rail Fabrics for On-Premise AI Inference",
-          "views": 159,
+          "views": 160,
           "date": "2026-09-04T23:00:12Z",
           "category": "kubernetes",
           "tags": [
@@ -19853,7 +20084,7 @@
         {
           "id": "Itjb_eppRG0",
           "title": "Kubernetes v1.37",
-          "views": 212,
+          "views": 214,
           "date": "2026-08-28T23:00:21Z",
           "category": "kubernetes",
           "tags": [
@@ -19997,7 +20228,7 @@
         {
           "id": "ZECKRFPN8BA",
           "title": "Orchestrating Kubernetes Resilience",
-          "views": 29,
+          "views": 31,
           "date": "2026-08-25T23:00:00Z",
           "category": "kubernetes",
           "tags": [
@@ -20499,7 +20730,7 @@
         {
           "id": "WI8yUaPon0w",
           "title": "Architecting LLM Inference at Scale",
-          "views": 28,
+          "views": 30,
           "date": "2026-07-31T23:00:03Z",
           "category": "kubernetes",
           "tags": [
@@ -21215,7 +21446,7 @@
         {
           "id": "o9x4daXS4Rk",
           "title": "Azure Linux 4.0 and the Al-Native Cloud Era",
-          "views": 42,
+          "views": 43,
           "date": "2026-07-05T23:00:06Z",
           "category": "kubernetes",
           "tags": [
@@ -21509,7 +21740,7 @@
         {
           "id": "sZRIbxwHSCo",
           "title": "Engineering High-Performance Distributed Systems with Rust and AWS",
-          "views": 24,
+          "views": 30,
           "date": "2026-06-10T23:45:04Z",
           "category": "kubernetes",
           "tags": [
@@ -21860,6 +22091,14 @@
                 ]
               },
               {
+                "id": "oy3TyFA7Rzk",
+                "sharedTopics": [
+                  "local",
+                  "arm",
+                  "terraform"
+                ]
+              },
+              {
                 "id": "C6wLm6NRZW4",
                 "sharedTopics": [
                   "aks",
@@ -21878,13 +22117,6 @@
                 "sharedTopics": [
                   "zero",
                   "azure"
-                ]
-              },
-              {
-                "id": "0U-SUJCmKAU",
-                "sharedTopics": [
-                  "aks",
-                  "zero"
                 ]
               }
             ]
@@ -22588,7 +22820,7 @@
         {
           "id": "PMgUhFxrjPc",
           "title": "The Cloud Rosetta Stone",
-          "views": 25,
+          "views": 26,
           "date": "2026-04-18T15:16:01Z",
           "category": "kubernetes",
           "tags": [
@@ -22890,7 +23122,7 @@
         {
           "id": "a8heWpae5p0",
           "title": "minikv: Distributed Systems Meets Data Science",
-          "views": 20,
+          "views": 24,
           "date": "2026-04-12T04:50:10Z",
           "category": "kubernetes",
           "tags": [
@@ -24422,7 +24654,7 @@
         {
           "id": "3hSdKvqPcSE",
           "title": "Architecting AKS Node Auto-Provisioning",
-          "views": 64,
+          "views": 65,
           "date": "2026-02-25T23:24:20Z",
           "category": "kubernetes",
           "tags": [
@@ -24463,6 +24695,13 @@
                 ]
               },
               {
+                "id": "oy3TyFA7Rzk",
+                "sharedTopics": [
+                  "terraform",
+                  "cluster"
+                ]
+              },
+              {
                 "id": "u_ooo1WDAc8",
                 "sharedTopics": [
                   "aks",
@@ -24471,12 +24710,6 @@
               },
               {
                 "id": "C6wLm6NRZW4",
-                "sharedTopics": [
-                  "aks"
-                ]
-              },
-              {
-                "id": "C5HqbzLRYZ0",
                 "sharedTopics": [
                   "aks"
                 ]
@@ -25069,7 +25302,7 @@
         {
           "id": "eI2DXGISpbk",
           "title": "BadgerDB: The Go-Native Key-Value Store",
-          "views": 109,
+          "views": 111,
           "date": "2026-02-13T00:09:38Z",
           "category": "kubernetes",
           "tags": [
@@ -25215,7 +25448,7 @@
         {
           "id": "rgY4KTMFOMs",
           "title": "Secure Web App with Azure AD/OAuth2 Proxy",
-          "views": 125,
+          "views": 127,
           "date": "2026-02-05T14:29:16Z",
           "category": "kubernetes",
           "tags": [
@@ -26811,12 +27044,12 @@
         "programming",
         "security"
       ],
-      "videoCount": 314,
-      "totalViews": 45356,
+      "videoCount": 316,
+      "totalViews": 45762,
       "topTags": [
         {
           "tag": "rust",
-          "count": 89
+          "count": 90
         },
         {
           "tag": "ai",
@@ -26900,9 +27133,84 @@
           "name": "Rust",
           "videos": [
             {
+              "id": "TieF7B7Eakc",
+              "title": "Jiff vs Chrono in Rust",
+              "views": 19,
+              "date": "2026-11-20T00:00:11Z",
+              "category": "development",
+              "tags": [
+                "rust",
+                "jiff"
+              ],
+              "detail": {
+                "summary": "This session compares Rust's two date-time libraries — the legacy Chrono and the modern Jiff 1.0 — across architecture, API design, and performance. It contrasts their design philosophies (modular legacy vs opinionated pit-of-success), time zone data handling (external crates vs native IANA integration with TZDIR and Windows embedding), DST-aware arithmetic and fluent builders versus trait-based math and strftime formatting, dependency/MSRV policies (1.62 legacy vs rolling 1.85), and closes with a decision matrix by project constraints.",
+                "takeaways": [
+                  "Read the landscape: Chrono is the battle-tested legacy champion with 540,000+ dependents but is showing its age; Jiff is the modern challenger (~38,000 dependents, 3.1k stars) designed to push developers into the pit of success.",
+                  "Compare the architectures: Chrono enforces time zone-aware types by default with separate naive types, omits time zone data to keep binaries small, uses mapped local time for ambiguous transitions, strftime-style formatting, MSRV 1.62.0, and a broad feature-flag surface; Jiff takes TC39 Temporal inspiration, integrates the IANA database natively, provides DST-aware arithmetic and rounding out of the box, formats/parses losslessly without strftime, and keeps a conservative dependency list under a rolling one-year MSRV (1.85.0).",
+                  "Handle time zones deliberately: Chrono shifts the IANA burden onto developers via external crates (chrono-tz) or OS features; Jiff reads TZDIR dynamically on Unix, embeds the database at compile time on Windows, and combines system APIs with CLDR data for correct cross-platform behavior without extra setup.",
+                  "Prefer fluent, semantic APIs: Jiff's unified Zoned type bundles zone awareness, method-chained rounding, and semantic lossless formatting; Chrono requires separate UTC/local types, manual trait imports, explicit resolution of ambiguous local times, and traditional strftime strings — Jiff's builder pattern parses, converts zones, and adds mixed units (1 month + 2 hours) while abstracting DST edge cases.",
+                  "Choose by constraints: stay on Chrono for strict compiler limits below 1.85 or absolute minimum binary size with zero embedded time zone data; adopt Jiff for new projects with complex DST-crossing arithmetic or a modern API that prevents invalid date states — it is the recommended standard for modern Rust."
+                ],
+                "topics": [
+                  "chrono architecture and feature flags",
+                  "jiff 1.0 temporal-inspired design",
+                  "iana time zone integration",
+                  "dst-aware arithmetic",
+                  "fluent builder vs trait math",
+                  "msrv and dependency policy",
+                  "leap second handling",
+                  "library decision matrix"
+                ],
+                "related": [
+                  {
+                    "id": "yAeM2vpPWeM",
+                    "sharedTopics": [
+                      "architecture",
+                      "feature",
+                      "flags",
+                      "design",
+                      "dependency"
+                    ]
+                  },
+                  {
+                    "id": "84M1mVL0cjo",
+                    "sharedTopics": [
+                      "architecture",
+                      "design",
+                      "integration"
+                    ]
+                  },
+                  {
+                    "id": "DwAOCljoNoc",
+                    "sharedTopics": [
+                      "feature",
+                      "flags",
+                      "trait"
+                    ]
+                  },
+                  {
+                    "id": "tyR8SdHpOeY",
+                    "sharedTopics": [
+                      "architecture",
+                      "dependency",
+                      "library"
+                    ]
+                  },
+                  {
+                    "id": "SpNfrWmI8iE",
+                    "sharedTopics": [
+                      "architecture",
+                      "trait",
+                      "dependency"
+                    ]
+                  }
+                ]
+              }
+            },
+            {
               "id": "Ab6T48OMVVk",
               "title": "Frontier AI Engineering Playbook",
-              "views": 19,
+              "views": 29,
               "date": "2026-11-18T00:00:16Z",
               "category": "development",
               "tags": [
@@ -26974,7 +27282,7 @@
             {
               "id": "mizmm0BAH2w",
               "title": "Rust 1.100.0: The Milestone Release",
-              "views": 184,
+              "views": 198,
               "date": "2026-11-14T00:00:17Z",
               "category": "development",
               "tags": [
@@ -27195,7 +27503,7 @@
             {
               "id": "ooFl27dIomY",
               "title": "Rust for C#/NET Developers",
-              "views": 958,
+              "views": 1008,
               "date": "2026-10-07T22:46:56Z",
               "category": "development",
               "tags": [
@@ -27852,7 +28160,7 @@
             {
               "id": "97zSu6wYF5w",
               "title": "Cross-Runtime Development with Rust and napi-rs",
-              "views": 90,
+              "views": 92,
               "date": "2026-07-10T23:00:35Z",
               "category": "development",
               "tags": [
@@ -28083,7 +28391,7 @@
             {
               "id": "gPnrk5TNKWg",
               "title": "The Rust Robotics Paradigm",
-              "views": 217,
+              "views": 222,
               "date": "2026-06-27T23:00:21Z",
               "category": "development",
               "tags": [
@@ -28404,7 +28712,7 @@
             {
               "id": "s6wmtsAWvCw",
               "title": "rt-ado-ci-cd Operations and Architecture",
-              "views": 7,
+              "views": 9,
               "date": "2026-06-08T11:00:22Z",
               "category": "development",
               "tags": [
@@ -28548,7 +28856,7 @@
             {
               "id": "3jMQWDNqsro",
               "title": "Architecting Ledger Systems in Rust",
-              "views": 51,
+              "views": 53,
               "date": "2026-06-05T23:00:10Z",
               "category": "development",
               "tags": [
@@ -29021,7 +29329,7 @@
             {
               "id": "7LynLmseNRk",
               "title": "Bumble: A Universal Userspace Bluetooth Stack",
-              "views": 67,
+              "views": 69,
               "date": "2026-05-27T12:37:31Z",
               "category": "development",
               "tags": [
@@ -29091,7 +29399,7 @@
             {
               "id": "FIelcuTti-I",
               "title": "Local Change Data Capture at Scale",
-              "views": 25,
+              "views": 26,
               "date": "2026-05-26T06:05:16Z",
               "category": "development",
               "tags": [
@@ -29727,7 +30035,7 @@
             {
               "id": "htpvlYnX77w",
               "title": "Mastering Machine Learning in Rust",
-              "views": 138,
+              "views": 152,
               "date": "2026-05-19T06:00:38Z",
               "category": "development",
               "tags": [
@@ -29805,7 +30113,7 @@
             {
               "id": "ytA6gw6Tgaw",
               "title": "SlideVoice Studio Desktop Shell Architecture",
-              "views": 36,
+              "views": 37,
               "date": "2026-05-17T18:33:33Z",
               "category": "development",
               "tags": [
@@ -29967,7 +30275,7 @@
             {
               "id": "i2YEYgVx0AA",
               "title": "Integrating LanceDB & Defining Data Engine Roles",
-              "views": 13,
+              "views": 14,
               "date": "2026-05-15T12:08:04Z",
               "category": "development",
               "tags": [
@@ -30196,7 +30504,7 @@
             {
               "id": "B81dHVYOYJA",
               "title": "Inside the Typst Compiler Engine",
-              "views": 227,
+              "views": 235,
               "date": "2026-05-11T00:02:22Z",
               "category": "development",
               "tags": [
@@ -30267,7 +30575,7 @@
             {
               "id": "8PaVKQoDReY",
               "title": "Candle: A Minimalist Framework for Serverless ML Inference",
-              "views": 173,
+              "views": 175,
               "date": "2026-05-09T22:08:03Z",
               "category": "development",
               "tags": [
@@ -30441,7 +30749,7 @@
             {
               "id": "_bFOZ51Q55Y",
               "title": "Burn: The Rust Deep Learning Framework",
-              "views": 2111,
+              "views": 2121,
               "date": "2026-05-09T02:40:33Z",
               "category": "development",
               "tags": [
@@ -30850,7 +31158,7 @@
             {
               "id": "DwAOCljoNoc",
               "title": "Hyper: The Foundation of Fast HTTP in Rust",
-              "views": 122,
+              "views": 123,
               "date": "2026-05-02T18:35:37Z",
               "category": "development",
               "tags": [
@@ -30930,7 +31238,7 @@
             {
               "id": "90hw9qwXbbw",
               "title": "Architecting with Tonic",
-              "views": 171,
+              "views": 172,
               "date": "2026-05-02T09:48:38Z",
               "category": "development",
               "tags": [
@@ -31255,7 +31563,7 @@
             {
               "id": "NhYb7QkBdMs",
               "title": "Rusty Object Notation (RON)",
-              "views": 200,
+              "views": 203,
               "date": "2026-04-24T06:12:06Z",
               "category": "development",
               "tags": [
@@ -31622,7 +31930,7 @@
             {
               "id": "54lO6XE-AeQ",
               "title": "The Zero-Copy Architecture",
-              "views": 4606,
+              "views": 4616,
               "date": "2026-04-03T12:29:02Z",
               "category": "development",
               "tags": [
@@ -32085,7 +32393,7 @@
             {
               "id": "_zJ3_d1CODg",
               "title": "Bevy-Demo",
-              "views": 307,
+              "views": 313,
               "date": "2026-03-19T00:18:34Z",
               "category": "development",
               "tags": [
@@ -32609,7 +32917,7 @@
             {
               "id": "SpNfrWmI8iE",
               "title": "Architecting Scalable Rust Backends",
-              "views": 85,
+              "views": 88,
               "date": "2026-02-22T10:43:18Z",
               "category": "development",
               "tags": [
@@ -32689,7 +32997,7 @@
             {
               "id": "kQc99Io3pCo",
               "title": "HelixDB: The Unified Graph-Vector Database",
-              "views": 434,
+              "views": 446,
               "date": "2026-02-14T22:47:13Z",
               "category": "development",
               "tags": [
@@ -32753,7 +33061,7 @@
             {
               "id": "joYJ6rPN3UI",
               "title": "Burn: The Rust Deep Learning Framework",
-              "views": 1383,
+              "views": 1411,
               "date": "2026-02-13T15:08:23Z",
               "category": "development",
               "tags": [
@@ -33130,7 +33438,7 @@
             {
               "id": "RDa6WtZmW8E",
               "title": "Mastering Serde in Rust ",
-              "views": 153,
+              "views": 154,
               "date": "2026-01-29T05:20:28Z",
               "category": "development",
               "tags": [
@@ -33986,7 +34294,7 @@
             {
               "id": "Ab6T48OMVVk",
               "title": "Frontier AI Engineering Playbook",
-              "views": 19,
+              "views": 29,
               "date": "2026-11-18T00:00:16Z",
               "category": "development",
               "tags": [
@@ -34058,7 +34366,7 @@
             {
               "id": "bkKwvzrNbPg",
               "title": "The Mathematical Blueprint of Artificial Intelligence",
-              "views": 19,
+              "views": 20,
               "date": "2026-10-24T23:00:29Z",
               "category": "development",
               "tags": [
@@ -35016,7 +35324,7 @@
             {
               "id": "Jf1VkCXsmwU",
               "title": "The GitHub Copilot SDK Blueprint",
-              "views": 141,
+              "views": 142,
               "date": "2026-05-28T11:46:10Z",
               "category": "development",
               "tags": [
@@ -35168,7 +35476,7 @@
             {
               "id": "nwAdb-PyRlo",
               "title": "Guiding Al to Build the Modern Web",
-              "views": 124,
+              "views": 129,
               "date": "2026-05-24T12:17:11Z",
               "category": "development",
               "tags": [
@@ -35720,7 +36028,7 @@
             {
               "id": "htpvlYnX77w",
               "title": "Mastering Machine Learning in Rust",
-              "views": 138,
+              "views": 152,
               "date": "2026-05-19T06:00:38Z",
               "category": "development",
               "tags": [
@@ -35798,7 +36106,7 @@
             {
               "id": "8PaVKQoDReY",
               "title": "Candle: A Minimalist Framework for Serverless ML Inference",
-              "views": 173,
+              "views": 175,
               "date": "2026-05-09T22:08:03Z",
               "category": "development",
               "tags": [
@@ -36112,7 +36420,7 @@
             {
               "id": "BQ4wab0UtLg",
               "title": "From Louvain to Leiden",
-              "views": 276,
+              "views": 288,
               "date": "2026-04-26T15:40:42Z",
               "category": "development",
               "tags": [
@@ -36217,6 +36525,16 @@
                 ],
                 "related": [
                   {
+                    "id": "TieF7B7Eakc",
+                    "sharedTopics": [
+                      "design",
+                      "dependency",
+                      "feature",
+                      "flags",
+                      "architecture"
+                    ]
+                  },
+                  {
                     "id": "Th5MMOFQbh8",
                     "sharedTopics": [
                       "dependency",
@@ -36247,14 +36565,6 @@
                       "feature flags",
                       "feature",
                       "flags"
-                    ]
-                  },
-                  {
-                    "id": "oqi_jJl3tAQ",
-                    "sharedTopics": [
-                      "event-driven architecture",
-                      "event-driven",
-                      "architecture"
                     ]
                   }
                 ]
@@ -36849,7 +37159,7 @@
             {
               "id": "TEGFwsAcxK8",
               "title": "Agent Skills for Flutter",
-              "views": 1372,
+              "views": 1392,
               "date": "2026-04-10T13:02:35Z",
               "category": "development",
               "tags": [
@@ -36925,7 +37235,7 @@
             {
               "id": "BzvpasWYESU",
               "title": "The LLM Wiki Paradigm",
-              "views": 3011,
+              "views": 3014,
               "date": "2026-04-09T22:17:25Z",
               "category": "development",
               "tags": [
@@ -37000,7 +37310,7 @@
             {
               "id": "fv61JXUCbeo",
               "title": "Stitch Agent Skills",
-              "views": 305,
+              "views": 307,
               "date": "2026-04-05T21:24:52Z",
               "category": "development",
               "tags": [
@@ -38864,9 +39174,77 @@
           "name": "Architecture",
           "videos": [
             {
+              "id": "AvbeQaGFbRc",
+              "title": "The Hidden Architecture of Localhost",
+              "views": 12,
+              "date": "2026-11-21T00:00:22Z",
+              "category": "development",
+              "tags": [
+                "network",
+                "localhost",
+                "loopbacks"
+              ],
+              "detail": {
+                "summary": "This session unlocks the hidden architecture of localhost — the entire 127.0.0.0/8 block, over 16.7 million private sandbox addresses reserved for a machine to talk to itself. It covers the kernel's loopback interception, the special-address taxonomy (loopback, link-local, private, wildcard), IPv6's streamlined ::1, the practical trick of binding identical services to distinct loopback IPs on the same port, NAT immunity and router rejection, covert error signaling, and container/SSH-tunnel use cases.",
+                "takeaways": [
+                  "See the full /8: every address from 127.0.0.0 to 127.255.255.255 routes back to the local machine — 127.0.0.1 is just the universal convention, one of over 16.7 million usable loopback addresses the OS treats identically.",
+                  "Know the kernel path: loopback traffic never touches a physical wire — the kernel intercepts it at the IP layer and routes it through the virtual loopback interface, giving zero-loss, hardware-independent, fully isolated communication.",
+                  "Classify the special-address roles: loopback (127.x, ::1) for self-communication with no internet; link-local (169.254.x, fe80::) for DHCP-failure subnet traffic; private/unique-local (10.x, 192.168.x) for internal networking behind NAT; and 0.0.0.0 as the wildcard binding all interfaces for external acceptance.",
+                  "Exploit the block in development: port collisions on 127.0.0.1:8080 disappear when each instance binds a distinct loopback address (e.g. 127.211.194.252) — run multiple identical services on the same port with no aliases or conflicts.",
+                  "Trust the isolation guarantees: loopback traffic never enters a NAT path, cannot be translated, forwarded, or exposed externally, and routers are designed to reject it outright — ideal for binding Postgres/Redis to specific loopback IPs so they stay unreachable from outside.",
+                  "Use the lesser-known patterns: anti-spam and specialized protocols encode error/status metadata by returning specific 127.x addresses without external traffic; containers each have their own network namespace and loopback, so 127.x inside a container means the container itself; and Windows RDP clients that refuse 127.0.0.1 can be pointed at alternate loopbacks like 127.0.1.2 through encrypted SSH tunnels.",
+                  "Appreciate the design: the /8 loopback block was a deliberate early-internet masterstroke — every machine got its own private, unroutable internet, the foundational simulation sandbox of the modern web; IPv6 later streamlined it to a single ::1."
+                ],
+                "topics": [
+                  "127.0.0.0/8 loopback block",
+                  "kernel loopback interception",
+                  "special address taxonomy",
+                  "ipv6 ::1",
+                  "loopback port isolation",
+                  "nat immunity and router rejection",
+                  "covert 127.x signaling",
+                  "container namespaces and ssh tunnels"
+                ],
+                "related": [
+                  {
+                    "id": "OeBgces_2_0",
+                    "sharedTopics": [
+                      "loopback",
+                      "address"
+                    ]
+                  },
+                  {
+                    "id": "Gy-ky1pAF0U",
+                    "sharedTopics": [
+                      "taxonomy",
+                      "container"
+                    ]
+                  },
+                  {
+                    "id": "BT08SXPvV6U",
+                    "sharedTopics": [
+                      "port"
+                    ]
+                  },
+                  {
+                    "id": "Hfut9CfJhN0",
+                    "sharedTopics": [
+                      "ssh"
+                    ]
+                  },
+                  {
+                    "id": "4wX4mGuiTjw",
+                    "sharedTopics": [
+                      "rejection"
+                    ]
+                  }
+                ]
+              }
+            },
+            {
               "id": "NxoqhaK88tU",
               "title": "Architecting the Next Decade of Cross-Platform Development",
-              "views": 39,
+              "views": 42,
               "date": "2026-11-13T00:00:03Z",
               "category": "development",
               "tags": [
@@ -39380,7 +39758,7 @@
             {
               "id": "sSIDBOrX_Ig",
               "title": "The Architecture of KataGo",
-              "views": 144,
+              "views": 151,
               "date": "2026-09-10T23:00:14Z",
               "category": "development",
               "tags": [
@@ -39527,7 +39905,7 @@
             {
               "id": "nSMpZpj6Jzc",
               "title": "DwarfStar DS4 Technical Architecture",
-              "views": 93,
+              "views": 95,
               "date": "2026-08-14T23:00:22Z",
               "category": "development",
               "tags": [
@@ -39772,7 +40150,7 @@
             {
               "id": "RJGNh8L-8rw",
               "title": "Clean Architecture in Angular",
-              "views": 71,
+              "views": 72,
               "date": "2026-06-23T11:00:37Z",
               "category": "development",
               "tags": [
@@ -39934,7 +40312,7 @@
             {
               "id": "KXx_6BhzOFE",
               "title": "The PyTorch Architecture Blueprint",
-              "views": 80,
+              "views": 83,
               "date": "2026-06-13T21:47:29Z",
               "category": "development",
               "tags": [
@@ -40009,7 +40387,7 @@
             {
               "id": "s6wmtsAWvCw",
               "title": "rt-ado-ci-cd Operations and Architecture",
-              "views": 7,
+              "views": 9,
               "date": "2026-06-08T11:00:22Z",
               "category": "development",
               "tags": [
@@ -40704,7 +41082,7 @@
             {
               "id": "ytA6gw6Tgaw",
               "title": "SlideVoice Studio Desktop Shell Architecture",
-              "views": 36,
+              "views": 37,
               "date": "2026-05-17T18:33:33Z",
               "category": "development",
               "tags": [
@@ -41565,7 +41943,7 @@
             {
               "id": "R3n8UxyD7mc",
               "title": "The Architecture of Systemic Decoupling",
-              "views": 61,
+              "views": 63,
               "date": "2026-04-27T22:23:45Z",
               "category": "development",
               "tags": [
@@ -41950,7 +42328,7 @@
             {
               "id": "54lO6XE-AeQ",
               "title": "The Zero-Copy Architecture",
-              "views": 4606,
+              "views": 4616,
               "date": "2026-04-03T12:29:02Z",
               "category": "development",
               "tags": [
@@ -42636,7 +43014,7 @@
             {
               "id": "y31idN_ZC0Q",
               "title": "Transitioning to Go",
-              "views": 62,
+              "views": 65,
               "date": "2026-09-12T23:00:27Z",
               "category": "development",
               "tags": [
@@ -42711,7 +43089,7 @@
             {
               "id": "sSIDBOrX_Ig",
               "title": "The Architecture of KataGo",
-              "views": 144,
+              "views": 151,
               "date": "2026-09-10T23:00:14Z",
               "category": "development",
               "tags": [
@@ -42862,7 +43240,7 @@
             {
               "id": "g0b4WhDKyE8",
               "title": "Go 1.27: Future-Proofing the Foundation",
-              "views": 427,
+              "views": 428,
               "date": "2026-08-20T23:00:26Z",
               "category": "development",
               "tags": [
@@ -43078,7 +43456,7 @@
             {
               "id": "4q9gLzti6Lk",
               "title": "Building Autonomous Agents with the Antigravity SDK",
-              "views": 377,
+              "views": 380,
               "date": "2026-06-22T23:00:39Z",
               "category": "development",
               "tags": [
@@ -43421,6 +43799,16 @@
                 ],
                 "related": [
                   {
+                    "id": "TieF7B7Eakc",
+                    "sharedTopics": [
+                      "design",
+                      "dependency",
+                      "feature",
+                      "flags",
+                      "architecture"
+                    ]
+                  },
+                  {
                     "id": "Th5MMOFQbh8",
                     "sharedTopics": [
                       "dependency",
@@ -43451,14 +43839,6 @@
                       "feature flags",
                       "feature",
                       "flags"
-                    ]
-                  },
-                  {
-                    "id": "oqi_jJl3tAQ",
-                    "sharedTopics": [
-                      "event-driven architecture",
-                      "event-driven",
-                      "architecture"
                     ]
                   }
                 ]
@@ -43902,7 +44282,7 @@
             {
               "id": "yCJDmGrk8sM",
               "title": "Advancing Go Garbage Collection with Green Tea",
-              "views": 245,
+              "views": 247,
               "date": "2026-03-24T22:59:50Z",
               "category": "development",
               "tags": [
@@ -44130,7 +44510,7 @@
             {
               "id": "CXtHwJQphLI",
               "title": "Production-Ready RabbitMQ in Go",
-              "views": 217,
+              "views": 218,
               "date": "2026-03-20T03:40:50Z",
               "category": "development",
               "tags": [
@@ -44702,7 +45082,7 @@
             {
               "id": "uqZ-mwxGf2c",
               "title": "Modern Observability in Go",
-              "views": 163,
+              "views": 164,
               "date": "2026-03-01T14:36:52Z",
               "category": "development",
               "tags": [
@@ -44936,7 +45316,7 @@
             {
               "id": "SpNfrWmI8iE",
               "title": "Architecting Scalable Rust Backends",
-              "views": 85,
+              "views": 88,
               "date": "2026-02-22T10:43:18Z",
               "category": "development",
               "tags": [
@@ -45447,7 +45827,7 @@
             {
               "id": "UrRvHqn6twI",
               "title": "The Cinnamon Teal Release",
-              "views": 57,
+              "views": 58,
               "date": "2026-10-22T23:00:35Z",
               "category": "development",
               "tags": [
@@ -45518,7 +45898,7 @@
             {
               "id": "6PnRBvLiQCs",
               "title": "Agent Mode in DuckDB v2.0",
-              "views": 95,
+              "views": 96,
               "date": "2026-10-21T23:00:36Z",
               "category": "development",
               "tags": [
@@ -46148,7 +46528,7 @@
             {
               "id": "ZBW6YozOu78",
               "title": "Serverless Analytics with DuckDB & Python",
-              "views": 108,
+              "views": 110,
               "date": "2026-03-15T01:12:59Z",
               "category": "development",
               "tags": [
@@ -46293,7 +46673,7 @@
             {
               "id": "kQc99Io3pCo",
               "title": "HelixDB: The Unified Graph-Vector Database",
-              "views": 434,
+              "views": 446,
               "date": "2026-02-14T22:47:13Z",
               "category": "development",
               "tags": [
@@ -46428,7 +46808,7 @@
             {
               "id": "FIelcuTti-I",
               "title": "Local Change Data Capture at Scale",
-              "views": 25,
+              "views": 26,
               "date": "2026-05-26T06:05:16Z",
               "category": "development",
               "tags": [
@@ -46746,7 +47126,7 @@
             {
               "id": "wyIhJ3LMnRg",
               "title": "W3C Trace Context",
-              "views": 380,
+              "views": 382,
               "date": "2026-03-21T13:19:14Z",
               "category": "development",
               "tags": [
@@ -46821,7 +47201,7 @@
             {
               "id": "CXtHwJQphLI",
               "title": "Production-Ready RabbitMQ in Go",
-              "views": 217,
+              "views": 218,
               "date": "2026-03-20T03:40:50Z",
               "category": "development",
               "tags": [
@@ -46907,7 +47287,7 @@
             {
               "id": "LbWNd9IEbXk",
               "title": "Flutter Security Hotfix 3 47 8",
-              "views": 56,
+              "views": 58,
               "date": "2026-10-25T23:00:03Z",
               "category": "development",
               "tags": [
@@ -47664,7 +48044,7 @@
             {
               "id": "OeBgces_2_0",
               "title": "Networking Fundamentals: 0.0.0.0 vs. 127.0.0.1",
-              "views": 228,
+              "views": 235,
               "date": "2026-07-18T23:00:29Z",
               "category": "development",
               "tags": [
@@ -47699,6 +48079,13 @@
                     ]
                   },
                   {
+                    "id": "AvbeQaGFbRc",
+                    "sharedTopics": [
+                      "loopback",
+                      "address"
+                    ]
+                  },
+                  {
                     "id": "sSIDBOrX_Ig",
                     "sharedTopics": [
                       "network",
@@ -47715,12 +48102,6 @@
                     "id": "j8lMpSezavQ",
                     "sharedTopics": [
                       "server"
-                    ]
-                  },
-                  {
-                    "id": "hTEG3TsuUPQ",
-                    "sharedTopics": [
-                      "interface"
                     ]
                   }
                 ]
@@ -47814,9 +48195,152 @@
       ],
       "videos": [
         {
+          "id": "AvbeQaGFbRc",
+          "title": "The Hidden Architecture of Localhost",
+          "views": 12,
+          "date": "2026-11-21T00:00:22Z",
+          "category": "development",
+          "tags": [
+            "network",
+            "localhost",
+            "loopbacks"
+          ],
+          "detail": {
+            "summary": "This session unlocks the hidden architecture of localhost — the entire 127.0.0.0/8 block, over 16.7 million private sandbox addresses reserved for a machine to talk to itself. It covers the kernel's loopback interception, the special-address taxonomy (loopback, link-local, private, wildcard), IPv6's streamlined ::1, the practical trick of binding identical services to distinct loopback IPs on the same port, NAT immunity and router rejection, covert error signaling, and container/SSH-tunnel use cases.",
+            "takeaways": [
+              "See the full /8: every address from 127.0.0.0 to 127.255.255.255 routes back to the local machine — 127.0.0.1 is just the universal convention, one of over 16.7 million usable loopback addresses the OS treats identically.",
+              "Know the kernel path: loopback traffic never touches a physical wire — the kernel intercepts it at the IP layer and routes it through the virtual loopback interface, giving zero-loss, hardware-independent, fully isolated communication.",
+              "Classify the special-address roles: loopback (127.x, ::1) for self-communication with no internet; link-local (169.254.x, fe80::) for DHCP-failure subnet traffic; private/unique-local (10.x, 192.168.x) for internal networking behind NAT; and 0.0.0.0 as the wildcard binding all interfaces for external acceptance.",
+              "Exploit the block in development: port collisions on 127.0.0.1:8080 disappear when each instance binds a distinct loopback address (e.g. 127.211.194.252) — run multiple identical services on the same port with no aliases or conflicts.",
+              "Trust the isolation guarantees: loopback traffic never enters a NAT path, cannot be translated, forwarded, or exposed externally, and routers are designed to reject it outright — ideal for binding Postgres/Redis to specific loopback IPs so they stay unreachable from outside.",
+              "Use the lesser-known patterns: anti-spam and specialized protocols encode error/status metadata by returning specific 127.x addresses without external traffic; containers each have their own network namespace and loopback, so 127.x inside a container means the container itself; and Windows RDP clients that refuse 127.0.0.1 can be pointed at alternate loopbacks like 127.0.1.2 through encrypted SSH tunnels.",
+              "Appreciate the design: the /8 loopback block was a deliberate early-internet masterstroke — every machine got its own private, unroutable internet, the foundational simulation sandbox of the modern web; IPv6 later streamlined it to a single ::1."
+            ],
+            "topics": [
+              "127.0.0.0/8 loopback block",
+              "kernel loopback interception",
+              "special address taxonomy",
+              "ipv6 ::1",
+              "loopback port isolation",
+              "nat immunity and router rejection",
+              "covert 127.x signaling",
+              "container namespaces and ssh tunnels"
+            ],
+            "related": [
+              {
+                "id": "OeBgces_2_0",
+                "sharedTopics": [
+                  "loopback",
+                  "address"
+                ]
+              },
+              {
+                "id": "Gy-ky1pAF0U",
+                "sharedTopics": [
+                  "taxonomy",
+                  "container"
+                ]
+              },
+              {
+                "id": "BT08SXPvV6U",
+                "sharedTopics": [
+                  "port"
+                ]
+              },
+              {
+                "id": "Hfut9CfJhN0",
+                "sharedTopics": [
+                  "ssh"
+                ]
+              },
+              {
+                "id": "4wX4mGuiTjw",
+                "sharedTopics": [
+                  "rejection"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "TieF7B7Eakc",
+          "title": "Jiff vs Chrono in Rust",
+          "views": 19,
+          "date": "2026-11-20T00:00:11Z",
+          "category": "development",
+          "tags": [
+            "rust",
+            "jiff"
+          ],
+          "detail": {
+            "summary": "This session compares Rust's two date-time libraries — the legacy Chrono and the modern Jiff 1.0 — across architecture, API design, and performance. It contrasts their design philosophies (modular legacy vs opinionated pit-of-success), time zone data handling (external crates vs native IANA integration with TZDIR and Windows embedding), DST-aware arithmetic and fluent builders versus trait-based math and strftime formatting, dependency/MSRV policies (1.62 legacy vs rolling 1.85), and closes with a decision matrix by project constraints.",
+            "takeaways": [
+              "Read the landscape: Chrono is the battle-tested legacy champion with 540,000+ dependents but is showing its age; Jiff is the modern challenger (~38,000 dependents, 3.1k stars) designed to push developers into the pit of success.",
+              "Compare the architectures: Chrono enforces time zone-aware types by default with separate naive types, omits time zone data to keep binaries small, uses mapped local time for ambiguous transitions, strftime-style formatting, MSRV 1.62.0, and a broad feature-flag surface; Jiff takes TC39 Temporal inspiration, integrates the IANA database natively, provides DST-aware arithmetic and rounding out of the box, formats/parses losslessly without strftime, and keeps a conservative dependency list under a rolling one-year MSRV (1.85.0).",
+              "Handle time zones deliberately: Chrono shifts the IANA burden onto developers via external crates (chrono-tz) or OS features; Jiff reads TZDIR dynamically on Unix, embeds the database at compile time on Windows, and combines system APIs with CLDR data for correct cross-platform behavior without extra setup.",
+              "Prefer fluent, semantic APIs: Jiff's unified Zoned type bundles zone awareness, method-chained rounding, and semantic lossless formatting; Chrono requires separate UTC/local types, manual trait imports, explicit resolution of ambiguous local times, and traditional strftime strings — Jiff's builder pattern parses, converts zones, and adds mixed units (1 month + 2 hours) while abstracting DST edge cases.",
+              "Choose by constraints: stay on Chrono for strict compiler limits below 1.85 or absolute minimum binary size with zero embedded time zone data; adopt Jiff for new projects with complex DST-crossing arithmetic or a modern API that prevents invalid date states — it is the recommended standard for modern Rust."
+            ],
+            "topics": [
+              "chrono architecture and feature flags",
+              "jiff 1.0 temporal-inspired design",
+              "iana time zone integration",
+              "dst-aware arithmetic",
+              "fluent builder vs trait math",
+              "msrv and dependency policy",
+              "leap second handling",
+              "library decision matrix"
+            ],
+            "related": [
+              {
+                "id": "yAeM2vpPWeM",
+                "sharedTopics": [
+                  "architecture",
+                  "feature",
+                  "flags",
+                  "design",
+                  "dependency"
+                ]
+              },
+              {
+                "id": "84M1mVL0cjo",
+                "sharedTopics": [
+                  "architecture",
+                  "design",
+                  "integration"
+                ]
+              },
+              {
+                "id": "DwAOCljoNoc",
+                "sharedTopics": [
+                  "feature",
+                  "flags",
+                  "trait"
+                ]
+              },
+              {
+                "id": "tyR8SdHpOeY",
+                "sharedTopics": [
+                  "architecture",
+                  "dependency",
+                  "library"
+                ]
+              },
+              {
+                "id": "SpNfrWmI8iE",
+                "sharedTopics": [
+                  "architecture",
+                  "trait",
+                  "dependency"
+                ]
+              }
+            ]
+          }
+        },
+        {
           "id": "Ab6T48OMVVk",
           "title": "Frontier AI Engineering Playbook",
-          "views": 19,
+          "views": 29,
           "date": "2026-11-18T00:00:16Z",
           "category": "development",
           "tags": [
@@ -47888,7 +48412,7 @@
         {
           "id": "HNZ_A1B_kTg",
           "title": "Architecting Reliable Asynchronous Microservice",
-          "views": 15,
+          "views": 17,
           "date": "2026-11-16T00:00:19Z",
           "category": "development",
           "tags": [
@@ -47966,7 +48490,7 @@
         {
           "id": "mizmm0BAH2w",
           "title": "Rust 1.100.0: The Milestone Release",
-          "views": 184,
+          "views": 198,
           "date": "2026-11-14T00:00:17Z",
           "category": "development",
           "tags": [
@@ -48040,7 +48564,7 @@
         {
           "id": "NxoqhaK88tU",
           "title": "Architecting the Next Decade of Cross-Platform Development",
-          "views": 39,
+          "views": 42,
           "date": "2026-11-13T00:00:03Z",
           "category": "development",
           "tags": [
@@ -48269,7 +48793,7 @@
         {
           "id": "eT4cwClcQqk",
           "title": "The Pragmatic FastAPI Refactoring Playbook",
-          "views": 19,
+          "views": 20,
           "date": "2026-10-30T23:00:26Z",
           "category": "development",
           "tags": [
@@ -48557,7 +49081,7 @@
         {
           "id": "LbWNd9IEbXk",
           "title": "Flutter Security Hotfix 3 47 8",
-          "views": 56,
+          "views": 58,
           "date": "2026-10-25T23:00:03Z",
           "category": "development",
           "tags": [
@@ -48627,7 +49151,7 @@
         {
           "id": "bkKwvzrNbPg",
           "title": "The Mathematical Blueprint of Artificial Intelligence",
-          "views": 19,
+          "views": 20,
           "date": "2026-10-24T23:00:29Z",
           "category": "development",
           "tags": [
@@ -48695,7 +49219,7 @@
         {
           "id": "UrRvHqn6twI",
           "title": "The Cinnamon Teal Release",
-          "views": 57,
+          "views": 58,
           "date": "2026-10-22T23:00:35Z",
           "category": "development",
           "tags": [
@@ -48766,7 +49290,7 @@
         {
           "id": "6PnRBvLiQCs",
           "title": "Agent Mode in DuckDB v2.0",
-          "views": 95,
+          "views": 96,
           "date": "2026-10-21T23:00:36Z",
           "category": "development",
           "tags": [
@@ -48909,7 +49433,7 @@
         {
           "id": "vAdV0IhTkd4",
           "title": "Al Model Formats & Quantization: The Architect's Guide",
-          "views": 105,
+          "views": 106,
           "date": "2026-10-17T23:00:04Z",
           "category": "development",
           "tags": [
@@ -49274,7 +49798,7 @@
         {
           "id": "ooFl27dIomY",
           "title": "Rust for C#/NET Developers",
-          "views": 958,
+          "views": 1008,
           "date": "2026-10-07T22:46:56Z",
           "category": "development",
           "tags": [
@@ -49846,7 +50370,7 @@
         {
           "id": "usWTuPnEc8M",
           "title": "Integrating symbolic control flows",
-          "views": 48,
+          "views": 49,
           "date": "2026-09-25T23:00:01Z",
           "category": "development",
           "tags": [
@@ -50492,7 +51016,7 @@
         {
           "id": "y31idN_ZC0Q",
           "title": "Transitioning to Go",
-          "views": 62,
+          "views": 65,
           "date": "2026-09-12T23:00:27Z",
           "category": "development",
           "tags": [
@@ -50567,7 +51091,7 @@
         {
           "id": "sSIDBOrX_Ig",
           "title": "The Architecture of KataGo",
-          "views": 144,
+          "views": 151,
           "date": "2026-09-10T23:00:14Z",
           "category": "development",
           "tags": [
@@ -50785,7 +51309,7 @@
         {
           "id": "Au6GKyflvGk",
           "title": "htmx 4.0.0",
-          "views": 1230,
+          "views": 1235,
           "date": "2026-08-29T23:00:32Z",
           "category": "development",
           "tags": [
@@ -51000,7 +51524,7 @@
         {
           "id": "g0b4WhDKyE8",
           "title": "Go 1.27: Future-Proofing the Foundation",
-          "views": 427,
+          "views": 428,
           "date": "2026-08-20T23:00:26Z",
           "category": "development",
           "tags": [
@@ -51145,7 +51669,7 @@
         {
           "id": "nSMpZpj6Jzc",
           "title": "DwarfStar DS4 Technical Architecture",
-          "views": 93,
+          "views": 95,
           "date": "2026-08-14T23:00:22Z",
           "category": "development",
           "tags": [
@@ -51300,7 +51824,7 @@
         {
           "id": "0wth_46Vtmo",
           "title": "Parallel Agents in Zed",
-          "views": 346,
+          "views": 351,
           "date": "2026-08-04T23:00:17Z",
           "category": "development",
           "detail": {
@@ -51666,7 +52190,7 @@
         {
           "id": "OeBgces_2_0",
           "title": "Networking Fundamentals: 0.0.0.0 vs. 127.0.0.1",
-          "views": 228,
+          "views": 235,
           "date": "2026-07-18T23:00:29Z",
           "category": "development",
           "tags": [
@@ -51701,6 +52225,13 @@
                 ]
               },
               {
+                "id": "AvbeQaGFbRc",
+                "sharedTopics": [
+                  "loopback",
+                  "address"
+                ]
+              },
+              {
                 "id": "sSIDBOrX_Ig",
                 "sharedTopics": [
                   "network",
@@ -51717,12 +52248,6 @@
                 "id": "j8lMpSezavQ",
                 "sharedTopics": [
                   "server"
-                ]
-              },
-              {
-                "id": "hTEG3TsuUPQ",
-                "sharedTopics": [
-                  "interface"
                 ]
               }
             ]
@@ -52023,7 +52548,7 @@
         {
           "id": "97zSu6wYF5w",
           "title": "Cross-Runtime Development with Rust and napi-rs",
-          "views": 90,
+          "views": 92,
           "date": "2026-07-10T23:00:35Z",
           "category": "development",
           "tags": [
@@ -52404,7 +52929,7 @@
         {
           "id": "gPnrk5TNKWg",
           "title": "The Rust Robotics Paradigm",
-          "views": 217,
+          "views": 222,
           "date": "2026-06-27T23:00:21Z",
           "category": "development",
           "tags": [
@@ -52649,7 +53174,7 @@
         {
           "id": "RJGNh8L-8rw",
           "title": "Clean Architecture in Angular",
-          "views": 71,
+          "views": 72,
           "date": "2026-06-23T11:00:37Z",
           "category": "development",
           "tags": [
@@ -52733,7 +53258,7 @@
         {
           "id": "4q9gLzti6Lk",
           "title": "Building Autonomous Agents with the Antigravity SDK",
-          "views": 377,
+          "views": 380,
           "date": "2026-06-22T23:00:39Z",
           "category": "development",
           "tags": [
@@ -53266,7 +53791,7 @@
         {
           "id": "KXx_6BhzOFE",
           "title": "The PyTorch Architecture Blueprint",
-          "views": 80,
+          "views": 83,
           "date": "2026-06-13T21:47:29Z",
           "category": "development",
           "tags": [
@@ -53491,7 +54016,7 @@
         {
           "id": "s6wmtsAWvCw",
           "title": "rt-ado-ci-cd Operations and Architecture",
-          "views": 7,
+          "views": 9,
           "date": "2026-06-08T11:00:22Z",
           "category": "development",
           "tags": [
@@ -53635,7 +54160,7 @@
         {
           "id": "3jMQWDNqsro",
           "title": "Architecting Ledger Systems in Rust",
-          "views": 51,
+          "views": 53,
           "date": "2026-06-05T23:00:10Z",
           "category": "development",
           "tags": [
@@ -54316,7 +54841,7 @@
         {
           "id": "L4YBdUVCFd4",
           "title": "Migrating to SolidJS 2.0",
-          "views": 577,
+          "views": 608,
           "date": "2026-05-30T22:00:08Z",
           "category": "development",
           "tags": [
@@ -54627,7 +55152,7 @@
         {
           "id": "Jf1VkCXsmwU",
           "title": "The GitHub Copilot SDK Blueprint",
-          "views": 141,
+          "views": 142,
           "date": "2026-05-28T11:46:10Z",
           "category": "development",
           "tags": [
@@ -54776,7 +55301,7 @@
         {
           "id": "7LynLmseNRk",
           "title": "Bumble: A Universal Userspace Bluetooth Stack",
-          "views": 67,
+          "views": 69,
           "date": "2026-05-27T12:37:31Z",
           "category": "development",
           "tags": [
@@ -54917,7 +55442,7 @@
         {
           "id": "FIelcuTti-I",
           "title": "Local Change Data Capture at Scale",
-          "views": 25,
+          "views": 26,
           "date": "2026-05-26T06:05:16Z",
           "category": "development",
           "tags": [
@@ -55221,7 +55746,7 @@
         {
           "id": "nwAdb-PyRlo",
           "title": "Guiding Al to Build the Modern Web",
-          "views": 124,
+          "views": 129,
           "date": "2026-05-24T12:17:11Z",
           "category": "development",
           "tags": [
@@ -55928,7 +56453,7 @@
         {
           "id": "htpvlYnX77w",
           "title": "Mastering Machine Learning in Rust",
-          "views": 138,
+          "views": 152,
           "date": "2026-05-19T06:00:38Z",
           "category": "development",
           "tags": [
@@ -56006,7 +56531,7 @@
         {
           "id": "jrD_LGNsJXM",
           "title": "Async 1/0 in Zig 0.16, Today",
-          "views": 404,
+          "views": 405,
           "date": "2026-05-17T19:24:16Z",
           "category": "development",
           "tags": [
@@ -56081,7 +56606,7 @@
         {
           "id": "ytA6gw6Tgaw",
           "title": "SlideVoice Studio Desktop Shell Architecture",
-          "views": 36,
+          "views": 37,
           "date": "2026-05-17T18:33:33Z",
           "category": "development",
           "tags": [
@@ -56466,7 +56991,7 @@
         {
           "id": "i2YEYgVx0AA",
           "title": "Integrating LanceDB & Defining Data Engine Roles",
-          "views": 13,
+          "views": 14,
           "date": "2026-05-15T12:08:04Z",
           "category": "development",
           "tags": [
@@ -56924,7 +57449,7 @@
         {
           "id": "B81dHVYOYJA",
           "title": "Inside the Typst Compiler Engine",
-          "views": 227,
+          "views": 235,
           "date": "2026-05-11T00:02:22Z",
           "category": "development",
           "tags": [
@@ -57079,7 +57604,7 @@
         {
           "id": "8PaVKQoDReY",
           "title": "Candle: A Minimalist Framework for Serverless ML Inference",
-          "views": 173,
+          "views": 175,
           "date": "2026-05-09T22:08:03Z",
           "category": "development",
           "tags": [
@@ -57164,7 +57689,7 @@
         {
           "id": "jOw6d5zH658",
           "title": "Engineering Al Agent Mastery with Waza",
-          "views": 573,
+          "views": 575,
           "date": "2026-05-09T14:32:47Z",
           "category": "development",
           "tags": [
@@ -57331,7 +57856,7 @@
         {
           "id": "_bFOZ51Q55Y",
           "title": "Burn: The Rust Deep Learning Framework",
-          "views": 2111,
+          "views": 2121,
           "date": "2026-05-09T02:40:33Z",
           "category": "development",
           "tags": [
@@ -58277,7 +58802,7 @@
         {
           "id": "DwAOCljoNoc",
           "title": "Hyper: The Foundation of Fast HTTP in Rust",
-          "views": 122,
+          "views": 123,
           "date": "2026-05-02T18:35:37Z",
           "category": "development",
           "tags": [
@@ -58357,7 +58882,7 @@
         {
           "id": "90hw9qwXbbw",
           "title": "Architecting with Tonic",
-          "views": 171,
+          "views": 172,
           "date": "2026-05-02T09:48:38Z",
           "category": "development",
           "tags": [
@@ -58523,7 +59048,7 @@
         {
           "id": "xlwu0YwE3_Q",
           "title": "The Compensating Transaction Pattern",
-          "views": 56,
+          "views": 58,
           "date": "2026-04-30T22:19:52Z",
           "category": "development",
           "tags": [
@@ -58751,7 +59276,7 @@
         {
           "id": "4aAyFYemYD8",
           "title": "The Strangler Fig Pattern",
-          "views": 175,
+          "views": 179,
           "date": "2026-04-29T00:49:39Z",
           "category": "development",
           "tags": [
@@ -58907,7 +59432,7 @@
         {
           "id": "R3n8UxyD7mc",
           "title": "The Architecture of Systemic Decoupling",
-          "views": 61,
+          "views": 63,
           "date": "2026-04-27T22:23:45Z",
           "category": "development",
           "tags": [
@@ -59069,7 +59594,7 @@
         {
           "id": "BQ4wab0UtLg",
           "title": "From Louvain to Leiden",
-          "views": 276,
+          "views": 288,
           "date": "2026-04-26T15:40:42Z",
           "category": "development",
           "tags": [
@@ -59174,6 +59699,16 @@
             ],
             "related": [
               {
+                "id": "TieF7B7Eakc",
+                "sharedTopics": [
+                  "design",
+                  "dependency",
+                  "feature",
+                  "flags",
+                  "architecture"
+                ]
+              },
+              {
                 "id": "Th5MMOFQbh8",
                 "sharedTopics": [
                   "dependency",
@@ -59204,14 +59739,6 @@
                   "feature flags",
                   "feature",
                   "flags"
-                ]
-              },
-              {
-                "id": "oqi_jJl3tAQ",
-                "sharedTopics": [
-                  "event-driven architecture",
-                  "event-driven",
-                  "architecture"
                 ]
               }
             ]
@@ -59532,7 +60059,7 @@
         {
           "id": "NhYb7QkBdMs",
           "title": "Rusty Object Notation (RON)",
-          "views": 200,
+          "views": 203,
           "date": "2026-04-24T06:12:06Z",
           "category": "development",
           "tags": [
@@ -61020,7 +61547,7 @@
         {
           "id": "LackTxguXFg",
           "title": "The Programmer's Guide to Essential RFCs",
-          "views": 114,
+          "views": 116,
           "date": "2026-04-10T16:29:16Z",
           "category": "development",
           "tags": [
@@ -61089,7 +61616,7 @@
         {
           "id": "TEGFwsAcxK8",
           "title": "Agent Skills for Flutter",
-          "views": 1372,
+          "views": 1392,
           "date": "2026-04-10T13:02:35Z",
           "category": "development",
           "tags": [
@@ -61165,7 +61692,7 @@
         {
           "id": "BzvpasWYESU",
           "title": "The LLM Wiki Paradigm",
-          "views": 3011,
+          "views": 3014,
           "date": "2026-04-09T22:17:25Z",
           "category": "development",
           "tags": [
@@ -61603,7 +62130,7 @@
         {
           "id": "fv61JXUCbeo",
           "title": "Stitch Agent Skills",
-          "views": 305,
+          "views": 307,
           "date": "2026-04-05T21:24:52Z",
           "category": "development",
           "tags": [
@@ -61911,7 +62438,7 @@
         {
           "id": "54lO6XE-AeQ",
           "title": "The Zero-Copy Architecture",
-          "views": 4606,
+          "views": 4616,
           "date": "2026-04-03T12:29:02Z",
           "category": "development",
           "tags": [
@@ -62632,7 +63159,7 @@
         {
           "id": "yCJDmGrk8sM",
           "title": "Advancing Go Garbage Collection with Green Tea",
-          "views": 245,
+          "views": 247,
           "date": "2026-03-24T22:59:50Z",
           "category": "development",
           "tags": [
@@ -63020,7 +63547,7 @@
         {
           "id": "wyIhJ3LMnRg",
           "title": "W3C Trace Context",
-          "views": 380,
+          "views": 382,
           "date": "2026-03-21T13:19:14Z",
           "category": "development",
           "tags": [
@@ -63311,7 +63838,7 @@
         {
           "id": "CXtHwJQphLI",
           "title": "Production-Ready RabbitMQ in Go",
-          "views": 217,
+          "views": 218,
           "date": "2026-03-20T03:40:50Z",
           "category": "development",
           "tags": [
@@ -63392,7 +63919,7 @@
         {
           "id": "_zJ3_d1CODg",
           "title": "Bevy-Demo",
-          "views": 307,
+          "views": 313,
           "date": "2026-03-19T00:18:34Z",
           "category": "development",
           "tags": [
@@ -63669,7 +64196,7 @@
         {
           "id": "ZBW6YozOu78",
           "title": "Serverless Analytics with DuckDB & Python",
-          "views": 108,
+          "views": 110,
           "date": "2026-03-15T01:12:59Z",
           "category": "development",
           "tags": [
@@ -63893,7 +64420,7 @@
         {
           "id": "2iIi1H9V-Hg",
           "title": "Announcing Genkit Dart",
-          "views": 76,
+          "views": 77,
           "date": "2026-03-13T13:28:36Z",
           "category": "development",
           "tags": [
@@ -65040,7 +65567,7 @@
         {
           "id": "00kCzR10M1w",
           "title": "The Road to SolidJS 2.0",
-          "views": 445,
+          "views": 459,
           "date": "2026-03-04T00:40:36Z",
           "category": "development",
           "tags": [
@@ -65256,7 +65783,7 @@
         {
           "id": "uqZ-mwxGf2c",
           "title": "Modern Observability in Go",
-          "views": 163,
+          "views": 164,
           "date": "2026-03-01T14:36:52Z",
           "category": "development",
           "tags": [
@@ -65561,7 +66088,7 @@
         {
           "id": "Wa0EHhhKV8Q",
           "title": "Architecting Action: 10 NotebookLM Prompts",
-          "views": 220,
+          "views": 222,
           "date": "2026-02-27T12:49:18Z",
           "category": "development",
           "tags": [
@@ -66076,7 +66603,7 @@
         {
           "id": "SpNfrWmI8iE",
           "title": "Architecting Scalable Rust Backends",
-          "views": 85,
+          "views": 88,
           "date": "2026-02-22T10:43:18Z",
           "category": "development",
           "tags": [
@@ -66305,7 +66832,7 @@
         {
           "id": "QBUQvfZJpaM",
           "title": "Modern Cryptography Standards: A Guide to AEAD",
-          "views": 292,
+          "views": 306,
           "date": "2026-02-18T23:24:48Z",
           "category": "development",
           "tags": [
@@ -66511,7 +67038,7 @@
         {
           "id": "kQc99Io3pCo",
           "title": "HelixDB: The Unified Graph-Vector Database",
-          "views": 434,
+          "views": 446,
           "date": "2026-02-14T22:47:13Z",
           "category": "development",
           "tags": [
@@ -66729,7 +67256,7 @@
         {
           "id": "joYJ6rPN3UI",
           "title": "Burn: The Rust Deep Learning Framework",
-          "views": 1383,
+          "views": 1411,
           "date": "2026-02-13T15:08:23Z",
           "category": "development",
           "tags": [
@@ -66886,7 +67413,7 @@
         {
           "id": "cEwAbu6FFRo",
           "title": "Compound Engineering",
-          "views": 288,
+          "views": 290,
           "date": "2026-02-11T13:08:01Z",
           "category": "development",
           "tags": [
@@ -67395,7 +67922,7 @@
         {
           "id": "TmlqoKqMD2Y",
           "title": "Jujutsu (jj) for Git-compatible Workflow",
-          "views": 431,
+          "views": 432,
           "date": "2026-02-06T00:14:00Z",
           "category": "development",
           "tags": [
@@ -67769,7 +68296,7 @@
         {
           "id": "TDWC1fFhn9g",
           "title": "A DeepDive into SIMD & Zig",
-          "views": 138,
+          "views": 144,
           "date": "2026-01-31T19:35:42Z",
           "category": "development",
           "tags": [
@@ -68066,7 +68593,7 @@
         {
           "id": "RDa6WtZmW8E",
           "title": "Mastering Serde in Rust ",
-          "views": 153,
+          "views": 154,
           "date": "2026-01-29T05:20:28Z",
           "category": "development",
           "tags": [
@@ -71071,7 +71598,7 @@
         {
           "id": "TLqdeHlAo3A",
           "title": "From Bottlenecks to Breakthroughs:",
-          "views": 75,
+          "views": 76,
           "date": "2025-12-27T21:13:50Z",
           "category": "development",
           "tags": [
@@ -71149,7 +71676,7 @@
         "development"
       ],
       "videoCount": 28,
-      "totalViews": 1389,
+      "totalViews": 1400,
       "topTags": [
         {
           "tag": "security",
@@ -71239,7 +71766,7 @@
             {
               "id": "bkNYrlwcVxo",
               "title": "Architecting the AI Security Stack",
-              "views": 34,
+              "views": 35,
               "date": "2026-11-02T00:00:07Z",
               "category": "security",
               "tags": [
@@ -72126,7 +72653,7 @@
             {
               "id": "NC5_Yru5k7Q",
               "title": "Obsolete by Design",
-              "views": 22,
+              "views": 23,
               "date": "2026-11-06T00:00:36Z",
               "category": "security",
               "tags": [
@@ -72199,7 +72726,7 @@
             {
               "id": "bkNYrlwcVxo",
               "title": "Architecting the AI Security Stack",
-              "views": 34,
+              "views": 35,
               "date": "2026-11-02T00:00:07Z",
               "category": "security",
               "tags": [
@@ -73315,7 +73842,7 @@
             {
               "id": "MFiVlaMYmwM",
               "title": "Microsoft Agent Governance Toolkit",
-              "views": 369,
+              "views": 370,
               "date": "2026-05-23T04:44:12Z",
               "category": "security",
               "tags": [
@@ -73400,7 +73927,7 @@
         {
           "id": "R6Y4f6B5osI",
           "title": "Securing Autonomous Al Agents",
-          "views": 32,
+          "views": 34,
           "date": "2026-11-15T00:00:45Z",
           "category": "security",
           "tags": [
@@ -73474,7 +74001,7 @@
         {
           "id": "w03Swz2xkOY",
           "title": "The Passwordless Future",
-          "views": 51,
+          "views": 56,
           "date": "2026-11-11T00:00:16Z",
           "category": "security",
           "tags": [
@@ -73548,7 +74075,7 @@
         {
           "id": "NC5_Yru5k7Q",
           "title": "Obsolete by Design",
-          "views": 22,
+          "views": 23,
           "date": "2026-11-06T00:00:36Z",
           "category": "security",
           "tags": [
@@ -73621,7 +74148,7 @@
         {
           "id": "bkNYrlwcVxo",
           "title": "Architecting the AI Security Stack",
-          "views": 34,
+          "views": 35,
           "date": "2026-11-02T00:00:07Z",
           "category": "security",
           "tags": [
@@ -74213,7 +74740,7 @@
         {
           "id": "MzdV5hjPdsI",
           "title": "The 25519 Cryptographic Family",
-          "views": 51,
+          "views": 52,
           "date": "2026-06-28T23:00:29Z",
           "category": "security",
           "tags": [
@@ -74417,7 +74944,7 @@
         {
           "id": "MFiVlaMYmwM",
           "title": "Microsoft Agent Governance Toolkit",
-          "views": 369,
+          "views": 370,
           "date": "2026-05-23T04:44:12Z",
           "category": "security",
           "tags": [
@@ -75428,7 +75955,7 @@
         "development"
       ],
       "videoCount": 9,
-      "totalViews": 325,
+      "totalViews": 326,
       "topTags": [
         {
           "tag": "알고리즘",
@@ -75762,7 +76289,7 @@
         {
           "id": "qyqLjeu8Hng",
           "title": "영어 리스닝  3000시간의 법칙",
-          "views": 76,
+          "views": 77,
           "date": "2026-01-13T10:40:26Z",
           "category": "programming",
           "tags": [
@@ -76098,6 +76625,234 @@
   ],
   "crossCategoryTags": [
     {
+      "tag": "idp",
+      "categories": [
+        "finance",
+        "kubernetes",
+        "development",
+        "security"
+      ],
+      "videos": [
+        {
+          "id": "sp6S1kH6EnM",
+          "title": "The Pragmatic Architect's Guide to Rust",
+          "views": 704,
+          "date": "2026-08-22T23:01:03Z",
+          "category": "development"
+        },
+        {
+          "id": "Po5zwwf3vW4",
+          "title": "Engineering The Agentic Stack",
+          "views": 330,
+          "date": "2026-10-04T23:00:17Z",
+          "category": "kubernetes"
+        },
+        {
+          "id": "FTR76_mdObI",
+          "title": "The Clippy Configuration Playbook",
+          "views": 114,
+          "date": "2026-10-08T22:30:40Z",
+          "category": "development"
+        },
+        {
+          "id": "gOa8qf9JBEg",
+          "title": "Architecting Al Feedback Loops",
+          "views": 96,
+          "date": "2026-09-29T23:00:22Z",
+          "category": "development"
+        },
+        {
+          "id": "oGI2VjtqZ4w",
+          "title": "The Modern Architect's Blueprint",
+          "views": 90,
+          "date": "2026-09-13T23:00:26Z",
+          "category": "development"
+        },
+        {
+          "id": "pnbcAqCaKh0",
+          "title": "Digital Transformation 2.0",
+          "views": 84,
+          "date": "2026-09-03T23:00:02Z",
+          "category": "development"
+        },
+        {
+          "id": "AX1n6m8iZhQ",
+          "title": "Securing the Rust Supply Chain",
+          "views": 84,
+          "date": "2026-09-18T23:00:33Z",
+          "category": "security"
+        },
+        {
+          "id": "szwFbJVSQ48",
+          "title": "Security  Through the Lens of Tracking",
+          "views": 70,
+          "date": "2026-09-01T23:00:44Z",
+          "category": "security"
+        },
+        {
+          "id": "iVb4Pu8CAHE",
+          "title": "Securing Enterprise Agentic Al at Scale",
+          "views": 66,
+          "date": "2026-08-24T23:00:42Z",
+          "category": "kubernetes"
+        },
+        {
+          "id": "y31idN_ZC0Q",
+          "title": "Transitioning to Go",
+          "views": 65,
+          "date": "2026-09-12T23:00:27Z",
+          "category": "development"
+        },
+        {
+          "id": "ckSKHTb-wqw",
+          "title": "Architecting for Speed",
+          "views": 64,
+          "date": "2026-11-05T00:00:01Z",
+          "category": "development"
+        },
+        {
+          "id": "UrRvHqn6twI",
+          "title": "The Cinnamon Teal Release",
+          "views": 58,
+          "date": "2026-10-22T23:00:35Z",
+          "category": "development"
+        },
+        {
+          "id": "w03Swz2xkOY",
+          "title": "The Passwordless Future",
+          "views": 56,
+          "date": "2026-11-11T00:00:16Z",
+          "category": "security"
+        },
+        {
+          "id": "wvErp3B-75E",
+          "title": "Amp Orbs: The Architectural Blueprint",
+          "views": 54,
+          "date": "2026-11-08T00:00:21Z",
+          "category": "kubernetes"
+        },
+        {
+          "id": "WCqusmhtteU",
+          "title": "The Blueprint for Al-Augmented Agile",
+          "views": 51,
+          "date": "2026-09-20T23:00:13Z",
+          "category": "development"
+        },
+        {
+          "id": "70lTdNGjhuk",
+          "title": "Dual Core Actor Architecture",
+          "views": 42,
+          "date": "2026-10-06T23:00:26Z",
+          "category": "development"
+        },
+        {
+          "id": "wT_Ki0KnL5I",
+          "title": "Stateful Architectures at the Edge",
+          "views": 38,
+          "date": "2026-11-19T00:00:11Z",
+          "category": "kubernetes"
+        },
+        {
+          "id": "W00kh8zdQqc",
+          "title": "The Architect's Guide to Microsoft Cloud Workstations",
+          "views": 38,
+          "date": "2026-10-09T23:00:19Z",
+          "category": "kubernetes"
+        },
+        {
+          "id": "qbnzaHgvFzo",
+          "title": "The 2026 Mobile Architecture Blueprint",
+          "views": 38,
+          "date": "2026-09-24T23:00:06Z",
+          "category": "development"
+        },
+        {
+          "id": "iroupYYGkwg",
+          "title": "Modernizing Kubernetes Backend Architecture",
+          "views": 32,
+          "date": "2026-11-09T00:00:21Z",
+          "category": "development"
+        },
+        {
+          "id": "lQrNKSfK1EM",
+          "title": "Migrating Enterprise Microservices: Java to Go",
+          "views": 29,
+          "date": "2026-09-28T23:00:16Z",
+          "category": "development"
+        },
+        {
+          "id": "1r6yG6mMoSQ",
+          "title": "Designing Fault-Tolerant Systems",
+          "views": 26,
+          "date": "2026-10-27T23:00:05Z",
+          "category": "development"
+        },
+        {
+          "id": "UtF4uEmMNQ0",
+          "title": "The Architecture of Breathing Room",
+          "views": 25,
+          "date": "2026-09-14T23:00:35Z",
+          "category": "development"
+        },
+        {
+          "id": "A6hH4t9MaSQ",
+          "title": "Governing Al Agents in Enterprise .NET Development",
+          "views": 20,
+          "date": "2026-08-23T23:00:04Z",
+          "category": "development"
+        },
+        {
+          "id": "HNZ_A1B_kTg",
+          "title": "Architecting Reliable Asynchronous Microservice",
+          "views": 17,
+          "date": "2026-11-16T00:00:19Z",
+          "category": "development"
+        },
+        {
+          "id": "knxE_Pg2JBA",
+          "title": "Orchard: An Open Foundation for Agentic Modeling Research",
+          "views": 16,
+          "date": "2026-08-27T23:00:20Z",
+          "category": "kubernetes"
+        },
+        {
+          "id": "k6zku1bFzAM",
+          "title": "Engineering Calm",
+          "views": 16,
+          "date": "2026-08-15T23:00:02Z",
+          "category": "kubernetes"
+        },
+        {
+          "id": "Ad_lLIeUN2w",
+          "title": "Enterprise Data Security on a Lean Startup Budget",
+          "views": 14,
+          "date": "2026-11-17T00:00:20Z",
+          "category": "kubernetes"
+        },
+        {
+          "id": "g_ywAvwXmW4",
+          "title": "Architecting the Hybrid Al Stack",
+          "views": 13,
+          "date": "2026-09-21T23:00:16Z",
+          "category": "development"
+        },
+        {
+          "id": "Lw9yHvWaXuo",
+          "title": "The Economics of Multi-Tenant Al",
+          "views": 11,
+          "date": "2026-09-26T23:00:03Z",
+          "category": "kubernetes"
+        },
+        {
+          "id": "r_ZsUIfLLEY",
+          "title": "2026 Cloud Economics Playbook",
+          "views": 7,
+          "date": "2026-11-23T00:00:14Z",
+          "category": "finance"
+        }
+      ]
+    },
+    {
       "tag": "curiosity",
       "categories": [
         "finance",
@@ -76109,21 +76864,21 @@
         {
           "id": "BQ4wab0UtLg",
           "title": "From Louvain to Leiden",
-          "views": 276,
+          "views": 288,
           "date": "2026-04-26T15:40:42Z",
           "category": "development"
         },
         {
           "id": "sQz9WyN2s04",
           "title": "Architecting Multi-Rail Fabrics for On-Premise AI Inference",
-          "views": 159,
+          "views": 160,
           "date": "2026-09-04T23:00:12Z",
           "category": "kubernetes"
         },
         {
           "id": "sSIDBOrX_Ig",
           "title": "The Architecture of KataGo",
-          "views": 144,
+          "views": 151,
           "date": "2026-09-10T23:00:14Z",
           "category": "development"
         },
@@ -76137,7 +76892,7 @@
         {
           "id": "LackTxguXFg",
           "title": "The Programmer's Guide to Essential RFCs",
-          "views": 114,
+          "views": 116,
           "date": "2026-04-10T16:29:16Z",
           "category": "development"
         },
@@ -76207,7 +76962,7 @@
         {
           "id": "_LrmdP64y6A",
           "title": "The Pomology Field Guide",
-          "views": 54,
+          "views": 55,
           "date": "2026-03-19T22:13:16Z",
           "category": "finance"
         },
@@ -76221,9 +76976,16 @@
         {
           "id": "3jMQWDNqsro",
           "title": "Architecting Ledger Systems in Rust",
-          "views": 51,
+          "views": 53,
           "date": "2026-06-05T23:00:10Z",
           "category": "development"
+        },
+        {
+          "id": "BZm2J9sLEp8",
+          "title": "Global Gigawatt: The Engineering & Architecture of Mega-Scale Al Data Centers",
+          "views": 50,
+          "date": "2026-07-29T23:00:04Z",
+          "category": "finance"
         },
         {
           "id": "7ygjuzLkdTE",
@@ -76231,13 +76993,6 @@
           "views": 50,
           "date": "2026-06-24T23:00:04Z",
           "category": "development"
-        },
-        {
-          "id": "BZm2J9sLEp8",
-          "title": "Global Gigawatt: The Engineering & Architecture of Mega-Scale Al Data Centers",
-          "views": 49,
-          "date": "2026-07-29T23:00:04Z",
-          "category": "finance"
         },
         {
           "id": "bAoDvQgmGjM",
@@ -76324,18 +77079,18 @@
           "category": "development"
         },
         {
+          "id": "bkNYrlwcVxo",
+          "title": "Architecting the AI Security Stack",
+          "views": 35,
+          "date": "2026-11-02T00:00:07Z",
+          "category": "security"
+        },
+        {
           "id": "3ONqqMoLy0s",
           "title": "The Architecture of Space and Time",
           "views": 34,
           "date": "2026-05-26T23:06:34Z",
           "category": "development"
-        },
-        {
-          "id": "bkNYrlwcVxo",
-          "title": "Architecting the AI Security Stack",
-          "views": 34,
-          "date": "2026-11-02T00:00:07Z",
-          "category": "security"
         },
         {
           "id": "7R_-sDPTi8k",
@@ -76373,6 +77128,13 @@
           "category": "finance"
         },
         {
+          "id": "Ab6T48OMVVk",
+          "title": "Frontier AI Engineering Playbook",
+          "views": 29,
+          "date": "2026-11-18T00:00:16Z",
+          "category": "development"
+        },
+        {
           "id": "GmUKi-ZPOYU",
           "title": "Cognitive Lenses in Modern Design",
           "views": 27,
@@ -76408,6 +77170,13 @@
           "category": "finance"
         },
         {
+          "id": "ZUEwbQBJcjY",
+          "title": "The Economics of Global Cyber Risk",
+          "views": 20,
+          "date": "2026-10-23T23:00:24Z",
+          "category": "finance"
+        },
+        {
           "id": "6zindyvo088",
           "title": "The Expat Financial Blueprint",
           "views": 20,
@@ -76436,18 +77205,11 @@
           "category": "finance"
         },
         {
-          "id": "ZUEwbQBJcjY",
-          "title": "The Economics of Global Cyber Risk",
-          "views": 19,
-          "date": "2026-10-23T23:00:24Z",
-          "category": "finance"
-        },
-        {
-          "id": "Ab6T48OMVVk",
-          "title": "Frontier AI Engineering Playbook",
-          "views": 19,
-          "date": "2026-11-18T00:00:16Z",
-          "category": "development"
+          "id": "oy3TyFA7Rzk",
+          "title": "The Zero Cost Kubernetes Playbook",
+          "views": 20,
+          "date": "2026-11-22T00:00:21Z",
+          "category": "kubernetes"
         },
         {
           "id": "aQpGQClZSvc",
@@ -76562,6 +77324,20 @@
           "category": "finance"
         },
         {
+          "id": "r_ZsUIfLLEY",
+          "title": "2026 Cloud Economics Playbook",
+          "views": 7,
+          "date": "2026-11-23T00:00:14Z",
+          "category": "finance"
+        },
+        {
+          "id": "md9nXDH1u7Q",
+          "title": "Systematic Momentum Execution",
+          "views": 7,
+          "date": "2026-07-22T23:00:32Z",
+          "category": "finance"
+        },
+        {
           "id": "BNznoJHQDW0",
           "title": "Structural Pruning in State-Space Abstractions",
           "views": 7,
@@ -76573,13 +77349,6 @@
           "title": "Х Money Unpacked",
           "views": 6,
           "date": "2026-10-26T23:00:01Z",
-          "category": "finance"
-        },
-        {
-          "id": "md9nXDH1u7Q",
-          "title": "Systematic Momentum Execution",
-          "views": 5,
-          "date": "2026-07-22T23:00:32Z",
           "category": "finance"
         },
         {
@@ -76603,14 +77372,14 @@
         {
           "id": "BzvpasWYESU",
           "title": "The LLM Wiki Paradigm",
-          "views": 3011,
+          "views": 3014,
           "date": "2026-04-09T22:17:25Z",
           "category": "development"
         },
         {
           "id": "TEGFwsAcxK8",
           "title": "Agent Skills for Flutter",
-          "views": 1372,
+          "views": 1392,
           "date": "2026-04-10T13:02:35Z",
           "category": "development"
         },
@@ -76624,7 +77393,7 @@
         {
           "id": "fv61JXUCbeo",
           "title": "Stitch Agent Skills",
-          "views": 305,
+          "views": 307,
           "date": "2026-04-05T21:24:52Z",
           "category": "development"
         },
@@ -76652,7 +77421,7 @@
         {
           "id": "nwAdb-PyRlo",
           "title": "Guiding Al to Build the Modern Web",
-          "views": 124,
+          "views": 129,
           "date": "2026-05-24T12:17:11Z",
           "category": "development"
         },
@@ -76811,18 +77580,18 @@
           "category": "development"
         },
         {
+          "id": "bkNYrlwcVxo",
+          "title": "Architecting the AI Security Stack",
+          "views": 35,
+          "date": "2026-11-02T00:00:07Z",
+          "category": "security"
+        },
+        {
           "id": "V2LbQqD1lMM",
           "title": "Ralph: The Autonomous Vibe Coding Workflow",
           "views": 34,
           "date": "2026-01-31T16:33:53Z",
           "category": "development"
-        },
-        {
-          "id": "bkNYrlwcVxo",
-          "title": "Architecting the AI Security Stack",
-          "views": 34,
-          "date": "2026-11-02T00:00:07Z",
-          "category": "security"
         },
         {
           "id": "YoIXlqspLWE",
@@ -76841,7 +77610,7 @@
         {
           "id": "NC5_Yru5k7Q",
           "title": "Obsolete by Design",
-          "views": 22,
+          "views": 23,
           "date": "2026-11-06T00:00:36Z",
           "category": "security"
         },
@@ -76855,7 +77624,7 @@
         {
           "id": "bkKwvzrNbPg",
           "title": "The Mathematical Blueprint of Artificial Intelligence",
-          "views": 19,
+          "views": 20,
           "date": "2026-10-24T23:00:29Z",
           "category": "development"
         },
@@ -76929,21 +77698,21 @@
         {
           "id": "_bFOZ51Q55Y",
           "title": "Burn: The Rust Deep Learning Framework",
-          "views": 2111,
+          "views": 2121,
           "date": "2026-05-09T02:40:33Z",
           "category": "development"
         },
         {
           "id": "joYJ6rPN3UI",
           "title": "Burn: The Rust Deep Learning Framework",
-          "views": 1383,
+          "views": 1411,
           "date": "2026-02-13T15:08:23Z",
           "category": "development"
         },
         {
           "id": "ooFl27dIomY",
           "title": "Rust for C#/NET Developers",
-          "views": 958,
+          "views": 1008,
           "date": "2026-10-07T22:46:56Z",
           "category": "development"
         },
@@ -76964,21 +77733,21 @@
         {
           "id": "kQc99Io3pCo",
           "title": "HelixDB: The Unified Graph-Vector Database",
-          "views": 434,
+          "views": 446,
           "date": "2026-02-14T22:47:13Z",
           "category": "development"
         },
         {
           "id": "CxmIhfEWmNU",
           "title": "LiteBox Security Architecture",
-          "views": 376,
+          "views": 379,
           "date": "2026-11-04T00:00:24Z",
           "category": "kubernetes"
         },
         {
           "id": "_zJ3_d1CODg",
           "title": "Bevy-Demo",
-          "views": 307,
+          "views": 313,
           "date": "2026-03-19T00:18:34Z",
           "category": "development"
         },
@@ -76992,14 +77761,14 @@
         {
           "id": "B81dHVYOYJA",
           "title": "Inside the Typst Compiler Engine",
-          "views": 227,
+          "views": 235,
           "date": "2026-05-11T00:02:22Z",
           "category": "development"
         },
         {
           "id": "gPnrk5TNKWg",
           "title": "The Rust Robotics Paradigm",
-          "views": 217,
+          "views": 222,
           "date": "2026-06-27T23:00:21Z",
           "category": "development"
         },
@@ -77013,28 +77782,28 @@
         {
           "id": "NhYb7QkBdMs",
           "title": "Rusty Object Notation (RON)",
-          "views": 200,
+          "views": 203,
           "date": "2026-04-24T06:12:06Z",
           "category": "development"
         },
         {
           "id": "mizmm0BAH2w",
           "title": "Rust 1.100.0: The Milestone Release",
-          "views": 184,
+          "views": 198,
           "date": "2026-11-14T00:00:17Z",
           "category": "development"
         },
         {
           "id": "8PaVKQoDReY",
           "title": "Candle: A Minimalist Framework for Serverless ML Inference",
-          "views": 173,
+          "views": 175,
           "date": "2026-05-09T22:08:03Z",
           "category": "development"
         },
         {
           "id": "90hw9qwXbbw",
           "title": "Architecting with Tonic",
-          "views": 171,
+          "views": 172,
           "date": "2026-05-02T09:48:38Z",
           "category": "development"
         },
@@ -77048,8 +77817,15 @@
         {
           "id": "RDa6WtZmW8E",
           "title": "Mastering Serde in Rust ",
-          "views": 153,
+          "views": 154,
           "date": "2026-01-29T05:20:28Z",
+          "category": "development"
+        },
+        {
+          "id": "htpvlYnX77w",
+          "title": "Mastering Machine Learning in Rust",
+          "views": 152,
+          "date": "2026-05-19T06:00:38Z",
           "category": "development"
         },
         {
@@ -77057,13 +77833,6 @@
           "title": "Quinn: A Pure-Rust QUIC Protocol Implementation",
           "views": 149,
           "date": "2026-06-09T23:00:25Z",
-          "category": "development"
-        },
-        {
-          "id": "htpvlYnX77w",
-          "title": "Mastering Machine Learning in Rust",
-          "views": 138,
-          "date": "2026-05-19T06:00:38Z",
           "category": "development"
         },
         {
@@ -77090,7 +77859,7 @@
         {
           "id": "DwAOCljoNoc",
           "title": "Hyper: The Foundation of Fast HTTP in Rust",
-          "views": 122,
+          "views": 123,
           "date": "2026-05-02T18:35:37Z",
           "category": "development"
         },
@@ -77139,7 +77908,7 @@
         {
           "id": "97zSu6wYF5w",
           "title": "Cross-Runtime Development with Rust and napi-rs",
-          "views": 90,
+          "views": 92,
           "date": "2026-07-10T23:00:35Z",
           "category": "development"
         },
@@ -77230,7 +77999,7 @@
         {
           "id": "7LynLmseNRk",
           "title": "Bumble: A Universal Userspace Bluetooth Stack",
-          "views": 67,
+          "views": 69,
           "date": "2026-05-27T12:37:31Z",
           "category": "development"
         },
@@ -77298,6 +78067,13 @@
           "category": "development"
         },
         {
+          "id": "3jMQWDNqsro",
+          "title": "Architecting Ledger Systems in Rust",
+          "views": 53,
+          "date": "2026-06-05T23:00:10Z",
+          "category": "development"
+        },
+        {
           "id": "Qv9X3ZY474U",
           "title": "Architectural Evolution of a Vision Tool",
           "views": 53,
@@ -77309,13 +78085,6 @@
           "title": "Architectural Principles of Fearless Concurrency",
           "views": 52,
           "date": "2026-03-28T22:00:43Z",
-          "category": "development"
-        },
-        {
-          "id": "3jMQWDNqsro",
-          "title": "Architecting Ledger Systems in Rust",
-          "views": 51,
-          "date": "2026-06-05T23:00:10Z",
           "category": "development"
         },
         {
@@ -77377,7 +78146,7 @@
         {
           "id": "ytA6gw6Tgaw",
           "title": "SlideVoice Studio Desktop Shell Architecture",
-          "views": 36,
+          "views": 37,
           "date": "2026-05-17T18:33:33Z",
           "category": "development"
         },
@@ -77438,6 +78207,13 @@
           "category": "development"
         },
         {
+          "id": "Ab6T48OMVVk",
+          "title": "Frontier AI Engineering Playbook",
+          "views": 29,
+          "date": "2026-11-18T00:00:16Z",
+          "category": "development"
+        },
+        {
           "id": "SuuZW_fuEFc",
           "title": "rr-mailtrap: The Developer's SMTP Sandbox",
           "views": 28,
@@ -77466,17 +78242,17 @@
           "category": "development"
         },
         {
+          "id": "FIelcuTti-I",
+          "title": "Local Change Data Capture at Scale",
+          "views": 26,
+          "date": "2026-05-26T06:05:16Z",
+          "category": "development"
+        },
+        {
           "id": "n9Ebc-0E478",
           "title": "Building the Multimodal Al Lakehouse",
           "views": 26,
           "date": "2026-05-14T12:06:25Z",
-          "category": "development"
-        },
-        {
-          "id": "FIelcuTti-I",
-          "title": "Local Change Data Capture at Scale",
-          "views": 25,
-          "date": "2026-05-26T06:05:16Z",
           "category": "development"
         },
         {
@@ -77485,6 +78261,13 @@
           "views": 25,
           "date": "2026-01-16T16:34:51Z",
           "category": "development"
+        },
+        {
+          "id": "a8heWpae5p0",
+          "title": "minikv: Distributed Systems Meets Data Science",
+          "views": 24,
+          "date": "2026-04-12T04:50:10Z",
+          "category": "kubernetes"
         },
         {
           "id": "A4-foXsdQiA",
@@ -77515,13 +78298,6 @@
           "category": "development"
         },
         {
-          "id": "a8heWpae5p0",
-          "title": "minikv: Distributed Systems Meets Data Science",
-          "views": 20,
-          "date": "2026-04-12T04:50:10Z",
-          "category": "kubernetes"
-        },
-        {
           "id": "WahgsFhj3W0",
           "title": "melos-rs: Architectural Anatomy",
           "views": 20,
@@ -77529,10 +78305,10 @@
           "category": "development"
         },
         {
-          "id": "Ab6T48OMVVk",
-          "title": "Frontier AI Engineering Playbook",
+          "id": "TieF7B7Eakc",
+          "title": "Jiff vs Chrono in Rust",
           "views": 19,
-          "date": "2026-11-18T00:00:16Z",
+          "date": "2026-11-20T00:00:11Z",
           "category": "development"
         },
         {
@@ -77559,7 +78335,7 @@
         {
           "id": "i2YEYgVx0AA",
           "title": "Integrating LanceDB & Defining Data Engine Roles",
-          "views": 13,
+          "views": 14,
           "date": "2026-05-15T12:08:04Z",
           "category": "development"
         },
@@ -77578,6 +78354,13 @@
           "category": "development"
         },
         {
+          "id": "s6wmtsAWvCw",
+          "title": "rt-ado-ci-cd Operations and Architecture",
+          "views": 9,
+          "date": "2026-06-08T11:00:22Z",
+          "category": "development"
+        },
+        {
           "id": "js95nIDeA-c",
           "title": "The Professional Rust Toolbox",
           "views": 9,
@@ -77590,184 +78373,135 @@
           "views": 7,
           "date": "2026-06-30T22:01:56Z",
           "category": "development"
-        },
-        {
-          "id": "s6wmtsAWvCw",
-          "title": "rt-ado-ci-cd Operations and Architecture",
-          "views": 7,
-          "date": "2026-06-08T11:00:22Z",
-          "category": "development"
         }
       ]
     },
     {
-      "tag": "idp",
+      "tag": "k8s",
       "categories": [
+        "finance",
         "kubernetes",
-        "development",
-        "security"
+        "development"
       ],
       "videos": [
         {
-          "id": "sp6S1kH6EnM",
-          "title": "The Pragmatic Architect's Guide to Rust",
-          "views": 704,
-          "date": "2026-08-22T23:01:03Z",
-          "category": "development"
-        },
-        {
-          "id": "Po5zwwf3vW4",
-          "title": "Engineering The Agentic Stack",
-          "views": 330,
-          "date": "2026-10-04T23:00:17Z",
+          "id": "Itjb_eppRG0",
+          "title": "Kubernetes v1.37",
+          "views": 214,
+          "date": "2026-08-28T23:00:21Z",
           "category": "kubernetes"
         },
         {
-          "id": "FTR76_mdObI",
-          "title": "The Clippy Configuration Playbook",
+          "id": "2ksi8K7wg3I",
+          "title": "Kubernetes 1.36 (Haru)",
           "views": 114,
-          "date": "2026-10-08T22:30:40Z",
-          "category": "development"
-        },
-        {
-          "id": "gOa8qf9JBEg",
-          "title": "Architecting Al Feedback Loops",
-          "views": 96,
-          "date": "2026-09-29T23:00:22Z",
-          "category": "development"
-        },
-        {
-          "id": "oGI2VjtqZ4w",
-          "title": "The Modern Architect's Blueprint",
-          "views": 90,
-          "date": "2026-09-13T23:00:26Z",
-          "category": "development"
-        },
-        {
-          "id": "pnbcAqCaKh0",
-          "title": "Digital Transformation 2.0",
-          "views": 84,
-          "date": "2026-09-03T23:00:02Z",
-          "category": "development"
-        },
-        {
-          "id": "AX1n6m8iZhQ",
-          "title": "Securing the Rust Supply Chain",
-          "views": 84,
-          "date": "2026-09-18T23:00:33Z",
-          "category": "security"
-        },
-        {
-          "id": "szwFbJVSQ48",
-          "title": "Security  Through the Lens of Tracking",
-          "views": 70,
-          "date": "2026-09-01T23:00:44Z",
-          "category": "security"
-        },
-        {
-          "id": "iVb4Pu8CAHE",
-          "title": "Securing Enterprise Agentic Al at Scale",
-          "views": 66,
-          "date": "2026-08-24T23:00:42Z",
+          "date": "2026-04-23T22:03:32Z",
           "category": "kubernetes"
         },
         {
-          "id": "ckSKHTb-wqw",
-          "title": "Architecting for Speed",
-          "views": 64,
-          "date": "2026-11-05T00:00:01Z",
-          "category": "development"
-        },
-        {
-          "id": "y31idN_ZC0Q",
-          "title": "Transitioning to Go",
-          "views": 62,
-          "date": "2026-09-12T23:00:27Z",
-          "category": "development"
-        },
-        {
-          "id": "UrRvHqn6twI",
-          "title": "The Cinnamon Teal Release",
-          "views": 57,
-          "date": "2026-10-22T23:00:35Z",
-          "category": "development"
-        },
-        {
-          "id": "WCqusmhtteU",
-          "title": "The Blueprint for Al-Augmented Agile",
-          "views": 51,
-          "date": "2026-09-20T23:00:13Z",
-          "category": "development"
-        },
-        {
-          "id": "w03Swz2xkOY",
-          "title": "The Passwordless Future",
-          "views": 51,
-          "date": "2026-11-11T00:00:16Z",
-          "category": "security"
-        },
-        {
-          "id": "wvErp3B-75E",
-          "title": "Amp Orbs: The Architectural Blueprint",
-          "views": 50,
-          "date": "2026-11-08T00:00:21Z",
+          "id": "mGd2IK4N_ZE",
+          "title": "Architecting Continuous Al Systems on Substrate",
+          "views": 91,
+          "date": "2026-09-07T23:00:36Z",
           "category": "kubernetes"
         },
         {
-          "id": "70lTdNGjhuk",
-          "title": "Dual Core Actor Architecture",
+          "id": "wZUGqLOEEuA",
+          "title": "The Kubernetes Agent Operating System",
+          "views": 85,
+          "date": "2026-09-08T23:00:32Z",
+          "category": "kubernetes"
+        },
+        {
+          "id": "iJnsRUJonzw",
+          "title": "The Internal Developer Platform Blueprint",
+          "views": 79,
+          "date": "2026-07-25T23:00:22Z",
+          "category": "kubernetes"
+        },
+        {
+          "id": "US99s1ISCkA",
+          "title": "The Stateful Al Playbook",
+          "views": 68,
+          "date": "2026-09-05T23:00:14Z",
+          "category": "kubernetes"
+        },
+        {
+          "id": "00gLyK5Wv_4",
+          "title": "Engineering a Unified Kubernetes Metrics Pipeline",
+          "views": 56,
+          "date": "2026-10-14T23:00:33Z",
+          "category": "development"
+        },
+        {
+          "id": "nBg53bAuc9A",
+          "title": "Zero-Trust Database Credentials in Kubernetes",
           "views": 42,
-          "date": "2026-10-06T23:00:26Z",
-          "category": "development"
-        },
-        {
-          "id": "W00kh8zdQqc",
-          "title": "The Architect's Guide to Microsoft Cloud Workstations",
-          "views": 38,
-          "date": "2026-10-09T23:00:19Z",
+          "date": "2026-09-02T23:00:23Z",
           "category": "kubernetes"
         },
         {
-          "id": "qbnzaHgvFzo",
-          "title": "The 2026 Mobile Architecture Blueprint",
-          "views": 38,
-          "date": "2026-09-24T23:00:06Z",
-          "category": "development"
+          "id": "kFzdToXTfn8",
+          "title": "KAITO: The Kubernetes Al Toolchain Operator",
+          "views": 36,
+          "date": "2026-07-21T23:00:18Z",
+          "category": "kubernetes"
         },
         {
-          "id": "iroupYYGkwg",
-          "title": "Modernizing Kubernetes Backend Architecture",
-          "views": 32,
-          "date": "2026-11-09T00:00:21Z",
-          "category": "development"
+          "id": "ZECKRFPN8BA",
+          "title": "Orchestrating Kubernetes Resilience",
+          "views": 31,
+          "date": "2026-08-25T23:00:00Z",
+          "category": "kubernetes"
         },
         {
-          "id": "lQrNKSfK1EM",
-          "title": "Migrating Enterprise Microservices: Java to Go",
+          "id": "_ydvFbr5Tdg",
+          "title": "Architectural Design Patterns for Kubernetes Extensions",
+          "views": 30,
+          "date": "2026-09-17T23:00:07Z",
+          "category": "kubernetes"
+        },
+        {
+          "id": "rk_3xU9OF-k",
+          "title": "The Modern Platform Framework",
+          "views": 30,
+          "date": "2026-02-19T22:59:21Z",
+          "category": "kubernetes"
+        },
+        {
+          "id": "WrZN5AgpaW4",
+          "title": "The Anatomy of Kubernetes",
           "views": 29,
-          "date": "2026-09-28T23:00:16Z",
-          "category": "development"
+          "date": "2026-05-12T18:05:42Z",
+          "category": "kubernetes"
         },
         {
-          "id": "1r6yG6mMoSQ",
-          "title": "Designing Fault-Tolerant Systems",
-          "views": 26,
-          "date": "2026-10-27T23:00:05Z",
-          "category": "development"
+          "id": "XKTtea0xGsA",
+          "title": "Mastering Batch Workload Orchestration on Kubernetes",
+          "views": 28,
+          "date": "2026-07-17T23:00:26Z",
+          "category": "kubernetes"
         },
         {
-          "id": "UtF4uEmMNQ0",
-          "title": "The Architecture of Breathing Room",
-          "views": 25,
-          "date": "2026-09-14T23:00:35Z",
-          "category": "development"
+          "id": "WeVWqluXtlA",
+          "title": "Upgrading MKE with NFS Stateful Workloads",
+          "views": 24,
+          "date": "2026-08-30T23:00:07Z",
+          "category": "kubernetes"
         },
         {
-          "id": "A6hH4t9MaSQ",
-          "title": "Governing Al Agents in Enterprise .NET Development",
-          "views": 20,
-          "date": "2026-08-23T23:00:04Z",
-          "category": "development"
+          "id": "W_rZivDmMRY",
+          "title": "Orchestrating Distributed Al on Kubernetes",
+          "views": 21,
+          "date": "2026-07-30T23:00:09Z",
+          "category": "kubernetes"
+        },
+        {
+          "id": "hvkvH7i8NLc",
+          "title": "Architecting Kubernetes Operators",
+          "views": 21,
+          "date": "2026-05-31T10:00:36Z",
+          "category": "kubernetes"
         },
         {
           "id": "knxE_Pg2JBA",
@@ -77777,46 +78511,11 @@
           "category": "kubernetes"
         },
         {
-          "id": "k6zku1bFzAM",
-          "title": "Engineering Calm",
-          "views": 16,
-          "date": "2026-08-15T23:00:02Z",
-          "category": "kubernetes"
-        },
-        {
-          "id": "HNZ_A1B_kTg",
-          "title": "Architecting Reliable Asynchronous Microservice",
-          "views": 15,
-          "date": "2026-11-16T00:00:19Z",
-          "category": "development"
-        },
-        {
-          "id": "g_ywAvwXmW4",
-          "title": "Architecting the Hybrid Al Stack",
-          "views": 13,
-          "date": "2026-09-21T23:00:16Z",
-          "category": "development"
-        },
-        {
-          "id": "Ad_lLIeUN2w",
-          "title": "Enterprise Data Security on a Lean Startup Budget",
-          "views": 12,
-          "date": "2026-11-17T00:00:20Z",
-          "category": "kubernetes"
-        },
-        {
-          "id": "Lw9yHvWaXuo",
-          "title": "The Economics of Multi-Tenant Al",
-          "views": 11,
-          "date": "2026-09-26T23:00:03Z",
-          "category": "kubernetes"
-        },
-        {
-          "id": "wT_Ki0KnL5I",
-          "title": "Stateful Architectures at the Edge",
-          "views": 4,
-          "date": "2026-11-19T00:00:11Z",
-          "category": "kubernetes"
+          "id": "r_ZsUIfLLEY",
+          "title": "2026 Cloud Economics Playbook",
+          "views": 7,
+          "date": "2026-11-23T00:00:14Z",
+          "category": "finance"
         }
       ]
     },
@@ -77831,35 +78530,35 @@
         {
           "id": "TEGFwsAcxK8",
           "title": "Agent Skills for Flutter",
-          "views": 1372,
+          "views": 1392,
           "date": "2026-04-10T13:02:35Z",
           "category": "development"
         },
         {
           "id": "jOw6d5zH658",
           "title": "Engineering Al Agent Mastery with Waza",
-          "views": 573,
+          "views": 575,
           "date": "2026-05-09T14:32:47Z",
           "category": "development"
         },
         {
           "id": "MFiVlaMYmwM",
           "title": "Microsoft Agent Governance Toolkit",
-          "views": 369,
+          "views": 370,
           "date": "2026-05-23T04:44:12Z",
           "category": "security"
         },
         {
           "id": "fv61JXUCbeo",
           "title": "Stitch Agent Skills",
-          "views": 305,
+          "views": 307,
           "date": "2026-04-05T21:24:52Z",
           "category": "development"
         },
         {
           "id": "Jf1VkCXsmwU",
           "title": "The GitHub Copilot SDK Blueprint",
-          "views": 141,
+          "views": 142,
           "date": "2026-05-28T11:46:10Z",
           "category": "development"
         },
@@ -77873,7 +78572,7 @@
         {
           "id": "6PnRBvLiQCs",
           "title": "Agent Mode in DuckDB v2.0",
-          "views": 95,
+          "views": 96,
           "date": "2026-10-21T23:00:36Z",
           "category": "development"
         },
@@ -77974,7 +78673,7 @@
         {
           "id": "ZECKRFPN8BA",
           "title": "Orchestrating Kubernetes Resilience",
-          "views": 29,
+          "views": 31,
           "date": "2026-08-25T23:00:00Z",
           "category": "kubernetes"
         },
@@ -78057,7 +78756,7 @@
         {
           "id": "uqZ-mwxGf2c",
           "title": "Modern Observability in Go",
-          "views": 163,
+          "views": 164,
           "date": "2026-03-01T14:36:52Z",
           "category": "development"
         },
@@ -78160,7 +78859,7 @@
         {
           "id": "gPnrk5TNKWg",
           "title": "The Rust Robotics Paradigm",
-          "views": 217,
+          "views": 222,
           "date": "2026-06-27T23:00:21Z",
           "category": "development"
         },
@@ -78248,7 +78947,7 @@
         {
           "id": "i2YEYgVx0AA",
           "title": "Integrating LanceDB & Defining Data Engine Roles",
-          "views": 13,
+          "views": 14,
           "date": "2026-05-15T12:08:04Z",
           "category": "development"
         }
@@ -78264,7 +78963,7 @@
         {
           "id": "Wa0EHhhKV8Q",
           "title": "Architecting Action: 10 NotebookLM Prompts",
-          "views": 220,
+          "views": 222,
           "date": "2026-02-27T12:49:18Z",
           "category": "development"
         },
@@ -78315,7 +79014,7 @@
         {
           "id": "3hSdKvqPcSE",
           "title": "Architecting AKS Node Auto-Provisioning",
-          "views": 64,
+          "views": 65,
           "date": "2026-02-25T23:24:20Z",
           "category": "kubernetes"
         },
@@ -78343,7 +79042,7 @@
         {
           "id": "Ad_lLIeUN2w",
           "title": "Enterprise Data Security on a Lean Startup Budget",
-          "views": 12,
+          "views": 14,
           "date": "2026-11-17T00:00:20Z",
           "category": "kubernetes"
         },
@@ -78352,106 +79051,6 @@
           "title": "Modern Hybrid Identity ",
           "views": 8,
           "date": "2026-03-17T22:31:43Z",
-          "category": "kubernetes"
-        }
-      ]
-    },
-    {
-      "tag": "rabbitmq",
-      "categories": [
-        "kubernetes",
-        "development"
-      ],
-      "videos": [
-        {
-          "id": "CXtHwJQphLI",
-          "title": "Production-Ready RabbitMQ in Go",
-          "views": 217,
-          "date": "2026-03-20T03:40:50Z",
-          "category": "development"
-        },
-        {
-          "id": "IYfTi_HNDl4",
-          "title": "Building Production-Grade RabbitMQ in Go",
-          "views": 102,
-          "date": "2026-04-06T22:28:09Z",
-          "category": "development"
-        },
-        {
-          "id": "WRpjJV4SUKc",
-          "title": "Architecting Real-Time State",
-          "views": 78,
-          "date": "2026-04-05T12:14:36Z",
-          "category": "kubernetes"
-        },
-        {
-          "id": "elpnbTmiuCs",
-          "title": "The Blueprint of Distributed Consensus",
-          "views": 52,
-          "date": "2026-09-11T23:00:45Z",
-          "category": "kubernetes"
-        },
-        {
-          "id": "0U-SUJCmKAU",
-          "title": "From Stateful to Secure",
-          "views": 48,
-          "date": "2026-01-16T06:38:21Z",
-          "category": "kubernetes"
-        },
-        {
-          "id": "V9tvg6Yg3m4",
-          "title": "From Consensus Physics to Messaging Engineering",
-          "views": 47,
-          "date": "2026-05-07T22:45:08Z",
-          "category": "kubernetes"
-        },
-        {
-          "id": "INNKxTAagE4",
-          "title": "Resilient Asynchronous Systems in Go",
-          "views": 43,
-          "date": "2026-03-24T02:07:42Z",
-          "category": "development"
-        },
-        {
-          "id": "am9FvNiJ24M",
-          "title": "The 2026 Change Data Capture Blueprint",
-          "views": 33,
-          "date": "2026-04-08T22:14:35Z",
-          "category": "development"
-        },
-        {
-          "id": "0QmlJNjUtGY",
-          "title": "Migrating to RabbitMQ 4.4",
-          "views": 27,
-          "date": "2026-10-31T23:00:39Z",
-          "category": "kubernetes"
-        },
-        {
-          "id": "KdLQEv3Tiiw",
-          "title": "Mastering Hybrid CDC Architectures",
-          "views": 27,
-          "date": "2026-04-08T02:45:20Z",
-          "category": "kubernetes"
-        },
-        {
-          "id": "7iWL5-0C66s",
-          "title": "Bridging the Mainframe to the Cloud",
-          "views": 27,
-          "date": "2026-04-04T10:58:19Z",
-          "category": "kubernetes"
-        },
-        {
-          "id": "6XAbKoeK9JU",
-          "title": "RabbitMQ 4.2.8 Plugin Ecosystem",
-          "views": 22,
-          "date": "2026-07-08T23:00:34Z",
-          "category": "kubernetes"
-        },
-        {
-          "id": "N4nRAfBZ3BE",
-          "title": "Choosing Your Messaging Fabric on AKS",
-          "views": 5,
-          "date": "2026-01-10T21:55:01Z",
           "category": "kubernetes"
         }
       ]

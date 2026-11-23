@@ -39,7 +39,7 @@ This session introduces a dual-core actor architecture that splits autonomous ex
 - [Designing Fault-Tolerant Systems](https://youtu.be/1r6yG6mMoSQ) — Development · 26 views · Oct 27, 2026 · [Details](1r6yG6mMoSQ.md) (shared: `isolation` · `supervision` · `agent`)
 - [Quinn: A Pure-Rust QUIC Protocol Implementation](https://youtu.be/fWuJSwkdH6I) — Development · 149 views · Jun 9, 2026 · [Details](fWuJSwkdH6I.md) (shared: `state` · `rust` · `runtime`)
 - [Tokio: The Asynchronous Runtime for Rust](https://youtu.be/0Sed1oggMKY) — Development · 95 views · Feb 8, 2026 · [Details](0Sed1oggMKY.md) (shared: `rust` · `runtime`)
-- [Architecting with Tonic](https://youtu.be/90hw9qwXbbw) — Development · 171 views · May 2, 2026 · [Details](90hw9qwXbbw.md) (shared: `rust` · `runtime`)
+- [Architecting with Tonic](https://youtu.be/90hw9qwXbbw) — Development · 172 views · May 2, 2026 · [Details](90hw9qwXbbw.md) (shared: `rust` · `runtime`)
 
 ---
 *Auto-generated on Oct 7, 2026. Back to [development](../development.md) · [index](../index.md).*

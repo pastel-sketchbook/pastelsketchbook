@@ -36,7 +36,7 @@ This session is a strategic transition guide to FIDO2 and passkeys for modern en
 
 ## Related Videos
 
-- [Obsolete by Design](https://youtu.be/NC5_Yru5k7Q) — Security · 22 views · Nov 5, 2026 · [Details](NC5_Yru5k7Q.md) (shared: `economics` · `asymmetric` · `passkey`)
+- [Obsolete by Design](https://youtu.be/NC5_Yru5k7Q) — Security · 23 views · Nov 5, 2026 · [Details](NC5_Yru5k7Q.md) (shared: `economics` · `asymmetric` · `passkey`)
 - [Unified Passwordless Identity](https://youtu.be/LGKBWq8g1u4) — Security · 11 views · Aug 16, 2026 · [Details](LGKBWq8g1u4.md) (shared: `authentication` · `trust` · `passkeys`)
 - [Designing for Privacy](https://youtu.be/_5DCBqOCr8c) — Security · 44 views · Apr 18, 2026 · [Details](_5DCBqOCr8c.md) (shared: `breach` · `privacy`)
 - [The Strategic Roadmap for Data Classification](https://youtu.be/uhXcsWYhdkA) — Security · 25 views · Mar 2, 2026 · [Details](uhXcsWYhdkA.md) (shared: `trust` · `enterprise`)

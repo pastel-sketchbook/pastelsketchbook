@@ -36,8 +36,8 @@ This session blueprints a zero-downtime RabbitMQ 4.4 migration on Kubernetes —
 ## Related Videos
 
 - [From Consensus Physics to Messaging Engineering](https://youtu.be/V9tvg6Yg3m4) — Kubernetes · 47 views · May 7, 2026 · [Details](V9tvg6Yg3m4.md) (shared: `quorum` · `queues` · `raft`)
-- [The Blueprint of Distributed Consensus](https://youtu.be/elpnbTmiuCs) — Kubernetes · 52 views · Sep 11, 2026 · [Details](elpnbTmiuCs.md) (shared: `quorum` · `queues` · `raft`)
-- [minikv: Distributed Systems Meets Data Science](https://youtu.be/a8heWpae5p0) — Kubernetes · 20 views · Apr 11, 2026 · [Details](a8heWpae5p0.md) (shared: `store` · `raft` · `consensus`)
+- [The Blueprint of Distributed Consensus](https://youtu.be/elpnbTmiuCs) — Kubernetes · 53 views · Sep 11, 2026 · [Details](elpnbTmiuCs.md) (shared: `quorum` · `queues` · `raft`)
+- [minikv: Distributed Systems Meets Data Science](https://youtu.be/a8heWpae5p0) — Kubernetes · 24 views · Apr 11, 2026 · [Details](a8heWpae5p0.md) (shared: `store` · `raft` · `consensus`)
 - [Upgrading MKE with NFS Stateful Workloads](https://youtu.be/WeVWqluXtlA) — Kubernetes · 24 views · Aug 30, 2026 · [Details](WeVWqluXtlA.md) (shared: `upgrade` · `quorum` · `raft`)
 - [Bridging the Mainframe to the Cloud](https://youtu.be/7iWL5-0C66s) — Kubernetes · 27 views · Apr 4, 2026 · [Details](7iWL5-0C66s.md) (shared: `message` · `migration`)
 

@@ -30,9 +30,9 @@ KAITO is a Kubernetes operator that automates LLM inference, fine-tuning, and re
 
 ## Related Videos
 
-- [Architecting LLM Inference at Scale](https://youtu.be/WI8yUaPon0w) — Kubernetes · 28 views · Jul 31, 2026 · [Details](WI8yUaPon0w.md) (shared: `kubernetes` · `llm` · `inference`)
+- [Architecting LLM Inference at Scale](https://youtu.be/WI8yUaPon0w) — Kubernetes · 30 views · Jul 31, 2026 · [Details](WI8yUaPon0w.md) (shared: `kubernetes` · `llm` · `inference`)
 - [Sovereign Intelligence vs Enterprise Integration](https://youtu.be/fB-YC949wts) — Kubernetes · 10 views · Aug 7, 2026 · [Details](fB-YC949wts.md) (shared: `kubernetes` · `inference` · `deployment`)
-- [Enterprise Data Security on a Lean Startup Budget](https://youtu.be/Ad_lLIeUN2w) — Kubernetes · 12 views · Nov 16, 2026 · [Details](Ad_lLIeUN2w.md) (shared: `kubernetes` · `inference` · `gpu`)
+- [Enterprise Data Security on a Lean Startup Budget](https://youtu.be/Ad_lLIeUN2w) — Kubernetes · 14 views · Nov 16, 2026 · [Details](Ad_lLIeUN2w.md) (shared: `kubernetes` · `inference` · `gpu`)
 - [The Economics of Multi-Tenant Al](https://youtu.be/Lw9yHvWaXuo) — Kubernetes · 11 views · Sep 26, 2026 · [Details](Lw9yHvWaXuo.md) (shared: `inference` · `vllm` · `lora`)
 - [Building an End-to-End MLOps Pipeline](https://youtu.be/mGMaqTvWrCc) — Kubernetes · 65 views · Apr 14, 2026 · [Details](mGMaqTvWrCc.md) (shared: `deployment` · `model` · `storage`)
 

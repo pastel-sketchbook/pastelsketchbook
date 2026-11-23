@@ -2,7 +2,7 @@
 type: tag
 tags: [type-safety]
 sources: 2
-updated: 2026-11-19
+updated: 2026-11-23
 ---
 
 # type safety
@@ -15,4 +15,4 @@ Videos connected by the topic `type safety`.
 - [Modern Dart](https://youtu.be/JBh6rzeS-Qc) — Development · 86 views · Jan 20, 2026 · [Details](../details/JBh6rzeS-Qc.md)
 
 ---
-*Auto-generated on Nov 19, 2026. Back to [topic index](index.md).*
+*Auto-generated on Nov 23, 2026. Back to [topic index](index.md).*

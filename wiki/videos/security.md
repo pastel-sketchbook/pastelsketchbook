@@ -3,7 +3,7 @@ type: category
 category: security
 tags: [security, idp, passwordless, ai, zero trust, fido2, curiosity, agent, sentinel, siem]
 sources: 28
-updated: 2026-11-19
+updated: 2026-11-23
 ---
 
 # Security
@@ -23,7 +23,7 @@ updated: 2026-11-19
 
 ### Security (12 videos)
 
-- [Architecting the AI Security Stack](https://youtu.be/bkNYrlwcVxo) -- 34 views, Nov 1, 2026 · [Details](details/bkNYrlwcVxo.md)
+- [Architecting the AI Security Stack](https://youtu.be/bkNYrlwcVxo) -- 35 views, Nov 1, 2026 · [Details](details/bkNYrlwcVxo.md)
 - [Architecting Modern Trust](https://youtu.be/l1LX1D1SAMA) -- 9 views, Oct 20, 2026 · [Details](details/l1LX1D1SAMA.md)
 - [Security  Through the Lens of Tracking](https://youtu.be/szwFbJVSQ48) -- 70 views, Sep 1, 2026 · [Details](details/szwFbJVSQ48.md)
 - [Unified Passwordless Identity](https://youtu.be/LGKBWq8g1u4) -- 11 views, Aug 16, 2026 · [Details](details/LGKBWq8g1u4.md)
@@ -38,8 +38,8 @@ updated: 2026-11-19
 
 ### AI & ML (7 videos)
 
-- [Obsolete by Design](https://youtu.be/NC5_Yru5k7Q) -- 22 views, Nov 5, 2026 · [Details](details/NC5_Yru5k7Q.md)
-- [Architecting the AI Security Stack](https://youtu.be/bkNYrlwcVxo) -- 34 views, Nov 1, 2026 · [Details](details/bkNYrlwcVxo.md)
+- [Obsolete by Design](https://youtu.be/NC5_Yru5k7Q) -- 23 views, Nov 5, 2026 · [Details](details/NC5_Yru5k7Q.md)
+- [Architecting the AI Security Stack](https://youtu.be/bkNYrlwcVxo) -- 35 views, Nov 1, 2026 · [Details](details/bkNYrlwcVxo.md)
 - [Securing the Rust Supply Chain](https://youtu.be/AX1n6m8iZhQ) -- 84 views, Sep 18, 2026 · [Details](details/AX1n6m8iZhQ.md)
 - [Black-Hat LLMs: The End of the 20-Year Security Balance](https://youtu.be/Zeg8zSOvoyE) -- 86 views, Mar 31, 2026 · [Details](details/Zeg8zSOvoyE.md)
 - [Anatomy of a Supply Chain Attack](https://youtu.be/taBP0Fr3uSQ) -- 38 views, Mar 26, 2026 · [Details](details/taBP0Fr3uSQ.md)
@@ -63,16 +63,16 @@ updated: 2026-11-19
 ### Go (2 videos)
 
 - [Winning the Arms Race in Credential Security](https://youtu.be/Kp_4y_HEaZ0) -- 21 views, Jun 6, 2026 · [Details](details/Kp_4y_HEaZ0.md)
-- [Microsoft Agent Governance Toolkit](https://youtu.be/MFiVlaMYmwM) -- 369 views, May 22, 2026 · [Details](details/MFiVlaMYmwM.md)
+- [Microsoft Agent Governance Toolkit](https://youtu.be/MFiVlaMYmwM) -- 370 views, May 22, 2026 · [Details](details/MFiVlaMYmwM.md)
 
 ## All Videos
 
 | # | Title | Views | Published | Link | Detail |
 |---|-------|-------|-----------|------|--------|
-| 1 | Securing Autonomous Al Agents | 32 | Nov 14, 2026 | [Watch](https://youtu.be/R6Y4f6B5osI) | [Wiki](details/R6Y4f6B5osI.md) |
-| 2 | The Passwordless Future | 51 | Nov 10, 2026 | [Watch](https://youtu.be/w03Swz2xkOY) | [Wiki](details/w03Swz2xkOY.md) |
-| 3 | Obsolete by Design | 22 | Nov 5, 2026 | [Watch](https://youtu.be/NC5_Yru5k7Q) | [Wiki](details/NC5_Yru5k7Q.md) |
-| 4 | Architecting the AI Security Stack | 34 | Nov 1, 2026 | [Watch](https://youtu.be/bkNYrlwcVxo) | [Wiki](details/bkNYrlwcVxo.md) |
+| 1 | Securing Autonomous Al Agents | 34 | Nov 14, 2026 | [Watch](https://youtu.be/R6Y4f6B5osI) | [Wiki](details/R6Y4f6B5osI.md) |
+| 2 | The Passwordless Future | 56 | Nov 10, 2026 | [Watch](https://youtu.be/w03Swz2xkOY) | [Wiki](details/w03Swz2xkOY.md) |
+| 3 | Obsolete by Design | 23 | Nov 5, 2026 | [Watch](https://youtu.be/NC5_Yru5k7Q) | [Wiki](details/NC5_Yru5k7Q.md) |
+| 4 | Architecting the AI Security Stack | 35 | Nov 1, 2026 | [Watch](https://youtu.be/bkNYrlwcVxo) | [Wiki](details/bkNYrlwcVxo.md) |
 | 5 | Architecting Modern Trust | 9 | Oct 20, 2026 | [Watch](https://youtu.be/l1LX1D1SAMA) | [Wiki](details/l1LX1D1SAMA.md) |
 | 6 | Securing the Rust Supply Chain | 84 | Sep 18, 2026 | [Watch](https://youtu.be/AX1n6m8iZhQ) | [Wiki](details/AX1n6m8iZhQ.md) |
 | 7 | Security  Through the Lens of Tracking | 70 | Sep 1, 2026 | [Watch](https://youtu.be/szwFbJVSQ48) | [Wiki](details/szwFbJVSQ48.md) |
@@ -80,10 +80,10 @@ updated: 2026-11-19
 | 9 | The Joy of Cryptography | 60 | Jul 27, 2026 | [Watch](https://youtu.be/7dsz_yUpvqM) | [Wiki](details/7dsz_yUpvqM.md) |
 | 10 | The Hardware-Bound Security Blueprint | 20 | Jul 2, 2026 | [Watch](https://youtu.be/neqE9X2kSuY) | [Wiki](details/neqE9X2kSuY.md) |
 | 11 | Architecting Ephemeral Access | 6 | Jun 29, 2026 | [Watch](https://youtu.be/Hwa2vM9c2Xc) | [Wiki](details/Hwa2vM9c2Xc.md) |
-| 12 | The 25519 Cryptographic Family | 51 | Jun 28, 2026 | [Watch](https://youtu.be/MzdV5hjPdsI) | [Wiki](details/MzdV5hjPdsI.md) |
+| 12 | The 25519 Cryptographic Family | 52 | Jun 28, 2026 | [Watch](https://youtu.be/MzdV5hjPdsI) | [Wiki](details/MzdV5hjPdsI.md) |
 | 13 | Escaping the env Ceiling | 29 | Jun 18, 2026 | [Watch](https://youtu.be/kc1gwl89iyw) | [Wiki](details/kc1gwl89iyw.md) |
 | 14 | Winning the Arms Race in Credential Security | 21 | Jun 6, 2026 | [Watch](https://youtu.be/Kp_4y_HEaZ0) | [Wiki](details/Kp_4y_HEaZ0.md) |
-| 15 | Microsoft Agent Governance Toolkit | 369 | May 22, 2026 | [Watch](https://youtu.be/MFiVlaMYmwM) | [Wiki](details/MFiVlaMYmwM.md) |
+| 15 | Microsoft Agent Governance Toolkit | 370 | May 22, 2026 | [Watch](https://youtu.be/MFiVlaMYmwM) | [Wiki](details/MFiVlaMYmwM.md) |
 | 16 | ZAP: Getting Started with Software Security Testing | 25 | Apr 30, 2026 | [Watch](https://youtu.be/infh5ZZwvLU) | [Wiki](details/infh5ZZwvLU.md) |
 | 17 | Azure Sentinel & M365 Defender | 22 | Apr 28, 2026 | [Watch](https://youtu.be/_NXyqfM6TXg) | [Wiki](details/_NXyqfM6TXg.md) |
 | 18 | Designing for Privacy | 44 | Apr 18, 2026 | [Watch](https://youtu.be/_5DCBqOCr8c) | [Wiki](details/_5DCBqOCr8c.md) |
@@ -104,10 +104,10 @@ updated: 2026-11-19
 
 ## See Also
 
-- [Kubernetes](kubernetes.md) -- shared tags: `curiosity`, `ai`, `rust`, `idp`, `agent`, `resilience`, `zero trust`, `observability`, `shift left`, `aws`, `azure`, `secret`, `orchestration`, `governance`, `security`
-- [Development](development.md) -- shared tags: `curiosity`, `ai`, `rust`, `idp`, `agent`, `resilience`, `zero trust`, `observability`, `shift left`, `data`, `autonomous`, `llm`, `service`, `context`, `algorithms`, `toolkit`, `token`, `ssrf`
-- [Finance](finance.md) -- shared tags: `curiosity`, `ai`
+- [Kubernetes](kubernetes.md) -- shared tags: `idp`, `curiosity`, `ai`, `rust`, `agent`, `resilience`, `zero trust`, `observability`, `shift left`, `aws`, `azure`, `secret`, `orchestration`, `governance`, `security`
+- [Development](development.md) -- shared tags: `idp`, `curiosity`, `ai`, `rust`, `agent`, `resilience`, `zero trust`, `observability`, `shift left`, `data`, `autonomous`, `llm`, `service`, `context`, `algorithms`, `toolkit`, `token`, `ssrf`
+- [Finance](finance.md) -- shared tags: `idp`, `curiosity`, `ai`
 - [Programming](programming.md) -- shared tags: `rust`
 
 ---
-*Auto-generated on Nov 19, 2026. Back to [index](index.md).*
+*Auto-generated on Nov 23, 2026. Back to [index](index.md).*
