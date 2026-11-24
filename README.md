@@ -41,7 +41,7 @@ The landing page for Pastel Sketchbook. It features:
 - Google GenAI SDK 2.6
 - Zod 4.4
 - Biome 2.4 (formatting/linting)
-- Vitest 4.1 + Happy DOM (testing)
+- `bun:test` + Happy DOM (testing)
 
 **Location**: `homepage/`
 
@@ -145,7 +145,8 @@ bun run check:all
 This runs:
 - **Format check** (Biome)
 - **Linting** (Biome)
-- **Tests** with coverage (Vitest)
+- **Type check** (`bun check`)
+- **Tests** with coverage (`bun:test`)
 
 ### Code Formatting
 
@@ -167,10 +168,11 @@ bun run lint:fix        # Fix linting issues
 
 ```bash
 cd homepage
-bun run test            # Watch mode
-bun run test:ui        # Test UI interface
-bun run test:run        # Run once
+bun run test            # Run tests once
+bun test --watch        # Watch mode
+bun run test:run        # Run once (CI alias)
 bun run test:coverage   # Coverage report
+bun run check           # Type check with Bun
 ```
 
 ## Documentation

@@ -157,7 +157,9 @@ bun run format          # Format all files
 bun run format:check     # Check formatting without changes
 bun run lint            # Check for linting errors
 bun run lint:fix        # Fix linting errors
-bun run check           # Run both format and lint checks
+bun run check           # Type check the project with Bun
+bun run typecheck       # Alias for bun run check
+bun run check:biome     # Run both format and lint checks with Biome
 bun run check:fix       # Fix all format and lint issues
 ```
 
@@ -325,7 +327,8 @@ bun run check:all
 This ensures:
 - ✅ Code formatting compliance (Biome)
 - ✅ Linting passes (zero issues)
-- ✅ All tests passing (42+ tests)
+- ✅ Type checking passes (`bun check`)
+- ✅ All tests passing (256 tests)
 - ✅ Coverage reports generated
 
 **Only commit if all checks pass.** This is non-negotiable for maintaining code quality.

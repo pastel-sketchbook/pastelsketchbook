@@ -141,12 +141,13 @@ All scripts are invoked through `bun run` (no `npm`, `pnpm`, `yarn`, or `node`).
 | `bun run format:check` | Check formatting without changes |
 | `bun run lint` | Check for linting errors |
 | `bun run lint:fix` | Fix linting errors |
-| `bun run check` | Run both format and lint checks |
+| `bun run check` | Type check the project with Bun (alias: `bun run typecheck`) |
+| `bun run check:biome` | Run both format and lint checks with Biome |
 | `bun run check:fix` | Fix all format and lint issues |
 | `bun run test` | Run tests once |
 | `bun run test:run` | Run tests once (CI alias) |
 | `bun run test:coverage` | Run tests with coverage report |
-| `bun run check:all` | Pre-push quality gate: `format:check` + `lint` + `test:coverage` |
+| `bun run check:all` | Pre-push quality gate: `format:check` + `lint` + `typecheck` + `test:coverage` |
 | `bun run deploy:vercel` | Deploy to Vercel production (use only with explicit user approval) |
 
 > **Note**: All standalone scripts under [`scripts/`](./scripts/) are executed via the Bun runtime (`bun scripts/<name>.ts`) and rely on Bun-specific APIs and `@types/bun`. Do not run them with `node` or `tsx`.

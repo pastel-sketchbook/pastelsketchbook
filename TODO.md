@@ -155,8 +155,8 @@ VITE_API_MODEL=gemini-3-flash-preview
 ## Phase 8: Testing & Quality Assurance
 
 ### 8.1 Test Framework Setup ✅
-- [x] Install testing dependencies (vitest, @testing-library/react, @testing-library/jest-dom, @testing-library/user-event, happy-dom, @vitest/coverage-v8)
-- [x] Configure Vitest for React testing with Happy DOM
+- [x] Install testing dependencies (@testing-library/react, @testing-library/jest-dom, @testing-library/user-event, happy-dom)
+- [x] Configure `bun:test` for React testing with Happy DOM
 - [x] Configure coverage reporting (html, lcov, text, json)
 - [x] Set up test scripts in package.json
 - [x] Create example test files (types, storage)
