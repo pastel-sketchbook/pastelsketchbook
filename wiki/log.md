@@ -1082,3 +1082,24 @@ All are full-length (durationSec 470/398/510/595, none < 120s → not Shorts). F
 Bundle: 553 videos, 553 with detail (Missing: 0). zmd reindexed (1336 documents); detail pages retrievable via `zmd get` (spot-checked). Showcase gates pass for all 4 (`allVideoIds` membership, category assigned, `!HIDDEN_VIDEO_IDS.has(id)`, metadata present/non-short, bundle detail present) → each `WILL APPEAR`. `bun run build` passes in `homepage/`; all 4 transcripts + `wiki-bundle.json` + `books.json` emitted to `dist/`.
 
 Backward check: scanned all 553 public videos for missing transcripts/details — the only gap is 1PH7UB24xps (Architecting AKS Networking, Mar 2026), whose YouTube captions are unavailable (`NoCaptionTracks`; stub detail page from Apr 14 retained, recorded in `wiki/raw/transcripts/_failed.json`). No staged full videos remain hidden behind the 3 released.
+
+## [2026-11-26] ingest | Video Metadata Sync
+
+Synced 556 videos across 6 categories (korea=20, finance=65, kubernetes=116, development=318, security=28, programming=9).
+
+## [2026-11-26] ingest | Video Transcripts
+
+Exported 1 transcript files (all videos (excl. shorts/hidden)) to `wiki/raw/transcripts`.
+
+## [2026-11-26] ingest | Video Details
+
+Generated 1 video detail pages (all videos (excl. shorts/hidden)).
+
+## [2026-11-26] ingest | 3 new videos (2026-11-24..11-26) — transcripts + detail wikis, released from hidden
+
+- HZD0de2MbY4 (The Modern Compression Architecture, development, 2026-11-25) — compression/brotli/zstandard; already public but its detail page was a stub, now fully enriched from the raw transcript.
+- xiznZqZX3yw (The Advanced Go Mindset, development, 2026-11-26) — idp/go/advanced; released from `HIDDEN_VIDEO_IDS`.
+- ue0m0p5b41w (The Architecture of AI Compute, finance, 2026-11-24) — curiosity/gpu; released from `HIDDEN_VIDEO_IDS`.
+
+All are full-length (durationSec 565/557/532, none < 120s → not Shorts). For each: raw transcript exported to `wiki/raw/transcripts/{id}.md` (9.2-9.8KB, well above the ~2.5KB Shorts fallback), public mirror byte-identical (`homepage/public/transcripts/{id}.md`), detail page complete (Summary, Key Takeaways, Topics Covered; `## Related Videos` auto-upserted by `generate-wiki.ts`), and placed in `books.json`. Book placement: HZD0de2MbY4 → Internals Companion Ch3 (Memory: Layout, Alignment, and Zero-Copy, data-density sibling 54lO6XE-AeQ); xiznZqZX3yw → Ch11 (Go: Concurrency, GC, and Modernization, runtime/scheduler siblings); ue0m0p5b41w → Architect's Sketchbook Ch7 (The Architecture of Wealth, finance AI-investing siblings 3bcmjx5F5Xs + r_ZsUIfLLEY).
+Bundle: 556 videos, 556 with detail (Missing: 0). zmd reindexed (1343 documents); new raw transcripts and detail pages retrievable via `zmd get`. Showcase gates pass for all 3 (`allVideoIds` membership, category assigned, `!HIDDEN_VIDEO_IDS.has(id)`, metadata present/non-short, bundle detail present) → each `WILL APPEAR`. `bun x vite build` passes in `homepage/`; all 3 transcripts + `wiki-bundle.json` + `books.json` emitted to `dist/`. `bun run check:all` passes (256 tests).

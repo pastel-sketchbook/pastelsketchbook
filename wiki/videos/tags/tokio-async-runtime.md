@@ -2,7 +2,7 @@
 type: tag
 tags: [tokio-async-runtime]
 sources: 5
-updated: 2026-11-23
+updated: 2026-11-26
 ---
 
 # tokio async runtime
@@ -18,4 +18,4 @@ Videos connected by the topic `tokio async runtime`.
 - [The Professional Rust Toolbox](https://youtu.be/js95nIDeA-c) — Development · 9 views · Jan 8, 2026 · [Details](../details/js95nIDeA-c.md)
 
 ---
-*Auto-generated on Nov 23, 2026. Back to [topic index](index.md).*
+*Auto-generated on Nov 26, 2026. Back to [topic index](index.md).*

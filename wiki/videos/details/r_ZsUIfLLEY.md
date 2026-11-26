@@ -40,7 +40,7 @@ This session is a 2026 cloud buyers guide for engineering leadership: optimizing
 - [The Mystery of the Nickel Coke](https://youtu.be/l9UUqD2Bz2E) — Finance · 18 views · Apr 10, 2026 · [Details](l9UUqD2Bz2E.md) (shared: `price` · `economics`)
 - [The Neuromorphic AI Stack](https://youtu.be/Cmnangq7Ndw) — Finance · 18 views · Aug 12, 2026 · [Details](Cmnangq7Ndw.md) (shared: `compute` · `hybrid`)
 - [The Orbital Compute Blueprint](https://youtu.be/M_NbzCCHFp0) — Finance · 81 views · May 2, 2026 · [Details](M_NbzCCHFp0.md) (shared: `compute` · `economics`)
-- [The Economics of Global Cyber Risk](https://youtu.be/ZUEwbQBJcjY) — Finance · 20 views · Oct 23, 2026 · [Details](ZUEwbQBJcjY.md) (shared: `cost` · `economics`)
+- [The Economics of Global Cyber Risk](https://youtu.be/ZUEwbQBJcjY) — Finance · 21 views · Oct 23, 2026 · [Details](ZUEwbQBJcjY.md) (shared: `cost` · `economics`)
 - [The Physical Al Ecosystem](https://youtu.be/3DH2V55G1ck) — Finance · 20 views · Jul 14, 2026 · [Details](3DH2V55G1ck.md) (shared: `compute` · `orchestration`)
 
 ---

@@ -1,7 +1,7 @@
 ---
 type: index
-sources: 553
-updated: 2026-11-23
+sources: 556
+updated: 2026-11-26
 ---
 
 # Video Wiki Index
@@ -13,10 +13,10 @@ The LLM reads this index first to locate relevant pages when answering queries.
 
 | Metric | Value |
 |--------|-------|
-| Total Videos | 553 |
-| Total Views | 54.5K |
+| Total Videos | 556 |
+| Total Views | 54.9K |
 | Categories | 6 |
-| Last Updated | Nov 23, 2026 |
+| Last Updated | Nov 26, 2026 |
 
 ## Categories
 
@@ -28,7 +28,7 @@ Korean travel vlogs narrated in Spanish, plus Spanish language learning guides. 
 
 ### [Finance](finance.md)
 
-Videos covering personal finance, investing, and economics. 64 videos, 1.6K total views.
+Videos covering personal finance, investing, and economics. 65 videos, 1.7K total views.
 
 ### [Kubernetes](kubernetes.md)
 
@@ -36,7 +36,7 @@ Videos on Kubernetes, container orchestration, and cloud-native infrastructure. 
 
 ### [Development](development.md)
 
-Videos about software development, tools, workflows, and engineering practices. 316 videos, 45.8K total views.
+Videos about software development, tools, workflows, and engineering practices. 318 videos, 46.1K total views.
 
 ### [Security](security.md)
 
@@ -44,7 +44,7 @@ Videos on cybersecurity, application security, and security engineering. 28 vide
 
 ### [Programming](programming.md)
 
-Videos about programming languages, paradigms, and computer science concepts. 9 videos, 326 total views.
+Videos about programming languages, paradigms, and computer science concepts. 9 videos, 327 total views.
 
 ## Cross-Category Tags
 
@@ -52,8 +52,8 @@ Tags appearing in multiple categories (potential synthesis targets):
 
 | Tag | Categories |
 |-----|------------|
-| `idp` | [Finance](finance.md), [Kubernetes](kubernetes.md), [Development](development.md), [Security](security.md) |
 | `curiosity` | [Finance](finance.md), [Kubernetes](kubernetes.md), [Development](development.md), [Security](security.md) |
+| `idp` | [Finance](finance.md), [Kubernetes](kubernetes.md), [Development](development.md), [Security](security.md) |
 | `ai` | [Finance](finance.md), [Kubernetes](kubernetes.md), [Development](development.md), [Security](security.md) |
 | `rust` | [Kubernetes](kubernetes.md), [Development](development.md), [Security](security.md), [Programming](programming.md) |
 | `k8s` | [Finance](finance.md), [Kubernetes](kubernetes.md), [Development](development.md) |
@@ -69,4 +69,4 @@ Tags appearing in multiple categories (potential synthesis targets):
 | `hybrid` | [Kubernetes](kubernetes.md), [Development](development.md) |
 
 ---
-*Auto-generated on Nov 23, 2026. See [wiki index](../index.md).*
+*Auto-generated on Nov 26, 2026. See [wiki index](../index.md).*

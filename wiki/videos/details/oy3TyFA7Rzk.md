@@ -39,7 +39,7 @@ This session is a 2026 strategic guide to mastering Kubernetes, Terraform, and H
 
 - [The Complete Local Azure Environment](https://youtu.be/u_ooo1WDAc8) — Kubernetes · 24 views · May 16, 2026 · [Details](u_ooo1WDAc8.md) (shared: `arm` · `local` · `terraform`)
 - [Amp Orbs: The Architectural Blueprint](https://youtu.be/wvErp3B-75E) — Kubernetes · 54 views · Nov 7, 2026 · [Details](wvErp3B-75E.md) (shared: `tier` · `local` · `provider`)
-- [Architecting AKS Node Auto-Provisioning](https://youtu.be/3hSdKvqPcSE) — Kubernetes · 65 views · Feb 25, 2026 · [Details](3hSdKvqPcSE.md) (shared: `cluster` · `terraform`)
+- [Architecting AKS Node Auto-Provisioning](https://youtu.be/3hSdKvqPcSE) — Kubernetes · 78 views · Feb 25, 2026 · [Details](3hSdKvqPcSE.md) (shared: `cluster` · `terraform`)
 - [Zero Trust in Kubernetes](https://youtu.be/4b-H6ZaoNUE) — Kubernetes · 52 views · Jan 17, 2026 · [Details](4b-H6ZaoNUE.md) (shared: `identity` · `kubernetes`)
 - [Modern Hybrid Identity ](https://youtu.be/nJ10P-fRqZQ) — Kubernetes · 8 views · Mar 17, 2026 · [Details](nJ10P-fRqZQ.md) (shared: `identity` · `terraform`)
 

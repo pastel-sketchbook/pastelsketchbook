@@ -48,7 +48,7 @@ Welcome  everyone.  Today,  we're  diving into  an  exciting  topic:  how  to sy
 - [Zig  Pragmatic Successor to C](https://youtu.be/yOOQNnaOLeM) — Development · 30 views · Jan 9, 2026 · [Details](yOOQNnaOLeM.md) (shared: `rust` · `programming` · `macros`)
 - [The Memory Management Trilemma](https://youtu.be/axvxGj3yOgA) — Development · 39 views · Jan 6, 2026 · [Details](axvxGj3yOgA.md) (shared: `rust` · `programming` · `design`)
 - [The End of the Functional Programming Tax](https://youtu.be/240fOdSvnpk) — Development · 79 views · Jun 14, 2026 · [Details](240fOdSvnpk.md) (shared: `code` · `generation` · `functional`)
-- [codeprobe](https://youtu.be/xVdW3yUCbuU) — Development · 34 views · Mar 4, 2026 · [Details](xVdW3yUCbuU.md) (shared: `rust` · `code` · `generation`)
+- [codeprobe](https://youtu.be/xVdW3yUCbuU) — Development · 35 views · Mar 4, 2026 · [Details](xVdW3yUCbuU.md) (shared: `rust` · `code` · `generation`)
 
 ---
 *Auto-generated on Jul 18, 2026. Back to [development](../development.md) · [index](../index.md).*

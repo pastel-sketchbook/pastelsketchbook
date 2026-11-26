@@ -34,7 +34,7 @@ This video provides a guide to Google's Gemini 3.x models and the unified SDK ec
 - [Agent Skills for Flutter](https://youtu.be/TEGFwsAcxK8) — Development · 1.4K views · Apr 10, 2026 · [Details](TEGFwsAcxK8.md) (shared: `code` · `generation`)
 - [Unifying AI, Copilot & Power BI](https://youtu.be/9oSUtndLto4) — Development · 13 views · Jan 10, 2026 · [Details](9oSUtndLto4.md) (shared: `models` · `context`)
 - [Building with Genkit Dart](https://youtu.be/FOkG5ScxU88) — Development · 81 views · Mar 15, 2026 · [Details](FOkG5ScxU88.md) (shared: `gemini` · `unified`)
-- [codeprobe](https://youtu.be/xVdW3yUCbuU) — Development · 34 views · Mar 4, 2026 · [Details](xVdW3yUCbuU.md) (shared: `code` · `generation`)
+- [codeprobe](https://youtu.be/xVdW3yUCbuU) — Development · 35 views · Mar 4, 2026 · [Details](xVdW3yUCbuU.md) (shared: `code` · `generation`)
 
 ---
 *Auto-generated on Apr 16, 2026. Back to [development](../development.md) · [index](../index.md).*

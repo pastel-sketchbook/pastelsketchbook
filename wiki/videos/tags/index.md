@@ -1,13 +1,13 @@
 ---
 type: index
-updated: 2026-11-23
+updated: 2026-11-26
 ---
 
 # Topic Index
 
 Auto-generated index of topics extracted from per-video detail pages.
 
-Total topics: 185
+Total topics: 186
 
 ## Topics
 
@@ -109,6 +109,7 @@ Total topics: 185
 - [domain-driven design](domain-driven-design.md) (2)
 - [echo web framework](echo-web-framework.md) (2)
 - [enterprise ai deployment](enterprise-ai-deployment.md) (2)
+- [escape analysis](escape-analysis.md) (2)
 - [event-driven design](event-driven-design.md) (2)
 - [executable specifications](executable-specifications.md) (2)
 - [explicit allocators](explicit-allocators.md) (2)
@@ -198,4 +199,4 @@ Total topics: 185
 - [write-ahead log](write-ahead-log.md) (2)
 
 ---
-*Auto-generated on Nov 23, 2026. Back to [videos index](../index.md).*
+*Auto-generated on Nov 26, 2026. Back to [videos index](../index.md).*
