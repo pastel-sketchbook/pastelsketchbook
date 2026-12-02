@@ -38,7 +38,7 @@ This session recounts how nine engineers built Copilot CoWork from empty repo to
 ## Related Videos
 
 - [AI Agents  Idea to Tool](https://youtu.be/tqDisu2tmG0) — Development · 6 views · Jan 10, 2026 · [Details](tqDisu2tmG0.md) (shared: `agent` · `agents` · `automation`)
-- [How to Kill the Code Review](https://youtu.be/0HEqwk9UMOc) — Development · 145 views · Mar 18, 2026 · [Details](0HEqwk9UMOc.md) (shared: `workflow` · `automation`)
+- [How to Kill the Code Review](https://youtu.be/0HEqwk9UMOc) — Development · 146 views · Mar 18, 2026 · [Details](0HEqwk9UMOc.md) (shared: `workflow` · `automation`)
 - [Engineering the Overnight Researcher in Zig](https://youtu.be/7yqkfHo8Mwk) — Development · 78 views · Mar 9, 2026 · [Details](7yqkfHo8Mwk.md) (shared: `agents` · `automation`)
 - [Agent Skills for Flutter](https://youtu.be/TEGFwsAcxK8) — Development · 1.4K views · Apr 10, 2026 · [Details](TEGFwsAcxK8.md) (shared: `agent` · `automation`)
 - [Professional Al Agent Usage via the CLI](https://youtu.be/Xhq99-YHXCY) — Development · 25 views · Jan 2, 2026 · [Details](Xhq99-YHXCY.md) (shared: `agent` · `human`)

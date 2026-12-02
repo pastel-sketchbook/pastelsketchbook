@@ -2,7 +2,7 @@
 type: tag
 tags: [monolith-decomposition]
 sources: 2
-updated: 2026-11-26
+updated: 2026-12-02
 ---
 
 # monolith decomposition
@@ -11,8 +11,8 @@ Videos connected by the topic `monolith decomposition`.
 
 ## Videos
 
-- [The Strangler Fig Pattern](https://youtu.be/4aAyFYemYD8) — Development · 183 views · Apr 28, 2026 · [Details](../details/4aAyFYemYD8.md)
+- [The Strangler Fig Pattern](https://youtu.be/4aAyFYemYD8) — Development · 189 views · Apr 28, 2026 · [Details](../details/4aAyFYemYD8.md)
 - [Micro-Processing the Hippo's Waste](https://youtu.be/z_Ydy_-cI1U) — Development · 3 views · Jan 6, 2026 · [Details](../details/z_Ydy_-cI1U.md)
 
 ---
-*Auto-generated on Nov 26, 2026. Back to [topic index](index.md).*
+*Auto-generated on Dec 2, 2026. Back to [topic index](index.md).*

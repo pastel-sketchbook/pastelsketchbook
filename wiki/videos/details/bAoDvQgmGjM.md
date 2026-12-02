@@ -36,7 +36,7 @@ Modern text processing rests on four distinct layers — grapheme cluster, code 
 ## Related Videos
 
 - [Hangul + WASM](https://youtu.be/9yov-ZVv-Bo) — Development · 43 views · Jan 19, 2026 · [Details](9yov-ZVv-Bo.md) (shared: `unicode` · `processing`)
-- [Writing Modern Go in the Age of Al](https://youtu.be/Z90u9EVf4M4) — Development · 194 views · Mar 26, 2026 · [Details](Z90u9EVf4M4.md) (shared: `standard` · `code`)
+- [Writing Modern Go in the Age of Al](https://youtu.be/Z90u9EVf4M4) — Development · 197 views · Mar 26, 2026 · [Details](Z90u9EVf4M4.md) (shared: `standard` · `code`)
 - [The Architect's ORM Blueprint](https://youtu.be/E30riOZ-YVo) — Development · 40 views · May 5, 2026 · [Details](E30riOZ-YVo.md) (shared: `code` · `layers`)
 - [The Clippy Configuration Playbook](https://youtu.be/FTR76_mdObI) — Development · 114 views · Oct 8, 2026 · [Details](FTR76_mdObI.md) (shared: `code` · `legacy`)
 - [The Pragmatic FastAPI Refactoring Playbook](https://youtu.be/eT4cwClcQqk) — Development · 20 views · Oct 30, 2026 · [Details](eT4cwClcQqk.md) (shared: `legacy` · `layers`)

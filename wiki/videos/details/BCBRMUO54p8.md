@@ -30,7 +30,7 @@ This talk presents a field manual for designing modern data pipelines, hybrid pr
 
 ## Related Videos
 
-- [Architecting Reliable Asynchronous Microservice](https://youtu.be/HNZ_A1B_kTg) — Development · 17 views · Nov 15, 2026 · [Details](HNZ_A1B_kTg.md) (shared: `transactional` · `cdc` · `pipeline`)
+- [Architecting Reliable Asynchronous Microservice](https://youtu.be/HNZ_A1B_kTg) — Development · 18 views · Nov 15, 2026 · [Details](HNZ_A1B_kTg.md) (shared: `transactional` · `cdc` · `pipeline`)
 - [The 2026 Change Data Capture Blueprint](https://youtu.be/am9FvNiJ24M) — Development · 33 views · Apr 8, 2026 · [Details](am9FvNiJ24M.md) (shared: `debezium` · `capture` · `streaming`)
 - [AX: The Distributed Agent Runtime](https://youtu.be/xiTVDbJscik) — Development · 97 views · May 23, 2026 · [Details](xiTVDbJscik.md) (shared: `log` · `event` · `streaming`)
 - [Engineering a Unified Kubernetes Metrics Pipeline](https://youtu.be/00gLyK5Wv_4) — Development · 56 views · Oct 14, 2026 · [Details](00gLyK5Wv_4.md) (shared: `pipeline` · `duckdb` · `embedded`)

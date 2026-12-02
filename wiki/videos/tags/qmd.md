@@ -2,7 +2,7 @@
 type: tag
 tags: [qmd]
 sources: 2
-updated: 2026-11-26
+updated: 2026-12-02
 ---
 
 # qmd
@@ -15,4 +15,4 @@ Videos connected by the topic `qmd`.
 - [ZMD Architecture & Evolution](https://youtu.be/xkHQhOgapfY) — Development · 47 views · Apr 21, 2026 · [Details](../details/xkHQhOgapfY.md)
 
 ---
-*Auto-generated on Nov 26, 2026. Back to [topic index](index.md).*
+*Auto-generated on Dec 2, 2026. Back to [topic index](index.md).*

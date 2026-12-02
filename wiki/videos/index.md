@@ -1,7 +1,7 @@
 ---
 type: index
-sources: 556
-updated: 2026-11-26
+sources: 562
+updated: 2026-12-02
 ---
 
 # Video Wiki Index
@@ -13,10 +13,10 @@ The LLM reads this index first to locate relevant pages when answering queries.
 
 | Metric | Value |
 |--------|-------|
-| Total Videos | 556 |
-| Total Views | 54.9K |
+| Total Videos | 562 |
+| Total Views | 55.7K |
 | Categories | 6 |
-| Last Updated | Nov 26, 2026 |
+| Last Updated | Dec 2, 2026 |
 
 ## Categories
 
@@ -28,23 +28,23 @@ Korean travel vlogs narrated in Spanish, plus Spanish language learning guides. 
 
 ### [Finance](finance.md)
 
-Videos covering personal finance, investing, and economics. 65 videos, 1.7K total views.
+Videos covering personal finance, investing, and economics. 67 videos, 1.7K total views.
 
 ### [Kubernetes](kubernetes.md)
 
-Videos on Kubernetes, container orchestration, and cloud-native infrastructure. 116 videos, 5.1K total views.
+Videos on Kubernetes, container orchestration, and cloud-native infrastructure. 117 videos, 5.2K total views.
 
 ### [Development](development.md)
 
-Videos about software development, tools, workflows, and engineering practices. 318 videos, 46.1K total views.
+Videos about software development, tools, workflows, and engineering practices. 320 videos, 46.8K total views.
 
 ### [Security](security.md)
 
-Videos on cybersecurity, application security, and security engineering. 28 videos, 1.4K total views.
+Videos on cybersecurity, application security, and security engineering. 29 videos, 1.4K total views.
 
 ### [Programming](programming.md)
 
-Videos about programming languages, paradigms, and computer science concepts. 9 videos, 327 total views.
+Videos about programming languages, paradigms, and computer science concepts. 9 videos, 328 total views.
 
 ## Cross-Category Tags
 
@@ -62,11 +62,11 @@ Tags appearing in multiple categories (potential synthesis targets):
 | `zero trust` | [Kubernetes](kubernetes.md), [Development](development.md), [Security](security.md) |
 | `observability` | [Kubernetes](kubernetes.md), [Development](development.md), [Security](security.md) |
 | `shift left` | [Kubernetes](kubernetes.md), [Development](development.md), [Security](security.md) |
+| `oidc` | [Kubernetes](kubernetes.md), [Development](development.md), [Security](security.md) |
 | `robotics` | [Finance](finance.md), [Development](development.md) |
 | `2026` | [Finance](finance.md), [Development](development.md) |
 | `levy` | [Finance](finance.md), [Development](development.md) |
 | `notebooklm` | [Finance](finance.md), [Development](development.md) |
-| `hybrid` | [Kubernetes](kubernetes.md), [Development](development.md) |
 
 ---
-*Auto-generated on Nov 26, 2026. See [wiki index](../index.md).*
+*Auto-generated on Dec 2, 2026. See [wiki index](../index.md).*

@@ -2,7 +2,7 @@
 type: tag
 tags: [state-management]
 sources: 4
-updated: 2026-11-26
+updated: 2026-12-02
 ---
 
 # state management
@@ -17,4 +17,4 @@ Videos connected by the topic `state management`.
 - [Flutter App Template](https://youtu.be/LWc3AAHoxnU) — Development · 37 views · Jan 18, 2026 · [Details](../details/LWc3AAHoxnU.md)
 
 ---
-*Auto-generated on Nov 26, 2026. Back to [topic index](index.md).*
+*Auto-generated on Dec 2, 2026. Back to [topic index](index.md).*

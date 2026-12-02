@@ -34,10 +34,10 @@ This video provides a comprehensive guide to Go pointers, covering fundamentals 
 
 ## Related Videos
 
-- [The Advanced Go Mindset](https://youtu.be/xiznZqZX3yw) — Development · 35 views · Nov 25, 2026 · [Details](xiznZqZX3yw.md) (shared: `escape analysis` · `escape` · `analysis`)
+- [The Advanced Go Mindset](https://youtu.be/xiznZqZX3yw) — Development · 88 views · Nov 25, 2026 · [Details](xiznZqZX3yw.md) (shared: `escape analysis` · `escape` · `analysis`)
 - [Let's check about Zig](https://youtu.be/olsB3bJxA2A) — Development · 365 views · Dec 28, 2025 · [Details](olsB3bJxA2A.md) (shared: `pointer` · `garbage`)
 - [High-Performance Go: Inside the 1.26 Release](https://youtu.be/Qo3oJv4uyBI) — Development · 247 views · Feb 12, 2026 · [Details](Qo3oJv4uyBI.md) (shared: `garbage` · `collector`)
-- [A Guide to Rust Smart Pointers](https://youtu.be/WdK7PED1ug8) — Development · 78 views · Feb 26, 2026 · [Details](WdK7PED1ug8.md) (shared: `pointers` · `heap`)
+- [A Guide to Rust Smart Pointers](https://youtu.be/WdK7PED1ug8) — Development · 83 views · Feb 26, 2026 · [Details](WdK7PED1ug8.md) (shared: `pointers` · `heap`)
 - [Go 1.26: The Era of Automated Modernization](https://youtu.be/zwVDEAKKPZY) — Development · 995 views · Feb 14, 2026 · [Details](zwVDEAKKPZY.md) (shared: `analysis` · `slices`)
 
 ---

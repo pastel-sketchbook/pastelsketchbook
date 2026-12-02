@@ -38,8 +38,8 @@ This session covers building temporary access patterns by integrating AWS Securi
 - [Unified Passwordless Identity](https://youtu.be/LGKBWq8g1u4) — Security · 11 views · Aug 16, 2026 · [Details](LGKBWq8g1u4.md) (shared: `trust` · `architecture` · `provider`)
 - [The Strategic Roadmap for Data Classification](https://youtu.be/uhXcsWYhdkA) — Security · 25 views · Mar 2, 2026 · [Details](uhXcsWYhdkA.md) (shared: `trust` · `architecture`)
 - [2025 Global Threat Report](https://youtu.be/1MPD6MILLcQ) — Security · 14 views · Feb 27, 2026 · [Details](1MPD6MILLcQ.md) (shared: `credential` · `session`)
-- [Architecting Modern Trust](https://youtu.be/l1LX1D1SAMA) — Security · 9 views · Oct 20, 2026 · [Details](l1LX1D1SAMA.md) (shared: `trust` · `architecture`)
-- [The Passwordless Future](https://youtu.be/w03Swz2xkOY) — Security · 59 views · Nov 10, 2026 · [Details](w03Swz2xkOY.md) (shared: `trust` · `credential`)
+- [Architecting Modern Trust](https://youtu.be/l1LX1D1SAMA) — Security · 10 views · Oct 20, 2026 · [Details](l1LX1D1SAMA.md) (shared: `trust` · `architecture`)
+- [The Architecture of Identity](https://youtu.be/ykfg8IbeMIk) — Security · 14 views · Nov 27, 2026 · [Details](ykfg8IbeMIk.md) (shared: `token` · `session`)
 
 ---
 *Auto-generated on Jun 30, 2026. Back to [security](../security.md) · [index](../index.md).*

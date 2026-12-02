@@ -2,7 +2,7 @@
 type: tag
 tags: [backstage-developer-portal]
 sources: 2
-updated: 2026-11-26
+updated: 2026-12-02
 ---
 
 # backstage developer portal
@@ -11,8 +11,8 @@ Videos connected by the topic `backstage developer portal`.
 
 ## Videos
 
-- [The Internal Developer Platform Blueprint](https://youtu.be/iJnsRUJonzw) — Kubernetes · 79 views · Jul 25, 2026 · [Details](../details/iJnsRUJonzw.md)
+- [The Internal Developer Platform Blueprint](https://youtu.be/iJnsRUJonzw) — Kubernetes · 80 views · Jul 25, 2026 · [Details](../details/iJnsRUJonzw.md)
 - [The Open Framework for Building Developer Portals](https://youtu.be/qXg3PQ2kUpI) — Kubernetes · 19 views · Aug 21, 2026 · [Details](../details/qXg3PQ2kUpI.md)
 
 ---
-*Auto-generated on Nov 26, 2026. Back to [topic index](index.md).*
+*Auto-generated on Dec 2, 2026. Back to [topic index](index.md).*

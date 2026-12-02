@@ -3,7 +3,7 @@ type: category
 category: korea
 tags: [viaje, corea, seul, jeju, ganghwa, sokcho, daejeon, danyang, jinju, yeosu]
 sources: 20
-updated: 2026-11-26
+updated: 2026-12-02
 ---
 
 # Korea
@@ -52,4 +52,4 @@ updated: 2026-11-26
 - [Finance](finance.md)
 
 ---
-*Auto-generated on Nov 26, 2026. Back to [index](index.md).*
+*Auto-generated on Dec 2, 2026. Back to [index](index.md).*

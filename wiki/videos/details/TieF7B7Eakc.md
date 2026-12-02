@@ -39,7 +39,7 @@ This session compares Rust's two date-time libraries — the legacy Chrono and t
 - [Pathways Over Tools](https://youtu.be/84M1mVL0cjo) — Development · 19 views · Mar 9, 2026 · [Details](84M1mVL0cjo.md) (shared: `architecture` · `design` · `integration`)
 - [Hyper: The Foundation of Fast HTTP in Rust](https://youtu.be/DwAOCljoNoc) — Development · 124 views · May 2, 2026 · [Details](DwAOCljoNoc.md) (shared: `feature` · `flags` · `trait`)
 - [Book-Finder Architecture](https://youtu.be/tyR8SdHpOeY) — Development · 32 views · Apr 12, 2026 · [Details](tyR8SdHpOeY.md) (shared: `architecture` · `dependency` · `library`)
-- [Architecting Scalable Rust Backends](https://youtu.be/SpNfrWmI8iE) — Development · 98 views · Feb 22, 2026 · [Details](SpNfrWmI8iE.md) (shared: `architecture` · `trait` · `dependency`)
+- [Architecting Scalable Rust Backends](https://youtu.be/SpNfrWmI8iE) — Development · 105 views · Feb 22, 2026 · [Details](SpNfrWmI8iE.md) (shared: `architecture` · `trait` · `dependency`)
 
 ---
 *Auto-generated on Nov 23, 2026. Back to [development](../development.md) · [index](../index.md).*

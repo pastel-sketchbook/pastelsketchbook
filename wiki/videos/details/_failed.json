@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-26T16:46:54.189Z",
+  "generatedAt": "2026-12-02T06:55:39.476Z",
   "runLabel": "all videos (excl. shorts/hidden)",
-  "selected": 554,
-  "generated": 1,
-  "skipped": 553,
+  "selected": 556,
+  "generated": 0,
+  "skipped": 556,
   "failedCount": 0,
   "failed": []
 }

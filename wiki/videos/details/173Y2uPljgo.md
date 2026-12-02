@@ -35,7 +35,7 @@ This blueprint dissects the internal architecture of NestJS, showing how a metad
 - [The Pragmatic Go Developer](https://youtu.be/oxNF_GNuWpE) — Development · 45 views · Mar 10, 2026 · [Details](oxNF_GNuWpE.md) (shared: `dependency` · `http` · `context`)
 - [Design Patterns in Go](https://youtu.be/DazzkNtnzec) — Development · 120 views · Feb 24, 2026 · [Details](DazzkNtnzec.md) (shared: `decorators` · `dependency` · `injection`)
 - [Cross-Runtime Development with Rust and napi-rs](https://youtu.be/97zSu6wYF5w) — Development · 93 views · Jul 10, 2026 · [Details](97zSu6wYF5w.md) (shared: `module` · `pipeline` · `hybrid`)
-- [Modernizing Kubernetes Backend Architecture](https://youtu.be/iroupYYGkwg) — Development · 32 views · Nov 8, 2026 · [Details](iroupYYGkwg.md) (shared: `topology` · `pipeline` · `hybrid`)
+- [Modernizing Kubernetes Backend Architecture](https://youtu.be/iroupYYGkwg) — Development · 39 views · Nov 8, 2026 · [Details](iroupYYGkwg.md) (shared: `topology` · `pipeline` · `hybrid`)
 
 ---
 *Auto-generated on May 6, 2026. Back to [development](../development.md) · [index](../index.md).*

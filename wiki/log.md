@@ -1103,3 +1103,23 @@ Generated 1 video detail pages (all videos (excl. shorts/hidden)).
 
 All are full-length (durationSec 565/557/532, none < 120s → not Shorts). For each: raw transcript exported to `wiki/raw/transcripts/{id}.md` (9.2-9.8KB, well above the ~2.5KB Shorts fallback), public mirror byte-identical (`homepage/public/transcripts/{id}.md`), detail page complete (Summary, Key Takeaways, Topics Covered; `## Related Videos` auto-upserted by `generate-wiki.ts`), and placed in `books.json`. Book placement: HZD0de2MbY4 → Internals Companion Ch3 (Memory: Layout, Alignment, and Zero-Copy, data-density sibling 54lO6XE-AeQ); xiznZqZX3yw → Ch11 (Go: Concurrency, GC, and Modernization, runtime/scheduler siblings); ue0m0p5b41w → Architect's Sketchbook Ch7 (The Architecture of Wealth, finance AI-investing siblings 3bcmjx5F5Xs + r_ZsUIfLLEY).
 Bundle: 556 videos, 556 with detail (Missing: 0). zmd reindexed (1343 documents); new raw transcripts and detail pages retrievable via `zmd get`. Showcase gates pass for all 3 (`allVideoIds` membership, category assigned, `!HIDDEN_VIDEO_IDS.has(id)`, metadata present/non-short, bundle detail present) → each `WILL APPEAR`. `bun x vite build` passes in `homepage/`; all 3 transcripts + `wiki-bundle.json` + `books.json` emitted to `dist/`. `bun run check:all` passes (256 tests).
+
+## [2026-12-02] ingest | Video Metadata Sync
+
+Synced 562 videos across 6 categories (korea=20, finance=67, kubernetes=117, development=320, security=29, programming=9).
+
+## [2026-12-02] ingest | 6 new videos (2026-11-27..12-02) — transcripts + detail wikis, released from hidden
+
+- Qv42tUxottQ (The 2026 Autonomous Trading Blueprint, finance, 2026-12-01) — curiosity; released from `HIDDEN_VIDEO_IDS`.
+- cgSO0G8annc (The Modern Strategic Ledger, finance, 2026-11-29) — curiosity/roi; released from `HIDDEN_VIDEO_IDS`.
+- xPCR3ofxqsg (Mastering StatefulSet Updates, kubernetes, 2026-11-27) — k8s/partition/statefulsets; released from `HIDDEN_VIDEO_IDS`.
+- wz7yECSYIh4 (Go vs. Rust: The Architectural Decision Guide, development, 2026-12-02) — go/rust/idp; released from `HIDDEN_VIDEO_IDS`.
+- dnzuFvBCRDQ (Scaling AI Code with Mathematical Rigor, development, 2026-11-30) — pdd/code review/intent review; released from `HIDDEN_VIDEO_IDS`.
+- ykfg8IbeMIk (The Architecture of Identity, security, 2026-11-28) — idp/oidc/oauth2; released from `HIDDEN_VIDEO_IDS`.
+
+All are full-length (durationSec 644/630/711/608/533/1119, none < 120s → not Shorts). For each: raw transcript exported to `wiki/raw/transcripts/{id}.md` (9.7-19.2KB, well above the ~2.5KB Shorts fallback), public mirror byte-identical (`homepage/public/transcripts/{id}.md`), detail page complete (Summary, Key Takeaways, Topics Covered; `## Related Videos` auto-upserted by `generate-wiki.ts`), and placed in `books.json`. Book placement: xPCR3ofxqsg → Architect's Sketchbook Ch1 (The Control Plane and the Worker, k8s rollout/stateful siblings); ykfg8IbeMIk → Ch2 (Zero Trust as First Principle, oidc/oauth2 security siblings); dnzuFvBCRDQ → Ch6 (The Modern Delivery Flywheel, AI-augmented SDLC sibling WCqusmhtteU); Qv42tUxottQ + cgSO0G8annc → Ch7 (The Architecture of Wealth, finance/AI-investing and process-economics siblings); wz7yECSYIh4 → Internals Companion Ch17 (The Performance-Ergonomics Convergence, language-design sibling Z_TABCzmoQ0).
+Bundle: 562 videos, 562 with detail (Missing: 0). zmd reindexed (1356 documents); new raw transcripts and detail pages retrievable via `zmd get`. Showcase gates pass for all 6 (`allVideoIds` membership, category assigned, `!HIDDEN_VIDEO_IDS.has(id)`, metadata present/non-short, bundle detail present) → each `WILL APPEAR`. `bun x vite build` passes in `homepage/`; all 6 transcripts + `wiki-bundle.json` + `books.json` emitted to `dist/`. `bun run check:all` passes (256 tests).
+
+## [2026-12-02] ingest | Video Transcripts
+
+Exported 1 transcript files (single: Qv42tUxottQ) to `wiki/raw/transcripts`.

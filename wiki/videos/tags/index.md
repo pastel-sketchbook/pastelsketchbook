@@ -1,13 +1,13 @@
 ---
 type: index
-updated: 2026-11-26
+updated: 2026-12-02
 ---
 
 # Topic Index
 
 Auto-generated index of topics extracted from per-video detail pages.
 
-Total topics: 186
+Total topics: 187
 
 ## Topics
 
@@ -133,6 +133,7 @@ Total topics: 186
 - [korean travel](korean-travel.md) (2)
 - [ktx train](ktx-train.md) (2)
 - [kubernetes architecture](kubernetes-architecture.md) (2)
+- [kubernetes operators](kubernetes-operators.md) (2)
 - [kubernetes orchestration](kubernetes-orchestration.md) (2)
 - [kubernetes security](kubernetes-security.md) (2)
 - [kubernetes services](kubernetes-services.md) (2)
@@ -199,4 +200,4 @@ Total topics: 186
 - [write-ahead log](write-ahead-log.md) (2)
 
 ---
-*Auto-generated on Nov 26, 2026. Back to [videos index](../index.md).*
+*Auto-generated on Dec 2, 2026. Back to [videos index](../index.md).*

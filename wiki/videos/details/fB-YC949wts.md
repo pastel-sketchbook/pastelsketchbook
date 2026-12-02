@@ -30,7 +30,7 @@ This talk compares two architectural paradigms for deploying AI in hybrid cloud 
 
 ## Related Videos
 
-- [KAITO: The Kubernetes Al Toolchain Operator](https://youtu.be/kFzdToXTfn8) — Kubernetes · 36 views · Jul 21, 2026 · [Details](kFzdToXTfn8.md) (shared: `deployment` · `model` · `vllm`)
+- [KAITO: The Kubernetes Al Toolchain Operator](https://youtu.be/kFzdToXTfn8) — Kubernetes · 37 views · Jul 21, 2026 · [Details](kFzdToXTfn8.md) (shared: `deployment` · `model` · `vllm`)
 - [Architecting LLM Inference at Scale](https://youtu.be/WI8yUaPon0w) — Kubernetes · 30 views · Jul 31, 2026 · [Details](WI8yUaPon0w.md) (shared: `model` · `serving` · `kubernetes`)
 - [Enterprise Data Security on a Lean Startup Budget](https://youtu.be/Ad_lLIeUN2w) — Kubernetes · 14 views · Nov 16, 2026 · [Details](Ad_lLIeUN2w.md) (shared: `hybrid` · `cloud` · `model`)
 - [The Economics of Multi-Tenant Al](https://youtu.be/Lw9yHvWaXuo) — Kubernetes · 11 views · Sep 26, 2026 · [Details](Lw9yHvWaXuo.md) (shared: `vllm` · `platform` · `inference`)

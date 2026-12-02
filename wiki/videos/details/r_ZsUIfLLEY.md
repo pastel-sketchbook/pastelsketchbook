@@ -37,11 +37,11 @@ This session is a 2026 cloud buyers guide for engineering leadership: optimizing
 
 ## Related Videos
 
+- [The Modern Strategic Ledger](https://youtu.be/cgSO0G8annc) — Finance · 15 views · Nov 28, 2026 · [Details](cgSO0G8annc.md) (shared: `cost` · `economics` · `hybrid`)
+- [The 2026 Autonomous Trading Blueprint](https://youtu.be/Qv42tUxottQ) — Finance · 17 views · Nov 30, 2026 · [Details](Qv42tUxottQ.md) (shared: `cost` · `comparison` · `orchestration`)
 - [The Mystery of the Nickel Coke](https://youtu.be/l9UUqD2Bz2E) — Finance · 18 views · Apr 10, 2026 · [Details](l9UUqD2Bz2E.md) (shared: `price` · `economics`)
 - [The Neuromorphic AI Stack](https://youtu.be/Cmnangq7Ndw) — Finance · 18 views · Aug 12, 2026 · [Details](Cmnangq7Ndw.md) (shared: `compute` · `hybrid`)
 - [The Orbital Compute Blueprint](https://youtu.be/M_NbzCCHFp0) — Finance · 81 views · May 2, 2026 · [Details](M_NbzCCHFp0.md) (shared: `compute` · `economics`)
-- [The Economics of Global Cyber Risk](https://youtu.be/ZUEwbQBJcjY) — Finance · 21 views · Oct 23, 2026 · [Details](ZUEwbQBJcjY.md) (shared: `cost` · `economics`)
-- [The Physical Al Ecosystem](https://youtu.be/3DH2V55G1ck) — Finance · 20 views · Jul 14, 2026 · [Details](3DH2V55G1ck.md) (shared: `compute` · `orchestration`)
 
 ---
 *Auto-generated on Nov 23, 2026. Back to [finance](../finance.md) · [index](../index.md).*

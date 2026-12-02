@@ -2,7 +2,7 @@
 type: tag
 tags: [git-compatibility]
 sources: 2
-updated: 2026-11-26
+updated: 2026-12-02
 ---
 
 # git compatibility
@@ -11,8 +11,8 @@ Videos connected by the topic `git compatibility`.
 
 ## Videos
 
-- [Jujutsu (jj) for Git-compatible Workflow](https://youtu.be/TmlqoKqMD2Y) — Development · 432 views · Feb 5, 2026 · [Details](../details/TmlqoKqMD2Y.md)
+- [Jujutsu (jj) for Git-compatible Workflow](https://youtu.be/TmlqoKqMD2Y) — Development · 433 views · Feb 5, 2026 · [Details](../details/TmlqoKqMD2Y.md)
 - [Jujutsu (jj):  An Introduction of its Paradigm Shift](https://youtu.be/5st-kLcNrE8) — Development · 128 views · Feb 5, 2026 · [Details](../details/5st-kLcNrE8.md)
 
 ---
-*Auto-generated on Nov 26, 2026. Back to [topic index](index.md).*
+*Auto-generated on Dec 2, 2026. Back to [topic index](index.md).*

@@ -2,7 +2,7 @@
 type: tag
 tags: [api-abstraction]
 sources: 2
-updated: 2026-11-26
+updated: 2026-12-02
 ---
 
 # api abstraction
@@ -11,8 +11,8 @@ Videos connected by the topic `api abstraction`.
 
 ## Videos
 
-- [The Repository Pattern](https://youtu.be/cWozmWrqnxs) — Development · 877 views · Feb 13, 2026 · [Details](../details/cWozmWrqnxs.md)
+- [The Repository Pattern](https://youtu.be/cWozmWrqnxs) — Development · 878 views · Feb 13, 2026 · [Details](../details/cWozmWrqnxs.md)
 - [Bulletproof Frontend Architecture](https://youtu.be/5Vloo08zQ7o) — Development · 35 views · Feb 16, 2026 · [Details](../details/5Vloo08zQ7o.md)
 
 ---
-*Auto-generated on Nov 26, 2026. Back to [topic index](index.md).*
+*Auto-generated on Dec 2, 2026. Back to [topic index](index.md).*

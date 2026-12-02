@@ -37,11 +37,11 @@ Candle is a Rust-native machine learning framework engineered for serverless inf
 
 ## Related Videos
 
-- [Burn: The Rust Deep Learning Framework](https://youtu.be/joYJ6rPN3UI) — Development · 1.4K views · Feb 13, 2026 · [Details](joYJ6rPN3UI.md) (shared: `rust` · `zero` · `tensor`)
-- [Al Model Formats & Quantization: The Architect's Guide](https://youtu.be/vAdV0IhTkd4) — Development · 106 views · Oct 17, 2026 · [Details](vAdV0IhTkd4.md) (shared: `inference` · `onnx` · `gguf`)
-- [DwarfStar DS4 Technical Architecture](https://youtu.be/nSMpZpj6Jzc) — Development · 96 views · Aug 14, 2026 · [Details](nSMpZpj6Jzc.md) (shared: `inference` · `tensor` · `engine`)
-- [The Burn Book](https://youtu.be/B7MMdnv3y1M) — Development · 40 views · May 21, 2026 · [Details](B7MMdnv3y1M.md) (shared: `rust` · `inference` · `tensor`)
-- [OpenCV Library Architecture and Capabilities](https://youtu.be/ZfAc2pqcS-4) — Development · 59 views · May 11, 2026 · [Details](ZfAc2pqcS-4.md) (shared: `inference` · `graph` · `cuda`)
+- [Burn: The Rust Deep Learning Framework](https://youtu.be/joYJ6rPN3UI) — Development · 1.5K views · Feb 13, 2026 · [Details](joYJ6rPN3UI.md) (shared: `rust` · `zero` · `tensor`)
+- [Al Model Formats & Quantization: The Architect's Guide](https://youtu.be/vAdV0IhTkd4) — Development · 109 views · Oct 17, 2026 · [Details](vAdV0IhTkd4.md) (shared: `inference` · `onnx` · `gguf`)
+- [DwarfStar DS4 Technical Architecture](https://youtu.be/nSMpZpj6Jzc) — Development · 99 views · Aug 14, 2026 · [Details](nSMpZpj6Jzc.md) (shared: `inference` · `tensor` · `engine`)
+- [The Burn Book](https://youtu.be/B7MMdnv3y1M) — Development · 41 views · May 21, 2026 · [Details](B7MMdnv3y1M.md) (shared: `rust` · `inference` · `tensor`)
+- [Go vs. Rust: The Architectural Decision Guide](https://youtu.be/wz7yECSYIh4) — Development · 8 views · Dec 1, 2026 · [Details](wz7yECSYIh4.md) (shared: `rust` · `native` · `serverless`)
 
 ---
 *Auto-generated on May 9, 2026. Back to [development](../development.md) · [index](../index.md).*

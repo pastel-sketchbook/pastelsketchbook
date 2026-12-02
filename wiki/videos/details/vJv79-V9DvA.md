@@ -35,11 +35,11 @@ This session bridges classical mathematical theory and runnable Python through t
 
 ## Related Videos
 
-- [Why uv, ruff, and ty are mandatory](https://youtu.be/i8wjbDfxZTY) — Development · 158 views · Jun 2, 2026 · [Details](i8wjbDfxZTY.md) (shared: `python` · `ruff`)
+- [Why uv, ruff, and ty are mandatory](https://youtu.be/i8wjbDfxZTY) — Development · 160 views · Jun 2, 2026 · [Details](i8wjbDfxZTY.md) (shared: `python` · `ruff`)
+- [Scaling Al Code with Mathematical Rigor](https://youtu.be/dnzuFvBCRDQ) — Development · 80 views · Nov 29, 2026 · [Details](dnzuFvBCRDQ.md) (shared: `driven` · `verification`)
 - [Engineering a Unified Kubernetes Metrics Pipeline](https://youtu.be/00gLyK5Wv_4) — Development · 56 views · Oct 14, 2026 · [Details](00gLyK5Wv_4.md) (shared: `visualization` · `pipeline`)
 - [The Confluent Systems Master Plan](https://youtu.be/J6dRkXZhnIQ) — Development · 69 views · Jul 9, 2026 · [Details](J6dRkXZhnIQ.md) (shared: `theory` · `proofs`)
 - [A Compiler, Not a Renderer](https://youtu.be/E8f87EV4k3A) — Development · 159 views · Apr 17, 2026 · [Details](E8f87EV4k3A.md) (shared: `pipeline`)
-- [AI Agents  Idea to Tool](https://youtu.be/tqDisu2tmG0) — Development · 6 views · Jan 10, 2026 · [Details](tqDisu2tmG0.md) (shared: `automation`)
 
 ---
 *Auto-generated on Sep 30, 2026. Back to [development](../development.md) · [index](../index.md).*

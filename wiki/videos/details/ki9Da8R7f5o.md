@@ -39,7 +39,7 @@ This session announces OpenTelemetry eBPF Instrumentation (OBI) v1.0 and its pro
 - [The 100+ Service Problem](https://youtu.be/_sxPf3tHq3s) — Kubernetes · 27 views · Jan 16, 2026 · [Details](_sxPf3tHq3s.md) (shared: `deployment` · `kubernetes`)
 - [Strategic Implementation of Blue-Green Deployment](https://youtu.be/Hd767VA7Z-0) — Kubernetes · 14 views · Mar 10, 2026 · [Details](Hd767VA7Z-0.md) (shared: `deployment` · `kubernetes`)
 - [Deploying CSR Applications on Vercel Versus AKS](https://youtu.be/snRi_JET1bg) — Kubernetes · 9 views · Jan 6, 2026 · [Details](snRi_JET1bg.md) (shared: `deployment` · `kubernetes`)
-- [The Internal Developer Platform Blueprint](https://youtu.be/iJnsRUJonzw) — Kubernetes · 79 views · Jul 25, 2026 · [Details](iJnsRUJonzw.md) (shared: `metrics` · `kubernetes` · `topology`)
+- [The Internal Developer Platform Blueprint](https://youtu.be/iJnsRUJonzw) — Kubernetes · 80 views · Jul 25, 2026 · [Details](iJnsRUJonzw.md) (shared: `metrics` · `kubernetes` · `topology`)
 - [Architecting Multi-Rail Fabrics for On-Premise AI Inference](https://youtu.be/sQz9WyN2s04) — Kubernetes · 160 views · Sep 4, 2026 · [Details](sQz9WyN2s04.md) (shared: `kubernetes` · `topology`)
 
 ---
