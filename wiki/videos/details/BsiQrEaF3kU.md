@@ -34,7 +34,7 @@ This presentation explores MotherDuck's hybrid query processing architecture bas
 - [The Data Singularity in Microsoft Fabric](https://youtu.be/u60g2nMtVi4) — Kubernetes · 22 views · Mar 13, 2026 · [Details](u60g2nMtVi4.md) (shared: `duckdb` · `analytics` · `single-node`)
 - [The 2026 Architectural Standard](https://youtu.be/WHonjixQgBY) — Kubernetes · 54 views · Jan 31, 2026 · [Details](WHonjixQgBY.md) (shared: `architecture` · `analytics`)
 - [Enterprise Data Security on a Lean Startup Budget](https://youtu.be/Ad_lLIeUN2w) — Kubernetes · 14 views · Nov 16, 2026 · [Details](Ad_lLIeUN2w.md) (shared: `hybrid` · `architecture` · `serverless`)
-- [Mastering Hybrid CDC Architectures](https://youtu.be/KdLQEv3Tiiw) — Kubernetes · 27 views · Apr 7, 2026 · [Details](KdLQEv3Tiiw.md) (shared: `hybrid` · `architecture`)
+- [Mastering Hybrid CDC Architectures](https://youtu.be/KdLQEv3Tiiw) — Kubernetes · 28 views · Apr 7, 2026 · [Details](KdLQEv3Tiiw.md) (shared: `hybrid` · `architecture`)
 
 ---
 *Auto-generated on Apr 16, 2026. Back to [kubernetes](../kubernetes.md) · [index](../index.md).*

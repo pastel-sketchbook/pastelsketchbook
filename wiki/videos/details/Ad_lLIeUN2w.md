@@ -38,10 +38,10 @@ This session is a cost-conscious playbook for deploying hybrid AI agent architec
 ## Related Videos
 
 - [KAITO: The Kubernetes Al Toolchain Operator](https://youtu.be/kFzdToXTfn8) — Kubernetes · 37 views · Jul 21, 2026 · [Details](kFzdToXTfn8.md) (shared: `gpu` · `inference` · `model`)
-- [Mastering Hybrid CDC Architectures](https://youtu.be/KdLQEv3Tiiw) — Kubernetes · 27 views · Apr 7, 2026 · [Details](KdLQEv3Tiiw.md) (shared: `cloud` · `hybrid` · `architecture`)
+- [Mastering Hybrid CDC Architectures](https://youtu.be/KdLQEv3Tiiw) — Kubernetes · 28 views · Apr 7, 2026 · [Details](KdLQEv3Tiiw.md) (shared: `cloud` · `hybrid` · `architecture`)
 - [Sovereign Intelligence vs Enterprise Integration](https://youtu.be/fB-YC949wts) — Kubernetes · 10 views · Aug 7, 2026 · [Details](fB-YC949wts.md) (shared: `cloud` · `hybrid` · `inference`)
+- [Securing AI Agents in Kubernetes](https://youtu.be/3ToD8QxIQaI) — Kubernetes · 10 views · Dec 2, 2026 · [Details](3ToD8QxIQaI.md) (shared: `cloud` · `kubernetes` · `egress`)
 - [MotherDuck: Serverless DuckDB in the Cloud & Client](https://youtu.be/BsiQrEaF3kU) — Kubernetes · 31 views · Feb 4, 2026 · [Details](BsiQrEaF3kU.md) (shared: `hybrid` · `architecture` · `serverless`)
-- [The Internal Developer Platform Blueprint](https://youtu.be/iJnsRUJonzw) — Kubernetes · 80 views · Jul 25, 2026 · [Details](iJnsRUJonzw.md) (shared: `plus` · `model` · `kubernetes`)
 
 ---
 *Auto-generated on Nov 19, 2026. Back to [kubernetes](../kubernetes.md) · [index](../index.md).*

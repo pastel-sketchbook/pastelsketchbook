@@ -37,7 +37,7 @@ This session unlocks the hidden architecture of localhost — the entire 127.0.0
 
 ## Related Videos
 
-- [Networking Fundamentals: 0.0.0.0 vs. 127.0.0.1](https://youtu.be/OeBgces_2_0) — Development · 249 views · Jul 18, 2026 · [Details](OeBgces_2_0.md) (shared: `loopback` · `address`)
+- [Networking Fundamentals: 0.0.0.0 vs. 127.0.0.1](https://youtu.be/OeBgces_2_0) — Development · 252 views · Jul 18, 2026 · [Details](OeBgces_2_0.md) (shared: `loopback` · `address`)
 - [The Blueprint of Reactivity](https://youtu.be/Gy-ky1pAF0U) — Development · 32 views · May 16, 2026 · [Details](Gy-ky1pAF0U.md) (shared: `taxonomy` · `container`)
 - [Building vibe-rust](https://youtu.be/BT08SXPvV6U) — Development · 70 views · Apr 4, 2026 · [Details](BT08SXPvV6U.md) (shared: `port`)
 - [Bubble Tea v2](https://youtu.be/Hfut9CfJhN0) — Development · 69 views · Mar 2, 2026 · [Details](Hfut9CfJhN0.md) (shared: `ssh`)

@@ -2,7 +2,7 @@
 type: tag
 tags: [api-abstraction]
 sources: 2
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 # api abstraction
@@ -15,4 +15,4 @@ Videos connected by the topic `api abstraction`.
 - [Bulletproof Frontend Architecture](https://youtu.be/5Vloo08zQ7o) — Development · 35 views · Feb 16, 2026 · [Details](../details/5Vloo08zQ7o.md)
 
 ---
-*Auto-generated on Dec 2, 2026. Back to [topic index](index.md).*
+*Auto-generated on Dec 5, 2026. Back to [topic index](index.md).*

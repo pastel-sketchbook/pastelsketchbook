@@ -2,7 +2,7 @@
 type: tag
 tags: [event-driven-architecture]
 sources: 8
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 # event-driven architecture
@@ -21,4 +21,4 @@ Videos connected by the topic `event-driven architecture`.
 - [Continuous Flow](https://youtu.be/tcrNdx1yH_E) — Kubernetes · 15 views · Mar 22, 2026 · [Details](../details/tcrNdx1yH_E.md)
 
 ---
-*Auto-generated on Dec 2, 2026. Back to [topic index](index.md).*
+*Auto-generated on Dec 5, 2026. Back to [topic index](index.md).*

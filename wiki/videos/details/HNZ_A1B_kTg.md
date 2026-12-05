@@ -41,7 +41,7 @@ This session is a field guide to end-to-end exactly-once processing in asynchron
 - [The Modern Delivery Flywheel](https://youtu.be/B2x09utLjtM) — Development · 9 views · Jan 9, 2026 · [Details](B2x09utLjtM.md) (shared: `delivery` · `pipeline`)
 - [Emulating the Server Push](https://youtu.be/wZC8NL32yfg) — Development · 17 views · Apr 19, 2026 · [Details](wZC8NL32yfg.md) (shared: `polling` · `event`)
 - [AX: The Distributed Agent Runtime](https://youtu.be/xiTVDbJscik) — Development · 97 views · May 23, 2026 · [Details](xiTVDbJscik.md) (shared: `semantics` · `event`)
-- [Engineering High-Performance Distributed Systems with Rust and AWS](https://youtu.be/sZRIbxwHSCo) — Kubernetes · 32 views · Jun 10, 2026 · [Details](sZRIbxwHSCo.md) (shared: `dual` · `write` · `transactional`)
+- [Engineering High-Performance Distributed Systems with Rust and AWS](https://youtu.be/sZRIbxwHSCo) — Kubernetes · 33 views · Jun 10, 2026 · [Details](sZRIbxwHSCo.md) (shared: `dual` · `write` · `transactional`)
 
 ---
 *Auto-generated on Nov 19, 2026. Back to [development](../development.md) · [index](../index.md).*

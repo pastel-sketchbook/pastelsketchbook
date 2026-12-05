@@ -38,9 +38,9 @@ This session presents NVIDIA OpenShell, a hardened sandbox architecture for auto
 ## Related Videos
 
 - [Containing the Untrusted Agent](https://youtu.be/CA1nlknmR3g) — Security · 34 views · Mar 25, 2026 · [Details](CA1nlknmR3g.md) (shared: `agent` · `network` · `control`)
-- [Microsoft Agent Governance Toolkit](https://youtu.be/MFiVlaMYmwM) — Security · 382 views · May 22, 2026 · [Details](MFiVlaMYmwM.md) (shared: `agent` · `sandboxing` · `policy`)
+- [Microsoft Agent Governance Toolkit](https://youtu.be/MFiVlaMYmwM) — Security · 386 views · May 22, 2026 · [Details](MFiVlaMYmwM.md) (shared: `agent` · `sandboxing` · `policy`)
 - [Architecting the AI Security Stack](https://youtu.be/bkNYrlwcVxo) — Security · 35 views · Nov 1, 2026 · [Details](bkNYrlwcVxo.md) (shared: `agent` · `attack` · `surface`)
-- [Shannon: Autonomous Penetration Testing](https://youtu.be/JfGgWiiCTA0) — Security · 91 views · Feb 14, 2026 · [Details](JfGgWiiCTA0.md) (shared: `autonomous` · `agent`)
+- [Shannon: Autonomous Penetration Testing](https://youtu.be/JfGgWiiCTA0) — Security · 92 views · Feb 14, 2026 · [Details](JfGgWiiCTA0.md) (shared: `autonomous` · `agent`)
 - [Anatomy of a Supply Chain Attack](https://youtu.be/taBP0Fr3uSQ) — Security · 38 views · Mar 26, 2026 · [Details](taBP0Fr3uSQ.md) (shared: `attack` · `credential`)
 
 ---

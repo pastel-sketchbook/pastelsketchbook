@@ -39,7 +39,7 @@ This session fuses deterministic symbolic control flows with neural decision eng
 - [Candle: A Minimalist Framework for Serverless ML Inference](https://youtu.be/8PaVKQoDReY) — Development · 181 views · May 9, 2026 · [Details](8PaVKQoDReY.md) (shared: `wasm` · `graph` · `inference`)
 - [Burn: The Rust Deep Learning Framework](https://youtu.be/_bFOZ51Q55Y) — Development · 2.1K views · May 8, 2026 · [Details](_bFOZ51Q55Y.md) (shared: `fusion` · `embedded` · `orchestration`)
 - [Flutter & Dart: The 2026 Roadmap](https://youtu.be/WMcKFQ200OE) — Development · 72 views · Feb 27, 2026 · [Details](WMcKFQ200OE.md) (shared: `wasm` · `compilation`)
-- [The Performance Paradigm](https://youtu.be/2cuMV05Fang) — Development · 35 views · Jul 20, 2026 · [Details](2cuMV05Fang.md) (shared: `compilation` · `latency`)
+- [The Performance Paradigm](https://youtu.be/2cuMV05Fang) — Development · 40 views · Jul 20, 2026 · [Details](2cuMV05Fang.md) (shared: `compilation` · `latency`)
 
 ---
 *Auto-generated on Sep 27, 2026. Back to [development](../development.md) · [index](../index.md).*

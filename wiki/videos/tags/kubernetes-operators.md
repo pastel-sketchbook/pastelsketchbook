@@ -2,7 +2,7 @@
 type: tag
 tags: [kubernetes-operators]
 sources: 2
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 # kubernetes operators
@@ -15,4 +15,4 @@ Videos connected by the topic `kubernetes operators`.
 - [Mastering StatefulSet Updates](https://youtu.be/xPCR3ofxqsg) — Kubernetes · 9 views · Nov 26, 2026 · [Details](../details/xPCR3ofxqsg.md)
 
 ---
-*Auto-generated on Dec 2, 2026. Back to [topic index](index.md).*
+*Auto-generated on Dec 5, 2026. Back to [topic index](index.md).*

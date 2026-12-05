@@ -35,7 +35,7 @@ The 2026 autonomous trading blueprint builds dollar-cost-averaging desks around 
 
 ## Related Videos
 
-- [2026 Cloud Economics Playbook](https://youtu.be/r_ZsUIfLLEY) — Finance · 10 views · Nov 22, 2026 · [Details](r_ZsUIfLLEY.md) (shared: `cost` · `orchestration` · `comparison`)
+- [2026 Cloud Economics Playbook](https://youtu.be/r_ZsUIfLLEY) — Finance · 11 views · Nov 22, 2026 · [Details](r_ZsUIfLLEY.md) (shared: `cost` · `orchestration` · `comparison`)
 - [Reading the Market's Story](https://youtu.be/nnL78ZVifZU) — Finance · 15 views · Dec 27, 2025 · [Details](nnL78ZVifZU.md) (shared: `trade`)
 - [The Mathematics of Human Capital Compounding](https://youtu.be/_4BC0zHGYTw) — Finance · 14 views · Mar 5, 2026 · [Details](_4BC0zHGYTw.md) (shared: `human`)
 - [The Mathematics of Survival](https://youtu.be/J4nERLAJIbs) — Finance · 15 views · Jul 1, 2026 · [Details](J4nERLAJIbs.md) (shared: `sizing`)

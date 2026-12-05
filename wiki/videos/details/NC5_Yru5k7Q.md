@@ -35,7 +35,7 @@ This session declares legacy shared-secret authentication obsolete in the AI age
 
 ## Related Videos
 
-- [The Passwordless Future](https://youtu.be/w03Swz2xkOY) — Security · 60 views · Nov 10, 2026 · [Details](w03Swz2xkOY.md) (shared: `economics` · `asymmetric` · `webauthn`)
+- [The Passwordless Future](https://youtu.be/w03Swz2xkOY) — Security · 61 views · Nov 10, 2026 · [Details](w03Swz2xkOY.md) (shared: `economics` · `asymmetric` · `webauthn`)
 - [The Hardware-Bound Security Blueprint](https://youtu.be/neqE9X2kSuY) — Security · 21 views · Jul 2, 2026 · [Details](neqE9X2kSuY.md) (shared: `secure` · `enclave` · `security`)
 - [Custom Graphs in Microsoft Sentinel (Preview)](https://youtu.be/u8XCBK6lGw0) — Security · 67 views · Apr 11, 2026 · [Details](u8XCBK6lGw0.md) (shared: `attack` · `security`)
 - [Anatomy of a Supply Chain Attack](https://youtu.be/taBP0Fr3uSQ) — Security · 38 views · Mar 26, 2026 · [Details](taBP0Fr3uSQ.md) (shared: `attack` · `security`)

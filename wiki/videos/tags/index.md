@@ -1,6 +1,6 @@
 ---
 type: index
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 # Topic Index
@@ -200,4 +200,4 @@ Total topics: 187
 - [write-ahead log](write-ahead-log.md) (2)
 
 ---
-*Auto-generated on Dec 2, 2026. Back to [videos index](../index.md).*
+*Auto-generated on Dec 5, 2026. Back to [videos index](../index.md).*

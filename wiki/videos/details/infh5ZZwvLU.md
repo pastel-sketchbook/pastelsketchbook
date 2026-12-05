@@ -44,7 +44,7 @@ Welcome.  Thank  you  all  for  joining  us today  for  this  introductory  sess
 
 ## Related Videos
 
-- [Shannon: Autonomous Penetration Testing](https://youtu.be/JfGgWiiCTA0) — Security · 91 views · Feb 14, 2026 · [Details](JfGgWiiCTA0.md) (shared: `security` · `testing` · `penetration`)
+- [Shannon: Autonomous Penetration Testing](https://youtu.be/JfGgWiiCTA0) — Security · 92 views · Feb 14, 2026 · [Details](JfGgWiiCTA0.md) (shared: `security` · `testing` · `penetration`)
 - [Containing the Untrusted Agent](https://youtu.be/CA1nlknmR3g) — Security · 34 views · Mar 25, 2026 · [Details](CA1nlknmR3g.md) (shared: `security` · `defense in depth` · `defense`)
 - [Securely Exposing AKS Applications](https://youtu.be/A7eoKD5m6Ek) — Kubernetes · 10 views · Jan 8, 2026 · [Details](A7eoKD5m6Ek.md) (shared: `security` · `defense in depth` · `defense`)
 - [Architecting the AI Security Stack](https://youtu.be/bkNYrlwcVxo) — Security · 35 views · Nov 1, 2026 · [Details](bkNYrlwcVxo.md) (shared: `owasp` · `security` · `defense`)

@@ -2,7 +2,7 @@
 type: tag
 tags: [axum-web-framework]
 sources: 2
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 # axum web framework
@@ -15,4 +15,4 @@ Videos connected by the topic `axum web framework`.
 - [The Professional Rust Toolbox](https://youtu.be/js95nIDeA-c) — Development · 9 views · Jan 8, 2026 · [Details](../details/js95nIDeA-c.md)
 
 ---
-*Auto-generated on Dec 2, 2026. Back to [topic index](index.md).*
+*Auto-generated on Dec 5, 2026. Back to [topic index](index.md).*

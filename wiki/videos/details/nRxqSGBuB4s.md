@@ -31,10 +31,10 @@ This video covers the core algorithmic patterns essential for writing efficient 
 ## Related Videos
 
 - [The Pragmatics of Order](https://youtu.be/guwVjGsg3h4) — Development · 13 views · Mar 8, 2026 · [Details](guwVjGsg3h4.md) (shared: `algorithms` · `time complexity` · `time`)
-- [Mastering Serde in Rust ](https://youtu.be/RDa6WtZmW8E) — Development · 163 views · Jan 28, 2026 · [Details](RDa6WtZmW8E.md) (shared: `binary` · `data`)
+- [Mastering Serde in Rust ](https://youtu.be/RDa6WtZmW8E) — Development · 165 views · Jan 28, 2026 · [Details](RDa6WtZmW8E.md) (shared: `binary` · `data`)
 - [The Architecture of Similarity](https://youtu.be/GERT8PoS9Qk) — Development · 30 views · Apr 29, 2026 · [Details](GERT8PoS9Qk.md) (shared: `binary` · `search`)
 - [Integrating LanceDB & Defining Data Engine Roles](https://youtu.be/i2YEYgVx0AA) — Development · 15 views · May 15, 2026 · [Details](i2YEYgVx0AA.md) (shared: `search` · `data`)
-- [Go vs. Rust: The Architectural Decision Guide](https://youtu.be/wz7yECSYIh4) — Development · 8 views · Dec 1, 2026 · [Details](wz7yECSYIh4.md) (shared: `data` · `time`)
+- [Go vs. Rust: The Architectural Decision Guide](https://youtu.be/wz7yECSYIh4) — Development · 114 views · Dec 1, 2026 · [Details](wz7yECSYIh4.md) (shared: `data` · `time`)
 
 ---
 *Auto-generated on Apr 16, 2026. Back to [development](../development.md) · [index](../index.md).*

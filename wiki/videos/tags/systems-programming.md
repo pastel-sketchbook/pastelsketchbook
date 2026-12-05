@@ -2,7 +2,7 @@
 type: tag
 tags: [systems-programming]
 sources: 4
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 # systems programming
@@ -13,8 +13,8 @@ Videos connected by the topic `systems programming`.
 
 - [A Comprehensive Guide to Zig Fundamentals and Features](https://youtu.be/xV2EAL3NAVM) — Development · 521 views · Feb 2, 2026 · [Details](../details/xV2EAL3NAVM.md)
 - [Let's check about Zig](https://youtu.be/olsB3bJxA2A) — Development · 365 views · Dec 28, 2025 · [Details](../details/olsB3bJxA2A.md)
-- [The Memory Management Trilemma](https://youtu.be/axvxGj3yOgA) — Development · 39 views · Jan 6, 2026 · [Details](../details/axvxGj3yOgA.md)
+- [The Memory Management Trilemma](https://youtu.be/axvxGj3yOgA) — Development · 40 views · Jan 6, 2026 · [Details](../details/axvxGj3yOgA.md)
 - [Zig  Pragmatic Successor to C](https://youtu.be/yOOQNnaOLeM) — Development · 30 views · Jan 9, 2026 · [Details](../details/yOOQNnaOLeM.md)
 
 ---
-*Auto-generated on Dec 2, 2026. Back to [topic index](index.md).*
+*Auto-generated on Dec 5, 2026. Back to [topic index](index.md).*

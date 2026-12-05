@@ -37,7 +37,7 @@ The architecture of identity separates authentication from authorization: client
 
 - [Unified Passwordless Identity](https://youtu.be/LGKBWq8g1u4) — Security · 11 views · Aug 16, 2026 · [Details](LGKBWq8g1u4.md) (shared: `jwt` · `identity`)
 - [Obsolete by Design](https://youtu.be/NC5_Yru5k7Q) — Security · 23 views · Nov 5, 2026 · [Details](NC5_Yru5k7Q.md) (shared: `verification` · `local`)
-- [The 25519 Cryptographic Family](https://youtu.be/MzdV5hjPdsI) — Security · 58 views · Jun 28, 2026 · [Details](MzdV5hjPdsI.md) (shared: `signature` · `key`)
+- [The 25519 Cryptographic Family](https://youtu.be/MzdV5hjPdsI) — Security · 66 views · Jun 28, 2026 · [Details](MzdV5hjPdsI.md) (shared: `signature` · `key`)
 - [Architecting Ephemeral Access](https://youtu.be/Hwa2vM9c2Xc) — Security · 6 views · Jun 29, 2026 · [Details](Hwa2vM9c2Xc.md) (shared: `token` · `session`)
 - [2FA Orchestration in PingFederate](https://youtu.be/HxB-cJIbEgE) — Security · 12 views · Mar 29, 2026 · [Details](HxB-cJIbEgE.md) (shared: `identity`)
 

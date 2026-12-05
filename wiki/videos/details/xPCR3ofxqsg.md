@@ -36,7 +36,7 @@ StatefulSets trade Deployment-style parallel updates for stable identity and str
 ## Related Videos
 
 - [From Stateful to Secure](https://youtu.be/0U-SUJCmKAU) — Kubernetes · 49 views · Jan 16, 2026 · [Details](0U-SUJCmKAU.md) (shared: `persistent` · `stateful` · `workloads`)
-- [Mastering Hybrid CDC Architectures](https://youtu.be/KdLQEv3Tiiw) — Kubernetes · 27 views · Apr 7, 2026 · [Details](KdLQEv3Tiiw.md) (shared: `persistent` · `stateful` · `workloads`)
+- [Mastering Hybrid CDC Architectures](https://youtu.be/KdLQEv3Tiiw) — Kubernetes · 28 views · Apr 7, 2026 · [Details](KdLQEv3Tiiw.md) (shared: `persistent` · `stateful` · `workloads`)
 - [Architecting Kubernetes Operators](https://youtu.be/hvkvH7i8NLc) — Kubernetes · 21 views · May 31, 2026 · [Details](hvkvH7i8NLc.md) (shared: `stateful` · `kubernetes operators` · `kubernetes`)
 - [Kubernetes Version Upgrade Strategy](https://youtu.be/ftODZr2_V5Q) — Kubernetes · 33 views · Dec 26, 2025 · [Details](ftODZr2_V5Q.md) (shared: `strategy` · `upgrades` · `kubernetes`)
 - [Upgrading MKE with NFS Stateful Workloads](https://youtu.be/WeVWqluXtlA) — Kubernetes · 24 views · Aug 30, 2026 · [Details](WeVWqluXtlA.md) (shared: `stateful` · `workloads` · `quorum`)

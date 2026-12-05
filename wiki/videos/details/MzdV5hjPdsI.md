@@ -35,7 +35,7 @@ This deep-dive traces the 25519 cryptographic family from Bernstein's 2005 Curve
 
 ## Related Videos
 
-- [The Joy of Cryptography](https://youtu.be/7dsz_yUpvqM) — Security · 65 views · Jul 27, 2026 · [Details](7dsz_yUpvqM.md) (shared: `key` · `exchange` · `signatures`)
+- [The Joy of Cryptography](https://youtu.be/7dsz_yUpvqM) — Security · 66 views · Jul 27, 2026 · [Details](7dsz_yUpvqM.md) (shared: `key` · `exchange` · `signatures`)
 - [The Architecture of Identity](https://youtu.be/ykfg8IbeMIk) — Security · 14 views · Nov 27, 2026 · [Details](ykfg8IbeMIk.md) (shared: `key` · `signature`)
 - [2025 Global Threat Report](https://youtu.be/1MPD6MILLcQ) — Security · 14 views · Feb 27, 2026 · [Details](1MPD6MILLcQ.md) (shared: `time`)
 - [Obsolete by Design](https://youtu.be/NC5_Yru5k7Q) — Security · 23 views · Nov 5, 2026 · [Details](NC5_Yru5k7Q.md) (shared: `ladder`)

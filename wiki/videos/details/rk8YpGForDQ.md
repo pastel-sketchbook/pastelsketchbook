@@ -37,7 +37,7 @@ This session introduces Microsoft Data Formulator, an AI-powered visual workspac
 
 - [Enterprise Agentic Al](https://youtu.be/HOetEEw0ogM) — Development · 37 views · Jan 18, 2026 · [Details](HOetEEw0ogM.md) (shared: `agentic` · `deployment`)
 - [The Modern Delivery Flywheel](https://youtu.be/B2x09utLjtM) — Development · 9 views · Jan 9, 2026 · [Details](B2x09utLjtM.md) (shared: `workflow` · `deployment`)
-- [The Memory Management Trilemma](https://youtu.be/axvxGj3yOgA) — Development · 39 views · Jan 6, 2026 · [Details](axvxGj3yOgA.md) (shared: `memory` · `language`)
+- [The Memory Management Trilemma](https://youtu.be/axvxGj3yOgA) — Development · 40 views · Jan 6, 2026 · [Details](axvxGj3yOgA.md) (shared: `memory` · `language`)
 - [Swift Firefly](https://youtu.be/P58Zt8A_1Mc) — Development · 113 views · Jan 24, 2026 · [Details](P58Zt8A_1Mc.md) (shared: `memory` · `language`)
 - [Serverless Analytics with DuckDB & Python](https://youtu.be/ZBW6YozOu78) — Development · 110 views · Mar 14, 2026 · [Details](ZBW6YozOu78.md) (shared: `data` · `workflow`)
 

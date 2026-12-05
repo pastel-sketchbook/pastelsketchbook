@@ -1,9 +1,9 @@
 ---
 type: category
 category: development
-tags: [rust, ai, go, zig, curiosity, idp, flutter, internal, agent, cli]
-sources: 320
-updated: 2026-12-02
+tags: [rust, ai, go, zig, curiosity, idp, flutter, internal, agent, wasm]
+sources: 322
+updated: 2026-12-05
 ---
 
 # Development
@@ -14,37 +14,38 @@ updated: 2026-12-02
 
 | Metric | Value |
 |--------|-------|
-| Videos | 320 |
-| Total Views | 46.8K |
-| Most Recent | Dec 1, 2026 |
+| Videos | 322 |
+| Total Views | 47.4K |
+| Most Recent | Dec 4, 2026 |
 | Oldest | Dec 27, 2025 |
 
 ## Topic Clusters
 
-### Rust (94 videos)
+### Rust (95 videos)
 
-- [Go vs. Rust: The Architectural Decision Guide](https://youtu.be/wz7yECSYIh4) -- 8 views, Dec 1, 2026 · [Details](details/wz7yECSYIh4.md)
-- [Jiff vs Chrono in Rust](https://youtu.be/TieF7B7Eakc) -- 24 views, Nov 19, 2026 · [Details](details/TieF7B7Eakc.md)
-- [Frontier AI Engineering Playbook](https://youtu.be/Ab6T48OMVVk) -- 38 views, Nov 17, 2026 · [Details](details/Ab6T48OMVVk.md)
-- [Rust 1.100.0: The Milestone Release](https://youtu.be/mizmm0BAH2w) -- 205 views, Nov 13, 2026 · [Details](details/mizmm0BAH2w.md)
+- [RVolP Architecture & Implementation](https://youtu.be/dhAiZW-Umds) -- 5 views, Dec 4, 2026 · [Details](details/dhAiZW-Umds.md)
+- [Go vs. Rust: The Architectural Decision Guide](https://youtu.be/wz7yECSYIh4) -- 114 views, Dec 1, 2026 · [Details](details/wz7yECSYIh4.md)
+- [Jiff vs Chrono in Rust](https://youtu.be/TieF7B7Eakc) -- 27 views, Nov 19, 2026 · [Details](details/TieF7B7Eakc.md)
+- [Frontier AI Engineering Playbook](https://youtu.be/Ab6T48OMVVk) -- 45 views, Nov 17, 2026 · [Details](details/Ab6T48OMVVk.md)
+- [Rust 1.100.0: The Milestone Release](https://youtu.be/mizmm0BAH2w) -- 206 views, Nov 13, 2026 · [Details](details/mizmm0BAH2w.md)
 - [Engineering a Unified Kubernetes Metrics Pipeline](https://youtu.be/00gLyK5Wv_4) -- 56 views, Oct 14, 2026 · [Details](details/00gLyK5Wv_4.md)
-- [The Clippy Configuration Playbook](https://youtu.be/FTR76_mdObI) -- 114 views, Oct 8, 2026 · [Details](details/FTR76_mdObI.md)
-- [Rust for C#/NET Developers](https://youtu.be/ooFl27dIomY) -- 1.2K views, Oct 7, 2026 · [Details](details/ooFl27dIomY.md)
+- [The Clippy Configuration Playbook](https://youtu.be/FTR76_mdObI) -- 115 views, Oct 8, 2026 · [Details](details/FTR76_mdObI.md)
+- [Rust for C#/NET Developers](https://youtu.be/ooFl27dIomY) -- 1.3K views, Oct 7, 2026 · [Details](details/ooFl27dIomY.md)
 - [Math as the Ultimate Systems Optimization Tool](https://youtu.be/P_ITPKGLbc4) -- 64 views, Oct 3, 2026 · [Details](details/P_ITPKGLbc4.md)
-- [Pushing the Boundary of Server Applications with Rust](https://youtu.be/O8yq5uB2hXY) -- 211 views, Oct 2, 2026 · [Details](details/O8yq5uB2hXY.md)
+- [Pushing the Boundary of Server Applications with Rust](https://youtu.be/O8yq5uB2hXY) -- 213 views, Oct 2, 2026 · [Details](details/O8yq5uB2hXY.md)
 - [The 800,000 Line Rewrite](https://youtu.be/Pk_elgrthq8) -- 100 views, Sep 23, 2026 · [Details](details/Pk_elgrthq8.md)
 - [Building bt-go: A Closed-Loop Architecture](https://youtu.be/TqGOuGXb2iU) -- 74 views, Sep 19, 2026 · [Details](details/TqGOuGXb2iU.md)
 - [The Mathematics of Invisible Intersections](https://youtu.be/QJORdrOMpQo) -- 30 views, Sep 16, 2026 · [Details](details/QJORdrOMpQo.md)
-- [The Pragmatic Architect's Guide to Rust](https://youtu.be/sp6S1kH6EnM) -- 704 views, Aug 22, 2026 · [Details](details/sp6S1kH6EnM.md)
-- [SpaceWasm: Executing WebAssembly in deep space environments](https://youtu.be/NuAqkcx6u-U) -- 48 views, Aug 18, 2026 · [Details](details/NuAqkcx6u-U.md)
+- [The Pragmatic Architect's Guide to Rust](https://youtu.be/sp6S1kH6EnM) -- 705 views, Aug 22, 2026 · [Details](details/sp6S1kH6EnM.md)
+- [SpaceWasm: Executing WebAssembly in deep space environments](https://youtu.be/NuAqkcx6u-U) -- 50 views, Aug 18, 2026 · [Details](details/NuAqkcx6u-U.md)
 - [Synthesizing Gleam Syntax with Rust Performance](https://youtu.be/DTb0syknVSQ) -- 36 views, Jul 15, 2026 · [Details](details/DTb0syknVSQ.md)
-- [Cross-Runtime Development with Rust and napi-rs](https://youtu.be/97zSu6wYF5w) -- 93 views, Jul 10, 2026 · [Details](details/97zSu6wYF5w.md)
-- [The Rust SPNEGO Hub](https://youtu.be/33odiiNMGzQ) -- 35 views, Jul 3, 2026 · [Details](details/33odiiNMGzQ.md)
+- [Cross-Runtime Development with Rust and napi-rs](https://youtu.be/97zSu6wYF5w) -- 94 views, Jul 10, 2026 · [Details](details/97zSu6wYF5w.md)
+- [The Rust SPNEGO Hub](https://youtu.be/33odiiNMGzQ) -- 36 views, Jul 3, 2026 · [Details](details/33odiiNMGzQ.md)
 - [RB Simulation Architecture](https://youtu.be/AbCc2yfz2uw) -- 8 views, Jun 30, 2026 · [Details](details/AbCc2yfz2uw.md)
-- [The Rust Robotics Paradigm](https://youtu.be/gPnrk5TNKWg) -- 228 views, Jun 27, 2026 · [Details](details/gPnrk5TNKWg.md)
+- [The Rust Robotics Paradigm](https://youtu.be/gPnrk5TNKWg) -- 234 views, Jun 27, 2026 · [Details](details/gPnrk5TNKWg.md)
 - [Architecture Blueprint: tn-svs](https://youtu.be/o3ba6XdMQA0) -- 10 views, Jun 23, 2026 · [Details](details/o3ba6XdMQA0.md)
 - [SlideVoice Studio CLI Architecture](https://youtu.be/ISLXOiFqC50) -- 14 views, Jun 19, 2026 · [Details](details/ISLXOiFqC50.md)
-- [Quinn: A Pure-Rust QUIC Protocol Implementation](https://youtu.be/fWuJSwkdH6I) -- 158 views, Jun 9, 2026 · [Details](details/fWuJSwkdH6I.md)
+- [Quinn: A Pure-Rust QUIC Protocol Implementation](https://youtu.be/fWuJSwkdH6I) -- 165 views, Jun 9, 2026 · [Details](details/fWuJSwkdH6I.md)
 - [rt-ado-ci-cd Operations and Architecture](https://youtu.be/s6wmtsAWvCw) -- 9 views, Jun 8, 2026 · [Details](details/s6wmtsAWvCw.md)
 - [temporal-chain: Architecture & Design](https://youtu.be/cuA7G01T7_U) -- 30 views, Jun 6, 2026 · [Details](details/cuA7G01T7_U.md)
 - [Architecting Ledger Systems in Rust](https://youtu.be/3jMQWDNqsro) -- 56 views, Jun 5, 2026 · [Details](details/3jMQWDNqsro.md)
@@ -53,21 +54,21 @@ updated: 2026-12-02
 - [Persona Modeling Architecture](https://youtu.be/uiU9K1hIQBo) -- 26 views, Jun 1, 2026 · [Details](details/uiU9K1hIQBo.md)
 - [Rust 1.96 Ecosystem Release](https://youtu.be/cDNqrUa260k) -- 62 views, May 30, 2026 · [Details](details/cDNqrUa260k.md)
 - [Architecting a Modern Robocode Engine](https://youtu.be/d3JxtD__-L0) -- 77 views, May 29, 2026 · [Details](details/d3JxtD__-L0.md)
-- [Bumble: A Universal Userspace Bluetooth Stack](https://youtu.be/7LynLmseNRk) -- 71 views, May 27, 2026 · [Details](details/7LynLmseNRk.md)
+- [Bumble: A Universal Userspace Bluetooth Stack](https://youtu.be/7LynLmseNRk) -- 74 views, May 27, 2026 · [Details](details/7LynLmseNRk.md)
 - [Local Change Data Capture at Scale](https://youtu.be/FIelcuTti-I) -- 26 views, May 26, 2026 · [Details](details/FIelcuTti-I.md)
 - [svs-cli: 10 Critical Things](https://youtu.be/S3Vc_R-HezY) -- 15 views, May 24, 2026 · [Details](details/S3Vc_R-HezY.md)
 - [The Burn Book App Architecture](https://youtu.be/TpyKC8_30xs) -- 22 views, May 23, 2026 · [Details](details/TpyKC8_30xs.md)
-- [Architecting Local Legal Embeddings](https://youtu.be/V6Ru7YYLneE) -- 39 views, May 22, 2026 · [Details](details/V6Ru7YYLneE.md)
+- [Architecting Local Legal Embeddings](https://youtu.be/V6Ru7YYLneE) -- 40 views, May 22, 2026 · [Details](details/V6Ru7YYLneE.md)
 - [The Burn Book](https://youtu.be/B7MMdnv3y1M) -- 41 views, May 21, 2026 · [Details](details/B7MMdnv3y1M.md)
 - [The Architecture of tracel-ai/models](https://youtu.be/kSQtbPEtDkY) -- 22 views, May 20, 2026 · [Details](details/kSQtbPEtDkY.md)
-- [Blueprinting Machine Learning in Rust](https://youtu.be/KR188eZ9gRE) -- 47 views, May 20, 2026 · [Details](details/KR188eZ9gRE.md)
+- [Blueprinting Machine Learning in Rust](https://youtu.be/KR188eZ9gRE) -- 48 views, May 20, 2026 · [Details](details/KR188eZ9gRE.md)
 - [From 0 to N-Dimensions](https://youtu.be/6M76N3jhh1Q) -- 44 views, May 19, 2026 · [Details](details/6M76N3jhh1Q.md)
-- [Mastering Machine Learning in Rust](https://youtu.be/htpvlYnX77w) -- 170 views, May 19, 2026 · [Details](details/htpvlYnX77w.md)
+- [Mastering Machine Learning in Rust](https://youtu.be/htpvlYnX77w) -- 178 views, May 19, 2026 · [Details](details/htpvlYnX77w.md)
 - [SlideVoice Studio Desktop Shell Architecture](https://youtu.be/ytA6gw6Tgaw) -- 37 views, May 17, 2026 · [Details](details/ytA6gw6Tgaw.md)
 - [The Tokio Architecture Blueprint](https://youtu.be/9HUPNhA3OrI) -- 75 views, May 15, 2026 · [Details](details/9HUPNhA3OrI.md)
 - [Integrating LanceDB & Defining Data Engine Roles](https://youtu.be/i2YEYgVx0AA) -- 15 views, May 15, 2026 · [Details](details/i2YEYgVx0AA.md)
 - [Building the Multimodal Al Lakehouse](https://youtu.be/n9Ebc-0E478) -- 26 views, May 14, 2026 · [Details](details/n9Ebc-0E478.md)
-- [SQLx](https://youtu.be/uz8nmkTPEpg) -- 79 views, May 13, 2026 · [Details](details/uz8nmkTPEpg.md)
+- [SQLx](https://youtu.be/uz8nmkTPEpg) -- 80 views, May 13, 2026 · [Details](details/uz8nmkTPEpg.md)
 - [Inside the Typst Compiler Engine](https://youtu.be/B81dHVYOYJA) -- 237 views, May 10, 2026 · [Details](details/B81dHVYOYJA.md)
 - [Candle: A Minimalist Framework for Serverless ML Inference](https://youtu.be/8PaVKQoDReY) -- 181 views, May 9, 2026 · [Details](details/8PaVKQoDReY.md)
 - [Building the Unified Rust Backend](https://youtu.be/qAHyv6G3a7M) -- 771 views, May 9, 2026 · [Details](details/qAHyv6G3a7M.md)
@@ -81,7 +82,7 @@ updated: 2026-12-02
 - [The Axum Web Framework](https://youtu.be/J4iGUAXcAOA) -- 112 views, May 1, 2026 · [Details](details/J4iGUAXcAOA.md)
 - [Architecting the Next Evolution of the Local Database](https://youtu.be/EWwk29GzHgg) -- 134 views, Apr 27, 2026 · [Details](details/EWwk29GzHgg.md)
 - [The Microservices Communication Playbook](https://youtu.be/L9ypC5863yA) -- 132 views, Apr 24, 2026 · [Details](details/L9ypC5863yA.md)
-- [Rusty Object Notation (RON)](https://youtu.be/NhYb7QkBdMs) -- 205 views, Apr 24, 2026 · [Details](details/NhYb7QkBdMs.md)
+- [Rusty Object Notation (RON)](https://youtu.be/NhYb7QkBdMs) -- 206 views, Apr 24, 2026 · [Details](details/NhYb7QkBdMs.md)
 - [hexcap: Elevating Terminal Packet Capture](https://youtu.be/FM6zp63maS8) -- 64 views, Apr 20, 2026 · [Details](details/FM6zp63maS8.md)
 - [Pastel Market: Engineering a Unified Terminal Workspace](https://youtu.be/feWjiYzQQ-k) -- 43 views, Apr 19, 2026 · [Details](details/feWjiYzQQ-k.md)
 - [Rust 1.95.0](https://youtu.be/izLrX-02IQk) -- 276 views, Apr 18, 2026 · [Details](details/izLrX-02IQk.md)
@@ -92,21 +93,21 @@ updated: 2026-12-02
 - [Dial9 Demo - Deep Observability in Async Rust](https://youtu.be/vep9hSKc9I0) -- 156 views, Mar 22, 2026 · [Details](details/vep9hSKc9I0.md)
 - [The Flight Recorder for Tokio](https://youtu.be/lY5TU8qHduM) -- 35 views, Mar 20, 2026 · [Details](details/lY5TU8qHduM.md)
 - [Beat - Anatomy of a Real-Time Visualizer](https://youtu.be/lin_ycbQGtE) -- 28 views, Mar 20, 2026 · [Details](details/lin_ycbQGtE.md)
-- [Bevy-Demo](https://youtu.be/_zJ3_d1CODg) -- 316 views, Mar 18, 2026 · [Details](details/_zJ3_d1CODg.md)
-- [Mastering Comprehensive Rust](https://youtu.be/DIMW-iHlDxE) -- 76 views, Mar 11, 2026 · [Details](details/DIMW-iHlDxE.md)
+- [Bevy-Demo](https://youtu.be/_zJ3_d1CODg) -- 317 views, Mar 18, 2026 · [Details](details/_zJ3_d1CODg.md)
+- [Mastering Comprehensive Rust](https://youtu.be/DIMW-iHlDxE) -- 77 views, Mar 11, 2026 · [Details](details/DIMW-iHlDxE.md)
 - [codeprobe](https://youtu.be/xVdW3yUCbuU) -- 35 views, Mar 4, 2026 · [Details](details/xVdW3yUCbuU.md)
 - [melos-rs: Architectural Anatomy](https://youtu.be/WahgsFhj3W0) -- 20 views, Mar 1, 2026 · [Details](details/WahgsFhj3W0.md)
-- [A Guide to Rust Smart Pointers](https://youtu.be/WdK7PED1ug8) -- 83 views, Feb 26, 2026 · [Details](details/WdK7PED1ug8.md)
+- [A Guide to Rust Smart Pointers](https://youtu.be/WdK7PED1ug8) -- 86 views, Feb 26, 2026 · [Details](details/WdK7PED1ug8.md)
 - [Composition by Design](https://youtu.be/ARWkoc3E8uE) -- 34 views, Feb 23, 2026 · [Details](details/ARWkoc3E8uE.md)
 - [Backend Patterns in Rust](https://youtu.be/Th5MMOFQbh8) -- 55 views, Feb 22, 2026 · [Details](details/Th5MMOFQbh8.md)
-- [Architecting Scalable Rust Backends](https://youtu.be/SpNfrWmI8iE) -- 105 views, Feb 22, 2026 · [Details](details/SpNfrWmI8iE.md)
-- [HelixDB: The Unified Graph-Vector Database](https://youtu.be/kQc99Io3pCo) -- 471 views, Feb 14, 2026 · [Details](details/kQc99Io3pCo.md)
+- [Architecting Scalable Rust Backends](https://youtu.be/SpNfrWmI8iE) -- 107 views, Feb 22, 2026 · [Details](details/SpNfrWmI8iE.md)
+- [HelixDB: The Unified Graph-Vector Database](https://youtu.be/kQc99Io3pCo) -- 479 views, Feb 14, 2026 · [Details](details/kQc99Io3pCo.md)
 - [Burn: The Rust Deep Learning Framework](https://youtu.be/joYJ6rPN3UI) -- 1.5K views, Feb 13, 2026 · [Details](details/joYJ6rPN3UI.md)
 - [The Future of Al Programming:  2031 Strategic Outlook](https://youtu.be/qxOOl1hx1zU) -- 118 views, Feb 9, 2026 · [Details](details/qxOOl1hx1zU.md)
 - [Tokio: The Asynchronous Runtime for Rust](https://youtu.be/0Sed1oggMKY) -- 95 views, Feb 8, 2026 · [Details](details/0Sed1oggMKY.md)
 - [Mastering Rust Error Handling](https://youtu.be/ZlEq2jFb8tI) -- 28 views, Feb 6, 2026 · [Details](details/ZlEq2jFb8tI.md)
 - [Neural TTS in Pastel-HN](https://youtu.be/d_0swhS1LyQ) -- 49 views, Feb 1, 2026 · [Details](details/d_0swhS1LyQ.md)
-- [Mastering Serde in Rust ](https://youtu.be/RDa6WtZmW8E) -- 163 views, Jan 28, 2026 · [Details](details/RDa6WtZmW8E.md)
+- [Mastering Serde in Rust ](https://youtu.be/RDa6WtZmW8E) -- 165 views, Jan 28, 2026 · [Details](details/RDa6WtZmW8E.md)
 - [Mastering Memory in Rust](https://youtu.be/43UjmZtW2JU) -- 55 views, Jan 27, 2026 · [Details](details/43UjmZtW2JU.md)
 - [pastel-hn](https://youtu.be/cJl2cchaHL8) -- 66 views, Jan 24, 2026 · [Details](details/cJl2cchaHL8.md)
 - [Hangul Typing](https://youtu.be/Pp36ysjfWd8) -- 10 views, Jan 22, 2026 · [Details](details/Pp36ysjfWd8.md)
@@ -116,11 +117,11 @@ updated: 2026-12-02
 - [Modern Microservice Trust](https://youtu.be/SeYrpzDTn6A) -- 19 views, Jan 13, 2026 · [Details](details/SeYrpzDTn6A.md)
 - [The Rust Architect's Sketchbook](https://youtu.be/7zFqW-ZcEbo) -- 96 views, Jan 8, 2026 · [Details](details/7zFqW-ZcEbo.md)
 - [The Professional Rust Toolbox](https://youtu.be/js95nIDeA-c) -- 9 views, Jan 8, 2026 · [Details](details/js95nIDeA-c.md)
-- [The Memory Management Trilemma](https://youtu.be/axvxGj3yOgA) -- 39 views, Jan 6, 2026 · [Details](details/axvxGj3yOgA.md)
+- [The Memory Management Trilemma](https://youtu.be/axvxGj3yOgA) -- 40 views, Jan 6, 2026 · [Details](details/axvxGj3yOgA.md)
 
 ### AI & ML (66 videos)
 
-- [Frontier AI Engineering Playbook](https://youtu.be/Ab6T48OMVVk) -- 38 views, Nov 17, 2026 · [Details](details/Ab6T48OMVVk.md)
+- [Frontier AI Engineering Playbook](https://youtu.be/Ab6T48OMVVk) -- 45 views, Nov 17, 2026 · [Details](details/Ab6T48OMVVk.md)
 - [The Mathematical Blueprint of Artificial Intelligence](https://youtu.be/bkKwvzrNbPg) -- 20 views, Oct 24, 2026 · [Details](details/bkKwvzrNbPg.md)
 - [Architecting Al Feedback Loops](https://youtu.be/gOa8qf9JBEg) -- 96 views, Sep 29, 2026 · [Details](details/gOa8qf9JBEg.md)
 - [The 800,000 Line Rewrite](https://youtu.be/Pk_elgrthq8) -- 100 views, Sep 23, 2026 · [Details](details/Pk_elgrthq8.md)
@@ -134,21 +135,21 @@ updated: 2026-12-02
 - [The AI Copilot Era Equation](https://youtu.be/xwEN7oZFvdw) -- 53 views, Jun 10, 2026 · [Details](details/xwEN7oZFvdw.md)
 - [temporal-chain: Architecture & Design](https://youtu.be/cuA7G01T7_U) -- 30 views, Jun 6, 2026 · [Details](details/cuA7G01T7_U.md)
 - [Copilot-Backed Code Review Architecture](https://youtu.be/JMk8y25qo2M) -- 21 views, Jun 2, 2026 · [Details](details/JMk8y25qo2M.md)
-- [The GitHub Copilot SDK Blueprint](https://youtu.be/Jf1VkCXsmwU) -- 145 views, May 28, 2026 · [Details](details/Jf1VkCXsmwU.md)
+- [The GitHub Copilot SDK Blueprint](https://youtu.be/Jf1VkCXsmwU) -- 146 views, May 28, 2026 · [Details](details/Jf1VkCXsmwU.md)
 - [Architecting Al in Software Engineering](https://youtu.be/yXZnBtdDTFk) -- 80 views, May 25, 2026 · [Details](details/yXZnBtdDTFk.md)
 - [Guiding Al to Build the Modern Web](https://youtu.be/nwAdb-PyRlo) -- 132 views, May 24, 2026 · [Details](details/nwAdb-PyRlo.md)
 - [The Burn Book App Architecture](https://youtu.be/TpyKC8_30xs) -- 22 views, May 23, 2026 · [Details](details/TpyKC8_30xs.md)
-- [Architecting Local Legal Embeddings](https://youtu.be/V6Ru7YYLneE) -- 39 views, May 22, 2026 · [Details](details/V6Ru7YYLneE.md)
+- [Architecting Local Legal Embeddings](https://youtu.be/V6Ru7YYLneE) -- 40 views, May 22, 2026 · [Details](details/V6Ru7YYLneE.md)
 - [The Burn Book](https://youtu.be/B7MMdnv3y1M) -- 41 views, May 21, 2026 · [Details](details/B7MMdnv3y1M.md)
 - [The Architecture of tracel-ai/models](https://youtu.be/kSQtbPEtDkY) -- 22 views, May 20, 2026 · [Details](details/kSQtbPEtDkY.md)
-- [Blueprinting Machine Learning in Rust](https://youtu.be/KR188eZ9gRE) -- 47 views, May 20, 2026 · [Details](details/KR188eZ9gRE.md)
+- [Blueprinting Machine Learning in Rust](https://youtu.be/KR188eZ9gRE) -- 48 views, May 20, 2026 · [Details](details/KR188eZ9gRE.md)
 - [From 0 to N-Dimensions](https://youtu.be/6M76N3jhh1Q) -- 44 views, May 19, 2026 · [Details](details/6M76N3jhh1Q.md)
-- [Mastering Machine Learning in Rust](https://youtu.be/htpvlYnX77w) -- 170 views, May 19, 2026 · [Details](details/htpvlYnX77w.md)
+- [Mastering Machine Learning in Rust](https://youtu.be/htpvlYnX77w) -- 178 views, May 19, 2026 · [Details](details/htpvlYnX77w.md)
 - [Candle: A Minimalist Framework for Serverless ML Inference](https://youtu.be/8PaVKQoDReY) -- 181 views, May 9, 2026 · [Details](details/8PaVKQoDReY.md)
 - [rr-mailtrap: The Developer's SMTP Sandbox](https://youtu.be/SuuZW_fuEFc) -- 28 views, May 8, 2026 · [Details](details/SuuZW_fuEFc.md)
 - [The Evolution of File Detection](https://youtu.be/85pyYZFJ6_s) -- 49 views, May 7, 2026 · [Details](details/85pyYZFJ6_s.md)
 - [Agent Skills for Dart](https://youtu.be/i1HT5UIccTs) -- 55 views, Apr 28, 2026 · [Details](details/i1HT5UIccTs.md)
-- [From Louvain to Leiden](https://youtu.be/BQ4wab0UtLg) -- 298 views, Apr 26, 2026 · [Details](details/BQ4wab0UtLg.md)
+- [From Louvain to Leiden](https://youtu.be/BQ4wab0UtLg) -- 303 views, Apr 26, 2026 · [Details](details/BQ4wab0UtLg.md)
 - [Design for Deletion](https://youtu.be/yAeM2vpPWeM) -- 162 views, Apr 25, 2026 · [Details](details/yAeM2vpPWeM.md)
 - [TanStack Al Composes the Modern Audio Stack](https://youtu.be/xvqZFPf5X60) -- 68 views, Apr 25, 2026 · [Details](details/xvqZFPf5X60.md)
 - [Machine Learning Systems](https://youtu.be/fNN88ZXWYKU) -- 177 views, Apr 24, 2026 · [Details](details/fNN88ZXWYKU.md)
@@ -187,10 +188,11 @@ updated: 2026-12-02
 - [Professional Al Agent Usage via the CLI](https://youtu.be/Xhq99-YHXCY) -- 25 views, Jan 2, 2026 · [Details](details/Xhq99-YHXCY.md)
 - [NotebookLM's Intelligence Flow](https://youtu.be/IF5sNQH-01c) -- 48 views, Dec 28, 2025 · [Details](details/IF5sNQH-01c.md)
 
-### Architecture (47 videos)
+### Architecture (48 videos)
 
-- [The Modern Compression Architecture](https://youtu.be/HZD0de2MbY4) -- 165 views, Nov 24, 2026 · [Details](details/HZD0de2MbY4.md)
-- [The Hidden Architecture of Localhost](https://youtu.be/AvbeQaGFbRc) -- 16 views, Nov 20, 2026 · [Details](details/AvbeQaGFbRc.md)
+- [RVolP Architecture & Implementation](https://youtu.be/dhAiZW-Umds) -- 5 views, Dec 4, 2026 · [Details](details/dhAiZW-Umds.md)
+- [The Modern Compression Architecture](https://youtu.be/HZD0de2MbY4) -- 166 views, Nov 24, 2026 · [Details](details/HZD0de2MbY4.md)
+- [The Hidden Architecture of Localhost](https://youtu.be/AvbeQaGFbRc) -- 17 views, Nov 20, 2026 · [Details](details/AvbeQaGFbRc.md)
 - [Architecting the Next Decade of Cross-Platform Development](https://youtu.be/NxoqhaK88tU) -- 43 views, Nov 12, 2026 · [Details](details/NxoqhaK88tU.md)
 - [Modernizing Kubernetes Backend Architecture](https://youtu.be/iroupYYGkwg) -- 39 views, Nov 8, 2026 · [Details](details/iroupYYGkwg.md)
 - [Dual Core Actor Architecture](https://youtu.be/70lTdNGjhuk) -- 42 views, Oct 6, 2026 · [Details](details/70lTdNGjhuk.md)
@@ -198,12 +200,12 @@ updated: 2026-12-02
 - [The 2026 Mobile Architecture Blueprint](https://youtu.be/qbnzaHgvFzo) -- 40 views, Sep 24, 2026 · [Details](details/qbnzaHgvFzo.md)
 - [Building bt-go: A Closed-Loop Architecture](https://youtu.be/TqGOuGXb2iU) -- 74 views, Sep 19, 2026 · [Details](details/TqGOuGXb2iU.md)
 - [The Architecture of Breathing Room](https://youtu.be/UtF4uEmMNQ0) -- 25 views, Sep 14, 2026 · [Details](details/UtF4uEmMNQ0.md)
-- [The Architecture of KataGo](https://youtu.be/sSIDBOrX_Ig) -- 159 views, Sep 10, 2026 · [Details](details/sSIDBOrX_Ig.md)
+- [The Architecture of KataGo](https://youtu.be/sSIDBOrX_Ig) -- 163 views, Sep 10, 2026 · [Details](details/sSIDBOrX_Ig.md)
 - [The Architecture of Autonomous Data](https://youtu.be/6NSzUlsyqsw) -- 98 views, Sep 9, 2026 · [Details](details/6NSzUlsyqsw.md)
 - [DwarfStar DS4 Technical Architecture](https://youtu.be/nSMpZpj6Jzc) -- 99 views, Aug 14, 2026 · [Details](details/nSMpZpj6Jzc.md)
 - [RB Simulation Architecture](https://youtu.be/AbCc2yfz2uw) -- 8 views, Jun 30, 2026 · [Details](details/AbCc2yfz2uw.md)
 - [Architecture Blueprint: tn-svs](https://youtu.be/o3ba6XdMQA0) -- 10 views, Jun 23, 2026 · [Details](details/o3ba6XdMQA0.md)
-- [Clean Architecture in Angular](https://youtu.be/RJGNh8L-8rw) -- 72 views, Jun 23, 2026 · [Details](details/RJGNh8L-8rw.md)
+- [Clean Architecture in Angular](https://youtu.be/RJGNh8L-8rw) -- 73 views, Jun 23, 2026 · [Details](details/RJGNh8L-8rw.md)
 - [SlideVoice Studio CLI Architecture](https://youtu.be/ISLXOiFqC50) -- 14 views, Jun 19, 2026 · [Details](details/ISLXOiFqC50.md)
 - [The PyTorch Architecture Blueprint](https://youtu.be/KXx_6BhzOFE) -- 85 views, Jun 13, 2026 · [Details](details/KXx_6BhzOFE.md)
 - [rt-ado-ci-cd Operations and Architecture](https://youtu.be/s6wmtsAWvCw) -- 9 views, Jun 8, 2026 · [Details](details/s6wmtsAWvCw.md)
@@ -226,10 +228,10 @@ updated: 2026-12-02
 - [Modular Networking Architecture in Rust](https://youtu.be/07aDX5YB-ao) -- 76 views, May 3, 2026 · [Details](details/07aDX5YB-ao.md)
 - [The Push Architecture Blueprint](https://youtu.be/oqi_jJl3tAQ) -- 46 views, Apr 30, 2026 · [Details](details/oqi_jJl3tAQ.md)
 - [The Architecture of Similarity](https://youtu.be/GERT8PoS9Qk) -- 30 views, Apr 29, 2026 · [Details](details/GERT8PoS9Qk.md)
-- [The Architecture of Systemic Decoupling](https://youtu.be/R3n8UxyD7mc) -- 64 views, Apr 27, 2026 · [Details](details/R3n8UxyD7mc.md)
+- [The Architecture of Systemic Decoupling](https://youtu.be/R3n8UxyD7mc) -- 65 views, Apr 27, 2026 · [Details](details/R3n8UxyD7mc.md)
 - [The Microservices Communication Playbook](https://youtu.be/L9ypC5863yA) -- 132 views, Apr 24, 2026 · [Details](details/L9ypC5863yA.md)
 - [ZMD Architecture & Evolution](https://youtu.be/xkHQhOgapfY) -- 47 views, Apr 21, 2026 · [Details](details/xkHQhOgapfY.md)
-- [Emacs Architecture, Neovim Philosophy](https://youtu.be/wKzz0jKiScM) -- 307 views, Apr 19, 2026 · [Details](details/wKzz0jKiScM.md)
+- [Emacs Architecture, Neovim Philosophy](https://youtu.be/wKzz0jKiScM) -- 308 views, Apr 19, 2026 · [Details](details/wKzz0jKiScM.md)
 - [Book-Finder Architecture](https://youtu.be/tyR8SdHpOeY) -- 32 views, Apr 12, 2026 · [Details](details/tyR8SdHpOeY.md)
 - [The Zero-Copy Architecture](https://youtu.be/54lO6XE-AeQ) -- 4.6K views, Apr 3, 2026 · [Details](details/54lO6XE-AeQ.md)
 - [The Architect's Baton](https://youtu.be/6WRiPikxs-Q) -- 126 views, Mar 7, 2026 · [Details](details/6WRiPikxs-Q.md)
@@ -239,20 +241,20 @@ updated: 2026-12-02
 
 ### Go (45 videos)
 
-- [Go vs. Rust: The Architectural Decision Guide](https://youtu.be/wz7yECSYIh4) -- 8 views, Dec 1, 2026 · [Details](details/wz7yECSYIh4.md)
-- [Scaling Al Code with Mathematical Rigor](https://youtu.be/dnzuFvBCRDQ) -- 80 views, Nov 29, 2026 · [Details](details/dnzuFvBCRDQ.md)
-- [The Advanced Go Mindset](https://youtu.be/xiznZqZX3yw) -- 88 views, Nov 25, 2026 · [Details](details/xiznZqZX3yw.md)
+- [Go vs. Rust: The Architectural Decision Guide](https://youtu.be/wz7yECSYIh4) -- 114 views, Dec 1, 2026 · [Details](details/wz7yECSYIh4.md)
+- [Scaling Al Code with Mathematical Rigor](https://youtu.be/dnzuFvBCRDQ) -- 117 views, Nov 29, 2026 · [Details](details/dnzuFvBCRDQ.md)
+- [The Advanced Go Mindset](https://youtu.be/xiznZqZX3yw) -- 93 views, Nov 25, 2026 · [Details](details/xiznZqZX3yw.md)
 - [Modernizing Kubernetes Backend Architecture](https://youtu.be/iroupYYGkwg) -- 39 views, Nov 8, 2026 · [Details](details/iroupYYGkwg.md)
 - [Migrating Enterprise Microservices: Java to Go](https://youtu.be/lQrNKSfK1EM) -- 29 views, Sep 28, 2026 · [Details](details/lQrNKSfK1EM.md)
 - [Building bt-go: A Closed-Loop Architecture](https://youtu.be/TqGOuGXb2iU) -- 74 views, Sep 19, 2026 · [Details](details/TqGOuGXb2iU.md)
 - [The Mathematics of Invisible Intersections](https://youtu.be/QJORdrOMpQo) -- 30 views, Sep 16, 2026 · [Details](details/QJORdrOMpQo.md)
 - [Transitioning to Go](https://youtu.be/y31idN_ZC0Q) -- 65 views, Sep 12, 2026 · [Details](details/y31idN_ZC0Q.md)
-- [The Architecture of KataGo](https://youtu.be/sSIDBOrX_Ig) -- 159 views, Sep 10, 2026 · [Details](details/sSIDBOrX_Ig.md)
+- [The Architecture of KataGo](https://youtu.be/sSIDBOrX_Ig) -- 163 views, Sep 10, 2026 · [Details](details/sSIDBOrX_Ig.md)
 - [Governing Al Agents in Enterprise .NET Development](https://youtu.be/A6hH4t9MaSQ) -- 20 views, Aug 23, 2026 · [Details](details/A6hH4t9MaSQ.md)
 - [Go 1.27: Future-Proofing the Foundation](https://youtu.be/g0b4WhDKyE8) -- 428 views, Aug 20, 2026 · [Details](details/g0b4WhDKyE8.md)
 - [The Engine of a Modern Task Runner](https://youtu.be/sMo3KnNup34) -- 111 views, Aug 1, 2026 · [Details](details/sMo3KnNup34.md)
-- [The Rust SPNEGO Hub](https://youtu.be/33odiiNMGzQ) -- 35 views, Jul 3, 2026 · [Details](details/33odiiNMGzQ.md)
-- [Building Autonomous Agents with the Antigravity SDK](https://youtu.be/4q9gLzti6Lk) -- 401 views, Jun 22, 2026 · [Details](details/4q9gLzti6Lk.md)
+- [The Rust SPNEGO Hub](https://youtu.be/33odiiNMGzQ) -- 36 views, Jul 3, 2026 · [Details](details/33odiiNMGzQ.md)
+- [Building Autonomous Agents with the Antigravity SDK](https://youtu.be/4q9gLzti6Lk) -- 411 views, Jun 22, 2026 · [Details](details/4q9gLzti6Lk.md)
 - [High-Performance Compute Meets Developer Ergonomics](https://youtu.be/Z_TABCzmoQ0) -- 92 views, Jun 15, 2026 · [Details](details/Z_TABCzmoQ0.md)
 - [The pkg.go.dev API](https://youtu.be/zWuFvi-0Go4) -- 20 views, May 23, 2026 · [Details](details/zWuFvi-0Go4.md)
 - [The Echo Web Framework](https://youtu.be/QOYXBkMcnYk) -- 52 views, May 3, 2026 · [Details](details/QOYXBkMcnYk.md)
@@ -263,10 +265,10 @@ updated: 2026-12-02
 - [Building Production-Grade RabbitMQ in Go](https://youtu.be/IYfTi_HNDl4) -- 103 views, Apr 6, 2026 · [Details](details/IYfTi_HNDl4.md)
 - [Generative Al at Scale](https://youtu.be/uU46ltIELqk) -- 14 views, Mar 27, 2026 · [Details](details/uU46ltIELqk.md)
 - [Writing Modern Go in the Age of Al](https://youtu.be/Z90u9EVf4M4) -- 197 views, Mar 26, 2026 · [Details](details/Z90u9EVf4M4.md)
-- [Advancing Go Garbage Collection with Green Tea](https://youtu.be/yCJDmGrk8sM) -- 251 views, Mar 24, 2026 · [Details](details/yCJDmGrk8sM.md)
+- [Advancing Go Garbage Collection with Green Tea](https://youtu.be/yCJDmGrk8sM) -- 253 views, Mar 24, 2026 · [Details](details/yCJDmGrk8sM.md)
 - [Resilient Asynchronous Systems in Go](https://youtu.be/INNKxTAagE4) -- 43 views, Mar 23, 2026 · [Details](details/INNKxTAagE4.md)
 - [The Geometry of Light](https://youtu.be/_mwtz_8lBWc) -- 30 views, Mar 21, 2026 · [Details](details/_mwtz_8lBWc.md)
-- [Production-Ready RabbitMQ in Go](https://youtu.be/CXtHwJQphLI) -- 228 views, Mar 19, 2026 · [Details](details/CXtHwJQphLI.md)
+- [Production-Ready RabbitMQ in Go](https://youtu.be/CXtHwJQphLI) -- 230 views, Mar 19, 2026 · [Details](details/CXtHwJQphLI.md)
 - [How to Kill the Code Review](https://youtu.be/0HEqwk9UMOc) -- 146 views, Mar 18, 2026 · [Details](details/0HEqwk9UMOc.md)
 - [Isolating Observability in Go](https://youtu.be/xfOATs8ncLM) -- 18 views, Mar 12, 2026 · [Details](details/xfOATs8ncLM.md)
 - [The Pragmatic Go Developer](https://youtu.be/oxNF_GNuWpE) -- 45 views, Mar 10, 2026 · [Details](details/oxNF_GNuWpE.md)
@@ -274,11 +276,11 @@ updated: 2026-12-02
 - [The Essential Algorithmic Toolkit](https://youtu.be/nRxqSGBuB4s) -- 56 views, Mar 6, 2026 · [Details](details/nRxqSGBuB4s.md)
 - [Bubble Tea v2](https://youtu.be/Hfut9CfJhN0) -- 69 views, Mar 2, 2026 · [Details](details/Hfut9CfJhN0.md)
 - [melos-rs: Architectural Anatomy](https://youtu.be/WahgsFhj3W0) -- 20 views, Mar 1, 2026 · [Details](details/WahgsFhj3W0.md)
-- [Modern Observability in Go](https://youtu.be/uqZ-mwxGf2c) -- 167 views, Mar 1, 2026 · [Details](details/uqZ-mwxGf2c.md)
+- [Modern Observability in Go](https://youtu.be/uqZ-mwxGf2c) -- 168 views, Mar 1, 2026 · [Details](details/uqZ-mwxGf2c.md)
 - [Design Patterns in Go](https://youtu.be/DazzkNtnzec) -- 120 views, Feb 24, 2026 · [Details](details/DazzkNtnzec.md)
 - [Composition by Design](https://youtu.be/ARWkoc3E8uE) -- 34 views, Feb 23, 2026 · [Details](details/ARWkoc3E8uE.md)
-- [Architecting Scalable Rust Backends](https://youtu.be/SpNfrWmI8iE) -- 105 views, Feb 22, 2026 · [Details](details/SpNfrWmI8iE.md)
-- [Go 1.26: The Era of Automated Modernization](https://youtu.be/zwVDEAKKPZY) -- 995 views, Feb 14, 2026 · [Details](details/zwVDEAKKPZY.md)
+- [Architecting Scalable Rust Backends](https://youtu.be/SpNfrWmI8iE) -- 107 views, Feb 22, 2026 · [Details](details/SpNfrWmI8iE.md)
+- [Go 1.26: The Era of Automated Modernization](https://youtu.be/zwVDEAKKPZY) -- 997 views, Feb 14, 2026 · [Details](details/zwVDEAKKPZY.md)
 - [High-Performance Go: Inside the 1.26 Release](https://youtu.be/Qo3oJv4uyBI) -- 247 views, Feb 12, 2026 · [Details](details/Qo3oJv4uyBI.md)
 - [The Future of Al Programming:  2031 Strategic Outlook](https://youtu.be/qxOOl1hx1zU) -- 118 views, Feb 9, 2026 · [Details](details/qxOOl1hx1zU.md)
 - [Zig Algorithms: The Art of Zero-Cost Abstraction](https://youtu.be/A96r5gqwUrI) -- 38 views, Feb 6, 2026 · [Details](details/A96r5gqwUrI.md)
@@ -288,17 +290,17 @@ updated: 2026-12-02
 ### Data & Databases (13 videos)
 
 - [The Cinnamon Teal Release](https://youtu.be/UrRvHqn6twI) -- 58 views, Oct 22, 2026 · [Details](details/UrRvHqn6twI.md)
-- [Agent Mode in DuckDB v2.0](https://youtu.be/6PnRBvLiQCs) -- 98 views, Oct 21, 2026 · [Details](details/6PnRBvLiQCs.md)
+- [Agent Mode in DuckDB v2.0](https://youtu.be/6PnRBvLiQCs) -- 103 views, Oct 21, 2026 · [Details](details/6PnRBvLiQCs.md)
 - [Engineering a Unified Kubernetes Metrics Pipeline](https://youtu.be/00gLyK5Wv_4) -- 56 views, Oct 14, 2026 · [Details](details/00gLyK5Wv_4.md)
 - [Architecting Intelligence](https://youtu.be/BCBRMUO54p8) -- 14 views, Jul 24, 2026 · [Details](details/BCBRMUO54p8.md)
 - [Persona Modeling Architecture](https://youtu.be/uiU9K1hIQBo) -- 26 views, Jun 1, 2026 · [Details](details/uiU9K1hIQBo.md)
 - [The Architect's ORM Blueprint](https://youtu.be/E30riOZ-YVo) -- 40 views, May 5, 2026 · [Details](details/E30riOZ-YVo.md)
 - [Architecting the Next Evolution of the Local Database](https://youtu.be/EWwk29GzHgg) -- 134 views, Apr 27, 2026 · [Details](details/EWwk29GzHgg.md)
 - [The 2026 Change Data Capture Blueprint](https://youtu.be/am9FvNiJ24M) -- 33 views, Apr 8, 2026 · [Details](details/am9FvNiJ24M.md)
-- [zig-duckdb-ext](https://youtu.be/ymYtSum-2qc) -- 71 views, Mar 24, 2026 · [Details](details/ymYtSum-2qc.md)
+- [zig-duckdb-ext](https://youtu.be/ymYtSum-2qc) -- 72 views, Mar 24, 2026 · [Details](details/ymYtSum-2qc.md)
 - [Serverless Analytics with DuckDB & Python](https://youtu.be/ZBW6YozOu78) -- 110 views, Mar 14, 2026 · [Details](details/ZBW6YozOu78.md)
 - [The Modern Al/BI Developer's Toolkit](https://youtu.be/gu-5cim8mpA) -- 22 views, Mar 14, 2026 · [Details](details/gu-5cim8mpA.md)
-- [HelixDB: The Unified Graph-Vector Database](https://youtu.be/kQc99Io3pCo) -- 471 views, Feb 14, 2026 · [Details](details/kQc99Io3pCo.md)
+- [HelixDB: The Unified Graph-Vector Database](https://youtu.be/kQc99Io3pCo) -- 479 views, Feb 14, 2026 · [Details](details/kQc99Io3pCo.md)
 - [AEM + Meilisearch: A High-Performance Integration](https://youtu.be/KDnTY0Svmr0) -- 15 views, Feb 10, 2026 · [Details](details/KDnTY0Svmr0.md)
 
 ### Messaging (6 videos)
@@ -307,8 +309,8 @@ updated: 2026-12-02
 - [The 2026 Change Data Capture Blueprint](https://youtu.be/am9FvNiJ24M) -- 33 views, Apr 8, 2026 · [Details](details/am9FvNiJ24M.md)
 - [Building Production-Grade RabbitMQ in Go](https://youtu.be/IYfTi_HNDl4) -- 103 views, Apr 6, 2026 · [Details](details/IYfTi_HNDl4.md)
 - [Resilient Asynchronous Systems in Go](https://youtu.be/INNKxTAagE4) -- 43 views, Mar 23, 2026 · [Details](details/INNKxTAagE4.md)
-- [W3C Trace Context](https://youtu.be/wyIhJ3LMnRg) -- 398 views, Mar 21, 2026 · [Details](details/wyIhJ3LMnRg.md)
-- [Production-Ready RabbitMQ in Go](https://youtu.be/CXtHwJQphLI) -- 228 views, Mar 19, 2026 · [Details](details/CXtHwJQphLI.md)
+- [W3C Trace Context](https://youtu.be/wyIhJ3LMnRg) -- 406 views, Mar 21, 2026 · [Details](details/wyIhJ3LMnRg.md)
+- [Production-Ready RabbitMQ in Go](https://youtu.be/CXtHwJQphLI) -- 230 views, Mar 19, 2026 · [Details](details/CXtHwJQphLI.md)
 
 ### Security (4 videos)
 
@@ -319,7 +321,7 @@ updated: 2026-12-02
 
 ### Identity & Auth (4 videos)
 
-- [The Rust SPNEGO Hub](https://youtu.be/33odiiNMGzQ) -- 35 views, Jul 3, 2026 · [Details](details/33odiiNMGzQ.md)
+- [The Rust SPNEGO Hub](https://youtu.be/33odiiNMGzQ) -- 36 views, Jul 3, 2026 · [Details](details/33odiiNMGzQ.md)
 - [The Client's Guide to 'ra-token-authority'](https://youtu.be/0NLj8g2hQNk) -- 12 views, Jan 16, 2026 · [Details](details/0NLj8g2hQNk.md)
 - [ra-token-authority](https://youtu.be/0ttrfTfP864) -- 25 views, Jan 16, 2026 · [Details](details/0ttrfTfP864.md)
 - [From Blueprint to Battlefield](https://youtu.be/2kvYb2pVe5o) -- 32 views, Dec 27, 2025 · [Details](details/2kvYb2pVe5o.md)
@@ -331,344 +333,346 @@ updated: 2026-12-02
 
 ### AKS & Networking (2 videos)
 
-- [Networking Fundamentals: 0.0.0.0 vs. 127.0.0.1](https://youtu.be/OeBgces_2_0) -- 249 views, Jul 18, 2026 · [Details](details/OeBgces_2_0.md)
+- [Networking Fundamentals: 0.0.0.0 vs. 127.0.0.1](https://youtu.be/OeBgces_2_0) -- 252 views, Jul 18, 2026 · [Details](details/OeBgces_2_0.md)
 - [Modular Networking Architecture in Rust](https://youtu.be/07aDX5YB-ao) -- 76 views, May 3, 2026 · [Details](details/07aDX5YB-ao.md)
 
 ## All Videos
 
 | # | Title | Views | Published | Link | Detail |
 |---|-------|-------|-----------|------|--------|
-| 1 | Go vs. Rust: The Architectural Decision Guide | 8 | Dec 1, 2026 | [Watch](https://youtu.be/wz7yECSYIh4) | [Wiki](details/wz7yECSYIh4.md) |
-| 2 | Scaling Al Code with Mathematical Rigor | 80 | Nov 29, 2026 | [Watch](https://youtu.be/dnzuFvBCRDQ) | [Wiki](details/dnzuFvBCRDQ.md) |
-| 3 | The Advanced Go Mindset | 88 | Nov 25, 2026 | [Watch](https://youtu.be/xiznZqZX3yw) | [Wiki](details/xiznZqZX3yw.md) |
-| 4 | The Modern Compression Architecture | 165 | Nov 24, 2026 | [Watch](https://youtu.be/HZD0de2MbY4) | [Wiki](details/HZD0de2MbY4.md) |
-| 5 | The Hidden Architecture of Localhost | 16 | Nov 20, 2026 | [Watch](https://youtu.be/AvbeQaGFbRc) | [Wiki](details/AvbeQaGFbRc.md) |
-| 6 | Jiff vs Chrono in Rust | 24 | Nov 19, 2026 | [Watch](https://youtu.be/TieF7B7Eakc) | [Wiki](details/TieF7B7Eakc.md) |
-| 7 | Frontier AI Engineering Playbook | 38 | Nov 17, 2026 | [Watch](https://youtu.be/Ab6T48OMVVk) | [Wiki](details/Ab6T48OMVVk.md) |
-| 8 | Architecting Reliable Asynchronous Microservice | 18 | Nov 15, 2026 | [Watch](https://youtu.be/HNZ_A1B_kTg) | [Wiki](details/HNZ_A1B_kTg.md) |
-| 9 | Rust 1.100.0: The Milestone Release | 205 | Nov 13, 2026 | [Watch](https://youtu.be/mizmm0BAH2w) | [Wiki](details/mizmm0BAH2w.md) |
-| 10 | Architecting the Next Decade of Cross-Platform Development | 43 | Nov 12, 2026 | [Watch](https://youtu.be/NxoqhaK88tU) | [Wiki](details/NxoqhaK88tU.md) |
-| 11 | Modernizing Kubernetes Backend Architecture | 39 | Nov 8, 2026 | [Watch](https://youtu.be/iroupYYGkwg) | [Wiki](details/iroupYYGkwg.md) |
-| 12 | Architecting for Speed | 64 | Nov 4, 2026 | [Watch](https://youtu.be/ckSKHTb-wqw) | [Wiki](details/ckSKHTb-wqw.md) |
-| 13 | The Pragmatic FastAPI Refactoring Playbook | 20 | Oct 30, 2026 | [Watch](https://youtu.be/eT4cwClcQqk) | [Wiki](details/eT4cwClcQqk.md) |
-| 14 | The Al-Powered Visual Workspace | 16 | Oct 29, 2026 | [Watch](https://youtu.be/rk8YpGForDQ) | [Wiki](details/rk8YpGForDQ.md) |
-| 15 | Dynamic Workflows in Azure Functions Hosted Skills | 43 | Oct 28, 2026 | [Watch](https://youtu.be/gbnVdhdxuQY) | [Wiki](details/gbnVdhdxuQY.md) |
-| 16 | Designing Fault-Tolerant Systems | 29 | Oct 27, 2026 | [Watch](https://youtu.be/1r6yG6mMoSQ) | [Wiki](details/1r6yG6mMoSQ.md) |
-| 17 | Flutter Security Hotfix 3 47 8 | 58 | Oct 25, 2026 | [Watch](https://youtu.be/LbWNd9IEbXk) | [Wiki](details/LbWNd9IEbXk.md) |
-| 18 | The Mathematical Blueprint of Artificial Intelligence | 20 | Oct 24, 2026 | [Watch](https://youtu.be/bkKwvzrNbPg) | [Wiki](details/bkKwvzrNbPg.md) |
-| 19 | The Cinnamon Teal Release | 58 | Oct 22, 2026 | [Watch](https://youtu.be/UrRvHqn6twI) | [Wiki](details/UrRvHqn6twI.md) |
-| 20 | Agent Mode in DuckDB v2.0 | 98 | Oct 21, 2026 | [Watch](https://youtu.be/6PnRBvLiQCs) | [Wiki](details/6PnRBvLiQCs.md) |
-| 21 | Architecting Multimodal RAG with EmbeddingGemma 2 | 71 | Oct 18, 2026 | [Watch](https://youtu.be/eJV5hi3dggc) | [Wiki](details/eJV5hi3dggc.md) |
-| 22 | Al Model Formats & Quantization: The Architect's Guide | 109 | Oct 17, 2026 | [Watch](https://youtu.be/vAdV0IhTkd4) | [Wiki](details/vAdV0IhTkd4.md) |
-| 23 | Engineering a Unified Kubernetes Metrics Pipeline | 56 | Oct 14, 2026 | [Watch](https://youtu.be/00gLyK5Wv_4) | [Wiki](details/00gLyK5Wv_4.md) |
-| 24 | The Blueprint of Play | 130 | Oct 13, 2026 | [Watch](https://youtu.be/chd9tO9UIPY) | [Wiki](details/chd9tO9UIPY.md) |
-| 25 | NestJS Production Blueprint | 66 | Oct 11, 2026 | [Watch](https://youtu.be/uAaWmMLGhAE) | [Wiki](details/uAaWmMLGhAE.md) |
-| 26 | The Clippy Configuration Playbook | 114 | Oct 8, 2026 | [Watch](https://youtu.be/FTR76_mdObI) | [Wiki](details/FTR76_mdObI.md) |
-| 27 | Rust for C#/NET Developers | 1.2K | Oct 7, 2026 | [Watch](https://youtu.be/ooFl27dIomY) | [Wiki](details/ooFl27dIomY.md) |
-| 28 | Dual Core Actor Architecture | 42 | Oct 6, 2026 | [Watch](https://youtu.be/70lTdNGjhuk) | [Wiki](details/70lTdNGjhuk.md) |
-| 29 | Math as the Ultimate Systems Optimization Tool | 64 | Oct 3, 2026 | [Watch](https://youtu.be/P_ITPKGLbc4) | [Wiki](details/P_ITPKGLbc4.md) |
-| 30 | Pushing the Boundary of Server Applications with Rust | 211 | Oct 2, 2026 | [Watch](https://youtu.be/O8yq5uB2hXY) | [Wiki](details/O8yq5uB2hXY.md) |
-| 31 | Pastel Sketchbook: 500 Videos. Two Books. One Library. | 144 | Oct 1, 2026 | [Watch](https://youtu.be/CIbmold6mAE) | [Wiki](details/CIbmold6mAE.md) |
-| 32 | Architecting Al Feedback Loops | 96 | Sep 29, 2026 | [Watch](https://youtu.be/gOa8qf9JBEg) | [Wiki](details/gOa8qf9JBEg.md) |
-| 33 | Migrating Enterprise Microservices: Java to Go | 29 | Sep 28, 2026 | [Watch](https://youtu.be/lQrNKSfK1EM) | [Wiki](details/lQrNKSfK1EM.md) |
-| 34 | Mathematics Verified | 520 | Sep 27, 2026 | [Watch](https://youtu.be/vJv79-V9DvA) | [Wiki](details/vJv79-V9DvA.md) |
-| 35 | Integrating symbolic control flows | 49 | Sep 25, 2026 | [Watch](https://youtu.be/usWTuPnEc8M) | [Wiki](details/usWTuPnEc8M.md) |
-| 36 | The 2026 Mobile Architecture Blueprint | 40 | Sep 24, 2026 | [Watch](https://youtu.be/qbnzaHgvFzo) | [Wiki](details/qbnzaHgvFzo.md) |
-| 37 | The 800,000 Line Rewrite | 100 | Sep 23, 2026 | [Watch](https://youtu.be/Pk_elgrthq8) | [Wiki](details/Pk_elgrthq8.md) |
-| 38 | Architecting the Hybrid Al Stack | 13 | Sep 21, 2026 | [Watch](https://youtu.be/g_ywAvwXmW4) | [Wiki](details/g_ywAvwXmW4.md) |
-| 39 | The Blueprint for Al-Augmented Agile | 51 | Sep 20, 2026 | [Watch](https://youtu.be/WCqusmhtteU) | [Wiki](details/WCqusmhtteU.md) |
-| 40 | Building bt-go: A Closed-Loop Architecture | 74 | Sep 19, 2026 | [Watch](https://youtu.be/TqGOuGXb2iU) | [Wiki](details/TqGOuGXb2iU.md) |
-| 41 | The Mathematics of Invisible Intersections | 30 | Sep 16, 2026 | [Watch](https://youtu.be/QJORdrOMpQo) | [Wiki](details/QJORdrOMpQo.md) |
-| 42 | The Architecture of Breathing Room | 25 | Sep 14, 2026 | [Watch](https://youtu.be/UtF4uEmMNQ0) | [Wiki](details/UtF4uEmMNQ0.md) |
-| 43 | The Modern Architect's Blueprint | 90 | Sep 13, 2026 | [Watch](https://youtu.be/oGI2VjtqZ4w) | [Wiki](details/oGI2VjtqZ4w.md) |
-| 44 | Transitioning to Go | 65 | Sep 12, 2026 | [Watch](https://youtu.be/y31idN_ZC0Q) | [Wiki](details/y31idN_ZC0Q.md) |
-| 45 | The Architecture of KataGo | 159 | Sep 10, 2026 | [Watch](https://youtu.be/sSIDBOrX_Ig) | [Wiki](details/sSIDBOrX_Ig.md) |
-| 46 | The Architecture of Autonomous Data | 98 | Sep 9, 2026 | [Watch](https://youtu.be/6NSzUlsyqsw) | [Wiki](details/6NSzUlsyqsw.md) |
-| 47 | Digital Transformation 2.0 | 84 | Sep 3, 2026 | [Watch](https://youtu.be/pnbcAqCaKh0) | [Wiki](details/pnbcAqCaKh0.md) |
-| 48 | htmx 4.0.0 | 1.2K | Aug 29, 2026 | [Watch](https://youtu.be/Au6GKyflvGk) | [Wiki](details/Au6GKyflvGk.md) |
-| 49 | Governing Al Agents in Enterprise .NET Development | 20 | Aug 23, 2026 | [Watch](https://youtu.be/A6hH4t9MaSQ) | [Wiki](details/A6hH4t9MaSQ.md) |
-| 50 | The Pragmatic Architect's Guide to Rust | 704 | Aug 22, 2026 | [Watch](https://youtu.be/sp6S1kH6EnM) | [Wiki](details/sp6S1kH6EnM.md) |
-| 51 | Go 1.27: Future-Proofing the Foundation | 428 | Aug 20, 2026 | [Watch](https://youtu.be/g0b4WhDKyE8) | [Wiki](details/g0b4WhDKyE8.md) |
-| 52 | SpaceWasm: Executing WebAssembly in deep space environments | 48 | Aug 18, 2026 | [Watch](https://youtu.be/NuAqkcx6u-U) | [Wiki](details/NuAqkcx6u-U.md) |
-| 53 | DwarfStar DS4 Technical Architecture | 99 | Aug 14, 2026 | [Watch](https://youtu.be/nSMpZpj6Jzc) | [Wiki](details/nSMpZpj6Jzc.md) |
-| 54 | Modular Playbook for Vertical Project Delivery | 10 | Aug 11, 2026 | [Watch](https://youtu.be/TErzICEXwRQ) | [Wiki](details/TErzICEXwRQ.md) |
-| 55 | Parallel Agents in Zed | 371 | Aug 4, 2026 | [Watch](https://youtu.be/0wth_46Vtmo) | [Wiki](details/0wth_46Vtmo.md) |
-| 56 | The Engine of a Modern Task Runner | 111 | Aug 1, 2026 | [Watch](https://youtu.be/sMo3KnNup34) | [Wiki](details/sMo3KnNup34.md) |
-| 57 | Transcontinental Data Migration | 38 | Jul 26, 2026 | [Watch](https://youtu.be/lXwe6xeFmAE) | [Wiki](details/lXwe6xeFmAE.md) |
-| 58 | Architecting Intelligence | 14 | Jul 24, 2026 | [Watch](https://youtu.be/BCBRMUO54p8) | [Wiki](details/BCBRMUO54p8.md) |
-| 59 | The Performance Paradigm | 35 | Jul 20, 2026 | [Watch](https://youtu.be/2cuMV05Fang) | [Wiki](details/2cuMV05Fang.md) |
-| 60 | Networking Fundamentals: 0.0.0.0 vs. 127.0.0.1 | 249 | Jul 18, 2026 | [Watch](https://youtu.be/OeBgces_2_0) | [Wiki](details/OeBgces_2_0.md) |
-| 61 | Synthesizing Gleam Syntax with Rust Performance | 36 | Jul 15, 2026 | [Watch](https://youtu.be/DTb0syknVSQ) | [Wiki](details/DTb0syknVSQ.md) |
-| 62 | Flattening the Hierarchy | 20 | Jul 13, 2026 | [Watch](https://youtu.be/RvgI3oEThcA) | [Wiki](details/RvgI3oEThcA.md) |
-| 63 | Mastering Flutter Layouts | 37 | Jul 12, 2026 | [Watch](https://youtu.be/OTE2dxAJkWg) | [Wiki](details/OTE2dxAJkWg.md) |
-| 64 | Architecting Enterprise Al Agents | 58 | Jul 11, 2026 | [Watch](https://youtu.be/zoT6ifQjXvQ) | [Wiki](details/zoT6ifQjXvQ.md) |
-| 65 | Cross-Runtime Development with Rust and napi-rs | 93 | Jul 10, 2026 | [Watch](https://youtu.be/97zSu6wYF5w) | [Wiki](details/97zSu6wYF5w.md) |
-| 66 | The Confluent Systems Master Plan | 69 | Jul 9, 2026 | [Watch](https://youtu.be/J6dRkXZhnIQ) | [Wiki](details/J6dRkXZhnIQ.md) |
-| 67 | The Digital Twin Blueprint | 56 | Jul 4, 2026 | [Watch](https://youtu.be/ykqWNyj1fHM) | [Wiki](details/ykqWNyj1fHM.md) |
-| 68 | The Rust SPNEGO Hub | 35 | Jul 3, 2026 | [Watch](https://youtu.be/33odiiNMGzQ) | [Wiki](details/33odiiNMGzQ.md) |
-| 69 | RB Simulation Architecture | 8 | Jun 30, 2026 | [Watch](https://youtu.be/AbCc2yfz2uw) | [Wiki](details/AbCc2yfz2uw.md) |
-| 70 | The Rust Robotics Paradigm | 228 | Jun 27, 2026 | [Watch](https://youtu.be/gPnrk5TNKWg) | [Wiki](details/gPnrk5TNKWg.md) |
-| 71 | The Anatomy of a Modern Robot | 50 | Jun 24, 2026 | [Watch](https://youtu.be/7ygjuzLkdTE) | [Wiki](details/7ygjuzLkdTE.md) |
-| 72 | Architecture Blueprint: tn-svs | 10 | Jun 23, 2026 | [Watch](https://youtu.be/o3ba6XdMQA0) | [Wiki](details/o3ba6XdMQA0.md) |
-| 73 | Clean Architecture in Angular | 72 | Jun 23, 2026 | [Watch](https://youtu.be/RJGNh8L-8rw) | [Wiki](details/RJGNh8L-8rw.md) |
-| 74 | Building Autonomous Agents with the Antigravity SDK | 401 | Jun 22, 2026 | [Watch](https://youtu.be/4q9gLzti6Lk) | [Wiki](details/4q9gLzti6Lk.md) |
-| 75 | The Universal Engine for LLM Inference | 100 | Jun 21, 2026 | [Watch](https://youtu.be/OKXt-PJUuzE) | [Wiki](details/OKXt-PJUuzE.md) |
-| 76 | Mapping the NVIDIA CUDA Library Ecosystem | 36 | Jun 20, 2026 | [Watch](https://youtu.be/9tiUYnQL_y0) | [Wiki](details/9tiUYnQL_y0.md) |
-| 77 | SlideVoice Studio CLI Architecture | 14 | Jun 19, 2026 | [Watch](https://youtu.be/ISLXOiFqC50) | [Wiki](details/ISLXOiFqC50.md) |
-| 78 | The Agent-First Paradigm | 22 | Jun 17, 2026 | [Watch](https://youtu.be/ElxPa5vX9Kc) | [Wiki](details/ElxPa5vX9Kc.md) |
-| 79 | High-Performance Compute Meets Developer Ergonomics | 92 | Jun 15, 2026 | [Watch](https://youtu.be/Z_TABCzmoQ0) | [Wiki](details/Z_TABCzmoQ0.md) |
-| 80 | The End of the Functional Programming Tax | 79 | Jun 14, 2026 | [Watch](https://youtu.be/240fOdSvnpk) | [Wiki](details/240fOdSvnpk.md) |
-| 81 | The PyTorch Architecture Blueprint | 85 | Jun 13, 2026 | [Watch](https://youtu.be/KXx_6BhzOFE) | [Wiki](details/KXx_6BhzOFE.md) |
-| 82 | The AI Copilot Era Equation | 53 | Jun 10, 2026 | [Watch](https://youtu.be/xwEN7oZFvdw) | [Wiki](details/xwEN7oZFvdw.md) |
-| 83 | Quinn: A Pure-Rust QUIC Protocol Implementation | 158 | Jun 9, 2026 | [Watch](https://youtu.be/fWuJSwkdH6I) | [Wiki](details/fWuJSwkdH6I.md) |
-| 84 | rt-ado-ci-cd Operations and Architecture | 9 | Jun 8, 2026 | [Watch](https://youtu.be/s6wmtsAWvCw) | [Wiki](details/s6wmtsAWvCw.md) |
-| 85 | temporal-chain: Architecture & Design | 30 | Jun 6, 2026 | [Watch](https://youtu.be/cuA7G01T7_U) | [Wiki](details/cuA7G01T7_U.md) |
-| 86 | Architecting Ledger Systems in Rust | 56 | Jun 5, 2026 | [Watch](https://youtu.be/3jMQWDNqsro) | [Wiki](details/3jMQWDNqsro.md) |
-| 87 | SlideVoice Studio Swift | 40 | Jun 4, 2026 | [Watch](https://youtu.be/r1rhrISQXeA) | [Wiki](details/r1rhrISQXeA.md) |
-| 88 | Architecting the Next-Generation Enterprise | 20 | Jun 4, 2026 | [Watch](https://youtu.be/XHQGmyffO-s) | [Wiki](details/XHQGmyffO-s.md) |
-| 89 | The Architecture of Serde | 63 | Jun 3, 2026 | [Watch](https://youtu.be/SNgYSLZ2Ck4) | [Wiki](details/SNgYSLZ2Ck4.md) |
-| 90 | Copilot-Backed Code Review Architecture | 21 | Jun 2, 2026 | [Watch](https://youtu.be/JMk8y25qo2M) | [Wiki](details/JMk8y25qo2M.md) |
-| 91 | Why uv, ruff, and ty are mandatory | 160 | Jun 2, 2026 | [Watch](https://youtu.be/i8wjbDfxZTY) | [Wiki](details/i8wjbDfxZTY.md) |
-| 92 | Persona Modeling Architecture | 26 | Jun 1, 2026 | [Watch](https://youtu.be/uiU9K1hIQBo) | [Wiki](details/uiU9K1hIQBo.md) |
-| 93 | Deconstructing the Bridge | 26 | Jun 1, 2026 | [Watch](https://youtu.be/JNHxVHyzWdE) | [Wiki](details/JNHxVHyzWdE.md) |
-| 94 | Building Dynamic Al Interfaces with GenUl | 126 | May 31, 2026 | [Watch](https://youtu.be/CqBZBJTAo3I) | [Wiki](details/CqBZBJTAo3I.md) |
-| 95 | Migrating to SolidJS 2.0 | 632 | May 30, 2026 | [Watch](https://youtu.be/L4YBdUVCFd4) | [Wiki](details/L4YBdUVCFd4.md) |
-| 96 | Rust 1.96 Ecosystem Release | 62 | May 30, 2026 | [Watch](https://youtu.be/cDNqrUa260k) | [Wiki](details/cDNqrUa260k.md) |
-| 97 | Architecting a Modern Robocode Engine | 77 | May 29, 2026 | [Watch](https://youtu.be/d3JxtD__-L0) | [Wiki](details/d3JxtD__-L0.md) |
-| 98 | A Desktop-First Export Strategy for SlideVoice Studio | 32 | May 29, 2026 | [Watch](https://youtu.be/78hLFt3_Gh4) | [Wiki](details/78hLFt3_Gh4.md) |
-| 99 | The GitHub Copilot SDK Blueprint | 145 | May 28, 2026 | [Watch](https://youtu.be/Jf1VkCXsmwU) | [Wiki](details/Jf1VkCXsmwU.md) |
-| 100 | The Architecture of a Virtual Voice | 19 | May 27, 2026 | [Watch](https://youtu.be/aQpGQClZSvc) | [Wiki](details/aQpGQClZSvc.md) |
-| 101 | Bumble: A Universal Userspace Bluetooth Stack | 71 | May 27, 2026 | [Watch](https://youtu.be/7LynLmseNRk) | [Wiki](details/7LynLmseNRk.md) |
-| 102 | The Architecture of Space and Time | 34 | May 26, 2026 | [Watch](https://youtu.be/3ONqqMoLy0s) | [Wiki](details/3ONqqMoLy0s.md) |
-| 103 | Local Change Data Capture at Scale | 26 | May 26, 2026 | [Watch](https://youtu.be/FIelcuTti-I) | [Wiki](details/FIelcuTti-I.md) |
-| 104 | Architecting Modern JavaScript Modules | 25 | May 25, 2026 | [Watch](https://youtu.be/Fqokr0P2_ag) | [Wiki](details/Fqokr0P2_ag.md) |
-| 105 | Architecting Al in Software Engineering | 80 | May 25, 2026 | [Watch](https://youtu.be/yXZnBtdDTFk) | [Wiki](details/yXZnBtdDTFk.md) |
-| 106 | svs-cli: 10 Critical Things | 15 | May 24, 2026 | [Watch](https://youtu.be/S3Vc_R-HezY) | [Wiki](details/S3Vc_R-HezY.md) |
-| 107 | Guiding Al to Build the Modern Web | 132 | May 24, 2026 | [Watch](https://youtu.be/nwAdb-PyRlo) | [Wiki](details/nwAdb-PyRlo.md) |
-| 108 | The pkg.go.dev API | 20 | May 23, 2026 | [Watch](https://youtu.be/zWuFvi-0Go4) | [Wiki](details/zWuFvi-0Go4.md) |
-| 109 | The Burn Book App Architecture | 22 | May 23, 2026 | [Watch](https://youtu.be/TpyKC8_30xs) | [Wiki](details/TpyKC8_30xs.md) |
-| 110 | AX: The Distributed Agent Runtime | 97 | May 23, 2026 | [Watch](https://youtu.be/xiTVDbJscik) | [Wiki](details/xiTVDbJscik.md) |
-| 111 | Architecting Local Legal Embeddings | 39 | May 22, 2026 | [Watch](https://youtu.be/V6Ru7YYLneE) | [Wiki](details/V6Ru7YYLneE.md) |
-| 112 | The Burn Book | 41 | May 21, 2026 | [Watch](https://youtu.be/B7MMdnv3y1M) | [Wiki](details/B7MMdnv3y1M.md) |
-| 113 | The Architecture of tracel-ai/models | 22 | May 20, 2026 | [Watch](https://youtu.be/kSQtbPEtDkY) | [Wiki](details/kSQtbPEtDkY.md) |
-| 114 | Blueprinting Machine Learning in Rust | 47 | May 20, 2026 | [Watch](https://youtu.be/KR188eZ9gRE) | [Wiki](details/KR188eZ9gRE.md) |
-| 115 | From 0 to N-Dimensions | 44 | May 19, 2026 | [Watch](https://youtu.be/6M76N3jhh1Q) | [Wiki](details/6M76N3jhh1Q.md) |
-| 116 | Mastering Machine Learning in Rust | 170 | May 19, 2026 | [Watch](https://youtu.be/htpvlYnX77w) | [Wiki](details/htpvlYnX77w.md) |
-| 117 | Async 1/0 in Zig 0.16, Today | 410 | May 17, 2026 | [Watch](https://youtu.be/jrD_LGNsJXM) | [Wiki](details/jrD_LGNsJXM.md) |
-| 118 | SlideVoice Studio Desktop Shell Architecture | 37 | May 17, 2026 | [Watch](https://youtu.be/ytA6gw6Tgaw) | [Wiki](details/ytA6gw6Tgaw.md) |
-| 119 | The Anatomy of Modern Text | 48 | May 17, 2026 | [Watch](https://youtu.be/bAoDvQgmGjM) | [Wiki](details/bAoDvQgmGjM.md) |
-| 120 | The Blueprint of Reactivity | 32 | May 16, 2026 | [Watch](https://youtu.be/Gy-ky1pAF0U) | [Wiki](details/Gy-ky1pAF0U.md) |
-| 121 | Architecting Network Layers with Dio | 27 | May 16, 2026 | [Watch](https://youtu.be/BhzeYd4aqOQ) | [Wiki](details/BhzeYd4aqOQ.md) |
-| 122 | The Tokio Architecture Blueprint | 75 | May 15, 2026 | [Watch](https://youtu.be/9HUPNhA3OrI) | [Wiki](details/9HUPNhA3OrI.md) |
-| 123 | Integrating LanceDB & Defining Data Engine Roles | 15 | May 15, 2026 | [Watch](https://youtu.be/i2YEYgVx0AA) | [Wiki](details/i2YEYgVx0AA.md) |
-| 124 | The Architectural Blueprint of Apache DataFusion | 70 | May 14, 2026 | [Watch](https://youtu.be/ZbZdm5Opbno) | [Wiki](details/ZbZdm5Opbno.md) |
-| 125 | Building the Multimodal Al Lakehouse | 26 | May 14, 2026 | [Watch](https://youtu.be/n9Ebc-0E478) | [Wiki](details/n9Ebc-0E478.md) |
-| 126 | SQLx | 79 | May 13, 2026 | [Watch](https://youtu.be/uz8nmkTPEpg) | [Wiki](details/uz8nmkTPEpg.md) |
-| 127 | Diagnostic Guide to Computer Vision Feature Detection | 35 | May 11, 2026 | [Watch](https://youtu.be/AvysIjFrTEw) | [Wiki](details/AvysIjFrTEw.md) |
-| 128 | OpenCV Library Architecture and Capabilities | 59 | May 11, 2026 | [Watch](https://youtu.be/ZfAc2pqcS-4) | [Wiki](details/ZfAc2pqcS-4.md) |
-| 129 | Inside the Typst Compiler Engine | 237 | May 10, 2026 | [Watch](https://youtu.be/B81dHVYOYJA) | [Wiki](details/B81dHVYOYJA.md) |
-| 130 | The ONNX Ecosystem | 65 | May 10, 2026 | [Watch](https://youtu.be/Qi_vpz_5j7g) | [Wiki](details/Qi_vpz_5j7g.md) |
-| 131 | Candle: A Minimalist Framework for Serverless ML Inference | 181 | May 9, 2026 | [Watch](https://youtu.be/8PaVKQoDReY) | [Wiki](details/8PaVKQoDReY.md) |
-| 132 | Engineering Al Agent Mastery with Waza | 582 | May 9, 2026 | [Watch](https://youtu.be/jOw6d5zH658) | [Wiki](details/jOw6d5zH658.md) |
-| 133 | Building the Unified Rust Backend | 771 | May 9, 2026 | [Watch](https://youtu.be/qAHyv6G3a7M) | [Wiki](details/qAHyv6G3a7M.md) |
-| 134 | Burn: The Rust Deep Learning Framework | 2.1K | May 8, 2026 | [Watch](https://youtu.be/_bFOZ51Q55Y) | [Wiki](details/_bFOZ51Q55Y.md) |
-| 135 | rr-mailtrap: The Developer's SMTP Sandbox | 28 | May 8, 2026 | [Watch](https://youtu.be/SuuZW_fuEFc) | [Wiki](details/SuuZW_fuEFc.md) |
-| 136 | The Prisma Ecosystem Architecture | 17 | May 8, 2026 | [Watch](https://youtu.be/LnJbrb0EUaE) | [Wiki](details/LnJbrb0EUaE.md) |
-| 137 | The Architecture of Sequelize | 25 | May 8, 2026 | [Watch](https://youtu.be/ZUINk3dp9eA) | [Wiki](details/ZUINk3dp9eA.md) |
-| 138 | The Evolution of File Detection | 49 | May 7, 2026 | [Watch](https://youtu.be/85pyYZFJ6_s) | [Wiki](details/85pyYZFJ6_s.md) |
-| 139 | TigerStyle: The Architecture of Elegance | 66 | May 5, 2026 | [Watch](https://youtu.be/eJlXFaZNP6g) | [Wiki](details/eJlXFaZNP6g.md) |
-| 140 | The Architect's ORM Blueprint | 40 | May 5, 2026 | [Watch](https://youtu.be/E30riOZ-YVo) | [Wiki](details/E30riOZ-YVo.md) |
-| 141 | Architecture Review: tn-file-upload | 32 | May 4, 2026 | [Watch](https://youtu.be/UOOkDh4RUbE) | [Wiki](details/UOOkDh4RUbE.md) |
-| 142 | The NestJS Architecture Blueprint | 56 | May 4, 2026 | [Watch](https://youtu.be/173Y2uPljgo) | [Wiki](details/173Y2uPljgo.md) |
-| 143 | The Echo Web Framework | 52 | May 3, 2026 | [Watch](https://youtu.be/QOYXBkMcnYk) | [Wiki](details/QOYXBkMcnYk.md) |
-| 144 | Tracing Asynchronous Rust | 135 | May 3, 2026 | [Watch](https://youtu.be/d1MH4nza95g) | [Wiki](details/d1MH4nza95g.md) |
-| 145 | Modular Networking Architecture in Rust | 76 | May 3, 2026 | [Watch](https://youtu.be/07aDX5YB-ao) | [Wiki](details/07aDX5YB-ao.md) |
-| 146 | Hyper: The Foundation of Fast HTTP in Rust | 124 | May 2, 2026 | [Watch](https://youtu.be/DwAOCljoNoc) | [Wiki](details/DwAOCljoNoc.md) |
-| 147 | Architecting with Tonic | 172 | May 2, 2026 | [Watch](https://youtu.be/90hw9qwXbbw) | [Wiki](details/90hw9qwXbbw.md) |
-| 148 | The Axum Web Framework | 112 | May 1, 2026 | [Watch](https://youtu.be/J4iGUAXcAOA) | [Wiki](details/J4iGUAXcAOA.md) |
-| 149 | The Compensating Transaction Pattern | 59 | Apr 30, 2026 | [Watch](https://youtu.be/xlwu0YwE3_Q) | [Wiki](details/xlwu0YwE3_Q.md) |
-| 150 | The Push Architecture Blueprint | 46 | Apr 30, 2026 | [Watch](https://youtu.be/oqi_jJl3tAQ) | [Wiki](details/oqi_jJl3tAQ.md) |
-| 151 | The Architecture of Similarity | 30 | Apr 29, 2026 | [Watch](https://youtu.be/GERT8PoS9Qk) | [Wiki](details/GERT8PoS9Qk.md) |
-| 152 | The Strangler Fig Pattern | 189 | Apr 28, 2026 | [Watch](https://youtu.be/4aAyFYemYD8) | [Wiki](details/4aAyFYemYD8.md) |
-| 153 | Agent Skills for Dart | 55 | Apr 28, 2026 | [Watch](https://youtu.be/i1HT5UIccTs) | [Wiki](details/i1HT5UIccTs.md) |
-| 154 | The Architecture of Systemic Decoupling | 64 | Apr 27, 2026 | [Watch](https://youtu.be/R3n8UxyD7mc) | [Wiki](details/R3n8UxyD7mc.md) |
-| 155 | Architecting the Next Evolution of the Local Database | 134 | Apr 27, 2026 | [Watch](https://youtu.be/EWwk29GzHgg) | [Wiki](details/EWwk29GzHgg.md) |
-| 156 | From Louvain to Leiden | 298 | Apr 26, 2026 | [Watch](https://youtu.be/BQ4wab0UtLg) | [Wiki](details/BQ4wab0UtLg.md) |
-| 157 | Design for Deletion | 162 | Apr 25, 2026 | [Watch](https://youtu.be/yAeM2vpPWeM) | [Wiki](details/yAeM2vpPWeM.md) |
-| 158 | TanStack Al Composes the Modern Audio Stack | 68 | Apr 25, 2026 | [Watch](https://youtu.be/xvqZFPf5X60) | [Wiki](details/xvqZFPf5X60.md) |
-| 159 | Machine Learning Systems | 177 | Apr 24, 2026 | [Watch](https://youtu.be/fNN88ZXWYKU) | [Wiki](details/fNN88ZXWYKU.md) |
-| 160 | The Microservices Communication Playbook | 132 | Apr 24, 2026 | [Watch](https://youtu.be/L9ypC5863yA) | [Wiki](details/L9ypC5863yA.md) |
-| 161 | The Agentic Future | 67 | Apr 24, 2026 | [Watch](https://youtu.be/z_W9dX6fliM) | [Wiki](details/z_W9dX6fliM.md) |
-| 162 | Rusty Object Notation (RON) | 205 | Apr 24, 2026 | [Watch](https://youtu.be/NhYb7QkBdMs) | [Wiki](details/NhYb7QkBdMs.md) |
-| 163 | The 10k LOC Sweet Spot | 19 | Apr 21, 2026 | [Watch](https://youtu.be/pgTCcVO4gfg) | [Wiki](details/pgTCcVO4gfg.md) |
-| 164 | ZMD Architecture & Evolution | 47 | Apr 21, 2026 | [Watch](https://youtu.be/xkHQhOgapfY) | [Wiki](details/xkHQhOgapfY.md) |
-| 165 | hexcap: Elevating Terminal Packet Capture | 64 | Apr 20, 2026 | [Watch](https://youtu.be/FM6zp63maS8) | [Wiki](details/FM6zp63maS8.md) |
-| 166 | Packet Capture Fundamentals | 48 | Apr 20, 2026 | [Watch](https://youtu.be/vtzEOYX_8k8) | [Wiki](details/vtzEOYX_8k8.md) |
-| 167 | Emacs Architecture, Neovim Philosophy | 307 | Apr 19, 2026 | [Watch](https://youtu.be/wKzz0jKiScM) | [Wiki](details/wKzz0jKiScM.md) |
-| 168 | Pastel Market: Engineering a Unified Terminal Workspace | 43 | Apr 19, 2026 | [Watch](https://youtu.be/feWjiYzQQ-k) | [Wiki](details/feWjiYzQQ-k.md) |
-| 169 | Emulating the Server Push | 17 | Apr 19, 2026 | [Watch](https://youtu.be/wZC8NL32yfg) | [Wiki](details/wZC8NL32yfg.md) |
-| 170 | Rust 1.95.0 | 276 | Apr 18, 2026 | [Watch](https://youtu.be/izLrX-02IQk) | [Wiki](details/izLrX-02IQk.md) |
-| 171 | Flutter Web Explained | 36 | Apr 18, 2026 | [Watch](https://youtu.be/q-6cUColzQQ) | [Wiki](details/q-6cUColzQQ.md) |
-| 172 | Mastering Go Pointers | 79 | Apr 17, 2026 | [Watch](https://youtu.be/VHuQi_1t5qQ) | [Wiki](details/VHuQi_1t5qQ.md) |
-| 173 | A Compiler, Not a Renderer | 159 | Apr 17, 2026 | [Watch](https://youtu.be/E8f87EV4k3A) | [Wiki](details/E8f87EV4k3A.md) |
-| 174 | The Evolution of RFCs in the Al Era | 36 | Apr 16, 2026 | [Watch](https://youtu.be/lsjfczYFBeQ) | [Wiki](details/lsjfczYFBeQ.md) |
-| 175 | OpenFeature: The Standard for Feature Flagging | 55 | Apr 16, 2026 | [Watch](https://youtu.be/X65YHZUnFq0) | [Wiki](details/X65YHZUnFq0.md) |
-| 176 | Beyond the Ratio | 13 | Apr 14, 2026 | [Watch](https://youtu.be/Qg6vQrmCilg) | [Wiki](details/Qg6vQrmCilg.md) |
-| 177 | The Local SOTA Engine for Your Digital Brain | 63 | Apr 13, 2026 | [Watch](https://youtu.be/j8lMpSezavQ) | [Wiki](details/j8lMpSezavQ.md) |
-| 178 | The Center Has a Bias | 38 | Apr 13, 2026 | [Watch](https://youtu.be/a1hIA6KQUFE) | [Wiki](details/a1hIA6KQUFE.md) |
-| 179 | Book-Finder Architecture | 32 | Apr 12, 2026 | [Watch](https://youtu.be/tyR8SdHpOeY) | [Wiki](details/tyR8SdHpOeY.md) |
-| 180 | The Illusion of Design | 38 | Apr 11, 2026 | [Watch](https://youtu.be/-tZGlR8Zztg) | [Wiki](details/-tZGlR8Zztg.md) |
-| 181 | zig-lottie: Compiling Motion | 85 | Apr 11, 2026 | [Watch](https://youtu.be/QC-vaMcjq3M) | [Wiki](details/QC-vaMcjq3M.md) |
-| 182 | The Calculus of ALOHA Networks | 85 | Apr 10, 2026 | [Watch](https://youtu.be/s585HlqiyMQ) | [Wiki](details/s585HlqiyMQ.md) |
-| 183 | The Programmer's Guide to Essential RFCs | 116 | Apr 10, 2026 | [Watch](https://youtu.be/LackTxguXFg) | [Wiki](details/LackTxguXFg.md) |
-| 184 | Agent Skills for Flutter | 1.4K | Apr 10, 2026 | [Watch](https://youtu.be/TEGFwsAcxK8) | [Wiki](details/TEGFwsAcxK8.md) |
-| 185 | The LLM Wiki Paradigm | 3.0K | Apr 9, 2026 | [Watch](https://youtu.be/BzvpasWYESU) | [Wiki](details/BzvpasWYESU.md) |
-| 186 | Leetgo | 67 | Apr 9, 2026 | [Watch](https://youtu.be/MuDJGnGTn3k) | [Wiki](details/MuDJGnGTn3k.md) |
-| 187 | The 2026 Change Data Capture Blueprint | 33 | Apr 8, 2026 | [Watch](https://youtu.be/am9FvNiJ24M) | [Wiki](details/am9FvNiJ24M.md) |
-| 188 | RFC 862 and the Echo Protocol | 43 | Apr 7, 2026 | [Watch](https://youtu.be/ea5lpF3RyzE) | [Wiki](details/ea5lpF3RyzE.md) |
-| 189 | Building Production-Grade RabbitMQ in Go | 103 | Apr 6, 2026 | [Watch](https://youtu.be/IYfTi_HNDl4) | [Wiki](details/IYfTi_HNDl4.md) |
-| 190 | The Rules and The Rebellion | 35 | Apr 6, 2026 | [Watch](https://youtu.be/dDtVuJXVYJk) | [Wiki](details/dDtVuJXVYJk.md) |
-| 191 | Stitch Agent Skills | 308 | Apr 5, 2026 | [Watch](https://youtu.be/fv61JXUCbeo) | [Wiki](details/fv61JXUCbeo.md) |
-| 192 | The Open Market of Al Coding | 98 | Apr 5, 2026 | [Watch](https://youtu.be/T-NdEF6btbg) | [Wiki](details/T-NdEF6btbg.md) |
-| 193 | Building vibe-rust | 70 | Apr 4, 2026 | [Watch](https://youtu.be/BT08SXPvV6U) | [Wiki](details/BT08SXPvV6U.md) |
-| 194 | Reasoning Under Uncertainty | 162 | Apr 3, 2026 | [Watch](https://youtu.be/z2SA6P7WNoc) | [Wiki](details/z2SA6P7WNoc.md) |
-| 195 | The Zero-Copy Architecture | 4.6K | Apr 3, 2026 | [Watch](https://youtu.be/54lO6XE-AeQ) | [Wiki](details/54lO6XE-AeQ.md) |
-| 196 | Architecting the Autonomous Enterprise | 26 | Apr 2, 2026 | [Watch](https://youtu.be/YoIXlqspLWE) | [Wiki](details/YoIXlqspLWE.md) |
-| 197 | The Transport Revolution: Deconstructing HTTP/3 | 212 | Apr 1, 2026 | [Watch](https://youtu.be/JWeu5aqAkR0) | [Wiki](details/JWeu5aqAkR0.md) |
-| 198 | Reed: The Modern Terminal File Viewer | 156 | Mar 30, 2026 | [Watch](https://youtu.be/oUTf9j6fWJo) | [Wiki](details/oUTf9j6fWJo.md) |
-| 199 | Building with Gemini: The Unified Ecosystem | 56 | Mar 29, 2026 | [Watch](https://youtu.be/Y0DQGVALb7I) | [Wiki](details/Y0DQGVALb7I.md) |
-| 200 | Dismantling the Agile Epic | 46 | Mar 29, 2026 | [Watch](https://youtu.be/4i-ruNPOtB4) | [Wiki](details/4i-ruNPOtB4.md) |
-| 201 | Architectural Principles of Fearless Concurrency | 52 | Mar 28, 2026 | [Watch](https://youtu.be/F59lTcC6xJ0) | [Wiki](details/F59lTcC6xJ0.md) |
-| 202 | Architectural Evolution of a Vision Tool | 53 | Mar 28, 2026 | [Watch](https://youtu.be/Qv9X3ZY474U) | [Wiki](details/Qv9X3ZY474U.md) |
-| 203 | Generative Al at Scale | 14 | Mar 27, 2026 | [Watch](https://youtu.be/uU46ltIELqk) | [Wiki](details/uU46ltIELqk.md) |
-| 204 | Writing Modern Go in the Age of Al | 197 | Mar 26, 2026 | [Watch](https://youtu.be/Z90u9EVf4M4) | [Wiki](details/Z90u9EVf4M4.md) |
-| 205 | Advancing Go Garbage Collection with Green Tea | 251 | Mar 24, 2026 | [Watch](https://youtu.be/yCJDmGrk8sM) | [Wiki](details/yCJDmGrk8sM.md) |
-| 206 | zig-duckdb-ext | 71 | Mar 24, 2026 | [Watch](https://youtu.be/ymYtSum-2qc) | [Wiki](details/ymYtSum-2qc.md) |
-| 207 | Resilient Asynchronous Systems in Go | 43 | Mar 23, 2026 | [Watch](https://youtu.be/INNKxTAagE4) | [Wiki](details/INNKxTAagE4.md) |
-| 208 | Reins: The Framework for Al-Assisted Development | 85 | Mar 23, 2026 | [Watch](https://youtu.be/zrP3muXzQX4) | [Wiki](details/zrP3muXzQX4.md) |
-| 209 | Dial9 Demo - Deep Observability in Async Rust | 156 | Mar 22, 2026 | [Watch](https://youtu.be/vep9hSKc9I0) | [Wiki](details/vep9hSKc9I0.md) |
-| 210 | W3C Trace Context | 398 | Mar 21, 2026 | [Watch](https://youtu.be/wyIhJ3LMnRg) | [Wiki](details/wyIhJ3LMnRg.md) |
-| 211 | The Geometry of Light | 30 | Mar 21, 2026 | [Watch](https://youtu.be/_mwtz_8lBWc) | [Wiki](details/_mwtz_8lBWc.md) |
-| 212 | The Flight Recorder for Tokio | 35 | Mar 20, 2026 | [Watch](https://youtu.be/lY5TU8qHduM) | [Wiki](details/lY5TU8qHduM.md) |
-| 213 | Beat - Anatomy of a Real-Time Visualizer | 28 | Mar 20, 2026 | [Watch](https://youtu.be/lin_ycbQGtE) | [Wiki](details/lin_ycbQGtE.md) |
-| 214 | Production-Ready RabbitMQ in Go | 228 | Mar 19, 2026 | [Watch](https://youtu.be/CXtHwJQphLI) | [Wiki](details/CXtHwJQphLI.md) |
-| 215 | Bevy-Demo | 316 | Mar 18, 2026 | [Watch](https://youtu.be/_zJ3_d1CODg) | [Wiki](details/_zJ3_d1CODg.md) |
-| 216 | How to Kill the Code Review | 146 | Mar 18, 2026 | [Watch](https://youtu.be/0HEqwk9UMOc) | [Wiki](details/0HEqwk9UMOc.md) |
-| 217 | Rebalancing the SDLC in the Al Era | 21 | Mar 17, 2026 | [Watch](https://youtu.be/Z98SHl4nSFI) | [Wiki](details/Z98SHl4nSFI.md) |
-| 218 | Building with Genkit Dart | 81 | Mar 15, 2026 | [Watch](https://youtu.be/FOkG5ScxU88) | [Wiki](details/FOkG5ScxU88.md) |
-| 219 | Serverless Analytics with DuckDB & Python | 110 | Mar 14, 2026 | [Watch](https://youtu.be/ZBW6YozOu78) | [Wiki](details/ZBW6YozOu78.md) |
-| 220 | The Modern Al/BI Developer's Toolkit | 22 | Mar 14, 2026 | [Watch](https://youtu.be/gu-5cim8mpA) | [Wiki](details/gu-5cim8mpA.md) |
-| 221 | zig-twitter: Anatomy of a Hybrid Terminal Client | 43 | Mar 14, 2026 | [Watch](https://youtu.be/a2kADxV0kBM) | [Wiki](details/a2kADxV0kBM.md) |
-| 222 | Announcing Genkit Dart | 77 | Mar 13, 2026 | [Watch](https://youtu.be/2iIi1H9V-Hg) | [Wiki](details/2iIi1H9V-Hg.md) |
-| 223 | Isolating Observability in Go | 18 | Mar 12, 2026 | [Watch](https://youtu.be/xfOATs8ncLM) | [Wiki](details/xfOATs8ncLM.md) |
-| 224 | Mastering Comprehensive Rust | 76 | Mar 11, 2026 | [Watch](https://youtu.be/DIMW-iHlDxE) | [Wiki](details/DIMW-iHlDxE.md) |
-| 225 | The Pragmatic Go Developer | 45 | Mar 10, 2026 | [Watch](https://youtu.be/oxNF_GNuWpE) | [Wiki](details/oxNF_GNuWpE.md) |
-| 226 | Pathways Over Tools | 19 | Mar 9, 2026 | [Watch](https://youtu.be/84M1mVL0cjo) | [Wiki](details/84M1mVL0cjo.md) |
-| 227 | Engineering the Overnight Researcher in Zig | 78 | Mar 9, 2026 | [Watch](https://youtu.be/7yqkfHo8Mwk) | [Wiki](details/7yqkfHo8Mwk.md) |
-| 228 | The Pragmatics of Order | 13 | Mar 8, 2026 | [Watch](https://youtu.be/guwVjGsg3h4) | [Wiki](details/guwVjGsg3h4.md) |
-| 229 | Teaching an Ancient Calendar to a Microscopic AI | 9 | Mar 8, 2026 | [Watch](https://youtu.be/4wX4mGuiTjw) | [Wiki](details/4wX4mGuiTjw.md) |
-| 230 | A Semantic Operating System | 101 | Mar 8, 2026 | [Watch](https://youtu.be/sGQrnPJSsPc) | [Wiki](details/sGQrnPJSsPc.md) |
-| 231 | The Architect's Baton | 126 | Mar 7, 2026 | [Watch](https://youtu.be/6WRiPikxs-Q) | [Wiki](details/6WRiPikxs-Q.md) |
-| 232 | The 10-Lens Research Analysis Framework | 33 | Mar 7, 2026 | [Watch](https://youtu.be/NztD5fYpXcg) | [Wiki](details/NztD5fYpXcg.md) |
-| 233 | yp: The Terminal User Interface Renaissance | 71 | Mar 6, 2026 | [Watch](https://youtu.be/vSjgNxi7W-4) | [Wiki](details/vSjgNxi7W-4.md) |
-| 234 | The Essential Algorithmic Toolkit | 56 | Mar 6, 2026 | [Watch](https://youtu.be/nRxqSGBuB4s) | [Wiki](details/nRxqSGBuB4s.md) |
-| 235 | Fuzzy Find Everything | 57 | Mar 4, 2026 | [Watch](https://youtu.be/IkVazryUiko) | [Wiki](details/IkVazryUiko.md) |
-| 236 | codeprobe | 35 | Mar 4, 2026 | [Watch](https://youtu.be/xVdW3yUCbuU) | [Wiki](details/xVdW3yUCbuU.md) |
-| 237 | Deconstructing Elixir's 400x Type System Acceleration | 49 | Mar 4, 2026 | [Watch](https://youtu.be/gVZwfZVAuVE) | [Wiki](details/gVZwfZVAuVE.md) |
-| 238 | The Road to SolidJS 2.0 | 465 | Mar 3, 2026 | [Watch](https://youtu.be/00kCzR10M1w) | [Wiki](details/00kCzR10M1w.md) |
-| 239 | Bubble Tea v2 | 69 | Mar 2, 2026 | [Watch](https://youtu.be/Hfut9CfJhN0) | [Wiki](details/Hfut9CfJhN0.md) |
-| 240 | melos-rs: Architectural Anatomy | 20 | Mar 1, 2026 | [Watch](https://youtu.be/WahgsFhj3W0) | [Wiki](details/WahgsFhj3W0.md) |
-| 241 | Modern Observability in Go | 167 | Mar 1, 2026 | [Watch](https://youtu.be/uqZ-mwxGf2c) | [Wiki](details/uqZ-mwxGf2c.md) |
-| 242 | microgpt-zig: Atomic Al Training | 73 | Feb 28, 2026 | [Watch](https://youtu.be/AcpVuvtSXwI) | [Wiki](details/AcpVuvtSXwI.md) |
-| 243 | The Complete Guide to Building Skills for Claude | 744 | Feb 27, 2026 | [Watch](https://youtu.be/JeqaHMmSh1s) | [Wiki](details/JeqaHMmSh1s.md) |
-| 244 | Flutter & Dart: The 2026 Roadmap | 72 | Feb 27, 2026 | [Watch](https://youtu.be/WMcKFQ200OE) | [Wiki](details/WMcKFQ200OE.md) |
-| 245 | Architecting Action: 10 NotebookLM Prompts | 225 | Feb 27, 2026 | [Watch](https://youtu.be/Wa0EHhhKV8Q) | [Wiki](details/Wa0EHhhKV8Q.md) |
-| 246 | React Native vs. Flutter for Enterprise Apps | 36 | Feb 26, 2026 | [Watch](https://youtu.be/jzjGcFkAnfs) | [Wiki](details/jzjGcFkAnfs.md) |
-| 247 | A Guide to Rust Smart Pointers | 83 | Feb 26, 2026 | [Watch](https://youtu.be/WdK7PED1ug8) | [Wiki](details/WdK7PED1ug8.md) |
-| 248 | PictureViewer | 16 | Feb 25, 2026 | [Watch](https://youtu.be/HiaotGxHTfo) | [Wiki](details/HiaotGxHTfo.md) |
-| 249 | Design Patterns in Go | 120 | Feb 24, 2026 | [Watch](https://youtu.be/DazzkNtnzec) | [Wiki](details/DazzkNtnzec.md) |
-| 250 | Composition by Design | 34 | Feb 23, 2026 | [Watch](https://youtu.be/ARWkoc3E8uE) | [Wiki](details/ARWkoc3E8uE.md) |
-| 251 | Backend Patterns in Rust | 55 | Feb 22, 2026 | [Watch](https://youtu.be/Th5MMOFQbh8) | [Wiki](details/Th5MMOFQbh8.md) |
-| 252 | Architecting Scalable Rust Backends | 105 | Feb 22, 2026 | [Watch](https://youtu.be/SpNfrWmI8iE) | [Wiki](details/SpNfrWmI8iE.md) |
-| 253 | Cryptographic Usability & The Tink Library | 29 | Feb 21, 2026 | [Watch](https://youtu.be/H-gkXATx8r0) | [Wiki](details/H-gkXATx8r0.md) |
-| 254 | Modern State Architecture: The Repository Pattern | 43 | Feb 20, 2026 | [Watch](https://youtu.be/3ybGkjogcFQ) | [Wiki](details/3ybGkjogcFQ.md) |
-| 255 | Modern Cryptography Standards: A Guide to AEAD | 327 | Feb 18, 2026 | [Watch](https://youtu.be/QBUQvfZJpaM) | [Wiki](details/QBUQvfZJpaM.md) |
-| 256 | Bulletproof Frontend Architecture | 35 | Feb 16, 2026 | [Watch](https://youtu.be/5Vloo08zQ7o) | [Wiki](details/5Vloo08zQ7o.md) |
-| 257 | The Strategic Synthesis:Shift Left & Shift Right | 21 | Feb 16, 2026 | [Watch](https://youtu.be/5-ZNXQegVhs) | [Wiki](details/5-ZNXQegVhs.md) |
-| 258 | HelixDB: The Unified Graph-Vector Database | 471 | Feb 14, 2026 | [Watch](https://youtu.be/kQc99Io3pCo) | [Wiki](details/kQc99Io3pCo.md) |
-| 259 | Go 1.26: The Era of Automated Modernization | 995 | Feb 14, 2026 | [Watch](https://youtu.be/zwVDEAKKPZY) | [Wiki](details/zwVDEAKKPZY.md) |
-| 260 | The Repository Pattern | 878 | Feb 13, 2026 | [Watch](https://youtu.be/cWozmWrqnxs) | [Wiki](details/cWozmWrqnxs.md) |
-| 261 | Burn: The Rust Deep Learning Framework | 1.5K | Feb 13, 2026 | [Watch](https://youtu.be/joYJ6rPN3UI) | [Wiki](details/joYJ6rPN3UI.md) |
-| 262 | High-Performance Go: Inside the 1.26 Release | 247 | Feb 12, 2026 | [Watch](https://youtu.be/Qo3oJv4uyBI) | [Wiki](details/Qo3oJv4uyBI.md) |
-| 263 | Compound Engineering | 290 | Feb 11, 2026 | [Watch](https://youtu.be/cEwAbu6FFRo) | [Wiki](details/cEwAbu6FFRo.md) |
-| 264 | The Hybrid TUI Architecture | 576 | Feb 10, 2026 | [Watch](https://youtu.be/IZX3_9rZeMU) | [Wiki](details/IZX3_9rZeMU.md) |
-| 265 | AEM + Meilisearch: A High-Performance Integration | 15 | Feb 10, 2026 | [Watch](https://youtu.be/KDnTY0Svmr0) | [Wiki](details/KDnTY0Svmr0.md) |
-| 266 | The Future of Al Programming:  2031 Strategic Outlook | 118 | Feb 9, 2026 | [Watch](https://youtu.be/qxOOl1hx1zU) | [Wiki](details/qxOOl1hx1zU.md) |
-| 267 | Tokio: The Asynchronous Runtime for Rust | 95 | Feb 8, 2026 | [Watch](https://youtu.be/0Sed1oggMKY) | [Wiki](details/0Sed1oggMKY.md) |
-| 268 | Zig Algorithms: The Art of Zero-Cost Abstraction | 38 | Feb 6, 2026 | [Watch](https://youtu.be/A96r5gqwUrI) | [Wiki](details/A96r5gqwUrI.md) |
-| 269 | Mastering Rust Error Handling | 28 | Feb 6, 2026 | [Watch](https://youtu.be/ZlEq2jFb8tI) | [Wiki](details/ZlEq2jFb8tI.md) |
-| 270 | Jujutsu (jj) for Git-compatible Workflow | 433 | Feb 5, 2026 | [Watch](https://youtu.be/TmlqoKqMD2Y) | [Wiki](details/TmlqoKqMD2Y.md) |
-| 271 | Jujutsu (jj):  An Introduction of its Paradigm Shift | 128 | Feb 5, 2026 | [Watch](https://youtu.be/5st-kLcNrE8) | [Wiki](details/5st-kLcNrE8.md) |
-| 272 | A Comprehensive Guide to Zig Fundamentals and Features | 521 | Feb 2, 2026 | [Watch](https://youtu.be/xV2EAL3NAVM) | [Wiki](details/xV2EAL3NAVM.md) |
-| 273 | Modernizing Legacy COBOL | 28 | Feb 1, 2026 | [Watch](https://youtu.be/2Ni8zfsxW6o) | [Wiki](details/2Ni8zfsxW6o.md) |
-| 274 | Neural TTS in Pastel-HN | 49 | Feb 1, 2026 | [Watch](https://youtu.be/d_0swhS1LyQ) | [Wiki](details/d_0swhS1LyQ.md) |
-| 275 | A DeepDive into SIMD & Zig | 148 | Jan 31, 2026 | [Watch](https://youtu.be/TDWC1fFhn9g) | [Wiki](details/TDWC1fFhn9g.md) |
-| 276 | Ralph: The Autonomous Vibe Coding Workflow | 34 | Jan 31, 2026 | [Watch](https://youtu.be/V2LbQqD1lMM) | [Wiki](details/V2LbQqD1lMM.md) |
-| 277 | Memory Layout in Zig | 67 | Jan 29, 2026 | [Watch](https://youtu.be/h31-NtagNoU) | [Wiki](details/h31-NtagNoU.md) |
-| 278 | Practical Data Oriented Design in Zig | 143 | Jan 29, 2026 | [Watch](https://youtu.be/o9yaniXkM-0) | [Wiki](details/o9yaniXkM-0.md) |
-| 279 | Mastering Serde in Rust  | 163 | Jan 28, 2026 | [Watch](https://youtu.be/RDa6WtZmW8E) | [Wiki](details/RDa6WtZmW8E.md) |
-| 280 | The Blue Screen Era | 55 | Jan 28, 2026 | [Watch](https://youtu.be/gBb1zn-QtY4) | [Wiki](details/gBb1zn-QtY4.md) |
-| 281 | Velox: Bring Tauri to Swift | 52 | Jan 27, 2026 | [Watch](https://youtu.be/Ul0ixBpd5iM) | [Wiki](details/Ul0ixBpd5iM.md) |
-| 282 | Mastering Memory in Rust | 55 | Jan 27, 2026 | [Watch](https://youtu.be/43UjmZtW2JU) | [Wiki](details/43UjmZtW2JU.md) |
-| 283 | Cloth Simulation: A Performance Study | 17 | Jan 25, 2026 | [Watch](https://youtu.be/US7oyxbcJCc) | [Wiki](details/US7oyxbcJCc.md) |
-| 284 | Hardening a Prototype | 24 | Jan 25, 2026 | [Watch](https://youtu.be/DCGTYftRGWE) | [Wiki](details/DCGTYftRGWE.md) |
-| 285 | Cloth Simulation  | 15 | Jan 25, 2026 | [Watch](https://youtu.be/3Fpey_L_XRU) | [Wiki](details/3Fpey_L_XRU.md) |
-| 286 | pastel-hn | 66 | Jan 24, 2026 | [Watch](https://youtu.be/cJl2cchaHL8) | [Wiki](details/cJl2cchaHL8.md) |
-| 287 | Smooth Motion | 48 | Jan 24, 2026 | [Watch](https://youtu.be/qbBA7GWZbu4) | [Wiki](details/qbBA7GWZbu4.md) |
-| 288 | Swift Firefly | 113 | Jan 24, 2026 | [Watch](https://youtu.be/P58Zt8A_1Mc) | [Wiki](details/P58Zt8A_1Mc.md) |
-| 289 | Taming the Genie | 18 | Jan 23, 2026 | [Watch](https://youtu.be/MaP2i4dTiQk) | [Wiki](details/MaP2i4dTiQk.md) |
-| 290 | Hangul Typing | 10 | Jan 22, 2026 | [Watch](https://youtu.be/Pp36ysjfWd8) | [Wiki](details/Pp36ysjfWd8.md) |
-| 291 | Modern Dart | 86 | Jan 20, 2026 | [Watch](https://youtu.be/JBh6rzeS-Qc) | [Wiki](details/JBh6rzeS-Qc.md) |
-| 292 | Hangul + WASM | 43 | Jan 19, 2026 | [Watch](https://youtu.be/9yov-ZVv-Bo) | [Wiki](details/9yov-ZVv-Bo.md) |
-| 293 | Mastering Rust Feature Flags | 63 | Jan 19, 2026 | [Watch](https://youtu.be/xVmoqBYlQMU) | [Wiki](details/xVmoqBYlQMU.md) |
-| 294 | Conventional Commits | 27 | Jan 19, 2026 | [Watch](https://youtu.be/5KB2zLGjaps) | [Wiki](details/5KB2zLGjaps.md) |
-| 295 | Flutter App Template | 37 | Jan 18, 2026 | [Watch](https://youtu.be/LWc3AAHoxnU) | [Wiki](details/LWc3AAHoxnU.md) |
-| 296 | The Modern Git Playbook | 34 | Jan 18, 2026 | [Watch](https://youtu.be/Z06RjO-zFxI) | [Wiki](details/Z06RjO-zFxI.md) |
-| 297 | Enterprise Agentic Al | 37 | Jan 18, 2026 | [Watch](https://youtu.be/HOetEEw0ogM) | [Wiki](details/HOetEEw0ogM.md) |
-| 298 | The Client's Guide to 'ra-token-authority' | 12 | Jan 16, 2026 | [Watch](https://youtu.be/0NLj8g2hQNk) | [Wiki](details/0NLj8g2hQNk.md) |
-| 299 | ra-token-authority | 25 | Jan 16, 2026 | [Watch](https://youtu.be/0ttrfTfP864) | [Wiki](details/0ttrfTfP864.md) |
-| 300 | Modern Microservice Trust | 19 | Jan 13, 2026 | [Watch](https://youtu.be/SeYrpzDTn6A) | [Wiki](details/SeYrpzDTn6A.md) |
-| 301 | The 98  Prediction Problem | 4 | Jan 12, 2026 | [Watch](https://youtu.be/FDYu2fllfuE) | [Wiki](details/FDYu2fllfuE.md) |
-| 302 | Beyond the Default  | 11 | Jan 11, 2026 | [Watch](https://youtu.be/tmerUd7eiy4) | [Wiki](details/tmerUd7eiy4.md) |
-| 303 | AI Agents  Idea to Tool | 6 | Jan 10, 2026 | [Watch](https://youtu.be/tqDisu2tmG0) | [Wiki](details/tqDisu2tmG0.md) |
-| 304 | Unifying AI, Copilot & Power BI | 13 | Jan 10, 2026 | [Watch](https://youtu.be/9oSUtndLto4) | [Wiki](details/9oSUtndLto4.md) |
-| 305 | Zig  Pragmatic Successor to C | 30 | Jan 9, 2026 | [Watch](https://youtu.be/yOOQNnaOLeM) | [Wiki](details/yOOQNnaOLeM.md) |
-| 306 | Data Centric Flutter Apps | 32 | Jan 9, 2026 | [Watch](https://youtu.be/4_mBGmXA244) | [Wiki](details/4_mBGmXA244.md) |
-| 307 | The Go Concurrency Paradox | 49 | Jan 9, 2026 | [Watch](https://youtu.be/KCuGqld6nOc) | [Wiki](details/KCuGqld6nOc.md) |
-| 308 | The Modern Delivery Flywheel | 9 | Jan 9, 2026 | [Watch](https://youtu.be/B2x09utLjtM) | [Wiki](details/B2x09utLjtM.md) |
-| 309 | The Rust Architect's Sketchbook | 96 | Jan 8, 2026 | [Watch](https://youtu.be/7zFqW-ZcEbo) | [Wiki](details/7zFqW-ZcEbo.md) |
-| 310 | The Professional Rust Toolbox | 9 | Jan 8, 2026 | [Watch](https://youtu.be/js95nIDeA-c) | [Wiki](details/js95nIDeA-c.md) |
-| 311 | The 2026 State of Al Agents | 4 | Jan 8, 2026 | [Watch](https://youtu.be/BAxPZdgmgRQ) | [Wiki](details/BAxPZdgmgRQ.md) |
-| 312 | Micro-Processing the Hippo's Waste | 3 | Jan 6, 2026 | [Watch](https://youtu.be/z_Ydy_-cI1U) | [Wiki](details/z_Ydy_-cI1U.md) |
-| 313 | The Memory Management Trilemma | 39 | Jan 6, 2026 | [Watch](https://youtu.be/axvxGj3yOgA) | [Wiki](details/axvxGj3yOgA.md) |
-| 314 | Professional Al Agent Usage via the CLI | 25 | Jan 2, 2026 | [Watch](https://youtu.be/Xhq99-YHXCY) | [Wiki](details/Xhq99-YHXCY.md) |
-| 315 | The Art of Git Gardening | 16 | Dec 31, 2025 | [Watch](https://youtu.be/PNFlYx8HiOM) | [Wiki](details/PNFlYx8HiOM.md) |
-| 316 | The Architect's Guide to Modern Token Security | 35 | Dec 29, 2025 | [Watch](https://youtu.be/pzVOjl6mOD4) | [Wiki](details/pzVOjl6mOD4.md) |
-| 317 | Let's check about Zig | 365 | Dec 28, 2025 | [Watch](https://youtu.be/olsB3bJxA2A) | [Wiki](details/olsB3bJxA2A.md) |
-| 318 | NotebookLM's Intelligence Flow | 48 | Dec 28, 2025 | [Watch](https://youtu.be/IF5sNQH-01c) | [Wiki](details/IF5sNQH-01c.md) |
-| 319 | From Blueprint to Battlefield | 32 | Dec 27, 2025 | [Watch](https://youtu.be/2kvYb2pVe5o) | [Wiki](details/2kvYb2pVe5o.md) |
-| 320 | From Bottlenecks to Breakthroughs: | 78 | Dec 27, 2025 | [Watch](https://youtu.be/TLqdeHlAo3A) | [Wiki](details/TLqdeHlAo3A.md) |
+| 1 | RVolP Architecture & Implementation | 5 | Dec 4, 2026 | [Watch](https://youtu.be/dhAiZW-Umds) | [Wiki](details/dhAiZW-Umds.md) |
+| 2 | Unkernel Native Linux in the Browser | 101 | Dec 3, 2026 | [Watch](https://youtu.be/-jU97Oym2Rg) | [Wiki](details/-jU97Oym2Rg.md) |
+| 3 | Go vs. Rust: The Architectural Decision Guide | 114 | Dec 1, 2026 | [Watch](https://youtu.be/wz7yECSYIh4) | [Wiki](details/wz7yECSYIh4.md) |
+| 4 | Scaling Al Code with Mathematical Rigor | 117 | Nov 29, 2026 | [Watch](https://youtu.be/dnzuFvBCRDQ) | [Wiki](details/dnzuFvBCRDQ.md) |
+| 5 | The Advanced Go Mindset | 93 | Nov 25, 2026 | [Watch](https://youtu.be/xiznZqZX3yw) | [Wiki](details/xiznZqZX3yw.md) |
+| 6 | The Modern Compression Architecture | 166 | Nov 24, 2026 | [Watch](https://youtu.be/HZD0de2MbY4) | [Wiki](details/HZD0de2MbY4.md) |
+| 7 | The Hidden Architecture of Localhost | 17 | Nov 20, 2026 | [Watch](https://youtu.be/AvbeQaGFbRc) | [Wiki](details/AvbeQaGFbRc.md) |
+| 8 | Jiff vs Chrono in Rust | 27 | Nov 19, 2026 | [Watch](https://youtu.be/TieF7B7Eakc) | [Wiki](details/TieF7B7Eakc.md) |
+| 9 | Frontier AI Engineering Playbook | 45 | Nov 17, 2026 | [Watch](https://youtu.be/Ab6T48OMVVk) | [Wiki](details/Ab6T48OMVVk.md) |
+| 10 | Architecting Reliable Asynchronous Microservice | 18 | Nov 15, 2026 | [Watch](https://youtu.be/HNZ_A1B_kTg) | [Wiki](details/HNZ_A1B_kTg.md) |
+| 11 | Rust 1.100.0: The Milestone Release | 206 | Nov 13, 2026 | [Watch](https://youtu.be/mizmm0BAH2w) | [Wiki](details/mizmm0BAH2w.md) |
+| 12 | Architecting the Next Decade of Cross-Platform Development | 43 | Nov 12, 2026 | [Watch](https://youtu.be/NxoqhaK88tU) | [Wiki](details/NxoqhaK88tU.md) |
+| 13 | Modernizing Kubernetes Backend Architecture | 39 | Nov 8, 2026 | [Watch](https://youtu.be/iroupYYGkwg) | [Wiki](details/iroupYYGkwg.md) |
+| 14 | Architecting for Speed | 64 | Nov 4, 2026 | [Watch](https://youtu.be/ckSKHTb-wqw) | [Wiki](details/ckSKHTb-wqw.md) |
+| 15 | The Pragmatic FastAPI Refactoring Playbook | 22 | Oct 30, 2026 | [Watch](https://youtu.be/eT4cwClcQqk) | [Wiki](details/eT4cwClcQqk.md) |
+| 16 | The Al-Powered Visual Workspace | 16 | Oct 29, 2026 | [Watch](https://youtu.be/rk8YpGForDQ) | [Wiki](details/rk8YpGForDQ.md) |
+| 17 | Dynamic Workflows in Azure Functions Hosted Skills | 43 | Oct 28, 2026 | [Watch](https://youtu.be/gbnVdhdxuQY) | [Wiki](details/gbnVdhdxuQY.md) |
+| 18 | Designing Fault-Tolerant Systems | 29 | Oct 27, 2026 | [Watch](https://youtu.be/1r6yG6mMoSQ) | [Wiki](details/1r6yG6mMoSQ.md) |
+| 19 | Flutter Security Hotfix 3 47 8 | 58 | Oct 25, 2026 | [Watch](https://youtu.be/LbWNd9IEbXk) | [Wiki](details/LbWNd9IEbXk.md) |
+| 20 | The Mathematical Blueprint of Artificial Intelligence | 20 | Oct 24, 2026 | [Watch](https://youtu.be/bkKwvzrNbPg) | [Wiki](details/bkKwvzrNbPg.md) |
+| 21 | The Cinnamon Teal Release | 58 | Oct 22, 2026 | [Watch](https://youtu.be/UrRvHqn6twI) | [Wiki](details/UrRvHqn6twI.md) |
+| 22 | Agent Mode in DuckDB v2.0 | 103 | Oct 21, 2026 | [Watch](https://youtu.be/6PnRBvLiQCs) | [Wiki](details/6PnRBvLiQCs.md) |
+| 23 | Architecting Multimodal RAG with EmbeddingGemma 2 | 71 | Oct 18, 2026 | [Watch](https://youtu.be/eJV5hi3dggc) | [Wiki](details/eJV5hi3dggc.md) |
+| 24 | Al Model Formats & Quantization: The Architect's Guide | 109 | Oct 17, 2026 | [Watch](https://youtu.be/vAdV0IhTkd4) | [Wiki](details/vAdV0IhTkd4.md) |
+| 25 | Engineering a Unified Kubernetes Metrics Pipeline | 56 | Oct 14, 2026 | [Watch](https://youtu.be/00gLyK5Wv_4) | [Wiki](details/00gLyK5Wv_4.md) |
+| 26 | The Blueprint of Play | 130 | Oct 13, 2026 | [Watch](https://youtu.be/chd9tO9UIPY) | [Wiki](details/chd9tO9UIPY.md) |
+| 27 | NestJS Production Blueprint | 66 | Oct 11, 2026 | [Watch](https://youtu.be/uAaWmMLGhAE) | [Wiki](details/uAaWmMLGhAE.md) |
+| 28 | The Clippy Configuration Playbook | 115 | Oct 8, 2026 | [Watch](https://youtu.be/FTR76_mdObI) | [Wiki](details/FTR76_mdObI.md) |
+| 29 | Rust for C#/NET Developers | 1.3K | Oct 7, 2026 | [Watch](https://youtu.be/ooFl27dIomY) | [Wiki](details/ooFl27dIomY.md) |
+| 30 | Dual Core Actor Architecture | 42 | Oct 6, 2026 | [Watch](https://youtu.be/70lTdNGjhuk) | [Wiki](details/70lTdNGjhuk.md) |
+| 31 | Math as the Ultimate Systems Optimization Tool | 64 | Oct 3, 2026 | [Watch](https://youtu.be/P_ITPKGLbc4) | [Wiki](details/P_ITPKGLbc4.md) |
+| 32 | Pushing the Boundary of Server Applications with Rust | 213 | Oct 2, 2026 | [Watch](https://youtu.be/O8yq5uB2hXY) | [Wiki](details/O8yq5uB2hXY.md) |
+| 33 | Pastel Sketchbook: 500 Videos. Two Books. One Library. | 144 | Oct 1, 2026 | [Watch](https://youtu.be/CIbmold6mAE) | [Wiki](details/CIbmold6mAE.md) |
+| 34 | Architecting Al Feedback Loops | 96 | Sep 29, 2026 | [Watch](https://youtu.be/gOa8qf9JBEg) | [Wiki](details/gOa8qf9JBEg.md) |
+| 35 | Migrating Enterprise Microservices: Java to Go | 29 | Sep 28, 2026 | [Watch](https://youtu.be/lQrNKSfK1EM) | [Wiki](details/lQrNKSfK1EM.md) |
+| 36 | Mathematics Verified | 520 | Sep 27, 2026 | [Watch](https://youtu.be/vJv79-V9DvA) | [Wiki](details/vJv79-V9DvA.md) |
+| 37 | Integrating symbolic control flows | 49 | Sep 25, 2026 | [Watch](https://youtu.be/usWTuPnEc8M) | [Wiki](details/usWTuPnEc8M.md) |
+| 38 | The 2026 Mobile Architecture Blueprint | 40 | Sep 24, 2026 | [Watch](https://youtu.be/qbnzaHgvFzo) | [Wiki](details/qbnzaHgvFzo.md) |
+| 39 | The 800,000 Line Rewrite | 100 | Sep 23, 2026 | [Watch](https://youtu.be/Pk_elgrthq8) | [Wiki](details/Pk_elgrthq8.md) |
+| 40 | Architecting the Hybrid Al Stack | 13 | Sep 21, 2026 | [Watch](https://youtu.be/g_ywAvwXmW4) | [Wiki](details/g_ywAvwXmW4.md) |
+| 41 | The Blueprint for Al-Augmented Agile | 51 | Sep 20, 2026 | [Watch](https://youtu.be/WCqusmhtteU) | [Wiki](details/WCqusmhtteU.md) |
+| 42 | Building bt-go: A Closed-Loop Architecture | 74 | Sep 19, 2026 | [Watch](https://youtu.be/TqGOuGXb2iU) | [Wiki](details/TqGOuGXb2iU.md) |
+| 43 | The Mathematics of Invisible Intersections | 30 | Sep 16, 2026 | [Watch](https://youtu.be/QJORdrOMpQo) | [Wiki](details/QJORdrOMpQo.md) |
+| 44 | The Architecture of Breathing Room | 25 | Sep 14, 2026 | [Watch](https://youtu.be/UtF4uEmMNQ0) | [Wiki](details/UtF4uEmMNQ0.md) |
+| 45 | The Modern Architect's Blueprint | 90 | Sep 13, 2026 | [Watch](https://youtu.be/oGI2VjtqZ4w) | [Wiki](details/oGI2VjtqZ4w.md) |
+| 46 | Transitioning to Go | 65 | Sep 12, 2026 | [Watch](https://youtu.be/y31idN_ZC0Q) | [Wiki](details/y31idN_ZC0Q.md) |
+| 47 | The Architecture of KataGo | 163 | Sep 10, 2026 | [Watch](https://youtu.be/sSIDBOrX_Ig) | [Wiki](details/sSIDBOrX_Ig.md) |
+| 48 | The Architecture of Autonomous Data | 98 | Sep 9, 2026 | [Watch](https://youtu.be/6NSzUlsyqsw) | [Wiki](details/6NSzUlsyqsw.md) |
+| 49 | Digital Transformation 2.0 | 84 | Sep 3, 2026 | [Watch](https://youtu.be/pnbcAqCaKh0) | [Wiki](details/pnbcAqCaKh0.md) |
+| 50 | htmx 4.0.0 | 1.2K | Aug 29, 2026 | [Watch](https://youtu.be/Au6GKyflvGk) | [Wiki](details/Au6GKyflvGk.md) |
+| 51 | Governing Al Agents in Enterprise .NET Development | 20 | Aug 23, 2026 | [Watch](https://youtu.be/A6hH4t9MaSQ) | [Wiki](details/A6hH4t9MaSQ.md) |
+| 52 | The Pragmatic Architect's Guide to Rust | 705 | Aug 22, 2026 | [Watch](https://youtu.be/sp6S1kH6EnM) | [Wiki](details/sp6S1kH6EnM.md) |
+| 53 | Go 1.27: Future-Proofing the Foundation | 428 | Aug 20, 2026 | [Watch](https://youtu.be/g0b4WhDKyE8) | [Wiki](details/g0b4WhDKyE8.md) |
+| 54 | SpaceWasm: Executing WebAssembly in deep space environments | 50 | Aug 18, 2026 | [Watch](https://youtu.be/NuAqkcx6u-U) | [Wiki](details/NuAqkcx6u-U.md) |
+| 55 | DwarfStar DS4 Technical Architecture | 99 | Aug 14, 2026 | [Watch](https://youtu.be/nSMpZpj6Jzc) | [Wiki](details/nSMpZpj6Jzc.md) |
+| 56 | Modular Playbook for Vertical Project Delivery | 10 | Aug 11, 2026 | [Watch](https://youtu.be/TErzICEXwRQ) | [Wiki](details/TErzICEXwRQ.md) |
+| 57 | Parallel Agents in Zed | 374 | Aug 4, 2026 | [Watch](https://youtu.be/0wth_46Vtmo) | [Wiki](details/0wth_46Vtmo.md) |
+| 58 | The Engine of a Modern Task Runner | 111 | Aug 1, 2026 | [Watch](https://youtu.be/sMo3KnNup34) | [Wiki](details/sMo3KnNup34.md) |
+| 59 | Transcontinental Data Migration | 38 | Jul 26, 2026 | [Watch](https://youtu.be/lXwe6xeFmAE) | [Wiki](details/lXwe6xeFmAE.md) |
+| 60 | Architecting Intelligence | 14 | Jul 24, 2026 | [Watch](https://youtu.be/BCBRMUO54p8) | [Wiki](details/BCBRMUO54p8.md) |
+| 61 | The Performance Paradigm | 40 | Jul 20, 2026 | [Watch](https://youtu.be/2cuMV05Fang) | [Wiki](details/2cuMV05Fang.md) |
+| 62 | Networking Fundamentals: 0.0.0.0 vs. 127.0.0.1 | 252 | Jul 18, 2026 | [Watch](https://youtu.be/OeBgces_2_0) | [Wiki](details/OeBgces_2_0.md) |
+| 63 | Synthesizing Gleam Syntax with Rust Performance | 36 | Jul 15, 2026 | [Watch](https://youtu.be/DTb0syknVSQ) | [Wiki](details/DTb0syknVSQ.md) |
+| 64 | Flattening the Hierarchy | 20 | Jul 13, 2026 | [Watch](https://youtu.be/RvgI3oEThcA) | [Wiki](details/RvgI3oEThcA.md) |
+| 65 | Mastering Flutter Layouts | 37 | Jul 12, 2026 | [Watch](https://youtu.be/OTE2dxAJkWg) | [Wiki](details/OTE2dxAJkWg.md) |
+| 66 | Architecting Enterprise Al Agents | 58 | Jul 11, 2026 | [Watch](https://youtu.be/zoT6ifQjXvQ) | [Wiki](details/zoT6ifQjXvQ.md) |
+| 67 | Cross-Runtime Development with Rust and napi-rs | 94 | Jul 10, 2026 | [Watch](https://youtu.be/97zSu6wYF5w) | [Wiki](details/97zSu6wYF5w.md) |
+| 68 | The Confluent Systems Master Plan | 69 | Jul 9, 2026 | [Watch](https://youtu.be/J6dRkXZhnIQ) | [Wiki](details/J6dRkXZhnIQ.md) |
+| 69 | The Digital Twin Blueprint | 56 | Jul 4, 2026 | [Watch](https://youtu.be/ykqWNyj1fHM) | [Wiki](details/ykqWNyj1fHM.md) |
+| 70 | The Rust SPNEGO Hub | 36 | Jul 3, 2026 | [Watch](https://youtu.be/33odiiNMGzQ) | [Wiki](details/33odiiNMGzQ.md) |
+| 71 | RB Simulation Architecture | 8 | Jun 30, 2026 | [Watch](https://youtu.be/AbCc2yfz2uw) | [Wiki](details/AbCc2yfz2uw.md) |
+| 72 | The Rust Robotics Paradigm | 234 | Jun 27, 2026 | [Watch](https://youtu.be/gPnrk5TNKWg) | [Wiki](details/gPnrk5TNKWg.md) |
+| 73 | The Anatomy of a Modern Robot | 50 | Jun 24, 2026 | [Watch](https://youtu.be/7ygjuzLkdTE) | [Wiki](details/7ygjuzLkdTE.md) |
+| 74 | Architecture Blueprint: tn-svs | 10 | Jun 23, 2026 | [Watch](https://youtu.be/o3ba6XdMQA0) | [Wiki](details/o3ba6XdMQA0.md) |
+| 75 | Clean Architecture in Angular | 73 | Jun 23, 2026 | [Watch](https://youtu.be/RJGNh8L-8rw) | [Wiki](details/RJGNh8L-8rw.md) |
+| 76 | Building Autonomous Agents with the Antigravity SDK | 411 | Jun 22, 2026 | [Watch](https://youtu.be/4q9gLzti6Lk) | [Wiki](details/4q9gLzti6Lk.md) |
+| 77 | The Universal Engine for LLM Inference | 100 | Jun 21, 2026 | [Watch](https://youtu.be/OKXt-PJUuzE) | [Wiki](details/OKXt-PJUuzE.md) |
+| 78 | Mapping the NVIDIA CUDA Library Ecosystem | 36 | Jun 20, 2026 | [Watch](https://youtu.be/9tiUYnQL_y0) | [Wiki](details/9tiUYnQL_y0.md) |
+| 79 | SlideVoice Studio CLI Architecture | 14 | Jun 19, 2026 | [Watch](https://youtu.be/ISLXOiFqC50) | [Wiki](details/ISLXOiFqC50.md) |
+| 80 | The Agent-First Paradigm | 22 | Jun 17, 2026 | [Watch](https://youtu.be/ElxPa5vX9Kc) | [Wiki](details/ElxPa5vX9Kc.md) |
+| 81 | High-Performance Compute Meets Developer Ergonomics | 92 | Jun 15, 2026 | [Watch](https://youtu.be/Z_TABCzmoQ0) | [Wiki](details/Z_TABCzmoQ0.md) |
+| 82 | The End of the Functional Programming Tax | 79 | Jun 14, 2026 | [Watch](https://youtu.be/240fOdSvnpk) | [Wiki](details/240fOdSvnpk.md) |
+| 83 | The PyTorch Architecture Blueprint | 85 | Jun 13, 2026 | [Watch](https://youtu.be/KXx_6BhzOFE) | [Wiki](details/KXx_6BhzOFE.md) |
+| 84 | The AI Copilot Era Equation | 53 | Jun 10, 2026 | [Watch](https://youtu.be/xwEN7oZFvdw) | [Wiki](details/xwEN7oZFvdw.md) |
+| 85 | Quinn: A Pure-Rust QUIC Protocol Implementation | 165 | Jun 9, 2026 | [Watch](https://youtu.be/fWuJSwkdH6I) | [Wiki](details/fWuJSwkdH6I.md) |
+| 86 | rt-ado-ci-cd Operations and Architecture | 9 | Jun 8, 2026 | [Watch](https://youtu.be/s6wmtsAWvCw) | [Wiki](details/s6wmtsAWvCw.md) |
+| 87 | temporal-chain: Architecture & Design | 30 | Jun 6, 2026 | [Watch](https://youtu.be/cuA7G01T7_U) | [Wiki](details/cuA7G01T7_U.md) |
+| 88 | Architecting Ledger Systems in Rust | 56 | Jun 5, 2026 | [Watch](https://youtu.be/3jMQWDNqsro) | [Wiki](details/3jMQWDNqsro.md) |
+| 89 | SlideVoice Studio Swift | 40 | Jun 4, 2026 | [Watch](https://youtu.be/r1rhrISQXeA) | [Wiki](details/r1rhrISQXeA.md) |
+| 90 | Architecting the Next-Generation Enterprise | 20 | Jun 4, 2026 | [Watch](https://youtu.be/XHQGmyffO-s) | [Wiki](details/XHQGmyffO-s.md) |
+| 91 | The Architecture of Serde | 63 | Jun 3, 2026 | [Watch](https://youtu.be/SNgYSLZ2Ck4) | [Wiki](details/SNgYSLZ2Ck4.md) |
+| 92 | Copilot-Backed Code Review Architecture | 21 | Jun 2, 2026 | [Watch](https://youtu.be/JMk8y25qo2M) | [Wiki](details/JMk8y25qo2M.md) |
+| 93 | Why uv, ruff, and ty are mandatory | 162 | Jun 2, 2026 | [Watch](https://youtu.be/i8wjbDfxZTY) | [Wiki](details/i8wjbDfxZTY.md) |
+| 94 | Persona Modeling Architecture | 26 | Jun 1, 2026 | [Watch](https://youtu.be/uiU9K1hIQBo) | [Wiki](details/uiU9K1hIQBo.md) |
+| 95 | Deconstructing the Bridge | 26 | Jun 1, 2026 | [Watch](https://youtu.be/JNHxVHyzWdE) | [Wiki](details/JNHxVHyzWdE.md) |
+| 96 | Building Dynamic Al Interfaces with GenUl | 126 | May 31, 2026 | [Watch](https://youtu.be/CqBZBJTAo3I) | [Wiki](details/CqBZBJTAo3I.md) |
+| 97 | Migrating to SolidJS 2.0 | 635 | May 30, 2026 | [Watch](https://youtu.be/L4YBdUVCFd4) | [Wiki](details/L4YBdUVCFd4.md) |
+| 98 | Rust 1.96 Ecosystem Release | 62 | May 30, 2026 | [Watch](https://youtu.be/cDNqrUa260k) | [Wiki](details/cDNqrUa260k.md) |
+| 99 | Architecting a Modern Robocode Engine | 77 | May 29, 2026 | [Watch](https://youtu.be/d3JxtD__-L0) | [Wiki](details/d3JxtD__-L0.md) |
+| 100 | A Desktop-First Export Strategy for SlideVoice Studio | 32 | May 29, 2026 | [Watch](https://youtu.be/78hLFt3_Gh4) | [Wiki](details/78hLFt3_Gh4.md) |
+| 101 | The GitHub Copilot SDK Blueprint | 146 | May 28, 2026 | [Watch](https://youtu.be/Jf1VkCXsmwU) | [Wiki](details/Jf1VkCXsmwU.md) |
+| 102 | The Architecture of a Virtual Voice | 19 | May 27, 2026 | [Watch](https://youtu.be/aQpGQClZSvc) | [Wiki](details/aQpGQClZSvc.md) |
+| 103 | Bumble: A Universal Userspace Bluetooth Stack | 74 | May 27, 2026 | [Watch](https://youtu.be/7LynLmseNRk) | [Wiki](details/7LynLmseNRk.md) |
+| 104 | The Architecture of Space and Time | 34 | May 26, 2026 | [Watch](https://youtu.be/3ONqqMoLy0s) | [Wiki](details/3ONqqMoLy0s.md) |
+| 105 | Local Change Data Capture at Scale | 26 | May 26, 2026 | [Watch](https://youtu.be/FIelcuTti-I) | [Wiki](details/FIelcuTti-I.md) |
+| 106 | Architecting Modern JavaScript Modules | 25 | May 25, 2026 | [Watch](https://youtu.be/Fqokr0P2_ag) | [Wiki](details/Fqokr0P2_ag.md) |
+| 107 | Architecting Al in Software Engineering | 80 | May 25, 2026 | [Watch](https://youtu.be/yXZnBtdDTFk) | [Wiki](details/yXZnBtdDTFk.md) |
+| 108 | svs-cli: 10 Critical Things | 15 | May 24, 2026 | [Watch](https://youtu.be/S3Vc_R-HezY) | [Wiki](details/S3Vc_R-HezY.md) |
+| 109 | Guiding Al to Build the Modern Web | 132 | May 24, 2026 | [Watch](https://youtu.be/nwAdb-PyRlo) | [Wiki](details/nwAdb-PyRlo.md) |
+| 110 | The pkg.go.dev API | 20 | May 23, 2026 | [Watch](https://youtu.be/zWuFvi-0Go4) | [Wiki](details/zWuFvi-0Go4.md) |
+| 111 | The Burn Book App Architecture | 22 | May 23, 2026 | [Watch](https://youtu.be/TpyKC8_30xs) | [Wiki](details/TpyKC8_30xs.md) |
+| 112 | AX: The Distributed Agent Runtime | 97 | May 23, 2026 | [Watch](https://youtu.be/xiTVDbJscik) | [Wiki](details/xiTVDbJscik.md) |
+| 113 | Architecting Local Legal Embeddings | 40 | May 22, 2026 | [Watch](https://youtu.be/V6Ru7YYLneE) | [Wiki](details/V6Ru7YYLneE.md) |
+| 114 | The Burn Book | 41 | May 21, 2026 | [Watch](https://youtu.be/B7MMdnv3y1M) | [Wiki](details/B7MMdnv3y1M.md) |
+| 115 | The Architecture of tracel-ai/models | 22 | May 20, 2026 | [Watch](https://youtu.be/kSQtbPEtDkY) | [Wiki](details/kSQtbPEtDkY.md) |
+| 116 | Blueprinting Machine Learning in Rust | 48 | May 20, 2026 | [Watch](https://youtu.be/KR188eZ9gRE) | [Wiki](details/KR188eZ9gRE.md) |
+| 117 | From 0 to N-Dimensions | 44 | May 19, 2026 | [Watch](https://youtu.be/6M76N3jhh1Q) | [Wiki](details/6M76N3jhh1Q.md) |
+| 118 | Mastering Machine Learning in Rust | 178 | May 19, 2026 | [Watch](https://youtu.be/htpvlYnX77w) | [Wiki](details/htpvlYnX77w.md) |
+| 119 | Async 1/0 in Zig 0.16, Today | 410 | May 17, 2026 | [Watch](https://youtu.be/jrD_LGNsJXM) | [Wiki](details/jrD_LGNsJXM.md) |
+| 120 | SlideVoice Studio Desktop Shell Architecture | 37 | May 17, 2026 | [Watch](https://youtu.be/ytA6gw6Tgaw) | [Wiki](details/ytA6gw6Tgaw.md) |
+| 121 | The Anatomy of Modern Text | 48 | May 17, 2026 | [Watch](https://youtu.be/bAoDvQgmGjM) | [Wiki](details/bAoDvQgmGjM.md) |
+| 122 | The Blueprint of Reactivity | 32 | May 16, 2026 | [Watch](https://youtu.be/Gy-ky1pAF0U) | [Wiki](details/Gy-ky1pAF0U.md) |
+| 123 | Architecting Network Layers with Dio | 27 | May 16, 2026 | [Watch](https://youtu.be/BhzeYd4aqOQ) | [Wiki](details/BhzeYd4aqOQ.md) |
+| 124 | The Tokio Architecture Blueprint | 75 | May 15, 2026 | [Watch](https://youtu.be/9HUPNhA3OrI) | [Wiki](details/9HUPNhA3OrI.md) |
+| 125 | Integrating LanceDB & Defining Data Engine Roles | 15 | May 15, 2026 | [Watch](https://youtu.be/i2YEYgVx0AA) | [Wiki](details/i2YEYgVx0AA.md) |
+| 126 | The Architectural Blueprint of Apache DataFusion | 70 | May 14, 2026 | [Watch](https://youtu.be/ZbZdm5Opbno) | [Wiki](details/ZbZdm5Opbno.md) |
+| 127 | Building the Multimodal Al Lakehouse | 26 | May 14, 2026 | [Watch](https://youtu.be/n9Ebc-0E478) | [Wiki](details/n9Ebc-0E478.md) |
+| 128 | SQLx | 80 | May 13, 2026 | [Watch](https://youtu.be/uz8nmkTPEpg) | [Wiki](details/uz8nmkTPEpg.md) |
+| 129 | Diagnostic Guide to Computer Vision Feature Detection | 35 | May 11, 2026 | [Watch](https://youtu.be/AvysIjFrTEw) | [Wiki](details/AvysIjFrTEw.md) |
+| 130 | OpenCV Library Architecture and Capabilities | 59 | May 11, 2026 | [Watch](https://youtu.be/ZfAc2pqcS-4) | [Wiki](details/ZfAc2pqcS-4.md) |
+| 131 | Inside the Typst Compiler Engine | 237 | May 10, 2026 | [Watch](https://youtu.be/B81dHVYOYJA) | [Wiki](details/B81dHVYOYJA.md) |
+| 132 | The ONNX Ecosystem | 65 | May 10, 2026 | [Watch](https://youtu.be/Qi_vpz_5j7g) | [Wiki](details/Qi_vpz_5j7g.md) |
+| 133 | Candle: A Minimalist Framework for Serverless ML Inference | 181 | May 9, 2026 | [Watch](https://youtu.be/8PaVKQoDReY) | [Wiki](details/8PaVKQoDReY.md) |
+| 134 | Engineering Al Agent Mastery with Waza | 586 | May 9, 2026 | [Watch](https://youtu.be/jOw6d5zH658) | [Wiki](details/jOw6d5zH658.md) |
+| 135 | Building the Unified Rust Backend | 771 | May 9, 2026 | [Watch](https://youtu.be/qAHyv6G3a7M) | [Wiki](details/qAHyv6G3a7M.md) |
+| 136 | Burn: The Rust Deep Learning Framework | 2.1K | May 8, 2026 | [Watch](https://youtu.be/_bFOZ51Q55Y) | [Wiki](details/_bFOZ51Q55Y.md) |
+| 137 | rr-mailtrap: The Developer's SMTP Sandbox | 28 | May 8, 2026 | [Watch](https://youtu.be/SuuZW_fuEFc) | [Wiki](details/SuuZW_fuEFc.md) |
+| 138 | The Prisma Ecosystem Architecture | 17 | May 8, 2026 | [Watch](https://youtu.be/LnJbrb0EUaE) | [Wiki](details/LnJbrb0EUaE.md) |
+| 139 | The Architecture of Sequelize | 25 | May 8, 2026 | [Watch](https://youtu.be/ZUINk3dp9eA) | [Wiki](details/ZUINk3dp9eA.md) |
+| 140 | The Evolution of File Detection | 49 | May 7, 2026 | [Watch](https://youtu.be/85pyYZFJ6_s) | [Wiki](details/85pyYZFJ6_s.md) |
+| 141 | TigerStyle: The Architecture of Elegance | 66 | May 5, 2026 | [Watch](https://youtu.be/eJlXFaZNP6g) | [Wiki](details/eJlXFaZNP6g.md) |
+| 142 | The Architect's ORM Blueprint | 40 | May 5, 2026 | [Watch](https://youtu.be/E30riOZ-YVo) | [Wiki](details/E30riOZ-YVo.md) |
+| 143 | Architecture Review: tn-file-upload | 32 | May 4, 2026 | [Watch](https://youtu.be/UOOkDh4RUbE) | [Wiki](details/UOOkDh4RUbE.md) |
+| 144 | The NestJS Architecture Blueprint | 56 | May 4, 2026 | [Watch](https://youtu.be/173Y2uPljgo) | [Wiki](details/173Y2uPljgo.md) |
+| 145 | The Echo Web Framework | 52 | May 3, 2026 | [Watch](https://youtu.be/QOYXBkMcnYk) | [Wiki](details/QOYXBkMcnYk.md) |
+| 146 | Tracing Asynchronous Rust | 135 | May 3, 2026 | [Watch](https://youtu.be/d1MH4nza95g) | [Wiki](details/d1MH4nza95g.md) |
+| 147 | Modular Networking Architecture in Rust | 76 | May 3, 2026 | [Watch](https://youtu.be/07aDX5YB-ao) | [Wiki](details/07aDX5YB-ao.md) |
+| 148 | Hyper: The Foundation of Fast HTTP in Rust | 124 | May 2, 2026 | [Watch](https://youtu.be/DwAOCljoNoc) | [Wiki](details/DwAOCljoNoc.md) |
+| 149 | Architecting with Tonic | 172 | May 2, 2026 | [Watch](https://youtu.be/90hw9qwXbbw) | [Wiki](details/90hw9qwXbbw.md) |
+| 150 | The Axum Web Framework | 112 | May 1, 2026 | [Watch](https://youtu.be/J4iGUAXcAOA) | [Wiki](details/J4iGUAXcAOA.md) |
+| 151 | The Compensating Transaction Pattern | 63 | Apr 30, 2026 | [Watch](https://youtu.be/xlwu0YwE3_Q) | [Wiki](details/xlwu0YwE3_Q.md) |
+| 152 | The Push Architecture Blueprint | 46 | Apr 30, 2026 | [Watch](https://youtu.be/oqi_jJl3tAQ) | [Wiki](details/oqi_jJl3tAQ.md) |
+| 153 | The Architecture of Similarity | 30 | Apr 29, 2026 | [Watch](https://youtu.be/GERT8PoS9Qk) | [Wiki](details/GERT8PoS9Qk.md) |
+| 154 | The Strangler Fig Pattern | 194 | Apr 28, 2026 | [Watch](https://youtu.be/4aAyFYemYD8) | [Wiki](details/4aAyFYemYD8.md) |
+| 155 | Agent Skills for Dart | 55 | Apr 28, 2026 | [Watch](https://youtu.be/i1HT5UIccTs) | [Wiki](details/i1HT5UIccTs.md) |
+| 156 | The Architecture of Systemic Decoupling | 65 | Apr 27, 2026 | [Watch](https://youtu.be/R3n8UxyD7mc) | [Wiki](details/R3n8UxyD7mc.md) |
+| 157 | Architecting the Next Evolution of the Local Database | 134 | Apr 27, 2026 | [Watch](https://youtu.be/EWwk29GzHgg) | [Wiki](details/EWwk29GzHgg.md) |
+| 158 | From Louvain to Leiden | 303 | Apr 26, 2026 | [Watch](https://youtu.be/BQ4wab0UtLg) | [Wiki](details/BQ4wab0UtLg.md) |
+| 159 | Design for Deletion | 162 | Apr 25, 2026 | [Watch](https://youtu.be/yAeM2vpPWeM) | [Wiki](details/yAeM2vpPWeM.md) |
+| 160 | TanStack Al Composes the Modern Audio Stack | 68 | Apr 25, 2026 | [Watch](https://youtu.be/xvqZFPf5X60) | [Wiki](details/xvqZFPf5X60.md) |
+| 161 | Machine Learning Systems | 177 | Apr 24, 2026 | [Watch](https://youtu.be/fNN88ZXWYKU) | [Wiki](details/fNN88ZXWYKU.md) |
+| 162 | The Microservices Communication Playbook | 132 | Apr 24, 2026 | [Watch](https://youtu.be/L9ypC5863yA) | [Wiki](details/L9ypC5863yA.md) |
+| 163 | The Agentic Future | 67 | Apr 24, 2026 | [Watch](https://youtu.be/z_W9dX6fliM) | [Wiki](details/z_W9dX6fliM.md) |
+| 164 | Rusty Object Notation (RON) | 206 | Apr 24, 2026 | [Watch](https://youtu.be/NhYb7QkBdMs) | [Wiki](details/NhYb7QkBdMs.md) |
+| 165 | The 10k LOC Sweet Spot | 19 | Apr 21, 2026 | [Watch](https://youtu.be/pgTCcVO4gfg) | [Wiki](details/pgTCcVO4gfg.md) |
+| 166 | ZMD Architecture & Evolution | 47 | Apr 21, 2026 | [Watch](https://youtu.be/xkHQhOgapfY) | [Wiki](details/xkHQhOgapfY.md) |
+| 167 | hexcap: Elevating Terminal Packet Capture | 64 | Apr 20, 2026 | [Watch](https://youtu.be/FM6zp63maS8) | [Wiki](details/FM6zp63maS8.md) |
+| 168 | Packet Capture Fundamentals | 48 | Apr 20, 2026 | [Watch](https://youtu.be/vtzEOYX_8k8) | [Wiki](details/vtzEOYX_8k8.md) |
+| 169 | Emacs Architecture, Neovim Philosophy | 308 | Apr 19, 2026 | [Watch](https://youtu.be/wKzz0jKiScM) | [Wiki](details/wKzz0jKiScM.md) |
+| 170 | Pastel Market: Engineering a Unified Terminal Workspace | 43 | Apr 19, 2026 | [Watch](https://youtu.be/feWjiYzQQ-k) | [Wiki](details/feWjiYzQQ-k.md) |
+| 171 | Emulating the Server Push | 17 | Apr 19, 2026 | [Watch](https://youtu.be/wZC8NL32yfg) | [Wiki](details/wZC8NL32yfg.md) |
+| 172 | Rust 1.95.0 | 276 | Apr 18, 2026 | [Watch](https://youtu.be/izLrX-02IQk) | [Wiki](details/izLrX-02IQk.md) |
+| 173 | Flutter Web Explained | 36 | Apr 18, 2026 | [Watch](https://youtu.be/q-6cUColzQQ) | [Wiki](details/q-6cUColzQQ.md) |
+| 174 | Mastering Go Pointers | 79 | Apr 17, 2026 | [Watch](https://youtu.be/VHuQi_1t5qQ) | [Wiki](details/VHuQi_1t5qQ.md) |
+| 175 | A Compiler, Not a Renderer | 159 | Apr 17, 2026 | [Watch](https://youtu.be/E8f87EV4k3A) | [Wiki](details/E8f87EV4k3A.md) |
+| 176 | The Evolution of RFCs in the Al Era | 36 | Apr 16, 2026 | [Watch](https://youtu.be/lsjfczYFBeQ) | [Wiki](details/lsjfczYFBeQ.md) |
+| 177 | OpenFeature: The Standard for Feature Flagging | 55 | Apr 16, 2026 | [Watch](https://youtu.be/X65YHZUnFq0) | [Wiki](details/X65YHZUnFq0.md) |
+| 178 | Beyond the Ratio | 13 | Apr 14, 2026 | [Watch](https://youtu.be/Qg6vQrmCilg) | [Wiki](details/Qg6vQrmCilg.md) |
+| 179 | The Local SOTA Engine for Your Digital Brain | 63 | Apr 13, 2026 | [Watch](https://youtu.be/j8lMpSezavQ) | [Wiki](details/j8lMpSezavQ.md) |
+| 180 | The Center Has a Bias | 38 | Apr 13, 2026 | [Watch](https://youtu.be/a1hIA6KQUFE) | [Wiki](details/a1hIA6KQUFE.md) |
+| 181 | Book-Finder Architecture | 32 | Apr 12, 2026 | [Watch](https://youtu.be/tyR8SdHpOeY) | [Wiki](details/tyR8SdHpOeY.md) |
+| 182 | The Illusion of Design | 38 | Apr 11, 2026 | [Watch](https://youtu.be/-tZGlR8Zztg) | [Wiki](details/-tZGlR8Zztg.md) |
+| 183 | zig-lottie: Compiling Motion | 85 | Apr 11, 2026 | [Watch](https://youtu.be/QC-vaMcjq3M) | [Wiki](details/QC-vaMcjq3M.md) |
+| 184 | The Calculus of ALOHA Networks | 85 | Apr 10, 2026 | [Watch](https://youtu.be/s585HlqiyMQ) | [Wiki](details/s585HlqiyMQ.md) |
+| 185 | The Programmer's Guide to Essential RFCs | 116 | Apr 10, 2026 | [Watch](https://youtu.be/LackTxguXFg) | [Wiki](details/LackTxguXFg.md) |
+| 186 | Agent Skills for Flutter | 1.4K | Apr 10, 2026 | [Watch](https://youtu.be/TEGFwsAcxK8) | [Wiki](details/TEGFwsAcxK8.md) |
+| 187 | The LLM Wiki Paradigm | 3.0K | Apr 9, 2026 | [Watch](https://youtu.be/BzvpasWYESU) | [Wiki](details/BzvpasWYESU.md) |
+| 188 | Leetgo | 67 | Apr 9, 2026 | [Watch](https://youtu.be/MuDJGnGTn3k) | [Wiki](details/MuDJGnGTn3k.md) |
+| 189 | The 2026 Change Data Capture Blueprint | 33 | Apr 8, 2026 | [Watch](https://youtu.be/am9FvNiJ24M) | [Wiki](details/am9FvNiJ24M.md) |
+| 190 | RFC 862 and the Echo Protocol | 43 | Apr 7, 2026 | [Watch](https://youtu.be/ea5lpF3RyzE) | [Wiki](details/ea5lpF3RyzE.md) |
+| 191 | Building Production-Grade RabbitMQ in Go | 103 | Apr 6, 2026 | [Watch](https://youtu.be/IYfTi_HNDl4) | [Wiki](details/IYfTi_HNDl4.md) |
+| 192 | The Rules and The Rebellion | 35 | Apr 6, 2026 | [Watch](https://youtu.be/dDtVuJXVYJk) | [Wiki](details/dDtVuJXVYJk.md) |
+| 193 | Stitch Agent Skills | 308 | Apr 5, 2026 | [Watch](https://youtu.be/fv61JXUCbeo) | [Wiki](details/fv61JXUCbeo.md) |
+| 194 | The Open Market of Al Coding | 98 | Apr 5, 2026 | [Watch](https://youtu.be/T-NdEF6btbg) | [Wiki](details/T-NdEF6btbg.md) |
+| 195 | Building vibe-rust | 70 | Apr 4, 2026 | [Watch](https://youtu.be/BT08SXPvV6U) | [Wiki](details/BT08SXPvV6U.md) |
+| 196 | Reasoning Under Uncertainty | 162 | Apr 3, 2026 | [Watch](https://youtu.be/z2SA6P7WNoc) | [Wiki](details/z2SA6P7WNoc.md) |
+| 197 | The Zero-Copy Architecture | 4.6K | Apr 3, 2026 | [Watch](https://youtu.be/54lO6XE-AeQ) | [Wiki](details/54lO6XE-AeQ.md) |
+| 198 | Architecting the Autonomous Enterprise | 26 | Apr 2, 2026 | [Watch](https://youtu.be/YoIXlqspLWE) | [Wiki](details/YoIXlqspLWE.md) |
+| 199 | The Transport Revolution: Deconstructing HTTP/3 | 212 | Apr 1, 2026 | [Watch](https://youtu.be/JWeu5aqAkR0) | [Wiki](details/JWeu5aqAkR0.md) |
+| 200 | Reed: The Modern Terminal File Viewer | 156 | Mar 30, 2026 | [Watch](https://youtu.be/oUTf9j6fWJo) | [Wiki](details/oUTf9j6fWJo.md) |
+| 201 | Building with Gemini: The Unified Ecosystem | 56 | Mar 29, 2026 | [Watch](https://youtu.be/Y0DQGVALb7I) | [Wiki](details/Y0DQGVALb7I.md) |
+| 202 | Dismantling the Agile Epic | 46 | Mar 29, 2026 | [Watch](https://youtu.be/4i-ruNPOtB4) | [Wiki](details/4i-ruNPOtB4.md) |
+| 203 | Architectural Principles of Fearless Concurrency | 52 | Mar 28, 2026 | [Watch](https://youtu.be/F59lTcC6xJ0) | [Wiki](details/F59lTcC6xJ0.md) |
+| 204 | Architectural Evolution of a Vision Tool | 53 | Mar 28, 2026 | [Watch](https://youtu.be/Qv9X3ZY474U) | [Wiki](details/Qv9X3ZY474U.md) |
+| 205 | Generative Al at Scale | 14 | Mar 27, 2026 | [Watch](https://youtu.be/uU46ltIELqk) | [Wiki](details/uU46ltIELqk.md) |
+| 206 | Writing Modern Go in the Age of Al | 197 | Mar 26, 2026 | [Watch](https://youtu.be/Z90u9EVf4M4) | [Wiki](details/Z90u9EVf4M4.md) |
+| 207 | Advancing Go Garbage Collection with Green Tea | 253 | Mar 24, 2026 | [Watch](https://youtu.be/yCJDmGrk8sM) | [Wiki](details/yCJDmGrk8sM.md) |
+| 208 | zig-duckdb-ext | 72 | Mar 24, 2026 | [Watch](https://youtu.be/ymYtSum-2qc) | [Wiki](details/ymYtSum-2qc.md) |
+| 209 | Resilient Asynchronous Systems in Go | 43 | Mar 23, 2026 | [Watch](https://youtu.be/INNKxTAagE4) | [Wiki](details/INNKxTAagE4.md) |
+| 210 | Reins: The Framework for Al-Assisted Development | 85 | Mar 23, 2026 | [Watch](https://youtu.be/zrP3muXzQX4) | [Wiki](details/zrP3muXzQX4.md) |
+| 211 | Dial9 Demo - Deep Observability in Async Rust | 156 | Mar 22, 2026 | [Watch](https://youtu.be/vep9hSKc9I0) | [Wiki](details/vep9hSKc9I0.md) |
+| 212 | W3C Trace Context | 406 | Mar 21, 2026 | [Watch](https://youtu.be/wyIhJ3LMnRg) | [Wiki](details/wyIhJ3LMnRg.md) |
+| 213 | The Geometry of Light | 30 | Mar 21, 2026 | [Watch](https://youtu.be/_mwtz_8lBWc) | [Wiki](details/_mwtz_8lBWc.md) |
+| 214 | The Flight Recorder for Tokio | 35 | Mar 20, 2026 | [Watch](https://youtu.be/lY5TU8qHduM) | [Wiki](details/lY5TU8qHduM.md) |
+| 215 | Beat - Anatomy of a Real-Time Visualizer | 28 | Mar 20, 2026 | [Watch](https://youtu.be/lin_ycbQGtE) | [Wiki](details/lin_ycbQGtE.md) |
+| 216 | Production-Ready RabbitMQ in Go | 230 | Mar 19, 2026 | [Watch](https://youtu.be/CXtHwJQphLI) | [Wiki](details/CXtHwJQphLI.md) |
+| 217 | Bevy-Demo | 317 | Mar 18, 2026 | [Watch](https://youtu.be/_zJ3_d1CODg) | [Wiki](details/_zJ3_d1CODg.md) |
+| 218 | How to Kill the Code Review | 146 | Mar 18, 2026 | [Watch](https://youtu.be/0HEqwk9UMOc) | [Wiki](details/0HEqwk9UMOc.md) |
+| 219 | Rebalancing the SDLC in the Al Era | 21 | Mar 17, 2026 | [Watch](https://youtu.be/Z98SHl4nSFI) | [Wiki](details/Z98SHl4nSFI.md) |
+| 220 | Building with Genkit Dart | 81 | Mar 15, 2026 | [Watch](https://youtu.be/FOkG5ScxU88) | [Wiki](details/FOkG5ScxU88.md) |
+| 221 | Serverless Analytics with DuckDB & Python | 110 | Mar 14, 2026 | [Watch](https://youtu.be/ZBW6YozOu78) | [Wiki](details/ZBW6YozOu78.md) |
+| 222 | The Modern Al/BI Developer's Toolkit | 22 | Mar 14, 2026 | [Watch](https://youtu.be/gu-5cim8mpA) | [Wiki](details/gu-5cim8mpA.md) |
+| 223 | zig-twitter: Anatomy of a Hybrid Terminal Client | 43 | Mar 14, 2026 | [Watch](https://youtu.be/a2kADxV0kBM) | [Wiki](details/a2kADxV0kBM.md) |
+| 224 | Announcing Genkit Dart | 78 | Mar 13, 2026 | [Watch](https://youtu.be/2iIi1H9V-Hg) | [Wiki](details/2iIi1H9V-Hg.md) |
+| 225 | Isolating Observability in Go | 18 | Mar 12, 2026 | [Watch](https://youtu.be/xfOATs8ncLM) | [Wiki](details/xfOATs8ncLM.md) |
+| 226 | Mastering Comprehensive Rust | 77 | Mar 11, 2026 | [Watch](https://youtu.be/DIMW-iHlDxE) | [Wiki](details/DIMW-iHlDxE.md) |
+| 227 | The Pragmatic Go Developer | 45 | Mar 10, 2026 | [Watch](https://youtu.be/oxNF_GNuWpE) | [Wiki](details/oxNF_GNuWpE.md) |
+| 228 | Pathways Over Tools | 19 | Mar 9, 2026 | [Watch](https://youtu.be/84M1mVL0cjo) | [Wiki](details/84M1mVL0cjo.md) |
+| 229 | Engineering the Overnight Researcher in Zig | 78 | Mar 9, 2026 | [Watch](https://youtu.be/7yqkfHo8Mwk) | [Wiki](details/7yqkfHo8Mwk.md) |
+| 230 | The Pragmatics of Order | 13 | Mar 8, 2026 | [Watch](https://youtu.be/guwVjGsg3h4) | [Wiki](details/guwVjGsg3h4.md) |
+| 231 | Teaching an Ancient Calendar to a Microscopic AI | 9 | Mar 8, 2026 | [Watch](https://youtu.be/4wX4mGuiTjw) | [Wiki](details/4wX4mGuiTjw.md) |
+| 232 | A Semantic Operating System | 102 | Mar 8, 2026 | [Watch](https://youtu.be/sGQrnPJSsPc) | [Wiki](details/sGQrnPJSsPc.md) |
+| 233 | The Architect's Baton | 126 | Mar 7, 2026 | [Watch](https://youtu.be/6WRiPikxs-Q) | [Wiki](details/6WRiPikxs-Q.md) |
+| 234 | The 10-Lens Research Analysis Framework | 33 | Mar 7, 2026 | [Watch](https://youtu.be/NztD5fYpXcg) | [Wiki](details/NztD5fYpXcg.md) |
+| 235 | yp: The Terminal User Interface Renaissance | 71 | Mar 6, 2026 | [Watch](https://youtu.be/vSjgNxi7W-4) | [Wiki](details/vSjgNxi7W-4.md) |
+| 236 | The Essential Algorithmic Toolkit | 56 | Mar 6, 2026 | [Watch](https://youtu.be/nRxqSGBuB4s) | [Wiki](details/nRxqSGBuB4s.md) |
+| 237 | Fuzzy Find Everything | 57 | Mar 4, 2026 | [Watch](https://youtu.be/IkVazryUiko) | [Wiki](details/IkVazryUiko.md) |
+| 238 | codeprobe | 35 | Mar 4, 2026 | [Watch](https://youtu.be/xVdW3yUCbuU) | [Wiki](details/xVdW3yUCbuU.md) |
+| 239 | Deconstructing Elixir's 400x Type System Acceleration | 49 | Mar 4, 2026 | [Watch](https://youtu.be/gVZwfZVAuVE) | [Wiki](details/gVZwfZVAuVE.md) |
+| 240 | The Road to SolidJS 2.0 | 466 | Mar 3, 2026 | [Watch](https://youtu.be/00kCzR10M1w) | [Wiki](details/00kCzR10M1w.md) |
+| 241 | Bubble Tea v2 | 69 | Mar 2, 2026 | [Watch](https://youtu.be/Hfut9CfJhN0) | [Wiki](details/Hfut9CfJhN0.md) |
+| 242 | melos-rs: Architectural Anatomy | 20 | Mar 1, 2026 | [Watch](https://youtu.be/WahgsFhj3W0) | [Wiki](details/WahgsFhj3W0.md) |
+| 243 | Modern Observability in Go | 168 | Mar 1, 2026 | [Watch](https://youtu.be/uqZ-mwxGf2c) | [Wiki](details/uqZ-mwxGf2c.md) |
+| 244 | microgpt-zig: Atomic Al Training | 73 | Feb 28, 2026 | [Watch](https://youtu.be/AcpVuvtSXwI) | [Wiki](details/AcpVuvtSXwI.md) |
+| 245 | The Complete Guide to Building Skills for Claude | 744 | Feb 27, 2026 | [Watch](https://youtu.be/JeqaHMmSh1s) | [Wiki](details/JeqaHMmSh1s.md) |
+| 246 | Flutter & Dart: The 2026 Roadmap | 72 | Feb 27, 2026 | [Watch](https://youtu.be/WMcKFQ200OE) | [Wiki](details/WMcKFQ200OE.md) |
+| 247 | Architecting Action: 10 NotebookLM Prompts | 225 | Feb 27, 2026 | [Watch](https://youtu.be/Wa0EHhhKV8Q) | [Wiki](details/Wa0EHhhKV8Q.md) |
+| 248 | React Native vs. Flutter for Enterprise Apps | 36 | Feb 26, 2026 | [Watch](https://youtu.be/jzjGcFkAnfs) | [Wiki](details/jzjGcFkAnfs.md) |
+| 249 | A Guide to Rust Smart Pointers | 86 | Feb 26, 2026 | [Watch](https://youtu.be/WdK7PED1ug8) | [Wiki](details/WdK7PED1ug8.md) |
+| 250 | PictureViewer | 16 | Feb 25, 2026 | [Watch](https://youtu.be/HiaotGxHTfo) | [Wiki](details/HiaotGxHTfo.md) |
+| 251 | Design Patterns in Go | 120 | Feb 24, 2026 | [Watch](https://youtu.be/DazzkNtnzec) | [Wiki](details/DazzkNtnzec.md) |
+| 252 | Composition by Design | 34 | Feb 23, 2026 | [Watch](https://youtu.be/ARWkoc3E8uE) | [Wiki](details/ARWkoc3E8uE.md) |
+| 253 | Backend Patterns in Rust | 55 | Feb 22, 2026 | [Watch](https://youtu.be/Th5MMOFQbh8) | [Wiki](details/Th5MMOFQbh8.md) |
+| 254 | Architecting Scalable Rust Backends | 107 | Feb 22, 2026 | [Watch](https://youtu.be/SpNfrWmI8iE) | [Wiki](details/SpNfrWmI8iE.md) |
+| 255 | Cryptographic Usability & The Tink Library | 29 | Feb 21, 2026 | [Watch](https://youtu.be/H-gkXATx8r0) | [Wiki](details/H-gkXATx8r0.md) |
+| 256 | Modern State Architecture: The Repository Pattern | 43 | Feb 20, 2026 | [Watch](https://youtu.be/3ybGkjogcFQ) | [Wiki](details/3ybGkjogcFQ.md) |
+| 257 | Modern Cryptography Standards: A Guide to AEAD | 333 | Feb 18, 2026 | [Watch](https://youtu.be/QBUQvfZJpaM) | [Wiki](details/QBUQvfZJpaM.md) |
+| 258 | Bulletproof Frontend Architecture | 35 | Feb 16, 2026 | [Watch](https://youtu.be/5Vloo08zQ7o) | [Wiki](details/5Vloo08zQ7o.md) |
+| 259 | The Strategic Synthesis:Shift Left & Shift Right | 21 | Feb 16, 2026 | [Watch](https://youtu.be/5-ZNXQegVhs) | [Wiki](details/5-ZNXQegVhs.md) |
+| 260 | HelixDB: The Unified Graph-Vector Database | 479 | Feb 14, 2026 | [Watch](https://youtu.be/kQc99Io3pCo) | [Wiki](details/kQc99Io3pCo.md) |
+| 261 | Go 1.26: The Era of Automated Modernization | 997 | Feb 14, 2026 | [Watch](https://youtu.be/zwVDEAKKPZY) | [Wiki](details/zwVDEAKKPZY.md) |
+| 262 | The Repository Pattern | 878 | Feb 13, 2026 | [Watch](https://youtu.be/cWozmWrqnxs) | [Wiki](details/cWozmWrqnxs.md) |
+| 263 | Burn: The Rust Deep Learning Framework | 1.5K | Feb 13, 2026 | [Watch](https://youtu.be/joYJ6rPN3UI) | [Wiki](details/joYJ6rPN3UI.md) |
+| 264 | High-Performance Go: Inside the 1.26 Release | 247 | Feb 12, 2026 | [Watch](https://youtu.be/Qo3oJv4uyBI) | [Wiki](details/Qo3oJv4uyBI.md) |
+| 265 | Compound Engineering | 292 | Feb 11, 2026 | [Watch](https://youtu.be/cEwAbu6FFRo) | [Wiki](details/cEwAbu6FFRo.md) |
+| 266 | The Hybrid TUI Architecture | 576 | Feb 10, 2026 | [Watch](https://youtu.be/IZX3_9rZeMU) | [Wiki](details/IZX3_9rZeMU.md) |
+| 267 | AEM + Meilisearch: A High-Performance Integration | 15 | Feb 10, 2026 | [Watch](https://youtu.be/KDnTY0Svmr0) | [Wiki](details/KDnTY0Svmr0.md) |
+| 268 | The Future of Al Programming:  2031 Strategic Outlook | 118 | Feb 9, 2026 | [Watch](https://youtu.be/qxOOl1hx1zU) | [Wiki](details/qxOOl1hx1zU.md) |
+| 269 | Tokio: The Asynchronous Runtime for Rust | 95 | Feb 8, 2026 | [Watch](https://youtu.be/0Sed1oggMKY) | [Wiki](details/0Sed1oggMKY.md) |
+| 270 | Zig Algorithms: The Art of Zero-Cost Abstraction | 38 | Feb 6, 2026 | [Watch](https://youtu.be/A96r5gqwUrI) | [Wiki](details/A96r5gqwUrI.md) |
+| 271 | Mastering Rust Error Handling | 28 | Feb 6, 2026 | [Watch](https://youtu.be/ZlEq2jFb8tI) | [Wiki](details/ZlEq2jFb8tI.md) |
+| 272 | Jujutsu (jj) for Git-compatible Workflow | 435 | Feb 5, 2026 | [Watch](https://youtu.be/TmlqoKqMD2Y) | [Wiki](details/TmlqoKqMD2Y.md) |
+| 273 | Jujutsu (jj):  An Introduction of its Paradigm Shift | 128 | Feb 5, 2026 | [Watch](https://youtu.be/5st-kLcNrE8) | [Wiki](details/5st-kLcNrE8.md) |
+| 274 | A Comprehensive Guide to Zig Fundamentals and Features | 521 | Feb 2, 2026 | [Watch](https://youtu.be/xV2EAL3NAVM) | [Wiki](details/xV2EAL3NAVM.md) |
+| 275 | Modernizing Legacy COBOL | 28 | Feb 1, 2026 | [Watch](https://youtu.be/2Ni8zfsxW6o) | [Wiki](details/2Ni8zfsxW6o.md) |
+| 276 | Neural TTS in Pastel-HN | 49 | Feb 1, 2026 | [Watch](https://youtu.be/d_0swhS1LyQ) | [Wiki](details/d_0swhS1LyQ.md) |
+| 277 | A DeepDive into SIMD & Zig | 148 | Jan 31, 2026 | [Watch](https://youtu.be/TDWC1fFhn9g) | [Wiki](details/TDWC1fFhn9g.md) |
+| 278 | Ralph: The Autonomous Vibe Coding Workflow | 34 | Jan 31, 2026 | [Watch](https://youtu.be/V2LbQqD1lMM) | [Wiki](details/V2LbQqD1lMM.md) |
+| 279 | Memory Layout in Zig | 67 | Jan 29, 2026 | [Watch](https://youtu.be/h31-NtagNoU) | [Wiki](details/h31-NtagNoU.md) |
+| 280 | Practical Data Oriented Design in Zig | 143 | Jan 29, 2026 | [Watch](https://youtu.be/o9yaniXkM-0) | [Wiki](details/o9yaniXkM-0.md) |
+| 281 | Mastering Serde in Rust  | 165 | Jan 28, 2026 | [Watch](https://youtu.be/RDa6WtZmW8E) | [Wiki](details/RDa6WtZmW8E.md) |
+| 282 | The Blue Screen Era | 55 | Jan 28, 2026 | [Watch](https://youtu.be/gBb1zn-QtY4) | [Wiki](details/gBb1zn-QtY4.md) |
+| 283 | Velox: Bring Tauri to Swift | 52 | Jan 27, 2026 | [Watch](https://youtu.be/Ul0ixBpd5iM) | [Wiki](details/Ul0ixBpd5iM.md) |
+| 284 | Mastering Memory in Rust | 55 | Jan 27, 2026 | [Watch](https://youtu.be/43UjmZtW2JU) | [Wiki](details/43UjmZtW2JU.md) |
+| 285 | Cloth Simulation: A Performance Study | 17 | Jan 25, 2026 | [Watch](https://youtu.be/US7oyxbcJCc) | [Wiki](details/US7oyxbcJCc.md) |
+| 286 | Hardening a Prototype | 24 | Jan 25, 2026 | [Watch](https://youtu.be/DCGTYftRGWE) | [Wiki](details/DCGTYftRGWE.md) |
+| 287 | Cloth Simulation  | 15 | Jan 25, 2026 | [Watch](https://youtu.be/3Fpey_L_XRU) | [Wiki](details/3Fpey_L_XRU.md) |
+| 288 | pastel-hn | 66 | Jan 24, 2026 | [Watch](https://youtu.be/cJl2cchaHL8) | [Wiki](details/cJl2cchaHL8.md) |
+| 289 | Smooth Motion | 48 | Jan 24, 2026 | [Watch](https://youtu.be/qbBA7GWZbu4) | [Wiki](details/qbBA7GWZbu4.md) |
+| 290 | Swift Firefly | 113 | Jan 24, 2026 | [Watch](https://youtu.be/P58Zt8A_1Mc) | [Wiki](details/P58Zt8A_1Mc.md) |
+| 291 | Taming the Genie | 18 | Jan 23, 2026 | [Watch](https://youtu.be/MaP2i4dTiQk) | [Wiki](details/MaP2i4dTiQk.md) |
+| 292 | Hangul Typing | 10 | Jan 22, 2026 | [Watch](https://youtu.be/Pp36ysjfWd8) | [Wiki](details/Pp36ysjfWd8.md) |
+| 293 | Modern Dart | 86 | Jan 20, 2026 | [Watch](https://youtu.be/JBh6rzeS-Qc) | [Wiki](details/JBh6rzeS-Qc.md) |
+| 294 | Hangul + WASM | 43 | Jan 19, 2026 | [Watch](https://youtu.be/9yov-ZVv-Bo) | [Wiki](details/9yov-ZVv-Bo.md) |
+| 295 | Mastering Rust Feature Flags | 63 | Jan 19, 2026 | [Watch](https://youtu.be/xVmoqBYlQMU) | [Wiki](details/xVmoqBYlQMU.md) |
+| 296 | Conventional Commits | 27 | Jan 19, 2026 | [Watch](https://youtu.be/5KB2zLGjaps) | [Wiki](details/5KB2zLGjaps.md) |
+| 297 | Flutter App Template | 37 | Jan 18, 2026 | [Watch](https://youtu.be/LWc3AAHoxnU) | [Wiki](details/LWc3AAHoxnU.md) |
+| 298 | The Modern Git Playbook | 34 | Jan 18, 2026 | [Watch](https://youtu.be/Z06RjO-zFxI) | [Wiki](details/Z06RjO-zFxI.md) |
+| 299 | Enterprise Agentic Al | 37 | Jan 18, 2026 | [Watch](https://youtu.be/HOetEEw0ogM) | [Wiki](details/HOetEEw0ogM.md) |
+| 300 | The Client's Guide to 'ra-token-authority' | 12 | Jan 16, 2026 | [Watch](https://youtu.be/0NLj8g2hQNk) | [Wiki](details/0NLj8g2hQNk.md) |
+| 301 | ra-token-authority | 25 | Jan 16, 2026 | [Watch](https://youtu.be/0ttrfTfP864) | [Wiki](details/0ttrfTfP864.md) |
+| 302 | Modern Microservice Trust | 19 | Jan 13, 2026 | [Watch](https://youtu.be/SeYrpzDTn6A) | [Wiki](details/SeYrpzDTn6A.md) |
+| 303 | The 98  Prediction Problem | 4 | Jan 12, 2026 | [Watch](https://youtu.be/FDYu2fllfuE) | [Wiki](details/FDYu2fllfuE.md) |
+| 304 | Beyond the Default  | 11 | Jan 11, 2026 | [Watch](https://youtu.be/tmerUd7eiy4) | [Wiki](details/tmerUd7eiy4.md) |
+| 305 | AI Agents  Idea to Tool | 6 | Jan 10, 2026 | [Watch](https://youtu.be/tqDisu2tmG0) | [Wiki](details/tqDisu2tmG0.md) |
+| 306 | Unifying AI, Copilot & Power BI | 13 | Jan 10, 2026 | [Watch](https://youtu.be/9oSUtndLto4) | [Wiki](details/9oSUtndLto4.md) |
+| 307 | Zig  Pragmatic Successor to C | 30 | Jan 9, 2026 | [Watch](https://youtu.be/yOOQNnaOLeM) | [Wiki](details/yOOQNnaOLeM.md) |
+| 308 | Data Centric Flutter Apps | 32 | Jan 9, 2026 | [Watch](https://youtu.be/4_mBGmXA244) | [Wiki](details/4_mBGmXA244.md) |
+| 309 | The Go Concurrency Paradox | 49 | Jan 9, 2026 | [Watch](https://youtu.be/KCuGqld6nOc) | [Wiki](details/KCuGqld6nOc.md) |
+| 310 | The Modern Delivery Flywheel | 9 | Jan 9, 2026 | [Watch](https://youtu.be/B2x09utLjtM) | [Wiki](details/B2x09utLjtM.md) |
+| 311 | The Rust Architect's Sketchbook | 96 | Jan 8, 2026 | [Watch](https://youtu.be/7zFqW-ZcEbo) | [Wiki](details/7zFqW-ZcEbo.md) |
+| 312 | The Professional Rust Toolbox | 9 | Jan 8, 2026 | [Watch](https://youtu.be/js95nIDeA-c) | [Wiki](details/js95nIDeA-c.md) |
+| 313 | The 2026 State of Al Agents | 4 | Jan 8, 2026 | [Watch](https://youtu.be/BAxPZdgmgRQ) | [Wiki](details/BAxPZdgmgRQ.md) |
+| 314 | Micro-Processing the Hippo's Waste | 3 | Jan 6, 2026 | [Watch](https://youtu.be/z_Ydy_-cI1U) | [Wiki](details/z_Ydy_-cI1U.md) |
+| 315 | The Memory Management Trilemma | 40 | Jan 6, 2026 | [Watch](https://youtu.be/axvxGj3yOgA) | [Wiki](details/axvxGj3yOgA.md) |
+| 316 | Professional Al Agent Usage via the CLI | 25 | Jan 2, 2026 | [Watch](https://youtu.be/Xhq99-YHXCY) | [Wiki](details/Xhq99-YHXCY.md) |
+| 317 | The Art of Git Gardening | 16 | Dec 31, 2025 | [Watch](https://youtu.be/PNFlYx8HiOM) | [Wiki](details/PNFlYx8HiOM.md) |
+| 318 | The Architect's Guide to Modern Token Security | 35 | Dec 29, 2025 | [Watch](https://youtu.be/pzVOjl6mOD4) | [Wiki](details/pzVOjl6mOD4.md) |
+| 319 | Let's check about Zig | 365 | Dec 28, 2025 | [Watch](https://youtu.be/olsB3bJxA2A) | [Wiki](details/olsB3bJxA2A.md) |
+| 320 | NotebookLM's Intelligence Flow | 48 | Dec 28, 2025 | [Watch](https://youtu.be/IF5sNQH-01c) | [Wiki](details/IF5sNQH-01c.md) |
+| 321 | From Blueprint to Battlefield | 32 | Dec 27, 2025 | [Watch](https://youtu.be/2kvYb2pVe5o) | [Wiki](details/2kvYb2pVe5o.md) |
+| 322 | From Bottlenecks to Breakthroughs: | 78 | Dec 27, 2025 | [Watch](https://youtu.be/TLqdeHlAo3A) | [Wiki](details/TLqdeHlAo3A.md) |
 
 ## Top Tags
 
-`rust` (91) . `ai` (34) . `go` (31) . `zig` (29) . `curiosity` (21) . `idp` (20) . `flutter` (16) . `internal` (16) . `agent` (13) . `cli` (11) . `wasm` (10) . `python` (9) . `duckdb` (8) . `ml` (8) . `service` (8) . `burn` (7) . `typescript` (7) . `axum` (7) . `tokio` (7) . `pattern` (7)
+`rust` (92) . `ai` (34) . `go` (31) . `zig` (29) . `curiosity` (21) . `idp` (20) . `flutter` (16) . `internal` (16) . `agent` (13) . `wasm` (11) . `cli` (11) . `python` (9) . `duckdb` (8) . `ml` (8) . `service` (8) . `burn` (7) . `typescript` (7) . `axum` (7) . `tokio` (7) . `pattern` (7)
 
 ## See Also
 
-- [Kubernetes](kubernetes.md) -- shared tags: `curiosity`, `idp`, `ai`, `rust`, `k8s`, `agent`, `resilience`, `zero trust`, `observability`, `shift left`, `oidc`, `hybrid`, `rabbitmq`, `cloud`, `cdc`, `event driven`, `inference`, `adr`, `db`, `polyglot`, `copilot`, `messaging`, `cloud native`, `go`, `internal`, `cost`, `skill`, `scylladb`, `java`, `pipeline`, `tigerbeetle`, `debezium`, `outbox`, `quic`, `engineering`, `migration`, `identity`, `kubernetes`, `features`, `duckdb`, `python`, `tui`, `c++`, `composition`, `cqrs`, `melisearch`, `performance`, `modern`, `mtls`, `nats`, `sdk`
+- [Kubernetes](kubernetes.md) -- shared tags: `curiosity`, `idp`, `ai`, `rust`, `k8s`, `agent`, `resilience`, `zero trust`, `observability`, `shift left`, `oidc`, `hybrid`, `rabbitmq`, `cloud`, `cdc`, `event driven`, `inference`, `adr`, `linux`, `db`, `polyglot`, `copilot`, `messaging`, `cloud native`, `go`, `internal`, `cost`, `skill`, `scylladb`, `java`, `pipeline`, `tigerbeetle`, `debezium`, `outbox`, `quic`, `engineering`, `migration`, `identity`, `kubernetes`, `features`, `duckdb`, `python`, `tui`, `c++`, `composition`, `cqrs`, `melisearch`, `performance`, `modern`, `mtls`, `nats`, `sdk`
 - [Programming](programming.md) -- shared tags: `rust`
 - [Security](security.md) -- shared tags: `curiosity`, `idp`, `ai`, `rust`, `agent`, `resilience`, `zero trust`, `observability`, `shift left`, `oidc`, `data`, `autonomous`, `llm`, `service`, `context`, `algorithms`, `toolkit`, `token`, `ssrf`
 - [Finance](finance.md) -- shared tags: `curiosity`, `idp`, `ai`, `k8s`, `robotics`, `2026`, `levy`, `notebooklm`
 
 ---
-*Auto-generated on Dec 2, 2026. Back to [index](index.md).*
+*Auto-generated on Dec 5, 2026. Back to [index](index.md).*

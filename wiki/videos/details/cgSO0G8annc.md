@@ -35,7 +35,7 @@ The modern strategic ledger reframes workforce planning as process economics: fu
 
 ## Related Videos
 
-- [2026 Cloud Economics Playbook](https://youtu.be/r_ZsUIfLLEY) — Finance · 10 views · Nov 22, 2026 · [Details](r_ZsUIfLLEY.md) (shared: `cost` · `hybrid` · `economics`)
+- [2026 Cloud Economics Playbook](https://youtu.be/r_ZsUIfLLEY) — Finance · 11 views · Nov 22, 2026 · [Details](r_ZsUIfLLEY.md) (shared: `cost` · `hybrid` · `economics`)
 - [2050: The Post-Labor Paradigm](https://youtu.be/ybR0RxXj2_M) — Finance · 12 views · Feb 7, 2026 · [Details](ybR0RxXj2_M.md) (shared: `labor` · `automation`)
 - [The Mathematics of Human Capital Compounding](https://youtu.be/_4BC0zHGYTw) — Finance · 14 views · Mar 5, 2026 · [Details](_4BC0zHGYTw.md) (shared: `capital` · `rule`)
 - [The Final Five Years](https://youtu.be/HFmkEvxyJE4) — Finance · 16 views · Apr 7, 2026 · [Details](HFmkEvxyJE4.md) (shared: `strategy` · `allocation`)

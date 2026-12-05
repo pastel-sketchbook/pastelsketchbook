@@ -13,7 +13,7 @@ summarized: 2026-06-23T01:00:00.000Z
 - [DwarfStar DS4 Technical Architecture](https://youtu.be/nSMpZpj6Jzc) — Development · 99 views · Aug 14, 2026 · [Details](nSMpZpj6Jzc.md) (shared: `streaming` · `management` · `local`)
 - [The Axum Web Framework](https://youtu.be/J4iGUAXcAOA) — Development · 112 views · May 1, 2026 · [Details](J4iGUAXcAOA.md) (shared: `framework` · `integration` · `safety`)
 - [AX: The Distributed Agent Runtime](https://youtu.be/xiTVDbJscik) — Development · 97 views · May 23, 2026 · [Details](xiTVDbJscik.md) (shared: `agent` · `streaming` · `runtime`)
-- [The GitHub Copilot SDK Blueprint](https://youtu.be/Jf1VkCXsmwU) — Development · 145 views · May 28, 2026 · [Details](Jf1VkCXsmwU.md) (shared: `agent` · `policies` · `runtime`)
+- [The GitHub Copilot SDK Blueprint](https://youtu.be/Jf1VkCXsmwU) — Development · 146 views · May 28, 2026 · [Details](Jf1VkCXsmwU.md) (shared: `agent` · `policies` · `runtime`)
 
 ---
 

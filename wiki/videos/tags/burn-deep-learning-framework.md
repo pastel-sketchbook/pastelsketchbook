@@ -2,7 +2,7 @@
 type: tag
 tags: [burn-deep-learning-framework]
 sources: 2
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 # burn deep learning framework
@@ -15,4 +15,4 @@ Videos connected by the topic `burn deep learning framework`.
 - [The Burn Book App Architecture](https://youtu.be/TpyKC8_30xs) — Development · 22 views · May 23, 2026 · [Details](../details/TpyKC8_30xs.md)
 
 ---
-*Auto-generated on Dec 2, 2026. Back to [topic index](index.md).*
+*Auto-generated on Dec 5, 2026. Back to [topic index](index.md).*

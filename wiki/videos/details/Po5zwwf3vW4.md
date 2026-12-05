@@ -35,11 +35,11 @@ This session engineers a high-density agent sandbox architecture on GKE Agent Su
 
 ## Related Videos
 
-- [Building The Modern Cloud Virtualization Stack](https://youtu.be/NA70_k873dY) — Kubernetes · 26 views · Oct 16, 2026 · [Details](NA70_k873dY.md) (shared: `architecture` · `kata containers isolation` · `kata`)
+- [Building The Modern Cloud Virtualization Stack](https://youtu.be/NA70_k873dY) — Kubernetes · 27 views · Oct 16, 2026 · [Details](NA70_k873dY.md) (shared: `architecture` · `kata containers isolation` · `kata`)
+- [Securing AI Agents in Kubernetes](https://youtu.be/3ToD8QxIQaI) — Kubernetes · 10 views · Dec 2, 2026 · [Details](3ToD8QxIQaI.md) (shared: `agent` · `kata` · `containers`)
 - [Powering Open Infrastructure for Autonomous Agents](https://youtu.be/QaqZcVKUcBQ) — Kubernetes · 63 views · Nov 11, 2026 · [Details](QaqZcVKUcBQ.md) (shared: `sandbox` · `gke` · `agent`)
 - [Enterprise Infrastructure as Code for Al Agents](https://youtu.be/quD4pyCwKB4) — Kubernetes · 69 views · Apr 25, 2026 · [Details](quD4pyCwKB4.md) (shared: `architecture` · `agent` · `code`)
-- [Amp Orbs: The Architectural Blueprint](https://youtu.be/wvErp3B-75E) — Kubernetes · 64 views · Nov 7, 2026 · [Details](wvErp3B-75E.md) (shared: `agent` · `substrate` · `execution`)
-- [The Kubernetes Agent Operating System](https://youtu.be/wZUGqLOEEuA) — Kubernetes · 85 views · Sep 8, 2026 · [Details](wZUGqLOEEuA.md) (shared: `sandbox` · `agent` · `substrate`)
+- [Amp Orbs: The Architectural Blueprint](https://youtu.be/wvErp3B-75E) — Kubernetes · 66 views · Nov 7, 2026 · [Details](wvErp3B-75E.md) (shared: `agent` · `substrate` · `execution`)
 
 ---
 *Auto-generated on Oct 7, 2026. Back to [kubernetes](../kubernetes.md) · [index](../index.md).*

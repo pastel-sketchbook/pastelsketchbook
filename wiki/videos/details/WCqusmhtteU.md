@@ -38,7 +38,7 @@ This session lays out a practical blueprint for AI-augmented Agile that bridges 
 - [The Repository Pattern](https://youtu.be/cWozmWrqnxs) — Development · 878 views · Feb 13, 2026 · [Details](cWozmWrqnxs.md) (shared: `domain-driven design` · `domain-driven` · `design`)
 - [Taming the Genie](https://youtu.be/MaP2i4dTiQk) — Development · 18 views · Jan 23, 2026 · [Details](MaP2i4dTiQk.md) (shared: `design` · `code` · `augmented`)
 - [The Modern Architect's Blueprint](https://youtu.be/oGI2VjtqZ4w) — Development · 90 views · Sep 13, 2026 · [Details](oGI2VjtqZ4w.md) (shared: `aggregate` · `code` · `review`)
-- [Scaling Al Code with Mathematical Rigor](https://youtu.be/dnzuFvBCRDQ) — Development · 80 views · Nov 29, 2026 · [Details](dnzuFvBCRDQ.md) (shared: `invariants` · `code` · `review`)
+- [Scaling Al Code with Mathematical Rigor](https://youtu.be/dnzuFvBCRDQ) — Development · 117 views · Nov 29, 2026 · [Details](dnzuFvBCRDQ.md) (shared: `invariants` · `code` · `review`)
 - [The Open Market of Al Coding](https://youtu.be/T-NdEF6btbg) — Development · 98 views · Apr 5, 2026 · [Details](T-NdEF6btbg.md) (shared: `context` · `mapping` · `language`)
 
 ---

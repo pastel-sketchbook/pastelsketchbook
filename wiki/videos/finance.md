@@ -3,7 +3,7 @@ type: category
 category: finance
 tags: [curiosity, ai, aidc, robotics, roi, gpu, idp, k8s, subscription, taco]
 sources: 67
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 # Finance
@@ -43,7 +43,7 @@ updated: 2026-12-02
 - [The Architecture of Artificial Intelligence](https://youtu.be/mMVWnnAqPQk) -- 20 views, Aug 5, 2026 · [Details](details/mMVWnnAqPQk.md)
 - [Global Gigawatt: The Engineering & Architecture of Mega-Scale Al Data Centers](https://youtu.be/BZm2J9sLEp8) -- 52 views, Jul 29, 2026 · [Details](details/BZm2J9sLEp8.md)
 - [The Architecture of Opportunity](https://youtu.be/8vJLWsfheRE) -- 29 views, Jun 7, 2026 · [Details](details/8vJLWsfheRE.md)
-- [The Architecture of Insurance Pricing](https://youtu.be/P-QVC5lOMbU) -- 50 views, Jun 3, 2026 · [Details](details/P-QVC5lOMbU.md)
+- [The Architecture of Insurance Pricing](https://youtu.be/P-QVC5lOMbU) -- 51 views, Jun 3, 2026 · [Details](details/P-QVC5lOMbU.md)
 - [The 10-Year Al Investing Architecture](https://youtu.be/3bcmjx5F5Xs) -- 44 views, May 25, 2026 · [Details](details/3bcmjx5F5Xs.md)
 - [The Architecture of Al Subscriptions](https://youtu.be/Dx8pFmojxL4) -- 9 views, May 20, 2026 · [Details](details/Dx8pFmojxL4.md)
 - [The Architecture of Fulfillment](https://youtu.be/hnMR8rdGCnU) -- 47 views, Mar 26, 2026 · [Details](details/hnMR8rdGCnU.md)
@@ -56,7 +56,7 @@ updated: 2026-12-02
 | 1 | The 2026 Autonomous Trading Blueprint | 17 | Nov 30, 2026 | [Watch](https://youtu.be/Qv42tUxottQ) | [Wiki](details/Qv42tUxottQ.md) |
 | 2 | The Modern Strategic Ledger | 15 | Nov 28, 2026 | [Watch](https://youtu.be/cgSO0G8annc) | [Wiki](details/cgSO0G8annc.md) |
 | 3 | The Architecture of Al Compute | 18 | Nov 23, 2026 | [Watch](https://youtu.be/ue0m0p5b41w) | [Wiki](details/ue0m0p5b41w.md) |
-| 4 | 2026 Cloud Economics Playbook | 10 | Nov 22, 2026 | [Watch](https://youtu.be/r_ZsUIfLLEY) | [Wiki](details/r_ZsUIfLLEY.md) |
+| 4 | 2026 Cloud Economics Playbook | 11 | Nov 22, 2026 | [Watch](https://youtu.be/r_ZsUIfLLEY) | [Wiki](details/r_ZsUIfLLEY.md) |
 | 5 | Decoding the US Housing Market | 34 | Nov 9, 2026 | [Watch](https://youtu.be/7R_-sDPTi8k) | [Wiki](details/7R_-sDPTi8k.md) |
 | 6 | 2026 Asset Performance & All-Weather Portfolio Design | 19 | Nov 2, 2026 | [Watch](https://youtu.be/BxBO6CSx-C8) | [Wiki](details/BxBO6CSx-C8.md) |
 | 7 | Х Money Unpacked | 6 | Oct 26, 2026 | [Watch](https://youtu.be/Z11tNqrYnrk) | [Wiki](details/Z11tNqrYnrk.md) |
@@ -89,7 +89,7 @@ updated: 2026-12-02
 | 34 | Japan's Sovereign Cloud Blueprint | 42 | Jun 16, 2026 | [Watch](https://youtu.be/ZQyL7MT7k60) | [Wiki](details/ZQyL7MT7k60.md) |
 | 35 | The Architecture of Opportunity | 29 | Jun 7, 2026 | [Watch](https://youtu.be/8vJLWsfheRE) | [Wiki](details/8vJLWsfheRE.md) |
 | 36 | Cognitive Lenses in Modern Design | 27 | Jun 5, 2026 | [Watch](https://youtu.be/GmUKi-ZPOYU) | [Wiki](details/GmUKi-ZPOYU.md) |
-| 37 | The Architecture of Insurance Pricing | 50 | Jun 3, 2026 | [Watch](https://youtu.be/P-QVC5lOMbU) | [Wiki](details/P-QVC5lOMbU.md) |
+| 37 | The Architecture of Insurance Pricing | 51 | Jun 3, 2026 | [Watch](https://youtu.be/P-QVC5lOMbU) | [Wiki](details/P-QVC5lOMbU.md) |
 | 38 | The Strategic Guide to Annuities | 38 | May 28, 2026 | [Watch](https://youtu.be/UGQ-ItKwJNw) | [Wiki](details/UGQ-ItKwJNw.md) |
 | 39 | The 10-Year Al Investing Architecture | 44 | May 25, 2026 | [Watch](https://youtu.be/3bcmjx5F5Xs) | [Wiki](details/3bcmjx5F5Xs.md) |
 | 40 | The 2026 Enterprise AI Blueprint | 36 | May 21, 2026 | [Watch](https://youtu.be/9xDzB24tO4I) | [Wiki](details/9xDzB24tO4I.md) |
@@ -133,4 +133,4 @@ updated: 2026-12-02
 - [Security](security.md) -- shared tags: `curiosity`, `idp`, `ai`
 
 ---
-*Auto-generated on Dec 2, 2026. Back to [index](index.md).*
+*Auto-generated on Dec 5, 2026. Back to [index](index.md).*

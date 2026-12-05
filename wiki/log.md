@@ -1123,3 +1123,20 @@ Bundle: 562 videos, 562 with detail (Missing: 0). zmd reindexed (1356 documents)
 ## [2026-12-02] ingest | Video Transcripts
 
 Exported 1 transcript files (single: Qv42tUxottQ) to `wiki/raw/transcripts`.
+
+## [2026-12-05] ingest | Video Metadata Sync
+
+Synced 565 videos across 6 categories (korea=20, finance=67, kubernetes=118, development=322, security=29, programming=9).
+
+## [2026-12-05] ingest | Video Transcripts
+
+Exported 1 transcript files (single: 3ToD8QxIQaI) to `wiki/raw/transcripts`.
+
+## [2026-12-05] ingest | 3 new videos (2026-12-02..12-04) — transcripts + detail wikis, released from hidden
+
+- 3ToD8QxIQaI (Securing AI Agents in Kubernetes, kubernetes, 2026-12-03) — k8s/kata/egress; released from `HIDDEN_VIDEO_IDS`.
+- dhAiZW-Umds (RVolP Architecture & Implementation, development, 2026-12-05) — rust/rvoip/sip/webrtc/vapi; released from `HIDDEN_VIDEO_IDS`.
+- -jU97Oym2Rg (Unkernel Native Linux in the Browser, development, 2026-12-04) — linux/browser/wasm/unkernel; released from `HIDDEN_VIDEO_IDS`.
+
+All are full-length (durationSec 896/698/599, none < 120s → not Shorts). For each: raw transcript exported to `wiki/raw/transcripts/{id}.md` (14.9/11.7/9.9KB, well above the ~2.5KB Shorts fallback), public mirror byte-identical (`homepage/public/transcripts/{id}.md`), detail page complete (Summary, Key Takeaways, Topics Covered; `## Related Videos` auto-upserted by `generate-wiki.ts`), and placed in `books.json`. Detail H1 for dhAiZW-Umds fixes the metadata's "RVolP" → "RVoIP"; raw/bundle titles stay verbatim. Book placement: 3ToD8QxIQaI → Architect's Sketchbook Ch2 (Zero Trust as First Principle, sibling "Containing the Untrusted Agent" / "Securing Autonomous AI Agents"); dhAiZW-Umds → Internals Companion Ch1 (The RFC Foundation, protocol-implementation siblings Quinn and Bumble); -jU97Oym2Rg → Internals Companion Ch3 (Memory: Layout, Alignment, and Zero-Copy, Wasm sibling SpaceWasm).
+Bundle: 565 videos, 565 with detail (Missing: 0). Showcase gates pass for all 3 (`allVideoIds` membership, category assigned, `!HIDDEN_VIDEO_IDS.has(id)`, metadata present/non-short, bundle detail present) → each `WILL APPEAR`.
