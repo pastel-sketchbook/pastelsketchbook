@@ -30,14 +30,14 @@
     "deploy:vercel": "vercel --prod --yes"
   },
   "dependencies": {
-    "@fontsource/inter": "^5.3.0",
-    "@fontsource/playfair-display": "^5.3.0",
-    "@google/genai": "^3.7.0",
+    "@fontsource/inter": "^5.3.1",
+    "@fontsource/playfair-display": "^5.3.1",
+    "@google/genai": "^3.8.0",
     "@react-three/drei": "^10.7.9",
     "@react-three/fiber": "^9.8.2",
-    "@tanstack/react-query": "^5.108.5",
+    "@tanstack/react-query": "^5.108.7",
     "@tanstack/react-router": "1.170.16",
-    "framer-motion": "^15.0.1",
+    "framer-motion": "^15.0.2",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "recharts": "^3.11.3",
@@ -62,13 +62,13 @@
     "happy-dom": "^21.0.4",
     "postcss": "^8.5.34",
     "tailwindcss": "^4.3.5",
-    "vercel": "^68.6.0",
-    "vite": "^8.4.1"
+    "vercel": "^68.7.0",
+    "vite": "^8.4.2"
   },
   "overrides": {
     "@isaacs/brace-expansion": "^5.0.1",
-    "@tanstack/react-router": "1.170.46",
-    "@tanstack/router-cli": "1.167.46",
+    "@tanstack/react-router": "1.171.0",
+    "@tanstack/router-cli": "1.168.2",
     "@tanstack/router-generator": "1.166.42",
     "@tanstack/router-utils": "1.161.8",
     "@tootallnate/once": "^3.0.1",
