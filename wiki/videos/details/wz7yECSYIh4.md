@@ -39,7 +39,7 @@ The Go-versus-Rust decision comes down to delivery velocity against compile-time
 - [The Agent-First Paradigm](https://youtu.be/ElxPa5vX9Kc) — Development · 22 views · Jun 17, 2026 · [Details](ElxPa5vX9Kc.md) (shared: `agentic` · `development` · `gpu`)
 - [The Modern Al/BI Developer's Toolkit](https://youtu.be/gu-5cim8mpA) — Development · 22 views · Mar 14, 2026 · [Details](gu-5cim8mpA.md) (shared: `development` · `control` · `data`)
 - [Reins: The Framework for Al-Assisted Development](https://youtu.be/zrP3muXzQX4) — Development · 85 views · Mar 23, 2026 · [Details](zrP3muXzQX4.md) (shared: `development` · `agent` · `verification`)
-- [Candle: A Minimalist Framework for Serverless ML Inference](https://youtu.be/8PaVKQoDReY) — Development · 181 views · May 9, 2026 · [Details](8PaVKQoDReY.md) (shared: `rust` · `native` · `serverless`)
+- [Candle: A Minimalist Framework for Serverless ML Inference](https://youtu.be/8PaVKQoDReY) — Development · 182 views · May 9, 2026 · [Details](8PaVKQoDReY.md) (shared: `rust` · `native` · `serverless`)
 
 ---
 *Auto-generated on Dec 2, 2026. Back to [development](../development.md) · [index](../index.md).*

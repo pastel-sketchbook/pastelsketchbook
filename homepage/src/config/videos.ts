@@ -52,6 +52,7 @@ export const VIDEO_CONFIG = {
     'pCqD0a5jv5c'
   ],
   finance: [
+    '_JvTqI4YFeE',
     'Qv42tUxottQ',
     'cgSO0G8annc',
     'ue0m0p5b41w',
@@ -119,7 +120,6 @@ export const VIDEO_CONFIG = {
     'MDNRiJN7aEg',
     'nnL78ZVifZU',
     'tPDFgVAp4c4',
-    '_JvTqI4YFeE',
     'Kdxv_lk6JgY',
     'mdfthL8OZc8',
     '2yd4342P-bU',
@@ -129,9 +129,10 @@ export const VIDEO_CONFIG = {
     'gwDO3XdYliY',
     'ti-_L940V_U',
     'NJrKoxj6fX8',
-    'vr-BWb5JRVg'
+    'vr-BWb5JRVg',
+    'YgGad0LNTF0'
   ],
-  kubernetes: ['3ToD8QxIQaI', 'xPCR3ofxqsg', 'oy3TyFA7Rzk', 'wT_Ki0KnL5I', 'Ad_lLIeUN2w', 'QaqZcVKUcBQ', 'wvErp3B-75E', 'ki9Da8R7f5o', 'CxmIhfEWmNU', '0QmlJNjUtGY', 'NA70_k873dY', 'JKXsba2_TgY', 'W00kh8zdQqc', 'Po5zwwf3vW4', 'Lw9yHvWaXuo', '_ydvFbr5Tdg', 'elpnbTmiuCs', 'wZUGqLOEEuA', 'mGd2IK4N_ZE', 'LgFYohNPByM', 'US99s1ISCkA', 'sQz9WyN2s04', 'nBg53bAuc9A', 'doS_Ii1uIRA', 'WeVWqluXtlA', 'Itjb_eppRG0', 'knxE_Pg2JBA', 'ZECKRFPN8BA', 'iVb4Pu8CAHE', 'qXg3PQ2kUpI', 'NCL_9PdUCc8', 'k6zku1bFzAM', 'PVwzHpsrVcc', 'fB-YC949wts', 'WI8yUaPon0w', 'W_rZivDmMRY', 'iJnsRUJonzw', 'hs7CiLpLgnY', 'kFzdToXTfn8', '1RqgRdlIO8M', 'XKTtea0xGsA', 'mf86g5lXfTg', '6XAbKoeK9JU', 'o9x4daXS4Rk', 'JrCT7Xu-aGU', '78Sm363xiIw', 'PofJfj6nRuw', 'sZRIbxwHSCo', 'hvkvH7i8NLc', 'LxI5YjCUswI', '9ga0NT3ZohQ', 'u_ooo1WDAc8', 'WrZN5AgpaW4', 'V9tvg6Yg3m4', '4YsX6tYi5x4', '-e7kvcUXxtw', 'eaPXjvB194w', 'quD4pyCwKB4', '2ksi8K7wg3I', 'eZNBXDUc8OQ', 'p9LNSeAt5Zw', 'PMgUhFxrjPc', 'nomIVRSBEG4', 'mGMaqTvWrCc', 'oHdhgeF4wlI', 'a8heWpae5p0', 'KdLQEv3Tiiw', 'WRpjJV4SUKc', '7Dchx829X_M', '7iWL5-0C66s', 'BiYKKVsJROk', 'fMjflPvjaJ8', 'lexZnOlyml0', 'QE51ybyrQDM', 'RLlEbcXO6k8', 'tcrNdx1yH_E', 'n-Yt33ZdEHw', 'nJ10P-fRqZQ', 'to1PClyd0YA', 'LUOX5xkSyi0', 'u60g2nMtVi4', 'F09-7mNt3F4', '1PH7UB24xps', 'Hd767VA7Z-0', 'aiYBPCkvhes', 'Pxh2PcNx9W8', '3hSdKvqPcSE', 'y3WwL48DLYw', 'ORjARjbukhY', 'rk_3xU9OF-k', 'mYClRFIlsFc', '7eoxSgjwYlM', '5Ztm7JNVa8E', 'P_xUJi_qt-Q', 'okVlu1qseI4', 'eI2DXGISpbk', 'MIZ0ATwu7C0', 'rgY4KTMFOMs', 'BsiQrEaF3kU', 'Q4qm1hvVR2A', 'WHonjixQgBY', 'KpSjLQpswW4', '4b-H6ZaoNUE', '_sxPf3tHq3s', '0U-SUJCmKAU', 'VxWyvAO3qb8', 'A4-foXsdQiA', 'C6wLm6NRZW4', 'ctKLD4d146g', 'OnwiaDRj1-k', 'R2zktRqz81U', 'N4nRAfBZ3BE', 'C5HqbzLRYZ0', 'rJTUB-u8U2Y', 'A7eoKD5m6Ek', 'snRi_JET1bg', '8ycnldvJmuA', 'ftODZr2_V5Q', 'QzYWD2scWcc', '1rE1YjZjoFQ', 'vZdx5dhAbBU', 'GRzdDdWXRGY', 'mOtLDHjHy1Q', 'O4Gjs6BPIBw', 'yAc0B3OQHuA', 'h84Cl5GC0uc', '-OKvUXnmHKo', 'cE-1XFN2dKo', '8_WFHS4Pc0o', 'rbK4voFvPrk', '6aM5mESVAew', 'NxxHcDcmA5U', 'yI4bU8c_hgc', 'yCwxFg1RHKU', 'WXSwEk6hR-c', 'zNAY4sPudrM', 'oMnQex0eqgU'],
+  kubernetes: ['1rE1YjZjoFQ', 'QzYWD2scWcc', '3ToD8QxIQaI', 'xPCR3ofxqsg', 'oy3TyFA7Rzk', 'wT_Ki0KnL5I', 'Ad_lLIeUN2w', 'QaqZcVKUcBQ', 'wvErp3B-75E', 'ki9Da8R7f5o', 'CxmIhfEWmNU', '0QmlJNjUtGY', 'NA70_k873dY', 'JKXsba2_TgY', 'W00kh8zdQqc', 'Po5zwwf3vW4', 'Lw9yHvWaXuo', '_ydvFbr5Tdg', 'elpnbTmiuCs', 'wZUGqLOEEuA', 'mGd2IK4N_ZE', 'LgFYohNPByM', 'US99s1ISCkA', 'sQz9WyN2s04', 'nBg53bAuc9A', 'doS_Ii1uIRA', 'WeVWqluXtlA', 'Itjb_eppRG0', 'knxE_Pg2JBA', 'ZECKRFPN8BA', 'iVb4Pu8CAHE', 'qXg3PQ2kUpI', 'NCL_9PdUCc8', 'k6zku1bFzAM', 'PVwzHpsrVcc', 'fB-YC949wts', 'WI8yUaPon0w', 'W_rZivDmMRY', 'iJnsRUJonzw', 'hs7CiLpLgnY', 'kFzdToXTfn8', '1RqgRdlIO8M', 'XKTtea0xGsA', 'mf86g5lXfTg', '6XAbKoeK9JU', 'o9x4daXS4Rk', 'JrCT7Xu-aGU', '78Sm363xiIw', 'PofJfj6nRuw', 'sZRIbxwHSCo', 'hvkvH7i8NLc', 'LxI5YjCUswI', '9ga0NT3ZohQ', 'u_ooo1WDAc8', 'WrZN5AgpaW4', 'V9tvg6Yg3m4', '4YsX6tYi5x4', '-e7kvcUXxtw', 'eaPXjvB194w', 'quD4pyCwKB4', '2ksi8K7wg3I', 'eZNBXDUc8OQ', 'p9LNSeAt5Zw', 'PMgUhFxrjPc', 'nomIVRSBEG4', 'mGMaqTvWrCc', 'oHdhgeF4wlI', 'a8heWpae5p0', 'KdLQEv3Tiiw', 'WRpjJV4SUKc', '7Dchx829X_M', '7iWL5-0C66s', 'BiYKKVsJROk', 'fMjflPvjaJ8', 'lexZnOlyml0', 'QE51ybyrQDM', 'RLlEbcXO6k8', 'tcrNdx1yH_E', 'n-Yt33ZdEHw', 'nJ10P-fRqZQ', 'to1PClyd0YA', 'LUOX5xkSyi0', 'u60g2nMtVi4', 'F09-7mNt3F4', '1PH7UB24xps', 'Hd767VA7Z-0', 'aiYBPCkvhes', 'Pxh2PcNx9W8', '3hSdKvqPcSE', 'y3WwL48DLYw', 'ORjARjbukhY', 'rk_3xU9OF-k', 'mYClRFIlsFc', '7eoxSgjwYlM', '5Ztm7JNVa8E', 'P_xUJi_qt-Q', 'okVlu1qseI4', 'eI2DXGISpbk', 'MIZ0ATwu7C0', 'rgY4KTMFOMs', 'BsiQrEaF3kU', 'Q4qm1hvVR2A', 'WHonjixQgBY', 'KpSjLQpswW4', '4b-H6ZaoNUE', '_sxPf3tHq3s', '0U-SUJCmKAU', 'VxWyvAO3qb8', 'A4-foXsdQiA', 'C6wLm6NRZW4', 'ctKLD4d146g', 'OnwiaDRj1-k', 'R2zktRqz81U', 'N4nRAfBZ3BE', 'C5HqbzLRYZ0', 'rJTUB-u8U2Y', 'A7eoKD5m6Ek', 'snRi_JET1bg', '8ycnldvJmuA', 'ftODZr2_V5Q', 'vZdx5dhAbBU', 'GRzdDdWXRGY', 'mOtLDHjHy1Q', 'O4Gjs6BPIBw', 'yAc0B3OQHuA', 'h84Cl5GC0uc', '-OKvUXnmHKo', 'cE-1XFN2dKo', '8_WFHS4Pc0o', 'rbK4voFvPrk', '6aM5mESVAew', 'NxxHcDcmA5U', 'yI4bU8c_hgc', 'yCwxFg1RHKU', 'WXSwEk6hR-c', 'zNAY4sPudrM', 'oMnQex0eqgU', 'YIWU9CdJvsI'],
   development: [
     'dhAiZW-Umds',
     '-jU97Oym2Rg',
@@ -480,6 +481,10 @@ export const VIDEO_CONFIG = {
     'wQz-f42wIKE',
     'PXs9m_FcEyw',
     'blVu7kYC4i8',
+    'WxkqLrF4KXU',
+    'wXygy7sPUI0',
+    'oYkyhTHdiy0',
+    'Ht36yB4BwtI',
     'ckSKHTb-wqw',
     '3yww7tBISPc',
     'zDKVD2VgvMM',
@@ -520,7 +525,9 @@ export const VIDEO_CONFIG = {
     '6QUVkn6mwUc',
     '2o6O8JefXxQ',
     'IKBzE_7N_1o',
-    'VdgGkQxAH2o'
+    'VdgGkQxAH2o',
+    '61Q5VAS47B0',
+    '0A6-BkcUL6A'
   ],
   programming: [
     'T5FjMjTQCBI',
@@ -552,7 +559,6 @@ export const VIDEO_CONFIG = {
  */
 export const HIDDEN_VIDEO_IDS: ReadonlySet<string> = new Set([
   'pCqD0a5jv5c',
-  '_JvTqI4YFeE',
   'Kdxv_lk6JgY',
   'mdfthL8OZc8',
   '2yd4342P-bU',
@@ -563,8 +569,7 @@ export const HIDDEN_VIDEO_IDS: ReadonlySet<string> = new Set([
   'ti-_L940V_U',
   'NJrKoxj6fX8',
   'vr-BWb5JRVg',
-  'QzYWD2scWcc',
-  '1rE1YjZjoFQ',
+  'YgGad0LNTF0',
   'vZdx5dhAbBU',
   'GRzdDdWXRGY',
   'mOtLDHjHy1Q',
@@ -582,6 +587,7 @@ export const HIDDEN_VIDEO_IDS: ReadonlySet<string> = new Set([
   'WXSwEk6hR-c',
   'zNAY4sPudrM',
   'oMnQex0eqgU',
+  'YIWU9CdJvsI',
   'RtvziV3-l5M',
   'y6AsO7veIM8',
   'q8OutmE39Fc',
@@ -607,6 +613,10 @@ export const HIDDEN_VIDEO_IDS: ReadonlySet<string> = new Set([
   'wQz-f42wIKE',
   'PXs9m_FcEyw',
   'blVu7kYC4i8',
+  'WxkqLrF4KXU',
+  'wXygy7sPUI0',
+  'oYkyhTHdiy0',
+  'Ht36yB4BwtI',
   '3yww7tBISPc',
   'zDKVD2VgvMM',
   'hlywnyYHUBo',
@@ -616,6 +626,8 @@ export const HIDDEN_VIDEO_IDS: ReadonlySet<string> = new Set([
   '2o6O8JefXxQ',
   'IKBzE_7N_1o',
   'VdgGkQxAH2o',
+  '61Q5VAS47B0',
+  '0A6-BkcUL6A',
   'hTEG3TsuUPQ',
   'x_wpEjbNobU',
   'CZFovczNzXM',

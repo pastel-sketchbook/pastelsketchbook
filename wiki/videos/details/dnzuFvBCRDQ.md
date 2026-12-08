@@ -37,7 +37,7 @@ Proof-driven development (PDD), synthesized from Microsoft Research's Catalyst L
 
 - [The Blueprint for Al-Augmented Agile](https://youtu.be/WCqusmhtteU) — Development · 51 views · Sep 20, 2026 · [Details](WCqusmhtteU.md) (shared: `invariants` · `code` · `review`)
 - [How to Kill the Code Review](https://youtu.be/0HEqwk9UMOc) — Development · 146 views · Mar 18, 2026 · [Details](0HEqwk9UMOc.md) (shared: `code` · `review`)
-- [Agent Skills for Flutter](https://youtu.be/TEGFwsAcxK8) — Development · 1.4K views · Apr 10, 2026 · [Details](TEGFwsAcxK8.md) (shared: `development` · `code`)
+- [Agent Skills for Flutter](https://youtu.be/TEGFwsAcxK8) — Development · 1.5K views · Apr 10, 2026 · [Details](TEGFwsAcxK8.md) (shared: `development` · `code`)
 - [Reins: The Framework for Al-Assisted Development](https://youtu.be/zrP3muXzQX4) — Development · 85 views · Mar 23, 2026 · [Details](zrP3muXzQX4.md) (shared: `development` · `verification`)
 - [The Blue Screen Era](https://youtu.be/gBb1zn-QtY4) — Development · 55 views · Jan 28, 2026 · [Details](gBb1zn-QtY4.md) (shared: `development` · `computing`)
 

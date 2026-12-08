@@ -1140,3 +1140,21 @@ Exported 1 transcript files (single: 3ToD8QxIQaI) to `wiki/raw/transcripts`.
 
 All are full-length (durationSec 896/698/599, none < 120s → not Shorts). For each: raw transcript exported to `wiki/raw/transcripts/{id}.md` (14.9/11.7/9.9KB, well above the ~2.5KB Shorts fallback), public mirror byte-identical (`homepage/public/transcripts/{id}.md`), detail page complete (Summary, Key Takeaways, Topics Covered; `## Related Videos` auto-upserted by `generate-wiki.ts`), and placed in `books.json`. Detail H1 for dhAiZW-Umds fixes the metadata's "RVolP" → "RVoIP"; raw/bundle titles stay verbatim. Book placement: 3ToD8QxIQaI → Architect's Sketchbook Ch2 (Zero Trust as First Principle, sibling "Containing the Untrusted Agent" / "Securing Autonomous AI Agents"); dhAiZW-Umds → Internals Companion Ch1 (The RFC Foundation, protocol-implementation siblings Quinn and Bumble); -jU97Oym2Rg → Internals Companion Ch3 (Memory: Layout, Alignment, and Zero-Copy, Wasm sibling SpaceWasm).
 Bundle: 565 videos, 565 with detail (Missing: 0). Showcase gates pass for all 3 (`allVideoIds` membership, category assigned, `!HIDDEN_VIDEO_IDS.has(id)`, metadata present/non-short, bundle detail present) → each `WILL APPEAR`.
+
+## [2026-12-08] ingest | Video Metadata Sync
+
+Synced 568 videos across 6 categories (korea=20, finance=68, kubernetes=120, development=322, security=29, programming=9).
+
+## [2026-12-08] ingest | Video Transcripts
+
+Exported 1 transcript files (single: _JvTqI4YFeE) to `wiki/raw/transcripts`.
+
+## [2026-12-08] ingest | 3 new videos (2026-12-05..12-07) — transcripts + detail wikis, released from hidden
+
+- _JvTqI4YFeE (The Architecture of Decumulation, finance, 2026-12-08) — curiosity; released from `HIDDEN_VIDEO_IDS`.
+- 1rE1YjZjoFQ (Designing and Deploying Helm Charts, kubernetes, 2026-12-07) — helm/kubernetes/ci-cd; released from `HIDDEN_VIDEO_IDS`.
+- QzYWD2scWcc (Infrastructure Governance in 2027, kubernetes, 2026-12-06) — idp/opentofu/terraform/2027; released from `HIDDEN_VIDEO_IDS`.
+
+All are full-length (durationSec 1133/834/776, none < 120s → not Shorts). For each: raw transcript exported to `wiki/raw/transcripts/{id}.md` (19.1/14.7/13.8KB, well above the ~2.5KB Shorts fallback), public mirror byte-identical (`homepage/public/transcripts/{id}.md`), detail page complete (Summary, Key Takeaways, Topics Covered; `## Related Videos` auto-upserted by `generate-wiki.ts`), and placed in `books.json`. Book placement: _JvTqI4YFeE → Architect's Sketchbook Ch7 (The Architecture of Wealth, retirement-red-zone and final-five-years siblings); 1rE1YjZjoFQ → Ch6 (The Modern Delivery Flywheel, deployment and GitOps siblings); QzYWD2scWcc → Ch8 (The 2026 Architectural Standard, future/IDP-governance siblings including the Internal Developer Platform blueprint).
+Backlog check ("and backwardly"): every one of the 568 non-hidden videos now has a detail page; all but `1PH7UB24xps` (Architecting AKS Networking) have raw transcripts. That item remains the sole known gap with `NoCaptionTracks` from YouTube.
+Bundle: 568 videos, 568 with detail (Missing: 0). Showcase gates pass for all 3 (`allVideoIds` membership, category assigned, `!HIDDEN_VIDEO_IDS.has(id)`, metadata present/non-short, bundle detail present) → each `WILL APPEAR`.

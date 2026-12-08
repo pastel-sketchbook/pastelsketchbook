@@ -1,13 +1,13 @@
 ---
 type: index
-updated: 2026-12-05
+updated: 2026-12-08
 ---
 
 # Topic Index
 
 Auto-generated index of topics extracted from per-video detail pages.
 
-Total topics: 187
+Total topics: 188
 
 ## Topics
 
@@ -33,6 +33,7 @@ Total topics: 187
 - [feature flags](feature-flags.md) (4)
 - [infrastructure as code](infrastructure-as-code.md) (4)
 - [opentelemetry](opentelemetry.md) (4)
+- [sequence of returns risk](sequence-of-returns-risk.md) (4)
 - [state management](state-management.md) (4)
 - [systems programming](systems-programming.md) (4)
 - [webassembly](webassembly.md) (4)
@@ -62,7 +63,6 @@ Total topics: 187
 - [risk management](risk-management.md) (3)
 - [rust tui](rust-tui.md) (3)
 - [saga pattern](saga-pattern.md) (3)
-- [sequence of returns risk](sequence-of-returns-risk.md) (3)
 - [serde serialization](serde-serialization.md) (3)
 - [service mesh](service-mesh.md) (3)
 - [struct of arrays](struct-of-arrays.md) (3)
@@ -167,6 +167,7 @@ Total topics: 187
 - [ratatui terminal ui](ratatui-terminal-ui.md) (2)
 - [rayon data parallelism](rayon-data-parallelism.md) (2)
 - [request lifecycle](request-lifecycle.md) (2)
+- [retirement red zone](retirement-red-zone.md) (2)
 - [revsets](revsets.md) (2)
 - [rolling updates](rolling-updates.md) (2)
 - [rust async runtime](rust-async-runtime.md) (2)
@@ -200,4 +201,4 @@ Total topics: 187
 - [write-ahead log](write-ahead-log.md) (2)
 
 ---
-*Auto-generated on Dec 5, 2026. Back to [videos index](../index.md).*
+*Auto-generated on Dec 8, 2026. Back to [videos index](../index.md).*

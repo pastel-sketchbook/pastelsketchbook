@@ -2,7 +2,7 @@
 type: tag
 tags: [strangler-fig-pattern]
 sources: 2
-updated: 2026-12-05
+updated: 2026-12-08
 ---
 
 # strangler fig pattern
@@ -15,4 +15,4 @@ Videos connected by the topic `strangler fig pattern`.
 - [Architecting Al in Software Engineering](https://youtu.be/yXZnBtdDTFk) — Development · 80 views · May 25, 2026 · [Details](../details/yXZnBtdDTFk.md)
 
 ---
-*Auto-generated on Dec 5, 2026. Back to [topic index](index.md).*
+*Auto-generated on Dec 8, 2026. Back to [topic index](index.md).*

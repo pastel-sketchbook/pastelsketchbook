@@ -2,7 +2,7 @@
 type: tag
 tags: [configuration-management]
 sources: 4
-updated: 2026-12-05
+updated: 2026-12-08
 ---
 
 # configuration management
@@ -17,4 +17,4 @@ Videos connected by the topic `configuration management`.
 - [Beyond Static Configuration](https://youtu.be/okVlu1qseI4) — Kubernetes · 25 views · Feb 15, 2026 · [Details](../details/okVlu1qseI4.md)
 
 ---
-*Auto-generated on Dec 5, 2026. Back to [topic index](index.md).*
+*Auto-generated on Dec 8, 2026. Back to [topic index](index.md).*

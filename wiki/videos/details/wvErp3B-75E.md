@@ -37,7 +37,7 @@ This session documents the architecture of Amp Orbs — dedicated remote isolate
 
 ## Related Videos
 
-- [Engineering The Agentic Stack](https://youtu.be/Po5zwwf3vW4) — Kubernetes · 333 views · Oct 4, 2026 · [Details](Po5zwwf3vW4.md) (shared: `agent` · `execution` · `state`)
+- [Engineering The Agentic Stack](https://youtu.be/Po5zwwf3vW4) — Kubernetes · 335 views · Oct 4, 2026 · [Details](Po5zwwf3vW4.md) (shared: `agent` · `execution` · `state`)
 - [The Kubernetes Agent Operating System](https://youtu.be/wZUGqLOEEuA) — Kubernetes · 85 views · Sep 8, 2026 · [Details](wZUGqLOEEuA.md) (shared: `agent` · `substrate` · `gvisor`)
 - [Orchestrating Red Hat Satellite](https://youtu.be/doS_Ii1uIRA) — Kubernetes · 41 views · Aug 31, 2026 · [Details](doS_Ii1uIRA.md) (shared: `remote` · `execution` · `lifecycle`)
 - [The Zero Cost Kubernetes Playbook](https://youtu.be/oy3TyFA7Rzk) — Kubernetes · 22 views · Nov 21, 2026 · [Details](oy3TyFA7Rzk.md) (shared: `local` · `tier` · `provider`)

@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-05T15:51:18.021Z",
-  "totalVideos": 565,
+  "generatedAt": "2026-12-08T12:22:59.129Z",
+  "totalVideos": 568,
   "categories": [
     {
       "name": "korea",
@@ -1456,12 +1456,12 @@
         "korea",
         "development"
       ],
-      "videoCount": 67,
-      "totalViews": 1708,
+      "videoCount": 68,
+      "totalViews": 1712,
       "topTags": [
         {
           "tag": "curiosity",
-          "count": 47
+          "count": 48
         },
         {
           "tag": "ai",
@@ -2428,6 +2428,89 @@
           "name": "Architecture",
           "videos": [
             {
+              "id": "_JvTqI4YFeE",
+              "title": "The Architecture of Decumulation",
+              "views": 3,
+              "date": "2026-12-08T00:00:00Z",
+              "category": "finance",
+              "tags": [
+                "curiosity"
+              ],
+              "detail": {
+                "summary": "Decumulation inverts the rules of accumulation: early losses during withdrawals permanently remove shares that can never compound again, so two portfolios with identical average returns can end with millions or run dry by year 20 depending on order. The framework layers three disciplines - sequence-of-returns defense, dynamic spending, and tax-aware withdrawal sequencing - and focuses them on the retirement red zone, the five years before and after the retirement date. Time-horizon buckets hold one to three years of cash, three to ten years in bonds, and the rest in equities, refilling cash only from gains in strong years. Guyton-Klinger-style guardrails then set a 5% baseline, cut spending 10% above a 6% withdrawal rate, and raise it 10% below 4%, trading some income stability for higher sustainable spending.",
+                "takeaways": [
+                  "Accumulation benefits from downturns through dollar-cost averaging, but decumulation is forced to sell shares at depressed prices for living expenses, making the lost shares and their future compounding permanently unrecoverable.",
+                  "On a $1M portfolio withdrawing $50,000 a year, strong early returns can leave millions after 30 years while the same average returns in reverse order deplete the portfolio by year 20.",
+                  "The red zone spans roughly five years before to five years after retirement, when the balance peaks and withdrawals begin, so a severe drawdown there exerts maximum negative leverage on longevity.",
+                  "Time-horizon buckets allocate years 1-3 to cash, years 3-10 to bonds and income assets, and 10+ years to equities, with refills taken only from equity gains during strong markets and never from sales in downturns.",
+                  "On a $1.2M portfolio needing $60,000 a year, bucket one holds roughly $180,000-$300,000, bucket two $300,000-$480,000, and bucket three $450,000-$720,000, insulating up to 13 years of spending.",
+                  "Dynamic guardrails start near 5% and adjust spending by 10% when the effective withdrawal rate crosses 6% or 4%, as in the $780,000/6.4% cut and $1.4M/3.6% raise examples, removing emotional decisions from market cycles.",
+                  "The unified blueprint stacks a 1-3 year cash buffer, guardrail-driven withdrawal math, and tax sequencing across Roth, traditional, and taxable accounts; execution runs income floor, discretionary guardrails at about 5.2%, a 1-2 year buffer, and an annual review.",
+                  "Bucketing buys behavioral comfort, not mathematical optimality: research shows similar or slightly worse long-term outcomes than total return with rebalancing, because cash drag and spending safe assets first raise later equity risk."
+                ],
+                "topics": [
+                  "sequence of returns risk",
+                  "retirement decumulation",
+                  "time horizon buckets",
+                  "dynamic spending guardrails",
+                  "guyton klinger method",
+                  "retirement red zone",
+                  "tax aware withdrawal sequencing",
+                  "income floor planning"
+                ],
+                "related": [
+                  {
+                    "id": "KBfVy5-M-5k",
+                    "sharedTopics": [
+                      "sequence of returns risk",
+                      "sequence",
+                      "returns",
+                      "risk",
+                      "retirement"
+                    ]
+                  },
+                  {
+                    "id": "G-vvSNwm-jE",
+                    "sharedTopics": [
+                      "sequence of returns risk",
+                      "sequence",
+                      "returns",
+                      "risk",
+                      "retirement"
+                    ]
+                  },
+                  {
+                    "id": "EMXUbohWsWs",
+                    "sharedTopics": [
+                      "sequence of returns risk",
+                      "sequence",
+                      "returns",
+                      "risk",
+                      "retirement"
+                    ]
+                  },
+                  {
+                    "id": "UGQ-ItKwJNw",
+                    "sharedTopics": [
+                      "risk",
+                      "retirement",
+                      "income",
+                      "planning"
+                    ]
+                  },
+                  {
+                    "id": "8zivk3Mxuf0",
+                    "sharedTopics": [
+                      "retirement",
+                      "tax",
+                      "income",
+                      "planning"
+                    ]
+                  }
+                ]
+              }
+            },
+            {
               "id": "ue0m0p5b41w",
               "title": "The Architecture of Al Compute",
               "views": 18,
@@ -3121,6 +3204,89 @@
         }
       ],
       "videos": [
+        {
+          "id": "_JvTqI4YFeE",
+          "title": "The Architecture of Decumulation",
+          "views": 3,
+          "date": "2026-12-08T00:00:00Z",
+          "category": "finance",
+          "tags": [
+            "curiosity"
+          ],
+          "detail": {
+            "summary": "Decumulation inverts the rules of accumulation: early losses during withdrawals permanently remove shares that can never compound again, so two portfolios with identical average returns can end with millions or run dry by year 20 depending on order. The framework layers three disciplines - sequence-of-returns defense, dynamic spending, and tax-aware withdrawal sequencing - and focuses them on the retirement red zone, the five years before and after the retirement date. Time-horizon buckets hold one to three years of cash, three to ten years in bonds, and the rest in equities, refilling cash only from gains in strong years. Guyton-Klinger-style guardrails then set a 5% baseline, cut spending 10% above a 6% withdrawal rate, and raise it 10% below 4%, trading some income stability for higher sustainable spending.",
+            "takeaways": [
+              "Accumulation benefits from downturns through dollar-cost averaging, but decumulation is forced to sell shares at depressed prices for living expenses, making the lost shares and their future compounding permanently unrecoverable.",
+              "On a $1M portfolio withdrawing $50,000 a year, strong early returns can leave millions after 30 years while the same average returns in reverse order deplete the portfolio by year 20.",
+              "The red zone spans roughly five years before to five years after retirement, when the balance peaks and withdrawals begin, so a severe drawdown there exerts maximum negative leverage on longevity.",
+              "Time-horizon buckets allocate years 1-3 to cash, years 3-10 to bonds and income assets, and 10+ years to equities, with refills taken only from equity gains during strong markets and never from sales in downturns.",
+              "On a $1.2M portfolio needing $60,000 a year, bucket one holds roughly $180,000-$300,000, bucket two $300,000-$480,000, and bucket three $450,000-$720,000, insulating up to 13 years of spending.",
+              "Dynamic guardrails start near 5% and adjust spending by 10% when the effective withdrawal rate crosses 6% or 4%, as in the $780,000/6.4% cut and $1.4M/3.6% raise examples, removing emotional decisions from market cycles.",
+              "The unified blueprint stacks a 1-3 year cash buffer, guardrail-driven withdrawal math, and tax sequencing across Roth, traditional, and taxable accounts; execution runs income floor, discretionary guardrails at about 5.2%, a 1-2 year buffer, and an annual review.",
+              "Bucketing buys behavioral comfort, not mathematical optimality: research shows similar or slightly worse long-term outcomes than total return with rebalancing, because cash drag and spending safe assets first raise later equity risk."
+            ],
+            "topics": [
+              "sequence of returns risk",
+              "retirement decumulation",
+              "time horizon buckets",
+              "dynamic spending guardrails",
+              "guyton klinger method",
+              "retirement red zone",
+              "tax aware withdrawal sequencing",
+              "income floor planning"
+            ],
+            "related": [
+              {
+                "id": "KBfVy5-M-5k",
+                "sharedTopics": [
+                  "sequence of returns risk",
+                  "sequence",
+                  "returns",
+                  "risk",
+                  "retirement"
+                ]
+              },
+              {
+                "id": "G-vvSNwm-jE",
+                "sharedTopics": [
+                  "sequence of returns risk",
+                  "sequence",
+                  "returns",
+                  "risk",
+                  "retirement"
+                ]
+              },
+              {
+                "id": "EMXUbohWsWs",
+                "sharedTopics": [
+                  "sequence of returns risk",
+                  "sequence",
+                  "returns",
+                  "risk",
+                  "retirement"
+                ]
+              },
+              {
+                "id": "UGQ-ItKwJNw",
+                "sharedTopics": [
+                  "risk",
+                  "retirement",
+                  "income",
+                  "planning"
+                ]
+              },
+              {
+                "id": "8zivk3Mxuf0",
+                "sharedTopics": [
+                  "retirement",
+                  "tax",
+                  "income",
+                  "planning"
+                ]
+              }
+            ]
+          }
+        },
         {
           "id": "Qv42tUxottQ",
           "title": "The 2026 Autonomous Trading Blueprint",
@@ -4340,6 +4506,15 @@
                 ]
               },
               {
+                "id": "_JvTqI4YFeE",
+                "sharedTopics": [
+                  "retirement",
+                  "tax",
+                  "planning",
+                  "income"
+                ]
+              },
+              {
                 "id": "HFmkEvxyJE4",
                 "sharedTopics": [
                   "retirement",
@@ -4353,14 +4528,6 @@
                   "retirement",
                   "planning",
                   "strategy"
-                ]
-              },
-              {
-                "id": "UGQ-ItKwJNw",
-                "sharedTopics": [
-                  "retirement",
-                  "planning",
-                  "income"
                 ]
               }
             ]
@@ -5753,6 +5920,15 @@
                 ]
               },
               {
+                "id": "_JvTqI4YFeE",
+                "sharedTopics": [
+                  "income",
+                  "risk",
+                  "retirement",
+                  "planning"
+                ]
+              },
+              {
                 "id": "EMXUbohWsWs",
                 "sharedTopics": [
                   "risk",
@@ -5770,13 +5946,6 @@
               },
               {
                 "id": "K1O4kHjFJaQ",
-                "sharedTopics": [
-                  "retirement",
-                  "planning"
-                ]
-              },
-              {
-                "id": "HFmkEvxyJE4",
                 "sharedTopics": [
                   "retirement",
                   "planning"
@@ -6709,6 +6878,16 @@
                 ]
               },
               {
+                "id": "_JvTqI4YFeE",
+                "sharedTopics": [
+                  "planning",
+                  "sequence of returns risk",
+                  "sequence",
+                  "returns",
+                  "risk"
+                ]
+              },
+              {
                 "id": "8zivk3Mxuf0",
                 "sharedTopics": [
                   "planning",
@@ -6726,15 +6905,6 @@
                   "security",
                   "retirement"
                 ]
-              },
-              {
-                "id": "HFmkEvxyJE4",
-                "sharedTopics": [
-                  "pre-retirement",
-                  "planning",
-                  "retirement",
-                  "strategy"
-                ]
               }
             ]
           }
@@ -6742,7 +6912,7 @@
         {
           "id": "_LrmdP64y6A",
           "title": "The Pomology Field Guide",
-          "views": 60,
+          "views": 61,
           "date": "2026-03-19T22:13:16Z",
           "category": "finance",
           "tags": [
@@ -7432,20 +7602,22 @@
                 ]
               },
               {
+                "id": "_JvTqI4YFeE",
+                "sharedTopics": [
+                  "sequence of returns risk",
+                  "sequence",
+                  "returns",
+                  "risk",
+                  "retirement"
+                ]
+              },
+              {
                 "id": "s1BoGn9r7oE",
                 "sharedTopics": [
                   "etf",
                   "investing",
                   "active",
                   "etfs"
-                ]
-              },
-              {
-                "id": "bn-Nvmxgur8",
-                "sharedTopics": [
-                  "strategy",
-                  "investing",
-                  "risk"
                 ]
               }
             ]
@@ -7474,6 +7646,16 @@
               "sequence of returns risk"
             ],
             "related": [
+              {
+                "id": "_JvTqI4YFeE",
+                "sharedTopics": [
+                  "retirement red zone",
+                  "retirement",
+                  "red",
+                  "zone",
+                  "decumulation"
+                ]
+              },
               {
                 "id": "EMXUbohWsWs",
                 "sharedTopics": [
@@ -7508,13 +7690,6 @@
                   "retirement",
                   "strategy",
                   "portfolio"
-                ]
-              },
-              {
-                "id": "MDNRiJN7aEg",
-                "sharedTopics": [
-                  "portfolio",
-                  "risk"
                 ]
               }
             ]
@@ -7730,8 +7905,8 @@
         "security",
         "development"
       ],
-      "videoCount": 118,
-      "totalViews": 5219,
+      "videoCount": 120,
+      "totalViews": 5289,
       "topTags": [
         {
           "tag": "aks",
@@ -7743,11 +7918,11 @@
         },
         {
           "tag": "kubernetes",
-          "count": 13
+          "count": 14
         },
         {
           "tag": "idp",
-          "count": 9
+          "count": 10
         },
         {
           "tag": "rabbitmq",
@@ -7802,15 +7977,15 @@
           "count": 4
         },
         {
-          "tag": "cloud",
+          "tag": "helm",
           "count": 3
         },
         {
-          "tag": "agent",
+          "tag": "ci/cd",
           "count": 3
         },
         {
-          "tag": "ai",
+          "tag": "terraform",
           "count": 3
         }
       ],
@@ -8021,6 +8196,14 @@
                     ]
                   },
                   {
+                    "id": "QzYWD2scWcc",
+                    "sharedTopics": [
+                      "dependency",
+                      "terraform",
+                      "infrastructure"
+                    ]
+                  },
+                  {
                     "id": "oy3TyFA7Rzk",
                     "sharedTopics": [
                       "local",
@@ -8041,13 +8224,6 @@
                       "aks",
                       "terraform"
                     ]
-                  },
-                  {
-                    "id": "MIZ0ATwu7C0",
-                    "sharedTopics": [
-                      "zero",
-                      "azure"
-                    ]
                   }
                 ]
               }
@@ -8055,7 +8231,7 @@
             {
               "id": "4YsX6tYi5x4",
               "title": "Istio-Based Weighted Traffic Management on AKS",
-              "views": 19,
+              "views": 22,
               "date": "2026-05-06T20:43:06Z",
               "category": "kubernetes",
               "tags": [
@@ -8271,6 +8447,14 @@
                     ]
                   },
                   {
+                    "id": "QzYWD2scWcc",
+                    "sharedTopics": [
+                      "migration",
+                      "terraform",
+                      "code"
+                    ]
+                  },
+                  {
                     "id": "9ga0NT3ZohQ",
                     "sharedTopics": [
                       "microsoft",
@@ -8280,13 +8464,6 @@
                   },
                   {
                     "id": "7iWL5-0C66s",
-                    "sharedTopics": [
-                      "migration",
-                      "cloud"
-                    ]
-                  },
-                  {
-                    "id": "RLlEbcXO6k8",
                     "sharedTopics": [
                       "migration",
                       "cloud"
@@ -8534,7 +8711,7 @@
             {
               "id": "3hSdKvqPcSE",
               "title": "Architecting AKS Node Auto-Provisioning",
-              "views": 84,
+              "views": 87,
               "date": "2026-02-25T23:24:20Z",
               "category": "kubernetes",
               "tags": [
@@ -9149,7 +9326,7 @@
             {
               "id": "C5HqbzLRYZ0",
               "title": "K8s Services  AKS & Istio",
-              "views": 88,
+              "views": 91,
               "date": "2026-01-10T16:26:22Z",
               "category": "kubernetes",
               "tags": [
@@ -9533,7 +9710,7 @@
             {
               "id": "3ToD8QxIQaI",
               "title": "Securing AI Agents in Kubernetes",
-              "views": 10,
+              "views": 14,
               "date": "2026-12-03T00:00:39Z",
               "category": "kubernetes",
               "tags": [
@@ -9766,7 +9943,7 @@
             {
               "id": "WI8yUaPon0w",
               "title": "Architecting LLM Inference at Scale",
-              "views": 30,
+              "views": 31,
               "date": "2026-07-31T23:00:03Z",
               "category": "kubernetes",
               "tags": [
@@ -10112,6 +10289,16 @@
                 ],
                 "related": [
                   {
+                    "id": "QzYWD2scWcc",
+                    "sharedTopics": [
+                      "terraform",
+                      "infrastructure",
+                      "code",
+                      "opentofu",
+                      "state"
+                    ]
+                  },
+                  {
                     "id": "LUOX5xkSyi0",
                     "sharedTopics": [
                       "infrastructure as code",
@@ -10144,15 +10331,6 @@
                       "infrastructure",
                       "ci/cd pipelines",
                       "pipelines"
-                    ]
-                  },
-                  {
-                    "id": "Po5zwwf3vW4",
-                    "sharedTopics": [
-                      "code",
-                      "agent",
-                      "state",
-                      "architecture"
                     ]
                   }
                 ]
@@ -10892,7 +11070,7 @@
             {
               "id": "iJnsRUJonzw",
               "title": "The Internal Developer Platform Blueprint",
-              "views": 80,
+              "views": 81,
               "date": "2026-07-25T23:00:22Z",
               "category": "kubernetes",
               "tags": [
@@ -10934,6 +11112,15 @@
                     ]
                   },
                   {
+                    "id": "QzYWD2scWcc",
+                    "sharedTopics": [
+                      "governance",
+                      "terraform",
+                      "policy",
+                      "code"
+                    ]
+                  },
+                  {
                     "id": "C6wLm6NRZW4",
                     "sharedTopics": [
                       "devops",
@@ -10956,15 +11143,6 @@
                       "model",
                       "governance",
                       "kubernetes"
-                    ]
-                  },
-                  {
-                    "id": "Ad_lLIeUN2w",
-                    "sharedTopics": [
-                      "model",
-                      "plus",
-                      "kubernetes",
-                      "policy"
                     ]
                   }
                 ]
@@ -11948,7 +12126,7 @@
             {
               "id": "sZRIbxwHSCo",
               "title": "Engineering High-Performance Distributed Systems with Rust and AWS",
-              "views": 33,
+              "views": 34,
               "date": "2026-06-10T23:45:04Z",
               "category": "kubernetes",
               "tags": [
@@ -12665,6 +12843,850 @@
           ]
         },
         {
+          "name": "CI/CD & DevOps",
+          "videos": [
+            {
+              "id": "1rE1YjZjoFQ",
+              "title": "Designing and Deploying Helm Charts",
+              "views": 17,
+              "date": "2026-12-07T00:00:11Z",
+              "category": "kubernetes",
+              "tags": [
+                "helm",
+                "kubernetes",
+                "ci/cd"
+              ],
+              "detail": {
+                "summary": "Helm packages interdependent Kubernetes manifests into one versioned chart, renders environment-specific values locally through a client-side engine, and stores release history as Secrets, eliminating the old Tiller server. A chart standardizes Chart.yaml metadata, default values.yaml, untemplated CRDs, dependency subcharts, and Go-templated manifests plus reusable helpers. Values resolve through a funnel from chart defaults to parent overrides, `-f` files, and finally `--set`, with optional JSON-schema validation, while rendering exposes `.Values`, `.Release`, `.Chart`, and `.Capabilities`. Helm 4 replaces the three-way client merge with server-side apply and field ownership, adds watcher-based readiness and `--atomic` rollback, and makes hook ordering, cleanup policies, and values hygiene the difference between predictable and fragile releases.",
+                "takeaways": [
+                  "Helm 3 and later run entirely client-side with no in-cluster server; release metadata lives as Secrets in the target namespace and operations use standard Kubernetes client libraries.",
+                  "Chart.yaml needs `apiVersion: v2`, a SemVer 2.0 chart `version` that becomes immutable once published, a quoted `appVersion`, and an explicit application or library type.",
+                  "Values precedence runs chart defaults, then parent-chart overrides, then `-f` environment files, then `--set`, and `values.schema.json` can reject malformed input before rendering.",
+                  "Named templates in `_helpers.tpl` should be prefixed with the chart name to avoid collisions and use whitespace chomping to keep generated YAML clean.",
+                  "Helm 4 defaults new installs to server-side apply with field ownership, detecting conflicts instead of silently overwriting external controllers, and `--force-conflicts` handles intentional takeovers.",
+                  "`--dry-run=client` renders offline for CI, `--dry-run=server` enables API validation and live lookups, and `--hide-secret` must be appended in shared environments because secrets print by default.",
+                  "Hooks run at pre-install/pre-upgrade and post-install/post-upgrade, ordered by weight, then kind, then name; combine `before-hook-creation` with `hook-succeeded` cleanup and use `restartPolicy: Never`.",
+                  "Safe charts keep values flat, lowerCamelCase, and quoted; never hardcode namespaces or store raw secrets, keep CRDs exclusively in `crds/`, and avoid floating `latest` tags with static selectors."
+                ],
+                "topics": [
+                  "helm chart structure",
+                  "go template rendering",
+                  "values precedence hierarchy",
+                  "helm dependency management",
+                  "server side apply",
+                  "helm hooks and weights",
+                  "dry run validation",
+                  "kubernetes release safety"
+                ],
+                "related": [
+                  {
+                    "id": "_sxPf3tHq3s",
+                    "sharedTopics": [
+                      "helm",
+                      "chart",
+                      "kubernetes"
+                    ]
+                  },
+                  {
+                    "id": "7eoxSgjwYlM",
+                    "sharedTopics": [
+                      "helm",
+                      "management"
+                    ]
+                  },
+                  {
+                    "id": "C5HqbzLRYZ0",
+                    "sharedTopics": [
+                      "management",
+                      "kubernetes"
+                    ]
+                  },
+                  {
+                    "id": "y3WwL48DLYw",
+                    "sharedTopics": [
+                      "management",
+                      "kubernetes"
+                    ]
+                  },
+                  {
+                    "id": "LUOX5xkSyi0",
+                    "sharedTopics": [
+                      "management",
+                      "validation"
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "id": "oy3TyFA7Rzk",
+              "title": "The Zero Cost Kubernetes Playbook",
+              "views": 22,
+              "date": "2026-11-22T00:00:21Z",
+              "category": "kubernetes",
+              "tags": [
+                "terraform",
+                "helm",
+                "curiosity"
+              ],
+              "detail": {
+                "summary": "This session is a 2026 strategic guide to mastering Kubernetes, Terraform, and Helm with zero cloud spend. It maps three paths (permanent infrastructure, zero-friction labs, infinite local control), compares free-tier providers and their credit-card gates, details Oracle Always Free's 4 OCPU / 24 GB ARM tier and GCP/Civo credit mechanics, then walks the local Kind + Terraform + Helm stack, the three-phase ascension track, and the build-local → test-in-browser → host-on-free-cloud workflow.",
+                "takeaways": [
+                  "Pick the path for the need: permanent infrastructure (multi-node, public IPs, identity verification) for long-lived clusters; zero-friction labs (5-minute spin-ups, guided scenarios, time-limited) for ephemeral testing; infinite control (Kind on your laptop) for unlimited Terraform/Helm practice at only local-compute cost.",
+                  "Clear the identity barrier knowingly: Civo, Play with Kubernetes, and Killer Coda need no credit card (GitHub/Docker logins, student exceptions); Oracle Always Free, Google Cloud, Civo, and IBM Cloud require one strictly as bot protection even on free tiers.",
+                  "Exploit Oracle Always Free: up to 4 OCPUs and 24 GB RAM on ARM — enough to self-manage K3s or OKE with free load balancers and storage — but always set billing alerts and stay strictly within Always Free shapes to avoid auto-charges.",
+                  "Stretch credits and permanent freebies: GCP's $300/90-day trial plus one permanently free zonal or autopilot control plane (~$74/month saved) with an E2-micro worker; Civo's $250 credit and free control plane with K3s clusters in under 90 seconds; IBM's 30-day single-node light plan for short tests.",
+                  "Build the infinite local sandbox in three steps: Kind or Minikube for the base cluster (5-10 minutes), Terraform's Kubernetes provider for namespaces/RBAC/deployments, then Terraform's Helm provider with the `helm_release` resource for complex applications.",
+                  "Follow the three-phase ascension track: (1) pure Helm mastery — install Nginx/Prometheus, author custom charts, practice values overrides, upgrades, rollbacks; (2) Terraform × Kubernetes — namespaces, config maps, services, and RBAC as code (HashiCorp's official tutorial as the primary reference); (3) Terraform × Helm — deploy charts through `helm_release` while keeping state tracked and passing values dynamically between variables and charts.",
+                  "Run the zero-overhead workflow: build locally with Kind/Terraform/Helm (no latency, no network), test ephemeral multi-node scenarios in browser labs like kublebs.com in five-minute bursts, then host the perfected code on a permanent Oracle Always Free 4-OCPU ARM cluster — Kubernetes mastery without unpredictable cloud bills."
+                ],
+                "topics": [
+                  "three zero-cost paths",
+                  "free-tier identity barriers",
+                  "oracle always free arm tier",
+                  "gcp and civo credits",
+                  "kind local cluster",
+                  "terraform kubernetes provider",
+                  "terraform helm_release",
+                  "build-test-host workflow"
+                ],
+                "related": [
+                  {
+                    "id": "u_ooo1WDAc8",
+                    "sharedTopics": [
+                      "arm",
+                      "local",
+                      "terraform"
+                    ]
+                  },
+                  {
+                    "id": "wvErp3B-75E",
+                    "sharedTopics": [
+                      "tier",
+                      "local",
+                      "provider"
+                    ]
+                  },
+                  {
+                    "id": "3hSdKvqPcSE",
+                    "sharedTopics": [
+                      "cluster",
+                      "terraform"
+                    ]
+                  },
+                  {
+                    "id": "4b-H6ZaoNUE",
+                    "sharedTopics": [
+                      "identity",
+                      "kubernetes"
+                    ]
+                  },
+                  {
+                    "id": "nJ10P-fRqZQ",
+                    "sharedTopics": [
+                      "identity",
+                      "terraform"
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "id": "JKXsba2_TgY",
+              "title": "Architecting CDC Pipelines",
+              "views": 26,
+              "date": "2026-10-15T23:00:19Z",
+              "category": "kubernetes",
+              "tags": [
+                "cdc",
+                "deployment"
+              ],
+              "detail": {
+                "summary": "This session architects change data capture pipelines that capture row-level database changes in real time and stream them into RabbitMQ through Debezium, weighing Kafka Connect against Debezium Server. It frames the decision space from infrastructure models — bare metal, virtual machines, Kubernetes, and fully managed brokers — through TCO crossover points, developer velocity, operational toil percentages, storage tiers, and failure domains, then closes on three principles: simplify the stack, respect network topology, and evolve from local parity to production scale deliberately.",
+                "takeaways": [
+                  "Bypass the Kafka Connect tax by running Debezium Server to push change events directly into RabbitMQ quorum queues, shrinking operations from half to two-plus FTEs of cluster management to a single standalone component.",
+                  "Pick infrastructure by the TCO crossover: managed cloud wins at low utilization by compressing ops overhead, while Kubernetes and bare metal win beyond enterprise scale where egress, IOPS, and compounding costs turn cloud pricing punitive.",
+                  "Count the operational toil by model: roughly 100 percent manual on bare metal, 70 percent on virtual machines, 40 percent on Kubernetes, and 10 percent on managed services that own hardware, host patching, and baseline high availability.",
+                  "Match the storage layer to write-intensive CDC: network block storage like EBS or SAN is the production default, NFS and EFS file shares are disqualified by latency profiles and locking constraints, and object storage is for backups and archival tiers only.",
+                  "Apply the three closing principles: cut Kafka out of the middle where throughput allows, keep RabbitMQ cluster members in the same rack or availability zone because WAN clustering degrades under partition, and validate with Docker Compose or minikube before scaling out with Kubernetes operators."
+                ],
+                "topics": [
+                  "change data capture architecture",
+                  "debezium server vs kafka connect",
+                  "rabbitmq quorum queues",
+                  "infrastructure tco crossover",
+                  "operational toil comparison",
+                  "storage tier selection",
+                  "failure domain scaling",
+                  "local parity to production"
+                ],
+                "related": [
+                  {
+                    "id": "KdLQEv3Tiiw",
+                    "sharedTopics": [
+                      "change",
+                      "data",
+                      "capture",
+                      "architecture",
+                      "debezium"
+                    ]
+                  },
+                  {
+                    "id": "elpnbTmiuCs",
+                    "sharedTopics": [
+                      "kafka",
+                      "rabbitmq quorum queues",
+                      "rabbitmq",
+                      "quorum",
+                      "queues"
+                    ]
+                  },
+                  {
+                    "id": "WHonjixQgBY",
+                    "sharedTopics": [
+                      "data",
+                      "architecture",
+                      "infrastructure",
+                      "selection"
+                    ]
+                  },
+                  {
+                    "id": "WRpjJV4SUKc",
+                    "sharedTopics": [
+                      "change",
+                      "data",
+                      "capture",
+                      "debezium",
+                      "rabbitmq"
+                    ]
+                  },
+                  {
+                    "id": "tcrNdx1yH_E",
+                    "sharedTopics": [
+                      "change",
+                      "data",
+                      "capture",
+                      "architecture"
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "id": "9ga0NT3ZohQ",
+              "title": "Seamless GitOps on Azure",
+              "views": 22,
+              "date": "2026-05-22T09:48:19Z",
+              "category": "kubernetes",
+              "tags": [
+                "aks",
+                "argocd",
+                "gitops"
+              ],
+              "detail": {
+                "summary": "Microsoft announces public preview of Argo CD natively integrated into the AKS Azure portal experience, eliminating the integration tax of manually wiring identity, networking, ingress, and registries before the first GitOps deployment. The native experience replaces hard-coded credentials with Microsoft Entra ID and workload identity federation, runs on a hardened Azure Linux base image, and ships with optional automatic patch updates while preserving 100% upstream Argo CD parity and hub-and-spoke fleet support.",
+                "takeaways": [
+                  "Argo CD is now natively enabled inside the AKS portal with a single click, removing manual CLI installation and the integration tax of wiring identity, ingress, networking, and container registries.",
+                  "Security shifts from hard-coded credentials and long-lived secrets to Microsoft Entra ID single sign-on and workload identity federation for secure, identity-based cluster access.",
+                  "The deployment foundation moves from variable community base images to a hardened Azure Linux image with significantly reduced CVEs and optional automatic patch updates.",
+                  "The integration preserves 100% upstream Argo CD parity and supports hub-and-spoke fleet architectures, so large-scale multi-cluster GitOps workflows remain portable.",
+                  "The lifecycle is framed across day zero (guided onboarding), day one (enterprise-ready identity), and day two (scalable fleet operations) — turning a previously weeks-long bring-up into a portal-driven workflow."
+                ],
+                "topics": [
+                  "argo cd aks integration",
+                  "gitops workflows",
+                  "azure portal experience",
+                  "workload identity federation",
+                  "microsoft entra id sso",
+                  "hub spoke fleet architecture",
+                  "azure linux hardened image",
+                  "kubernetes deployment automation"
+                ],
+                "related": [
+                  {
+                    "id": "BiYKKVsJROk",
+                    "sharedTopics": [
+                      "argo",
+                      "aks",
+                      "gitops",
+                      "workload identity federation",
+                      "workload"
+                    ]
+                  },
+                  {
+                    "id": "rgY4KTMFOMs",
+                    "sharedTopics": [
+                      "aks",
+                      "azure",
+                      "workload",
+                      "identity",
+                      "architecture"
+                    ]
+                  },
+                  {
+                    "id": "Q4qm1hvVR2A",
+                    "sharedTopics": [
+                      "aks",
+                      "integration",
+                      "architecture",
+                      "deployment"
+                    ]
+                  },
+                  {
+                    "id": "_sxPf3tHq3s",
+                    "sharedTopics": [
+                      "architecture",
+                      "kubernetes",
+                      "deployment"
+                    ]
+                  },
+                  {
+                    "id": "8ycnldvJmuA",
+                    "sharedTopics": [
+                      "azure",
+                      "architecture",
+                      "kubernetes"
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "id": "eZNBXDUc8OQ",
+              "title": "Architecting Modern Deployments",
+              "views": 16,
+              "date": "2026-04-23T00:06:07Z",
+              "category": "kubernetes",
+              "tags": [
+                "dockerization",
+                "containerization",
+                "ci/cd",
+                "automation"
+              ],
+              "detail": {
+                "summary": "This video presents a comprehensive guide to the modern container lifecycle across three pillars: Docker for building lean and secure artifacts, Helm for declarative and modular Kubernetes packaging, and ADO pipelines for continuous delivery automation. It covers multi-stage Docker builds to shrink attack surfaces, layer cache optimization strategies for faster rebuilds, Helm chart architecture including values.yaml overrides and template helpers, and end-to-end CI/CD pipeline design for immutable, rolling deployments.",
+                "takeaways": [
+                  "Multi-stage Docker builds drastically reduce attack surface by compiling in a heavy stage and copying only the final binary to a minimal Alpine or Slim base image under 5 MB.",
+                  "Docker layer cache efficiency depends on ordering instructions by change frequency — stable OS packages at the top, source code at the bottom — since cache invalidation cascades downward.",
+                  "Helm chart architecture separates environment-specific configuration via values.yaml overrides while templates and helpers provide declarative, modular Kubernetes resource definitions.",
+                  "ADO pipeline automation enables immutable infrastructure with deterministic builds, cached layers, and rolling updates that ensure staging-tested artifacts are exactly what runs in production."
+                ],
+                "topics": [
+                  "multi-stage docker builds",
+                  "attack surface reduction",
+                  "docker layer cache",
+                  "helm chart architecture",
+                  "values.yaml",
+                  "ado pipeline ci/cd",
+                  "immutable infrastructure",
+                  "rolling updates"
+                ],
+                "related": [
+                  {
+                    "id": "p9LNSeAt5Zw",
+                    "sharedTopics": [
+                      "docker",
+                      "immutable infrastructure",
+                      "immutable",
+                      "infrastructure",
+                      "rolling updates"
+                    ]
+                  },
+                  {
+                    "id": "_sxPf3tHq3s",
+                    "sharedTopics": [
+                      "helm",
+                      "chart",
+                      "architecture"
+                    ]
+                  },
+                  {
+                    "id": "Pxh2PcNx9W8",
+                    "sharedTopics": [
+                      "multi-stage",
+                      "docker",
+                      "builds"
+                    ]
+                  },
+                  {
+                    "id": "CxmIhfEWmNU",
+                    "sharedTopics": [
+                      "attack",
+                      "surface",
+                      "architecture"
+                    ]
+                  },
+                  {
+                    "id": "7eoxSgjwYlM",
+                    "sharedTopics": [
+                      "helm",
+                      "values.yaml"
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "id": "mGMaqTvWrCc",
+              "title": "Building an End-to-End MLOps Pipeline",
+              "views": 67,
+              "date": "2026-04-14T23:21:34Z",
+              "category": "kubernetes",
+              "tags": [
+                "azure",
+                "mlops",
+                "pipeline",
+                "wif"
+              ],
+              "detail": {
+                "summary": "This video walks through building a complete MLOps pipeline on Microsoft Azure, tracing the lifecycle from model training to deployment on managed endpoints. It contrasts the \"notebook trap\" of ad-hoc Jupyter-based training (no versioning, no reproducibility, hidden dependencies) with a fully automated pipeline where a merge to main triggers repeatable training, artifact versioning, and automated deployment using Azure Blob Storage, scikit-learn, and Azure managed endpoints.",
+                "takeaways": [
+                  "Relying on Jupyter notebooks for production ML creates a high-risk \"notebook trap\" with no versioning, hidden dependencies, and no automated path to production.",
+                  "The pipeline pattern ensures training is repeatable, all artifacts are versioned, and deployment is fully automated via a single merge to main.",
+                  "The architecture is designed for scikit-learn models with training data in Azure Blob Storage (parquet/CSV format) deploying to Azure managed endpoints.",
+                  "The end-to-end pipeline eliminates the single-point-of-failure risk where the pipeline stops if the notebook author is unavailable."
+                ],
+                "topics": [
+                  "mlops",
+                  "azure managed endpoints",
+                  "jupyter notebook trap",
+                  "scikit-learn",
+                  "azure blob storage",
+                  "model versioning",
+                  "automated ml deployment"
+                ],
+                "related": [
+                  {
+                    "id": "kFzdToXTfn8",
+                    "sharedTopics": [
+                      "storage",
+                      "model",
+                      "deployment"
+                    ]
+                  },
+                  {
+                    "id": "ctKLD4d146g",
+                    "sharedTopics": [
+                      "automated",
+                      "deployment"
+                    ]
+                  },
+                  {
+                    "id": "MIZ0ATwu7C0",
+                    "sharedTopics": [
+                      "azure",
+                      "storage"
+                    ]
+                  },
+                  {
+                    "id": "R2zktRqz81U",
+                    "sharedTopics": [
+                      "azure",
+                      "managed"
+                    ]
+                  },
+                  {
+                    "id": "Hd767VA7Z-0",
+                    "sharedTopics": [
+                      "azure",
+                      "deployment"
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "id": "BiYKKVsJROk",
+              "title": "Advanced Microservices Blueprint on Azure Kubernetes Service",
+              "views": 29,
+              "date": "2026-04-01T10:26:37Z",
+              "category": "kubernetes",
+              "tags": [
+                "aks",
+                "istio",
+                "argocd",
+                "gitops",
+                "wif"
+              ],
+              "detail": {
+                "summary": "This presentation details a four-layer microservices architecture on AKS integrating Istio service mesh, Argo CD GitOps, and Azure Workload Identity Federation for zero-trust deployments. The layers stack from AKS platform and workload identity at the base, through Istio mTLS and traffic management, Argo CD automated deployment synced to git repositories, up to the application layer.",
+                "takeaways": [
+                  "The four-layer architecture stacks AKS platform, Istio service mesh, Argo CD GitOps, and microservices application for comprehensive security and automation.",
+                  "Azure Workload Identity Federation eliminates long-lived credentials by providing verified managed identity for every service.",
+                  "Istio handles mTLS for service-to-service encryption and traffic management without application code changes.",
+                  "Argo CD ensures the cluster state remains continuously synchronized with git repositories through automated GitOps deployment."
+                ],
+                "topics": [
+                  "aks",
+                  "istio service mesh",
+                  "argo cd",
+                  "gitops",
+                  "workload identity federation",
+                  "zero trust",
+                  "mutual tls"
+                ],
+                "related": [
+                  {
+                    "id": "A4-foXsdQiA",
+                    "sharedTopics": [
+                      "service",
+                      "mesh",
+                      "identity",
+                      "zero trust",
+                      "zero"
+                    ]
+                  },
+                  {
+                    "id": "rgY4KTMFOMs",
+                    "sharedTopics": [
+                      "aks",
+                      "istio service mesh",
+                      "istio",
+                      "service",
+                      "mesh"
+                    ]
+                  },
+                  {
+                    "id": "MIZ0ATwu7C0",
+                    "sharedTopics": [
+                      "istio service mesh",
+                      "istio",
+                      "service",
+                      "mesh",
+                      "zero trust"
+                    ]
+                  },
+                  {
+                    "id": "4b-H6ZaoNUE",
+                    "sharedTopics": [
+                      "istio",
+                      "service",
+                      "mesh",
+                      "workload",
+                      "identity"
+                    ]
+                  },
+                  {
+                    "id": "C5HqbzLRYZ0",
+                    "sharedTopics": [
+                      "aks",
+                      "istio service mesh",
+                      "istio",
+                      "service",
+                      "mesh"
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "id": "Hd767VA7Z-0",
+              "title": "Strategic Implementation of Blue-Green Deployment",
+              "views": 14,
+              "date": "2026-03-10T11:40:52Z",
+              "category": "kubernetes",
+              "tags": [
+                "aks",
+                "blue-green",
+                "zero downtime",
+                "istio"
+              ],
+              "detail": {
+                "summary": "This video covers the strategic implementation of blue-green deployments on Azure Kubernetes Service (AKS) using Istio service mesh for traffic management. It explains how two identical environments (blue for production, green for staging) enable zero-downtime releases through instantaneous traffic shifting and instant rollback capability. The presentation details the Istio VirtualService configuration for weighted traffic routing and contrasts this approach with traditional rolling deployments.",
+                "takeaways": [
+                  "Blue-green deployment uses two identical environments where Istio VirtualService configuration controls 100%/0% traffic weighting between blue (live) and green (staging).",
+                  "Istio service mesh acts as an intelligent gateway that enables instantaneous traffic shifts and rollbacks without any downtime.",
+                  "Traditional rolling deployments carry inherent risks of service interruption and slow rollback processes that blue-green avoids entirely.",
+                  "The approach reconciles the velocity mandate (shipping code multiple times daily) with the downtime penalty of traditional deployment strategies."
+                ],
+                "topics": [
+                  "blue-green deployment",
+                  "istio service mesh",
+                  "azure kubernetes service",
+                  "zero-downtime deployment",
+                  "traffic management",
+                  "rollback strategy"
+                ],
+                "related": [
+                  {
+                    "id": "C5HqbzLRYZ0",
+                    "sharedTopics": [
+                      "istio service mesh",
+                      "istio",
+                      "service",
+                      "mesh",
+                      "kubernetes"
+                    ]
+                  },
+                  {
+                    "id": "OnwiaDRj1-k",
+                    "sharedTopics": [
+                      "istio service mesh",
+                      "istio",
+                      "service",
+                      "mesh",
+                      "kubernetes"
+                    ]
+                  },
+                  {
+                    "id": "MIZ0ATwu7C0",
+                    "sharedTopics": [
+                      "istio service mesh",
+                      "istio",
+                      "service",
+                      "mesh",
+                      "azure kubernetes service"
+                    ]
+                  },
+                  {
+                    "id": "4YsX6tYi5x4",
+                    "sharedTopics": [
+                      "istio service mesh",
+                      "istio",
+                      "service",
+                      "mesh",
+                      "azure kubernetes service"
+                    ]
+                  },
+                  {
+                    "id": "snRi_JET1bg",
+                    "sharedTopics": [
+                      "deployment",
+                      "service",
+                      "azure kubernetes service",
+                      "azure",
+                      "kubernetes"
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "id": "ORjARjbukhY",
+              "title": "The Golden Path",
+              "views": 25,
+              "date": "2026-02-21T10:33:08Z",
+              "category": "kubernetes",
+              "tags": [
+                "golden",
+                "deployments",
+                "tandardization"
+              ],
+              "detail": {
+                "summary": "This video presents a comprehensive architecture v2.0 blueprint for massive Kubernetes deployments organized in three concentric layers: core services/data, service mesh/orchestration, and security boundary/compliance. It advocates moving from binary public-vs-internal security categorization to a three-dimensional model that considers runtime stack, workload archetype, and blast radius. The golden path framework provides standardized platform engineering guidelines for scalable, secure infrastructure.",
+                "takeaways": [
+                  "The architecture v2.0 uses three concentric layers: core services/data, service mesh/orchestration, and security/compliance boundary.",
+                  "Binary public-vs-internal security models are inadequate; modern systems need classification by runtime stack, workload archetype, and blast radius.",
+                  "The golden path serves as a construction manual for platform engineering, ensuring consistency across large-scale Kubernetes deployments.",
+                  "Multi-dimensional workload categorization (edge, transactional, analytical, streaming, batch) replaces simplistic network zone thinking."
+                ],
+                "topics": [
+                  "platform engineering",
+                  "kubernetes architecture",
+                  "security boundaries",
+                  "service mesh",
+                  "workload archetypes",
+                  "blast radius"
+                ],
+                "related": [
+                  {
+                    "id": "rk_3xU9OF-k",
+                    "sharedTopics": [
+                      "platform",
+                      "kubernetes",
+                      "workload archetypes",
+                      "workload",
+                      "archetypes"
+                    ]
+                  },
+                  {
+                    "id": "4b-H6ZaoNUE",
+                    "sharedTopics": [
+                      "kubernetes",
+                      "security",
+                      "service",
+                      "mesh",
+                      "workload"
+                    ]
+                  },
+                  {
+                    "id": "A4-foXsdQiA",
+                    "sharedTopics": [
+                      "kubernetes",
+                      "security",
+                      "service mesh",
+                      "service",
+                      "mesh"
+                    ]
+                  },
+                  {
+                    "id": "rgY4KTMFOMs",
+                    "sharedTopics": [
+                      "architecture",
+                      "security",
+                      "service",
+                      "mesh",
+                      "workload"
+                    ]
+                  },
+                  {
+                    "id": "to1PClyd0YA",
+                    "sharedTopics": [
+                      "platform engineering",
+                      "platform",
+                      "engineering",
+                      "kubernetes"
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "id": "7eoxSgjwYlM",
+              "title": "Bridging Helm and CUE for Deterministic Value Composition",
+              "views": 28,
+              "date": "2026-02-19T13:24:37Z",
+              "category": "kubernetes",
+              "tags": [
+                "cue",
+                "composition",
+                "config-as-data",
+                "shift left"
+              ],
+              "detail": {
+                "summary": "This presentation addresses the \"two places problem\" in Kubernetes configuration management, where platform teams and application teams maintain separate config sources leading to drift and silent incompatibility. The solution bridges Helm's deployment capabilities with CUE's data validation and type-checking to achieve deterministic, verifiable value composition across all environments.",
+                "takeaways": [
+                  "The \"two places problem\" causes fragmented ownership where CI/CD YAML, cluster defaults, and application values.yaml files drift apart across repositories.",
+                  "CUE provides compile-time type validation for Helm values, catching mismatches before deployment rather than at deploy time.",
+                  "A library-based approach replaces duplicated defaults with a single source of truth for the configuration contract between platform and app teams.",
+                  "Deterministic value composition ensures that merging platform policies with application intent always produces the same predictable output."
+                ],
+                "topics": [
+                  "helm",
+                  "cue lang",
+                  "configuration management",
+                  "deterministic composition",
+                  "platform engineering",
+                  "values.yaml"
+                ],
+                "related": [
+                  {
+                    "id": "to1PClyd0YA",
+                    "sharedTopics": [
+                      "cue",
+                      "configuration management",
+                      "configuration",
+                      "management",
+                      "platform engineering"
+                    ]
+                  },
+                  {
+                    "id": "LUOX5xkSyi0",
+                    "sharedTopics": [
+                      "cue",
+                      "configuration management",
+                      "configuration",
+                      "management"
+                    ]
+                  },
+                  {
+                    "id": "okVlu1qseI4",
+                    "sharedTopics": [
+                      "cue",
+                      "configuration management",
+                      "configuration",
+                      "management"
+                    ]
+                  },
+                  {
+                    "id": "ORjARjbukhY",
+                    "sharedTopics": [
+                      "platform engineering",
+                      "platform",
+                      "engineering"
+                    ]
+                  },
+                  {
+                    "id": "lexZnOlyml0",
+                    "sharedTopics": [
+                      "platform",
+                      "engineering"
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "id": "_sxPf3tHq3s",
+              "title": "The 100+ Service Problem",
+              "views": 27,
+              "date": "2026-01-16T08:00:15Z",
+              "category": "kubernetes",
+              "tags": [
+                "helm",
+                "ci/cd",
+                "kubernetes"
+              ],
+              "detail": {
+                "summary": "This video addresses the scaling challenge organizations face when managing over 100 microservices deploying to Kubernetes, evaluating three Helm chart strategies: per-service charts, a monolithic universal chart, and a layered abstracted approach. It argues that copy-pasting Helm charts per service creates unmanageable duplication, while a single universal chart becomes an unmaintainable monolith, and presents a middle-ground architecture.",
+                "takeaways": [
+                  "Per-service Helm charts lead to massive code duplication and make routine upgrades like ingress changes a miserable manual process across dozens of repositories.",
+                  "A monolithic universal chart overcorrects by creating a single massive chart that becomes impossible to maintain and reason about.",
+                  "The recommended approach uses a layered abstraction with shared base charts that individual services extend with minimal configuration.",
+                  "The central scaling question is whether to embed Helm folders in every repo or create a single abstracted chart that all applications share."
+                ],
+                "topics": [
+                  "helm charts",
+                  "kubernetes at scale",
+                  "microservices deployment",
+                  "chart abstraction",
+                  "deployment architecture"
+                ],
+                "related": [
+                  {
+                    "id": "eZNBXDUc8OQ",
+                    "sharedTopics": [
+                      "helm",
+                      "chart",
+                      "architecture"
+                    ]
+                  },
+                  {
+                    "id": "rJTUB-u8U2Y",
+                    "sharedTopics": [
+                      "kubernetes",
+                      "architecture"
+                    ]
+                  },
+                  {
+                    "id": "1rE1YjZjoFQ",
+                    "sharedTopics": [
+                      "helm",
+                      "kubernetes",
+                      "chart"
+                    ]
+                  },
+                  {
+                    "id": "8ycnldvJmuA",
+                    "sharedTopics": [
+                      "kubernetes",
+                      "architecture"
+                    ]
+                  },
+                  {
+                    "id": "9ga0NT3ZohQ",
+                    "sharedTopics": [
+                      "kubernetes",
+                      "deployment",
+                      "architecture"
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
           "name": "Security",
           "videos": [
             {
@@ -13026,6 +14048,14 @@
                     ]
                   },
                   {
+                    "id": "QzYWD2scWcc",
+                    "sharedTopics": [
+                      "policy",
+                      "governance",
+                      "sentinel"
+                    ]
+                  },
+                  {
                     "id": "3ToD8QxIQaI",
                     "sharedTopics": [
                       "verification",
@@ -13038,13 +14068,6 @@
                     "sharedTopics": [
                       "lifecycle",
                       "deployment"
-                    ]
-                  },
-                  {
-                    "id": "4b-H6ZaoNUE",
-                    "sharedTopics": [
-                      "cilium",
-                      "policy"
                     ]
                   }
                 ]
@@ -13902,7 +14925,7 @@
             {
               "id": "sZRIbxwHSCo",
               "title": "Engineering High-Performance Distributed Systems with Rust and AWS",
-              "views": 33,
+              "views": 34,
               "date": "2026-06-10T23:45:04Z",
               "category": "kubernetes",
               "tags": [
@@ -14834,7 +15857,7 @@
             {
               "id": "eI2DXGISpbk",
               "title": "BadgerDB: The Go-Native Key-Value Store",
-              "views": 117,
+              "views": 118,
               "date": "2026-02-13T00:09:38Z",
               "category": "kubernetes",
               "tags": [
@@ -15382,7 +16405,7 @@
             {
               "id": "4YsX6tYi5x4",
               "title": "Istio-Based Weighted Traffic Management on AKS",
-              "views": 19,
+              "views": 22,
               "date": "2026-05-06T20:43:06Z",
               "category": "kubernetes",
               "tags": [
@@ -16035,7 +17058,7 @@
             {
               "id": "C5HqbzLRYZ0",
               "title": "K8s Services  AKS & Istio",
-              "views": 88,
+              "views": 91,
               "date": "2026-01-10T16:26:22Z",
               "category": "kubernetes",
               "tags": [
@@ -16117,778 +17140,89 @@
           ]
         },
         {
-          "name": "CI/CD & DevOps",
+          "name": "Go",
           "videos": [
             {
-              "id": "oy3TyFA7Rzk",
-              "title": "The Zero Cost Kubernetes Playbook",
-              "views": 22,
-              "date": "2026-11-22T00:00:21Z",
+              "id": "QzYWD2scWcc",
+              "title": "Infrastructure Governance in 2027",
+              "views": 27,
+              "date": "2026-12-06T00:00:33Z",
               "category": "kubernetes",
               "tags": [
+                "idp",
+                "opentofu",
                 "terraform",
-                "helm",
-                "curiosity"
+                "2027"
               ],
               "detail": {
-                "summary": "This session is a 2026 strategic guide to mastering Kubernetes, Terraform, and Helm with zero cloud spend. It maps three paths (permanent infrastructure, zero-friction labs, infinite local control), compares free-tier providers and their credit-card gates, details Oracle Always Free's 4 OCPU / 24 GB ARM tier and GCP/Civo credit mechanics, then walks the local Kind + Terraform + Helm stack, the three-phase ascension track, and the build-local → test-in-browser → host-on-free-cloud workflow.",
+                "summary": "The OpenTofu/Terraform split has moved from a licensing argument to a structural governance decision. OpenTofu 1.13.x carries MPL 2.0 under Linux Foundation and CNCF sandbox stewardship with security support through August 2027, while Terraform 1.15-1.16.x continues under IBM and HashiCorp on BSL 1.1 with HCP, Terraform Enterprise, Sentinel, and Stacks. Both still share HCL, the provider protocol, and state formats, so migration is usually a low-risk binary swap rather than a rewrite. The playbook covers client-side state encryption, CLI versus managed-orchestration tradeoffs, decision profiles, and a six-step migration with a four-phase rollback and bottom-up dependency ordering.",
                 "takeaways": [
-                  "Pick the path for the need: permanent infrastructure (multi-node, public IPs, identity verification) for long-lived clusters; zero-friction labs (5-minute spin-ups, guided scenarios, time-limited) for ephemeral testing; infinite control (Kind on your laptop) for unlimited Terraform/Helm practice at only local-compute cost.",
-                  "Clear the identity barrier knowingly: Civo, Play with Kubernetes, and Killer Coda need no credit card (GitHub/Docker logins, student exceptions); Oracle Always Free, Google Cloud, Civo, and IBM Cloud require one strictly as bot protection even on free tiers.",
-                  "Exploit Oracle Always Free: up to 4 OCPUs and 24 GB RAM on ARM — enough to self-manage K3s or OKE with free load balancers and storage — but always set billing alerts and stay strictly within Always Free shapes to avoid auto-charges.",
-                  "Stretch credits and permanent freebies: GCP's $300/90-day trial plus one permanently free zonal or autopilot control plane (~$74/month saved) with an E2-micro worker; Civo's $250 credit and free control plane with K3s clusters in under 90 seconds; IBM's 30-day single-node light plan for short tests.",
-                  "Build the infinite local sandbox in three steps: Kind or Minikube for the base cluster (5-10 minutes), Terraform's Kubernetes provider for namespaces/RBAC/deployments, then Terraform's Helm provider with the `helm_release` resource for complex applications.",
-                  "Follow the three-phase ascension track: (1) pure Helm mastery — install Nginx/Prometheus, author custom charts, practice values overrides, upgrades, rollbacks; (2) Terraform × Kubernetes — namespaces, config maps, services, and RBAC as code (HashiCorp's official tutorial as the primary reference); (3) Terraform × Helm — deploy charts through `helm_release` while keeping state tracked and passing values dynamically between variables and charts.",
-                  "Run the zero-overhead workflow: build locally with Kind/Terraform/Helm (no latency, no network), test ephemeral multi-node scenarios in browser labs like kublebs.com in five-minute bursts, then host the perfected code on a permanent Oracle Always Free 4-OCPU ARM cluster — Kubernetes mastery without unpredictable cloud bills."
+                  "OpenTofu is the stronger default for standard CLI and remote-state workflows, while Terraform remains the lower-risk choice only for organizations deeply embedded in HCP, Terraform Enterprise, Sentinel, or Stacks.",
+                  "OpenTofu's MPL 2.0 license and neutral-foundation governance prevent unilateral relicensing; Terraform's BSL 1.1 and IBM ownership concentrate strategic control with one vendor.",
+                  "Since OpenTofu 1.7, state encryption happens client-side before data reaches the backend, providing a zero-trust alternative to Terraform's reliance on S3, GCS, or Azure Blob encryption at rest.",
+                  "OpenTofu competes on CLI ergonomics with provider-level `for_each`, early variable evaluation, `-exclude` targeting, OCI registry support, `prevent_destroy`, and experimental linting, while Terraform competes on turnkey enterprise orchestration.",
+                  "Migration is a six-step sequence: back up state and config, install OpenTofu side by side at a matching minor version, clear `.terraform`, run `tofu init`, confirm `tofu plan` reports no changes, then apply and validate with a minor non-disruptive change.",
+                  "Migrate interdependent configurations bottom-up, because OpenTofu reads Terraform state but the reverse can break once OpenTofu-specific attributes are written.",
+                  "Rollback requires halting OpenTofu everywhere, restoring backed-up state, re-running `terraform init` and `plan`, and verifying no drift before resuming Terraform workflows.",
+                  "Treat HCP, Sentinel, and Stacks as hard blockers, pilot in a non-production workspace, automate the switch through CI/CD, and check version-specific syntax gaps before applying."
                 ],
                 "topics": [
-                  "three zero-cost paths",
-                  "free-tier identity barriers",
-                  "oracle always free arm tier",
-                  "gcp and civo credits",
-                  "kind local cluster",
-                  "terraform kubernetes provider",
-                  "terraform helm_release",
-                  "build-test-host workflow"
+                  "opentofu terraform divergence",
+                  "infrastructure governance",
+                  "mpl vs bsl licensing",
+                  "client side state encryption",
+                  "terraform migration playbook",
+                  "bottom up dependency migration",
+                  "sentinel and opa policy",
+                  "infrastructure as code strategy"
                 ],
                 "related": [
                   {
-                    "id": "u_ooo1WDAc8",
+                    "id": "quD4pyCwKB4",
                     "sharedTopics": [
-                      "arm",
-                      "local",
-                      "terraform"
-                    ]
-                  },
-                  {
-                    "id": "wvErp3B-75E",
-                    "sharedTopics": [
-                      "tier",
-                      "local",
-                      "provider"
-                    ]
-                  },
-                  {
-                    "id": "3hSdKvqPcSE",
-                    "sharedTopics": [
-                      "cluster",
-                      "terraform"
-                    ]
-                  },
-                  {
-                    "id": "4b-H6ZaoNUE",
-                    "sharedTopics": [
-                      "identity",
-                      "kubernetes"
+                      "opentofu",
+                      "terraform",
+                      "infrastructure",
+                      "state",
+                      "policy"
                     ]
                   },
                   {
                     "id": "nJ10P-fRqZQ",
                     "sharedTopics": [
-                      "identity",
-                      "terraform"
-                    ]
-                  }
-                ]
-              }
-            },
-            {
-              "id": "JKXsba2_TgY",
-              "title": "Architecting CDC Pipelines",
-              "views": 26,
-              "date": "2026-10-15T23:00:19Z",
-              "category": "kubernetes",
-              "tags": [
-                "cdc",
-                "deployment"
-              ],
-              "detail": {
-                "summary": "This session architects change data capture pipelines that capture row-level database changes in real time and stream them into RabbitMQ through Debezium, weighing Kafka Connect against Debezium Server. It frames the decision space from infrastructure models — bare metal, virtual machines, Kubernetes, and fully managed brokers — through TCO crossover points, developer velocity, operational toil percentages, storage tiers, and failure domains, then closes on three principles: simplify the stack, respect network topology, and evolve from local parity to production scale deliberately.",
-                "takeaways": [
-                  "Bypass the Kafka Connect tax by running Debezium Server to push change events directly into RabbitMQ quorum queues, shrinking operations from half to two-plus FTEs of cluster management to a single standalone component.",
-                  "Pick infrastructure by the TCO crossover: managed cloud wins at low utilization by compressing ops overhead, while Kubernetes and bare metal win beyond enterprise scale where egress, IOPS, and compounding costs turn cloud pricing punitive.",
-                  "Count the operational toil by model: roughly 100 percent manual on bare metal, 70 percent on virtual machines, 40 percent on Kubernetes, and 10 percent on managed services that own hardware, host patching, and baseline high availability.",
-                  "Match the storage layer to write-intensive CDC: network block storage like EBS or SAN is the production default, NFS and EFS file shares are disqualified by latency profiles and locking constraints, and object storage is for backups and archival tiers only.",
-                  "Apply the three closing principles: cut Kafka out of the middle where throughput allows, keep RabbitMQ cluster members in the same rack or availability zone because WAN clustering degrades under partition, and validate with Docker Compose or minikube before scaling out with Kubernetes operators."
-                ],
-                "topics": [
-                  "change data capture architecture",
-                  "debezium server vs kafka connect",
-                  "rabbitmq quorum queues",
-                  "infrastructure tco crossover",
-                  "operational toil comparison",
-                  "storage tier selection",
-                  "failure domain scaling",
-                  "local parity to production"
-                ],
-                "related": [
-                  {
-                    "id": "KdLQEv3Tiiw",
-                    "sharedTopics": [
-                      "change",
-                      "data",
-                      "capture",
-                      "architecture",
-                      "debezium"
+                      "terraform",
+                      "migration",
+                      "code"
                     ]
                   },
                   {
-                    "id": "elpnbTmiuCs",
+                    "id": "fMjflPvjaJ8",
                     "sharedTopics": [
-                      "kafka",
-                      "rabbitmq quorum queues",
-                      "rabbitmq",
-                      "quorum",
-                      "queues"
-                    ]
-                  },
-                  {
-                    "id": "WHonjixQgBY",
-                    "sharedTopics": [
-                      "data",
-                      "architecture",
                       "infrastructure",
-                      "selection"
+                      "sentinel",
+                      "code"
                     ]
                   },
                   {
-                    "id": "WRpjJV4SUKc",
+                    "id": "iJnsRUJonzw",
                     "sharedTopics": [
-                      "change",
-                      "data",
-                      "capture",
-                      "debezium",
-                      "rabbitmq"
+                      "terraform",
+                      "governance",
+                      "policy",
+                      "code"
                     ]
                   },
                   {
-                    "id": "tcrNdx1yH_E",
+                    "id": "u_ooo1WDAc8",
                     "sharedTopics": [
-                      "change",
-                      "data",
-                      "capture",
-                      "architecture"
-                    ]
-                  }
-                ]
-              }
-            },
-            {
-              "id": "9ga0NT3ZohQ",
-              "title": "Seamless GitOps on Azure",
-              "views": 22,
-              "date": "2026-05-22T09:48:19Z",
-              "category": "kubernetes",
-              "tags": [
-                "aks",
-                "argocd",
-                "gitops"
-              ],
-              "detail": {
-                "summary": "Microsoft announces public preview of Argo CD natively integrated into the AKS Azure portal experience, eliminating the integration tax of manually wiring identity, networking, ingress, and registries before the first GitOps deployment. The native experience replaces hard-coded credentials with Microsoft Entra ID and workload identity federation, runs on a hardened Azure Linux base image, and ships with optional automatic patch updates while preserving 100% upstream Argo CD parity and hub-and-spoke fleet support.",
-                "takeaways": [
-                  "Argo CD is now natively enabled inside the AKS portal with a single click, removing manual CLI installation and the integration tax of wiring identity, ingress, networking, and container registries.",
-                  "Security shifts from hard-coded credentials and long-lived secrets to Microsoft Entra ID single sign-on and workload identity federation for secure, identity-based cluster access.",
-                  "The deployment foundation moves from variable community base images to a hardened Azure Linux image with significantly reduced CVEs and optional automatic patch updates.",
-                  "The integration preserves 100% upstream Argo CD parity and supports hub-and-spoke fleet architectures, so large-scale multi-cluster GitOps workflows remain portable.",
-                  "The lifecycle is framed across day zero (guided onboarding), day one (enterprise-ready identity), and day two (scalable fleet operations) — turning a previously weeks-long bring-up into a portal-driven workflow."
-                ],
-                "topics": [
-                  "argo cd aks integration",
-                  "gitops workflows",
-                  "azure portal experience",
-                  "workload identity federation",
-                  "microsoft entra id sso",
-                  "hub spoke fleet architecture",
-                  "azure linux hardened image",
-                  "kubernetes deployment automation"
-                ],
-                "related": [
-                  {
-                    "id": "BiYKKVsJROk",
-                    "sharedTopics": [
-                      "argo",
-                      "aks",
-                      "gitops",
-                      "workload identity federation",
-                      "workload"
-                    ]
-                  },
-                  {
-                    "id": "rgY4KTMFOMs",
-                    "sharedTopics": [
-                      "aks",
-                      "azure",
-                      "workload",
-                      "identity",
-                      "architecture"
-                    ]
-                  },
-                  {
-                    "id": "Q4qm1hvVR2A",
-                    "sharedTopics": [
-                      "aks",
-                      "integration",
-                      "architecture",
-                      "deployment"
-                    ]
-                  },
-                  {
-                    "id": "_sxPf3tHq3s",
-                    "sharedTopics": [
-                      "architecture",
-                      "kubernetes",
-                      "deployment"
-                    ]
-                  },
-                  {
-                    "id": "8ycnldvJmuA",
-                    "sharedTopics": [
-                      "azure",
-                      "architecture",
-                      "kubernetes"
-                    ]
-                  }
-                ]
-              }
-            },
-            {
-              "id": "eZNBXDUc8OQ",
-              "title": "Architecting Modern Deployments",
-              "views": 16,
-              "date": "2026-04-23T00:06:07Z",
-              "category": "kubernetes",
-              "tags": [
-                "dockerization",
-                "containerization",
-                "ci/cd",
-                "automation"
-              ],
-              "detail": {
-                "summary": "This video presents a comprehensive guide to the modern container lifecycle across three pillars: Docker for building lean and secure artifacts, Helm for declarative and modular Kubernetes packaging, and ADO pipelines for continuous delivery automation. It covers multi-stage Docker builds to shrink attack surfaces, layer cache optimization strategies for faster rebuilds, Helm chart architecture including values.yaml overrides and template helpers, and end-to-end CI/CD pipeline design for immutable, rolling deployments.",
-                "takeaways": [
-                  "Multi-stage Docker builds drastically reduce attack surface by compiling in a heavy stage and copying only the final binary to a minimal Alpine or Slim base image under 5 MB.",
-                  "Docker layer cache efficiency depends on ordering instructions by change frequency — stable OS packages at the top, source code at the bottom — since cache invalidation cascades downward.",
-                  "Helm chart architecture separates environment-specific configuration via values.yaml overrides while templates and helpers provide declarative, modular Kubernetes resource definitions.",
-                  "ADO pipeline automation enables immutable infrastructure with deterministic builds, cached layers, and rolling updates that ensure staging-tested artifacts are exactly what runs in production."
-                ],
-                "topics": [
-                  "multi-stage docker builds",
-                  "attack surface reduction",
-                  "docker layer cache",
-                  "helm chart architecture",
-                  "values.yaml",
-                  "ado pipeline ci/cd",
-                  "immutable infrastructure",
-                  "rolling updates"
-                ],
-                "related": [
-                  {
-                    "id": "p9LNSeAt5Zw",
-                    "sharedTopics": [
-                      "docker",
-                      "immutable infrastructure",
-                      "immutable",
+                      "terraform",
                       "infrastructure",
-                      "rolling updates"
-                    ]
-                  },
-                  {
-                    "id": "_sxPf3tHq3s",
-                    "sharedTopics": [
-                      "helm",
-                      "chart",
-                      "architecture"
-                    ]
-                  },
-                  {
-                    "id": "Pxh2PcNx9W8",
-                    "sharedTopics": [
-                      "multi-stage",
-                      "docker",
-                      "builds"
-                    ]
-                  },
-                  {
-                    "id": "CxmIhfEWmNU",
-                    "sharedTopics": [
-                      "attack",
-                      "surface",
-                      "architecture"
-                    ]
-                  },
-                  {
-                    "id": "7eoxSgjwYlM",
-                    "sharedTopics": [
-                      "helm",
-                      "values.yaml"
+                      "dependency"
                     ]
                   }
                 ]
               }
             },
-            {
-              "id": "mGMaqTvWrCc",
-              "title": "Building an End-to-End MLOps Pipeline",
-              "views": 67,
-              "date": "2026-04-14T23:21:34Z",
-              "category": "kubernetes",
-              "tags": [
-                "azure",
-                "mlops",
-                "pipeline",
-                "wif"
-              ],
-              "detail": {
-                "summary": "This video walks through building a complete MLOps pipeline on Microsoft Azure, tracing the lifecycle from model training to deployment on managed endpoints. It contrasts the \"notebook trap\" of ad-hoc Jupyter-based training (no versioning, no reproducibility, hidden dependencies) with a fully automated pipeline where a merge to main triggers repeatable training, artifact versioning, and automated deployment using Azure Blob Storage, scikit-learn, and Azure managed endpoints.",
-                "takeaways": [
-                  "Relying on Jupyter notebooks for production ML creates a high-risk \"notebook trap\" with no versioning, hidden dependencies, and no automated path to production.",
-                  "The pipeline pattern ensures training is repeatable, all artifacts are versioned, and deployment is fully automated via a single merge to main.",
-                  "The architecture is designed for scikit-learn models with training data in Azure Blob Storage (parquet/CSV format) deploying to Azure managed endpoints.",
-                  "The end-to-end pipeline eliminates the single-point-of-failure risk where the pipeline stops if the notebook author is unavailable."
-                ],
-                "topics": [
-                  "mlops",
-                  "azure managed endpoints",
-                  "jupyter notebook trap",
-                  "scikit-learn",
-                  "azure blob storage",
-                  "model versioning",
-                  "automated ml deployment"
-                ],
-                "related": [
-                  {
-                    "id": "kFzdToXTfn8",
-                    "sharedTopics": [
-                      "storage",
-                      "model",
-                      "deployment"
-                    ]
-                  },
-                  {
-                    "id": "ctKLD4d146g",
-                    "sharedTopics": [
-                      "automated",
-                      "deployment"
-                    ]
-                  },
-                  {
-                    "id": "MIZ0ATwu7C0",
-                    "sharedTopics": [
-                      "azure",
-                      "storage"
-                    ]
-                  },
-                  {
-                    "id": "R2zktRqz81U",
-                    "sharedTopics": [
-                      "azure",
-                      "managed"
-                    ]
-                  },
-                  {
-                    "id": "Hd767VA7Z-0",
-                    "sharedTopics": [
-                      "azure",
-                      "deployment"
-                    ]
-                  }
-                ]
-              }
-            },
-            {
-              "id": "BiYKKVsJROk",
-              "title": "Advanced Microservices Blueprint on Azure Kubernetes Service",
-              "views": 29,
-              "date": "2026-04-01T10:26:37Z",
-              "category": "kubernetes",
-              "tags": [
-                "aks",
-                "istio",
-                "argocd",
-                "gitops",
-                "wif"
-              ],
-              "detail": {
-                "summary": "This presentation details a four-layer microservices architecture on AKS integrating Istio service mesh, Argo CD GitOps, and Azure Workload Identity Federation for zero-trust deployments. The layers stack from AKS platform and workload identity at the base, through Istio mTLS and traffic management, Argo CD automated deployment synced to git repositories, up to the application layer.",
-                "takeaways": [
-                  "The four-layer architecture stacks AKS platform, Istio service mesh, Argo CD GitOps, and microservices application for comprehensive security and automation.",
-                  "Azure Workload Identity Federation eliminates long-lived credentials by providing verified managed identity for every service.",
-                  "Istio handles mTLS for service-to-service encryption and traffic management without application code changes.",
-                  "Argo CD ensures the cluster state remains continuously synchronized with git repositories through automated GitOps deployment."
-                ],
-                "topics": [
-                  "aks",
-                  "istio service mesh",
-                  "argo cd",
-                  "gitops",
-                  "workload identity federation",
-                  "zero trust",
-                  "mutual tls"
-                ],
-                "related": [
-                  {
-                    "id": "A4-foXsdQiA",
-                    "sharedTopics": [
-                      "service",
-                      "mesh",
-                      "identity",
-                      "zero trust",
-                      "zero"
-                    ]
-                  },
-                  {
-                    "id": "rgY4KTMFOMs",
-                    "sharedTopics": [
-                      "aks",
-                      "istio service mesh",
-                      "istio",
-                      "service",
-                      "mesh"
-                    ]
-                  },
-                  {
-                    "id": "MIZ0ATwu7C0",
-                    "sharedTopics": [
-                      "istio service mesh",
-                      "istio",
-                      "service",
-                      "mesh",
-                      "zero trust"
-                    ]
-                  },
-                  {
-                    "id": "4b-H6ZaoNUE",
-                    "sharedTopics": [
-                      "istio",
-                      "service",
-                      "mesh",
-                      "workload",
-                      "identity"
-                    ]
-                  },
-                  {
-                    "id": "C5HqbzLRYZ0",
-                    "sharedTopics": [
-                      "aks",
-                      "istio service mesh",
-                      "istio",
-                      "service",
-                      "mesh"
-                    ]
-                  }
-                ]
-              }
-            },
-            {
-              "id": "Hd767VA7Z-0",
-              "title": "Strategic Implementation of Blue-Green Deployment",
-              "views": 14,
-              "date": "2026-03-10T11:40:52Z",
-              "category": "kubernetes",
-              "tags": [
-                "aks",
-                "blue-green",
-                "zero downtime",
-                "istio"
-              ],
-              "detail": {
-                "summary": "This video covers the strategic implementation of blue-green deployments on Azure Kubernetes Service (AKS) using Istio service mesh for traffic management. It explains how two identical environments (blue for production, green for staging) enable zero-downtime releases through instantaneous traffic shifting and instant rollback capability. The presentation details the Istio VirtualService configuration for weighted traffic routing and contrasts this approach with traditional rolling deployments.",
-                "takeaways": [
-                  "Blue-green deployment uses two identical environments where Istio VirtualService configuration controls 100%/0% traffic weighting between blue (live) and green (staging).",
-                  "Istio service mesh acts as an intelligent gateway that enables instantaneous traffic shifts and rollbacks without any downtime.",
-                  "Traditional rolling deployments carry inherent risks of service interruption and slow rollback processes that blue-green avoids entirely.",
-                  "The approach reconciles the velocity mandate (shipping code multiple times daily) with the downtime penalty of traditional deployment strategies."
-                ],
-                "topics": [
-                  "blue-green deployment",
-                  "istio service mesh",
-                  "azure kubernetes service",
-                  "zero-downtime deployment",
-                  "traffic management",
-                  "rollback strategy"
-                ],
-                "related": [
-                  {
-                    "id": "C5HqbzLRYZ0",
-                    "sharedTopics": [
-                      "istio service mesh",
-                      "istio",
-                      "service",
-                      "mesh",
-                      "kubernetes"
-                    ]
-                  },
-                  {
-                    "id": "OnwiaDRj1-k",
-                    "sharedTopics": [
-                      "istio service mesh",
-                      "istio",
-                      "service",
-                      "mesh",
-                      "kubernetes"
-                    ]
-                  },
-                  {
-                    "id": "MIZ0ATwu7C0",
-                    "sharedTopics": [
-                      "istio service mesh",
-                      "istio",
-                      "service",
-                      "mesh",
-                      "azure kubernetes service"
-                    ]
-                  },
-                  {
-                    "id": "4YsX6tYi5x4",
-                    "sharedTopics": [
-                      "istio service mesh",
-                      "istio",
-                      "service",
-                      "mesh",
-                      "azure kubernetes service"
-                    ]
-                  },
-                  {
-                    "id": "snRi_JET1bg",
-                    "sharedTopics": [
-                      "deployment",
-                      "service",
-                      "azure kubernetes service",
-                      "azure",
-                      "kubernetes"
-                    ]
-                  }
-                ]
-              }
-            },
-            {
-              "id": "ORjARjbukhY",
-              "title": "The Golden Path",
-              "views": 25,
-              "date": "2026-02-21T10:33:08Z",
-              "category": "kubernetes",
-              "tags": [
-                "golden",
-                "deployments",
-                "tandardization"
-              ],
-              "detail": {
-                "summary": "This video presents a comprehensive architecture v2.0 blueprint for massive Kubernetes deployments organized in three concentric layers: core services/data, service mesh/orchestration, and security boundary/compliance. It advocates moving from binary public-vs-internal security categorization to a three-dimensional model that considers runtime stack, workload archetype, and blast radius. The golden path framework provides standardized platform engineering guidelines for scalable, secure infrastructure.",
-                "takeaways": [
-                  "The architecture v2.0 uses three concentric layers: core services/data, service mesh/orchestration, and security/compliance boundary.",
-                  "Binary public-vs-internal security models are inadequate; modern systems need classification by runtime stack, workload archetype, and blast radius.",
-                  "The golden path serves as a construction manual for platform engineering, ensuring consistency across large-scale Kubernetes deployments.",
-                  "Multi-dimensional workload categorization (edge, transactional, analytical, streaming, batch) replaces simplistic network zone thinking."
-                ],
-                "topics": [
-                  "platform engineering",
-                  "kubernetes architecture",
-                  "security boundaries",
-                  "service mesh",
-                  "workload archetypes",
-                  "blast radius"
-                ],
-                "related": [
-                  {
-                    "id": "rk_3xU9OF-k",
-                    "sharedTopics": [
-                      "platform",
-                      "kubernetes",
-                      "workload archetypes",
-                      "workload",
-                      "archetypes"
-                    ]
-                  },
-                  {
-                    "id": "4b-H6ZaoNUE",
-                    "sharedTopics": [
-                      "kubernetes",
-                      "security",
-                      "service",
-                      "mesh",
-                      "workload"
-                    ]
-                  },
-                  {
-                    "id": "A4-foXsdQiA",
-                    "sharedTopics": [
-                      "kubernetes",
-                      "security",
-                      "service mesh",
-                      "service",
-                      "mesh"
-                    ]
-                  },
-                  {
-                    "id": "rgY4KTMFOMs",
-                    "sharedTopics": [
-                      "architecture",
-                      "security",
-                      "service",
-                      "mesh",
-                      "workload"
-                    ]
-                  },
-                  {
-                    "id": "to1PClyd0YA",
-                    "sharedTopics": [
-                      "platform engineering",
-                      "platform",
-                      "engineering",
-                      "kubernetes"
-                    ]
-                  }
-                ]
-              }
-            },
-            {
-              "id": "7eoxSgjwYlM",
-              "title": "Bridging Helm and CUE for Deterministic Value Composition",
-              "views": 28,
-              "date": "2026-02-19T13:24:37Z",
-              "category": "kubernetes",
-              "tags": [
-                "cue",
-                "composition",
-                "config-as-data",
-                "shift left"
-              ],
-              "detail": {
-                "summary": "This presentation addresses the \"two places problem\" in Kubernetes configuration management, where platform teams and application teams maintain separate config sources leading to drift and silent incompatibility. The solution bridges Helm's deployment capabilities with CUE's data validation and type-checking to achieve deterministic, verifiable value composition across all environments.",
-                "takeaways": [
-                  "The \"two places problem\" causes fragmented ownership where CI/CD YAML, cluster defaults, and application values.yaml files drift apart across repositories.",
-                  "CUE provides compile-time type validation for Helm values, catching mismatches before deployment rather than at deploy time.",
-                  "A library-based approach replaces duplicated defaults with a single source of truth for the configuration contract between platform and app teams.",
-                  "Deterministic value composition ensures that merging platform policies with application intent always produces the same predictable output."
-                ],
-                "topics": [
-                  "helm",
-                  "cue lang",
-                  "configuration management",
-                  "deterministic composition",
-                  "platform engineering",
-                  "values.yaml"
-                ],
-                "related": [
-                  {
-                    "id": "to1PClyd0YA",
-                    "sharedTopics": [
-                      "cue",
-                      "configuration management",
-                      "configuration",
-                      "management",
-                      "platform engineering"
-                    ]
-                  },
-                  {
-                    "id": "LUOX5xkSyi0",
-                    "sharedTopics": [
-                      "cue",
-                      "configuration management",
-                      "configuration",
-                      "management"
-                    ]
-                  },
-                  {
-                    "id": "okVlu1qseI4",
-                    "sharedTopics": [
-                      "cue",
-                      "configuration management",
-                      "configuration",
-                      "management"
-                    ]
-                  },
-                  {
-                    "id": "ORjARjbukhY",
-                    "sharedTopics": [
-                      "platform engineering",
-                      "platform",
-                      "engineering"
-                    ]
-                  },
-                  {
-                    "id": "lexZnOlyml0",
-                    "sharedTopics": [
-                      "platform",
-                      "engineering"
-                    ]
-                  }
-                ]
-              }
-            },
-            {
-              "id": "_sxPf3tHq3s",
-              "title": "The 100+ Service Problem",
-              "views": 27,
-              "date": "2026-01-16T08:00:15Z",
-              "category": "kubernetes",
-              "tags": [
-                "helm",
-                "ci/cd",
-                "kubernetes"
-              ],
-              "detail": {
-                "summary": "This video addresses the scaling challenge organizations face when managing over 100 microservices deploying to Kubernetes, evaluating three Helm chart strategies: per-service charts, a monolithic universal chart, and a layered abstracted approach. It argues that copy-pasting Helm charts per service creates unmanageable duplication, while a single universal chart becomes an unmaintainable monolith, and presents a middle-ground architecture.",
-                "takeaways": [
-                  "Per-service Helm charts lead to massive code duplication and make routine upgrades like ingress changes a miserable manual process across dozens of repositories.",
-                  "A monolithic universal chart overcorrects by creating a single massive chart that becomes impossible to maintain and reason about.",
-                  "The recommended approach uses a layered abstraction with shared base charts that individual services extend with minimal configuration.",
-                  "The central scaling question is whether to embed Helm folders in every repo or create a single abstracted chart that all applications share."
-                ],
-                "topics": [
-                  "helm charts",
-                  "kubernetes at scale",
-                  "microservices deployment",
-                  "chart abstraction",
-                  "deployment architecture"
-                ],
-                "related": [
-                  {
-                    "id": "eZNBXDUc8OQ",
-                    "sharedTopics": [
-                      "helm",
-                      "chart",
-                      "architecture"
-                    ]
-                  },
-                  {
-                    "id": "rJTUB-u8U2Y",
-                    "sharedTopics": [
-                      "kubernetes",
-                      "architecture"
-                    ]
-                  },
-                  {
-                    "id": "8ycnldvJmuA",
-                    "sharedTopics": [
-                      "kubernetes",
-                      "architecture"
-                    ]
-                  },
-                  {
-                    "id": "9ga0NT3ZohQ",
-                    "sharedTopics": [
-                      "kubernetes",
-                      "deployment",
-                      "architecture"
-                    ]
-                  },
-                  {
-                    "id": "N4nRAfBZ3BE",
-                    "sharedTopics": [
-                      "kubernetes",
-                      "architecture"
-                    ]
-                  }
-                ]
-              }
-            }
-          ]
-        },
-        {
-          "name": "Go",
-          "videos": [
             {
               "id": "9ga0NT3ZohQ",
               "title": "Seamless GitOps on Azure",
@@ -17009,6 +17343,14 @@
                     ]
                   },
                   {
+                    "id": "QzYWD2scWcc",
+                    "sharedTopics": [
+                      "dependency",
+                      "terraform",
+                      "infrastructure"
+                    ]
+                  },
+                  {
                     "id": "oy3TyFA7Rzk",
                     "sharedTopics": [
                       "local",
@@ -17028,13 +17370,6 @@
                     "sharedTopics": [
                       "aks",
                       "terraform"
-                    ]
-                  },
-                  {
-                    "id": "MIZ0ATwu7C0",
-                    "sharedTopics": [
-                      "zero",
-                      "azure"
                     ]
                   }
                 ]
@@ -17092,6 +17427,14 @@
                     ]
                   },
                   {
+                    "id": "QzYWD2scWcc",
+                    "sharedTopics": [
+                      "policy",
+                      "governance",
+                      "sentinel"
+                    ]
+                  },
+                  {
                     "id": "3ToD8QxIQaI",
                     "sharedTopics": [
                       "verification",
@@ -17104,13 +17447,6 @@
                     "sharedTopics": [
                       "lifecycle",
                       "deployment"
-                    ]
-                  },
-                  {
-                    "id": "4b-H6ZaoNUE",
-                    "sharedTopics": [
-                      "cilium",
-                      "policy"
                     ]
                   }
                 ]
@@ -17368,7 +17704,7 @@
             {
               "id": "eI2DXGISpbk",
               "title": "BadgerDB: The Go-Native Key-Value Store",
-              "views": 117,
+              "views": 118,
               "date": "2026-02-13T00:09:38Z",
               "category": "kubernetes",
               "tags": [
@@ -17858,6 +18194,14 @@
                     ]
                   },
                   {
+                    "id": "QzYWD2scWcc",
+                    "sharedTopics": [
+                      "migration",
+                      "terraform",
+                      "code"
+                    ]
+                  },
+                  {
                     "id": "9ga0NT3ZohQ",
                     "sharedTopics": [
                       "microsoft",
@@ -17867,13 +18211,6 @@
                   },
                   {
                     "id": "7iWL5-0C66s",
-                    "sharedTopics": [
-                      "migration",
-                      "cloud"
-                    ]
-                  },
-                  {
-                    "id": "RLlEbcXO6k8",
                     "sharedTopics": [
                       "migration",
                       "cloud"
@@ -18721,9 +19058,163 @@
       ],
       "videos": [
         {
+          "id": "1rE1YjZjoFQ",
+          "title": "Designing and Deploying Helm Charts",
+          "views": 17,
+          "date": "2026-12-07T00:00:11Z",
+          "category": "kubernetes",
+          "tags": [
+            "helm",
+            "kubernetes",
+            "ci/cd"
+          ],
+          "detail": {
+            "summary": "Helm packages interdependent Kubernetes manifests into one versioned chart, renders environment-specific values locally through a client-side engine, and stores release history as Secrets, eliminating the old Tiller server. A chart standardizes Chart.yaml metadata, default values.yaml, untemplated CRDs, dependency subcharts, and Go-templated manifests plus reusable helpers. Values resolve through a funnel from chart defaults to parent overrides, `-f` files, and finally `--set`, with optional JSON-schema validation, while rendering exposes `.Values`, `.Release`, `.Chart`, and `.Capabilities`. Helm 4 replaces the three-way client merge with server-side apply and field ownership, adds watcher-based readiness and `--atomic` rollback, and makes hook ordering, cleanup policies, and values hygiene the difference between predictable and fragile releases.",
+            "takeaways": [
+              "Helm 3 and later run entirely client-side with no in-cluster server; release metadata lives as Secrets in the target namespace and operations use standard Kubernetes client libraries.",
+              "Chart.yaml needs `apiVersion: v2`, a SemVer 2.0 chart `version` that becomes immutable once published, a quoted `appVersion`, and an explicit application or library type.",
+              "Values precedence runs chart defaults, then parent-chart overrides, then `-f` environment files, then `--set`, and `values.schema.json` can reject malformed input before rendering.",
+              "Named templates in `_helpers.tpl` should be prefixed with the chart name to avoid collisions and use whitespace chomping to keep generated YAML clean.",
+              "Helm 4 defaults new installs to server-side apply with field ownership, detecting conflicts instead of silently overwriting external controllers, and `--force-conflicts` handles intentional takeovers.",
+              "`--dry-run=client` renders offline for CI, `--dry-run=server` enables API validation and live lookups, and `--hide-secret` must be appended in shared environments because secrets print by default.",
+              "Hooks run at pre-install/pre-upgrade and post-install/post-upgrade, ordered by weight, then kind, then name; combine `before-hook-creation` with `hook-succeeded` cleanup and use `restartPolicy: Never`.",
+              "Safe charts keep values flat, lowerCamelCase, and quoted; never hardcode namespaces or store raw secrets, keep CRDs exclusively in `crds/`, and avoid floating `latest` tags with static selectors."
+            ],
+            "topics": [
+              "helm chart structure",
+              "go template rendering",
+              "values precedence hierarchy",
+              "helm dependency management",
+              "server side apply",
+              "helm hooks and weights",
+              "dry run validation",
+              "kubernetes release safety"
+            ],
+            "related": [
+              {
+                "id": "_sxPf3tHq3s",
+                "sharedTopics": [
+                  "helm",
+                  "chart",
+                  "kubernetes"
+                ]
+              },
+              {
+                "id": "7eoxSgjwYlM",
+                "sharedTopics": [
+                  "helm",
+                  "management"
+                ]
+              },
+              {
+                "id": "C5HqbzLRYZ0",
+                "sharedTopics": [
+                  "management",
+                  "kubernetes"
+                ]
+              },
+              {
+                "id": "y3WwL48DLYw",
+                "sharedTopics": [
+                  "management",
+                  "kubernetes"
+                ]
+              },
+              {
+                "id": "LUOX5xkSyi0",
+                "sharedTopics": [
+                  "management",
+                  "validation"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "QzYWD2scWcc",
+          "title": "Infrastructure Governance in 2027",
+          "views": 27,
+          "date": "2026-12-06T00:00:33Z",
+          "category": "kubernetes",
+          "tags": [
+            "idp",
+            "opentofu",
+            "terraform",
+            "2027"
+          ],
+          "detail": {
+            "summary": "The OpenTofu/Terraform split has moved from a licensing argument to a structural governance decision. OpenTofu 1.13.x carries MPL 2.0 under Linux Foundation and CNCF sandbox stewardship with security support through August 2027, while Terraform 1.15-1.16.x continues under IBM and HashiCorp on BSL 1.1 with HCP, Terraform Enterprise, Sentinel, and Stacks. Both still share HCL, the provider protocol, and state formats, so migration is usually a low-risk binary swap rather than a rewrite. The playbook covers client-side state encryption, CLI versus managed-orchestration tradeoffs, decision profiles, and a six-step migration with a four-phase rollback and bottom-up dependency ordering.",
+            "takeaways": [
+              "OpenTofu is the stronger default for standard CLI and remote-state workflows, while Terraform remains the lower-risk choice only for organizations deeply embedded in HCP, Terraform Enterprise, Sentinel, or Stacks.",
+              "OpenTofu's MPL 2.0 license and neutral-foundation governance prevent unilateral relicensing; Terraform's BSL 1.1 and IBM ownership concentrate strategic control with one vendor.",
+              "Since OpenTofu 1.7, state encryption happens client-side before data reaches the backend, providing a zero-trust alternative to Terraform's reliance on S3, GCS, or Azure Blob encryption at rest.",
+              "OpenTofu competes on CLI ergonomics with provider-level `for_each`, early variable evaluation, `-exclude` targeting, OCI registry support, `prevent_destroy`, and experimental linting, while Terraform competes on turnkey enterprise orchestration.",
+              "Migration is a six-step sequence: back up state and config, install OpenTofu side by side at a matching minor version, clear `.terraform`, run `tofu init`, confirm `tofu plan` reports no changes, then apply and validate with a minor non-disruptive change.",
+              "Migrate interdependent configurations bottom-up, because OpenTofu reads Terraform state but the reverse can break once OpenTofu-specific attributes are written.",
+              "Rollback requires halting OpenTofu everywhere, restoring backed-up state, re-running `terraform init` and `plan`, and verifying no drift before resuming Terraform workflows.",
+              "Treat HCP, Sentinel, and Stacks as hard blockers, pilot in a non-production workspace, automate the switch through CI/CD, and check version-specific syntax gaps before applying."
+            ],
+            "topics": [
+              "opentofu terraform divergence",
+              "infrastructure governance",
+              "mpl vs bsl licensing",
+              "client side state encryption",
+              "terraform migration playbook",
+              "bottom up dependency migration",
+              "sentinel and opa policy",
+              "infrastructure as code strategy"
+            ],
+            "related": [
+              {
+                "id": "quD4pyCwKB4",
+                "sharedTopics": [
+                  "opentofu",
+                  "terraform",
+                  "infrastructure",
+                  "state",
+                  "policy"
+                ]
+              },
+              {
+                "id": "nJ10P-fRqZQ",
+                "sharedTopics": [
+                  "terraform",
+                  "migration",
+                  "code"
+                ]
+              },
+              {
+                "id": "fMjflPvjaJ8",
+                "sharedTopics": [
+                  "infrastructure",
+                  "sentinel",
+                  "code"
+                ]
+              },
+              {
+                "id": "iJnsRUJonzw",
+                "sharedTopics": [
+                  "terraform",
+                  "governance",
+                  "policy",
+                  "code"
+                ]
+              },
+              {
+                "id": "u_ooo1WDAc8",
+                "sharedTopics": [
+                  "terraform",
+                  "infrastructure",
+                  "dependency"
+                ]
+              }
+            ]
+          }
+        },
+        {
           "id": "3ToD8QxIQaI",
           "title": "Securing AI Agents in Kubernetes",
-          "views": 10,
+          "views": 14,
           "date": "2026-12-03T00:00:39Z",
           "category": "kubernetes",
           "tags": [
@@ -19188,7 +19679,7 @@
         {
           "id": "wvErp3B-75E",
           "title": "Amp Orbs: The Architectural Blueprint",
-          "views": 66,
+          "views": 68,
           "date": "2026-11-08T00:00:21Z",
           "category": "kubernetes",
           "tags": [
@@ -19266,7 +19757,7 @@
         {
           "id": "ki9Da8R7f5o",
           "title": "OpenTelemetry eBPF Instrumentation v1.0",
-          "views": 43,
+          "views": 45,
           "date": "2026-11-07T00:00:30Z",
           "category": "kubernetes",
           "tags": [
@@ -19715,7 +20206,7 @@
         {
           "id": "Po5zwwf3vW4",
           "title": "Engineering The Agentic Stack",
-          "views": 333,
+          "views": 335,
           "date": "2026-10-04T23:00:17Z",
           "category": "kubernetes",
           "tags": [
@@ -20181,7 +20672,7 @@
         {
           "id": "LgFYohNPByM",
           "title": "Modernizing Kubernetes Secrets Management",
-          "views": 48,
+          "views": 49,
           "date": "2026-09-06T23:00:14Z",
           "category": "kubernetes",
           "detail": {
@@ -20971,7 +21462,7 @@
         {
           "id": "NCL_9PdUCc8",
           "title": "Deploying and Operating ClickHouse on AWS EKS",
-          "views": 33,
+          "views": 35,
           "date": "2026-08-19T23:00:35Z",
           "category": "kubernetes",
           "tags": [
@@ -21265,7 +21756,7 @@
         {
           "id": "WI8yUaPon0w",
           "title": "Architecting LLM Inference at Scale",
-          "views": 30,
+          "views": 31,
           "date": "2026-07-31T23:00:03Z",
           "category": "kubernetes",
           "tags": [
@@ -21431,7 +21922,7 @@
         {
           "id": "iJnsRUJonzw",
           "title": "The Internal Developer Platform Blueprint",
-          "views": 80,
+          "views": 81,
           "date": "2026-07-25T23:00:22Z",
           "category": "kubernetes",
           "tags": [
@@ -21473,6 +21964,15 @@
                 ]
               },
               {
+                "id": "QzYWD2scWcc",
+                "sharedTopics": [
+                  "governance",
+                  "terraform",
+                  "policy",
+                  "code"
+                ]
+              },
+              {
                 "id": "C6wLm6NRZW4",
                 "sharedTopics": [
                   "devops",
@@ -21495,15 +21995,6 @@
                   "model",
                   "governance",
                   "kubernetes"
-                ]
-              },
-              {
-                "id": "Ad_lLIeUN2w",
-                "sharedTopics": [
-                  "model",
-                  "plus",
-                  "kubernetes",
-                  "policy"
                 ]
               }
             ]
@@ -22275,7 +22766,7 @@
         {
           "id": "sZRIbxwHSCo",
           "title": "Engineering High-Performance Distributed Systems with Rust and AWS",
-          "views": 33,
+          "views": 34,
           "date": "2026-06-10T23:45:04Z",
           "category": "kubernetes",
           "tags": [
@@ -22627,6 +23118,14 @@
                 ]
               },
               {
+                "id": "QzYWD2scWcc",
+                "sharedTopics": [
+                  "dependency",
+                  "terraform",
+                  "infrastructure"
+                ]
+              },
+              {
                 "id": "oy3TyFA7Rzk",
                 "sharedTopics": [
                   "local",
@@ -22646,13 +23145,6 @@
                 "sharedTopics": [
                   "aks",
                   "terraform"
-                ]
-              },
-              {
-                "id": "MIZ0ATwu7C0",
-                "sharedTopics": [
-                  "zero",
-                  "azure"
                 ]
               }
             ]
@@ -22817,7 +23309,7 @@
         {
           "id": "4YsX6tYi5x4",
           "title": "Istio-Based Weighted Traffic Management on AKS",
-          "views": 19,
+          "views": 22,
           "date": "2026-05-06T20:43:06Z",
           "category": "kubernetes",
           "tags": [
@@ -22950,6 +23442,14 @@
                 ]
               },
               {
+                "id": "QzYWD2scWcc",
+                "sharedTopics": [
+                  "policy",
+                  "governance",
+                  "sentinel"
+                ]
+              },
+              {
                 "id": "3ToD8QxIQaI",
                 "sharedTopics": [
                   "verification",
@@ -22962,13 +23462,6 @@
                 "sharedTopics": [
                   "lifecycle",
                   "deployment"
-                ]
-              },
-              {
-                "id": "4b-H6ZaoNUE",
-                "sharedTopics": [
-                  "cilium",
-                  "policy"
                 ]
               }
             ]
@@ -23081,6 +23574,16 @@
             ],
             "related": [
               {
+                "id": "QzYWD2scWcc",
+                "sharedTopics": [
+                  "terraform",
+                  "infrastructure",
+                  "code",
+                  "opentofu",
+                  "state"
+                ]
+              },
+              {
                 "id": "LUOX5xkSyi0",
                 "sharedTopics": [
                   "infrastructure as code",
@@ -23113,15 +23616,6 @@
                   "infrastructure",
                   "ci/cd pipelines",
                   "pipelines"
-                ]
-              },
-              {
-                "id": "Po5zwwf3vW4",
-                "sharedTopics": [
-                  "code",
-                  "agent",
-                  "state",
-                  "architecture"
                 ]
               }
             ]
@@ -24195,10 +24689,11 @@
                 ]
               },
               {
-                "id": "C6wLm6NRZW4",
+                "id": "QzYWD2scWcc",
                 "sharedTopics": [
-                  "azure",
-                  "container"
+                  "sentinel",
+                  "infrastructure",
+                  "code"
                 ]
               }
             ]
@@ -24632,6 +25127,14 @@
                 ]
               },
               {
+                "id": "QzYWD2scWcc",
+                "sharedTopics": [
+                  "migration",
+                  "terraform",
+                  "code"
+                ]
+              },
+              {
                 "id": "9ga0NT3ZohQ",
                 "sharedTopics": [
                   "microsoft",
@@ -24641,13 +25144,6 @@
               },
               {
                 "id": "7iWL5-0C66s",
-                "sharedTopics": [
-                  "migration",
-                  "cloud"
-                ]
-              },
-              {
-                "id": "RLlEbcXO6k8",
                 "sharedTopics": [
                   "migration",
                   "cloud"
@@ -25191,7 +25687,7 @@
         {
           "id": "3hSdKvqPcSE",
           "title": "Architecting AKS Node Auto-Provisioning",
-          "views": 84,
+          "views": 87,
           "date": "2026-02-25T23:24:20Z",
           "category": "kubernetes",
           "tags": [
@@ -25839,7 +26335,7 @@
         {
           "id": "eI2DXGISpbk",
           "title": "BadgerDB: The Go-Native Key-Value Store",
-          "views": 117,
+          "views": 118,
           "date": "2026-02-13T00:09:38Z",
           "category": "kubernetes",
           "tags": [
@@ -26482,6 +26978,14 @@
                 ]
               },
               {
+                "id": "1rE1YjZjoFQ",
+                "sharedTopics": [
+                  "helm",
+                  "kubernetes",
+                  "chart"
+                ]
+              },
+              {
                 "id": "8ycnldvJmuA",
                 "sharedTopics": [
                   "kubernetes",
@@ -26493,13 +26997,6 @@
                 "sharedTopics": [
                   "kubernetes",
                   "deployment",
-                  "architecture"
-                ]
-              },
-              {
-                "id": "N4nRAfBZ3BE",
-                "sharedTopics": [
-                  "kubernetes",
                   "architecture"
                 ]
               }
@@ -27123,7 +27620,7 @@
         {
           "id": "C5HqbzLRYZ0",
           "title": "K8s Services  AKS & Istio",
-          "views": 88,
+          "views": 91,
           "date": "2026-01-10T16:26:22Z",
           "category": "kubernetes",
           "tags": [
@@ -27582,7 +28079,7 @@
         "security"
       ],
       "videoCount": 322,
-      "totalViews": 47351,
+      "totalViews": 47886,
       "topTags": [
         {
           "tag": "rust",
@@ -27672,7 +28169,7 @@
             {
               "id": "dhAiZW-Umds",
               "title": "RVolP Architecture & Implementation",
-              "views": 5,
+              "views": 7,
               "date": "2026-12-05T00:00:34Z",
               "category": "development",
               "tags": [
@@ -27745,7 +28242,7 @@
             {
               "id": "wz7yECSYIh4",
               "title": "Go vs. Rust: The Architectural Decision Guide",
-              "views": 114,
+              "views": 117,
               "date": "2026-12-02T00:00:29Z",
               "category": "development",
               "tags": [
@@ -27970,7 +28467,7 @@
             {
               "id": "mizmm0BAH2w",
               "title": "Rust 1.100.0: The Milestone Release",
-              "views": 206,
+              "views": 207,
               "date": "2026-11-14T00:00:17Z",
               "category": "development",
               "tags": [
@@ -28191,7 +28688,7 @@
             {
               "id": "ooFl27dIomY",
               "title": "Rust for C#/NET Developers",
-              "views": 1261,
+              "views": 1368,
               "date": "2026-10-07T22:46:56Z",
               "category": "development",
               "tags": [
@@ -28338,7 +28835,7 @@
             {
               "id": "O8yq5uB2hXY",
               "title": "Pushing the Boundary of Server Applications with Rust",
-              "views": 213,
+              "views": 216,
               "date": "2026-10-02T23:00:31Z",
               "category": "development",
               "tags": [
@@ -28700,7 +29197,7 @@
             {
               "id": "NuAqkcx6u-U",
               "title": "SpaceWasm: Executing WebAssembly in deep space environments",
-              "views": 50,
+              "views": 51,
               "date": "2026-08-18T23:00:13Z",
               "category": "development",
               "tags": [
@@ -28773,7 +29270,7 @@
             {
               "id": "DTb0syknVSQ",
               "title": "Synthesizing Gleam Syntax with Rust Performance",
-              "views": 36,
+              "views": 37,
               "date": "2026-07-15T23:00:25Z",
               "category": "development",
               "tags": [
@@ -28848,7 +29345,7 @@
             {
               "id": "97zSu6wYF5w",
               "title": "Cross-Runtime Development with Rust and napi-rs",
-              "views": 94,
+              "views": 96,
               "date": "2026-07-10T23:00:35Z",
               "category": "development",
               "tags": [
@@ -28928,7 +29425,7 @@
             {
               "id": "33odiiNMGzQ",
               "title": "The Rust SPNEGO Hub",
-              "views": 36,
+              "views": 37,
               "date": "2026-07-03T23:00:26Z",
               "category": "development",
               "tags": [
@@ -29324,7 +29821,7 @@
             {
               "id": "fWuJSwkdH6I",
               "title": "Quinn: A Pure-Rust QUIC Protocol Implementation",
-              "views": 165,
+              "views": 166,
               "date": "2026-06-09T23:00:25Z",
               "category": "development",
               "tags": [
@@ -29544,7 +30041,7 @@
             {
               "id": "3jMQWDNqsro",
               "title": "Architecting Ledger Systems in Rust",
-              "views": 56,
+              "views": 58,
               "date": "2026-06-05T23:00:10Z",
               "category": "development",
               "tags": [
@@ -29615,7 +30112,7 @@
             {
               "id": "SNgYSLZ2Ck4",
               "title": "The Architecture of Serde",
-              "views": 63,
+              "views": 65,
               "date": "2026-06-03T23:00:12Z",
               "category": "development",
               "tags": [
@@ -29859,7 +30356,7 @@
             {
               "id": "cDNqrUa260k",
               "title": "Rust 1.96 Ecosystem Release",
-              "views": 62,
+              "views": 63,
               "date": "2026-05-30T10:00:22Z",
               "category": "development",
               "tags": [
@@ -30723,7 +31220,7 @@
             {
               "id": "htpvlYnX77w",
               "title": "Mastering Machine Learning in Rust",
-              "views": 178,
+              "views": 180,
               "date": "2026-05-19T06:00:38Z",
               "category": "development",
               "tags": [
@@ -31192,7 +31689,7 @@
             {
               "id": "B81dHVYOYJA",
               "title": "Inside the Typst Compiler Engine",
-              "views": 237,
+              "views": 240,
               "date": "2026-05-11T00:02:22Z",
               "category": "development",
               "tags": [
@@ -31263,7 +31760,7 @@
             {
               "id": "8PaVKQoDReY",
               "title": "Candle: A Minimalist Framework for Serverless ML Inference",
-              "views": 181,
+              "views": 182,
               "date": "2026-05-09T22:08:03Z",
               "category": "development",
               "tags": [
@@ -31348,7 +31845,7 @@
             {
               "id": "qAHyv6G3a7M",
               "title": "Building the Unified Rust Backend",
-              "views": 771,
+              "views": 772,
               "date": "2026-05-09T07:32:42Z",
               "category": "development",
               "tags": [
@@ -31437,7 +31934,7 @@
             {
               "id": "_bFOZ51Q55Y",
               "title": "Burn: The Rust Deep Learning Framework",
-              "views": 2128,
+              "views": 2129,
               "date": "2026-05-09T02:40:33Z",
               "category": "development",
               "tags": [
@@ -31846,7 +32343,7 @@
             {
               "id": "DwAOCljoNoc",
               "title": "Hyper: The Foundation of Fast HTTP in Rust",
-              "views": 124,
+              "views": 125,
               "date": "2026-05-02T18:35:37Z",
               "category": "development",
               "tags": [
@@ -32618,7 +33115,7 @@
             {
               "id": "54lO6XE-AeQ",
               "title": "The Zero-Copy Architecture",
-              "views": 4641,
+              "views": 4651,
               "date": "2026-04-03T12:29:02Z",
               "category": "development",
               "tags": [
@@ -32852,7 +33349,7 @@
             {
               "id": "vep9hSKc9I0",
               "title": "Dial9 Demo - Deep Observability in Async Rust",
-              "views": 156,
+              "views": 159,
               "date": "2026-03-22T10:40:21Z",
               "category": "development",
               "tags": [
@@ -33606,7 +34103,7 @@
             {
               "id": "SpNfrWmI8iE",
               "title": "Architecting Scalable Rust Backends",
-              "views": 107,
+              "views": 112,
               "date": "2026-02-22T10:43:18Z",
               "category": "development",
               "tags": [
@@ -33686,7 +34183,7 @@
             {
               "id": "kQc99Io3pCo",
               "title": "HelixDB: The Unified Graph-Vector Database",
-              "views": 479,
+              "views": 482,
               "date": "2026-02-14T22:47:13Z",
               "category": "development",
               "tags": [
@@ -33750,7 +34247,7 @@
             {
               "id": "joYJ6rPN3UI",
               "title": "Burn: The Rust Deep Learning Framework",
-              "views": 1486,
+              "views": 1494,
               "date": "2026-02-13T15:08:23Z",
               "category": "development",
               "tags": [
@@ -34128,7 +34625,7 @@
             {
               "id": "RDa6WtZmW8E",
               "title": "Mastering Serde in Rust ",
-              "views": 165,
+              "views": 174,
               "date": "2026-01-29T05:20:28Z",
               "category": "development",
               "tags": [
@@ -36017,7 +36514,7 @@
             {
               "id": "Jf1VkCXsmwU",
               "title": "The GitHub Copilot SDK Blueprint",
-              "views": 146,
+              "views": 147,
               "date": "2026-05-28T11:46:10Z",
               "category": "development",
               "tags": [
@@ -36169,7 +36666,7 @@
             {
               "id": "nwAdb-PyRlo",
               "title": "Guiding Al to Build the Modern Web",
-              "views": 132,
+              "views": 133,
               "date": "2026-05-24T12:17:11Z",
               "category": "development",
               "tags": [
@@ -36721,7 +37218,7 @@
             {
               "id": "htpvlYnX77w",
               "title": "Mastering Machine Learning in Rust",
-              "views": 178,
+              "views": 180,
               "date": "2026-05-19T06:00:38Z",
               "category": "development",
               "tags": [
@@ -36799,7 +37296,7 @@
             {
               "id": "8PaVKQoDReY",
               "title": "Candle: A Minimalist Framework for Serverless ML Inference",
-              "views": 181,
+              "views": 182,
               "date": "2026-05-09T22:08:03Z",
               "category": "development",
               "tags": [
@@ -37113,7 +37610,7 @@
             {
               "id": "BQ4wab0UtLg",
               "title": "From Louvain to Leiden",
-              "views": 303,
+              "views": 313,
               "date": "2026-04-26T15:40:42Z",
               "category": "development",
               "tags": [
@@ -37852,7 +38349,7 @@
             {
               "id": "TEGFwsAcxK8",
               "title": "Agent Skills for Flutter",
-              "views": 1445,
+              "views": 1461,
               "date": "2026-04-10T13:02:35Z",
               "category": "development",
               "tags": [
@@ -39012,7 +39509,7 @@
             {
               "id": "JeqaHMmSh1s",
               "title": "The Complete Guide to Building Skills for Claude",
-              "views": 744,
+              "views": 745,
               "date": "2026-02-28T05:29:43Z",
               "category": "development",
               "tags": [
@@ -39869,7 +40366,7 @@
             {
               "id": "dhAiZW-Umds",
               "title": "RVolP Architecture & Implementation",
-              "views": 5,
+              "views": 7,
               "date": "2026-12-05T00:00:34Z",
               "category": "development",
               "tags": [
@@ -39942,7 +40439,7 @@
             {
               "id": "HZD0de2MbY4",
               "title": "The Modern Compression Architecture",
-              "views": 166,
+              "views": 169,
               "date": "2026-11-25T00:00:10Z",
               "category": "development",
               "tags": [
@@ -40076,7 +40573,7 @@
             {
               "id": "NxoqhaK88tU",
               "title": "Architecting the Next Decade of Cross-Platform Development",
-              "views": 43,
+              "views": 44,
               "date": "2026-11-13T00:00:03Z",
               "category": "development",
               "tags": [
@@ -40591,7 +41088,7 @@
             {
               "id": "sSIDBOrX_Ig",
               "title": "The Architecture of KataGo",
-              "views": 163,
+              "views": 164,
               "date": "2026-09-10T23:00:14Z",
               "category": "development",
               "tags": [
@@ -41145,7 +41642,7 @@
             {
               "id": "KXx_6BhzOFE",
               "title": "The PyTorch Architecture Blueprint",
-              "views": 85,
+              "views": 86,
               "date": "2026-06-13T21:47:29Z",
               "category": "development",
               "tags": [
@@ -41364,7 +41861,7 @@
             {
               "id": "SNgYSLZ2Ck4",
               "title": "The Architecture of Serde",
-              "views": 63,
+              "views": 65,
               "date": "2026-06-03T23:00:12Z",
               "category": "development",
               "tags": [
@@ -42239,7 +42736,7 @@
             {
               "id": "ZUINk3dp9eA",
               "title": "The Architecture of Sequelize",
-              "views": 25,
+              "views": 26,
               "date": "2026-05-08T05:09:13Z",
               "category": "development",
               "tags": [
@@ -43161,7 +43658,7 @@
             {
               "id": "54lO6XE-AeQ",
               "title": "The Zero-Copy Architecture",
-              "views": 4641,
+              "views": 4651,
               "date": "2026-04-03T12:29:02Z",
               "category": "development",
               "tags": [
@@ -43474,7 +43971,7 @@
             {
               "id": "IZX3_9rZeMU",
               "title": "The Hybrid TUI Architecture",
-              "views": 576,
+              "views": 577,
               "date": "2026-02-10T10:11:11Z",
               "category": "development",
               "tags": [
@@ -43558,7 +44055,7 @@
             {
               "id": "wz7yECSYIh4",
               "title": "Go vs. Rust: The Architectural Decision Guide",
-              "views": 114,
+              "views": 117,
               "date": "2026-12-02T00:00:29Z",
               "category": "development",
               "tags": [
@@ -43636,7 +44133,7 @@
             {
               "id": "dnzuFvBCRDQ",
               "title": "Scaling Al Code with Mathematical Rigor",
-              "views": 117,
+              "views": 116,
               "date": "2026-11-30T00:00:19Z",
               "category": "development",
               "tags": [
@@ -44143,7 +44640,7 @@
             {
               "id": "sSIDBOrX_Ig",
               "title": "The Architecture of KataGo",
-              "views": 163,
+              "views": 164,
               "date": "2026-09-10T23:00:14Z",
               "category": "development",
               "tags": [
@@ -44437,7 +44934,7 @@
             {
               "id": "33odiiNMGzQ",
               "title": "The Rust SPNEGO Hub",
-              "views": 36,
+              "views": 37,
               "date": "2026-07-03T23:00:26Z",
               "category": "development",
               "tags": [
@@ -44510,7 +45007,7 @@
             {
               "id": "4q9gLzti6Lk",
               "title": "Building Autonomous Agents with the Antigravity SDK",
-              "views": 411,
+              "views": 414,
               "date": "2026-06-22T23:00:39Z",
               "category": "development",
               "tags": [
@@ -45338,7 +45835,7 @@
             {
               "id": "yCJDmGrk8sM",
               "title": "Advancing Go Garbage Collection with Green Tea",
-              "views": 253,
+              "views": 254,
               "date": "2026-03-24T22:59:50Z",
               "category": "development",
               "tags": [
@@ -45715,7 +46212,7 @@
             {
               "id": "xfOATs8ncLM",
               "title": "Isolating Observability in Go",
-              "views": 18,
+              "views": 19,
               "date": "2026-03-12T22:39:00Z",
               "category": "development",
               "tags": [
@@ -46138,7 +46635,7 @@
             {
               "id": "uqZ-mwxGf2c",
               "title": "Modern Observability in Go",
-              "views": 168,
+              "views": 172,
               "date": "2026-03-01T14:36:52Z",
               "category": "development",
               "tags": [
@@ -46372,7 +46869,7 @@
             {
               "id": "SpNfrWmI8iE",
               "title": "Architecting Scalable Rust Backends",
-              "views": 107,
+              "views": 112,
               "date": "2026-02-22T10:43:18Z",
               "category": "development",
               "tags": [
@@ -46955,7 +47452,7 @@
             {
               "id": "6PnRBvLiQCs",
               "title": "Agent Mode in DuckDB v2.0",
-              "views": 103,
+              "views": 105,
               "date": "2026-10-21T23:00:36Z",
               "category": "development",
               "tags": [
@@ -47730,7 +48227,7 @@
             {
               "id": "kQc99Io3pCo",
               "title": "HelixDB: The Unified Graph-Vector Database",
-              "views": 479,
+              "views": 482,
               "date": "2026-02-14T22:47:13Z",
               "category": "development",
               "tags": [
@@ -48183,7 +48680,7 @@
             {
               "id": "wyIhJ3LMnRg",
               "title": "W3C Trace Context",
-              "views": 406,
+              "views": 422,
               "date": "2026-03-21T13:19:14Z",
               "category": "development",
               "tags": [
@@ -48649,7 +49146,7 @@
             {
               "id": "33odiiNMGzQ",
               "title": "The Rust SPNEGO Hub",
-              "views": 36,
+              "views": 37,
               "date": "2026-07-03T23:00:26Z",
               "category": "development",
               "tags": [
@@ -49101,7 +49598,7 @@
             {
               "id": "OeBgces_2_0",
               "title": "Networking Fundamentals: 0.0.0.0 vs. 127.0.0.1",
-              "views": 252,
+              "views": 255,
               "date": "2026-07-18T23:00:29Z",
               "category": "development",
               "tags": [
@@ -49254,7 +49751,7 @@
         {
           "id": "dhAiZW-Umds",
           "title": "RVolP Architecture & Implementation",
-          "views": 5,
+          "views": 7,
           "date": "2026-12-05T00:00:34Z",
           "category": "development",
           "tags": [
@@ -49327,7 +49824,7 @@
         {
           "id": "-jU97Oym2Rg",
           "title": "Unkernel Native Linux in the Browser",
-          "views": 101,
+          "views": 363,
           "date": "2026-12-04T00:00:38Z",
           "category": "development",
           "tags": [
@@ -49400,7 +49897,7 @@
         {
           "id": "wz7yECSYIh4",
           "title": "Go vs. Rust: The Architectural Decision Guide",
-          "views": 114,
+          "views": 117,
           "date": "2026-12-02T00:00:29Z",
           "category": "development",
           "tags": [
@@ -49478,7 +49975,7 @@
         {
           "id": "dnzuFvBCRDQ",
           "title": "Scaling Al Code with Mathematical Rigor",
-          "views": 117,
+          "views": 116,
           "date": "2026-11-30T00:00:19Z",
           "category": "development",
           "tags": [
@@ -49620,7 +50117,7 @@
         {
           "id": "HZD0de2MbY4",
           "title": "The Modern Compression Architecture",
-          "views": 166,
+          "views": 169,
           "date": "2026-11-25T00:00:10Z",
           "category": "development",
           "tags": [
@@ -49979,7 +50476,7 @@
         {
           "id": "mizmm0BAH2w",
           "title": "Rust 1.100.0: The Milestone Release",
-          "views": 206,
+          "views": 207,
           "date": "2026-11-14T00:00:17Z",
           "category": "development",
           "tags": [
@@ -50053,7 +50550,7 @@
         {
           "id": "NxoqhaK88tU",
           "title": "Architecting the Next Decade of Cross-Platform Development",
-          "views": 43,
+          "views": 44,
           "date": "2026-11-13T00:00:03Z",
           "category": "development",
           "tags": [
@@ -50211,7 +50708,7 @@
         {
           "id": "ckSKHTb-wqw",
           "title": "Architecting for Speed",
-          "views": 64,
+          "views": 65,
           "date": "2026-11-05T00:00:01Z",
           "category": "development",
           "tags": [
@@ -50779,7 +51276,7 @@
         {
           "id": "6PnRBvLiQCs",
           "title": "Agent Mode in DuckDB v2.0",
-          "views": 103,
+          "views": 105,
           "date": "2026-10-21T23:00:36Z",
           "category": "development",
           "tags": [
@@ -51287,7 +51784,7 @@
         {
           "id": "ooFl27dIomY",
           "title": "Rust for C#/NET Developers",
-          "views": 1261,
+          "views": 1368,
           "date": "2026-10-07T22:46:56Z",
           "category": "development",
           "tags": [
@@ -51509,7 +52006,7 @@
         {
           "id": "O8yq5uB2hXY",
           "title": "Pushing the Boundary of Server Applications with Rust",
-          "views": 213,
+          "views": 216,
           "date": "2026-10-02T23:00:31Z",
           "category": "development",
           "tags": [
@@ -52583,7 +53080,7 @@
         {
           "id": "sSIDBOrX_Ig",
           "title": "The Architecture of KataGo",
-          "views": 163,
+          "views": 164,
           "date": "2026-09-10T23:00:14Z",
           "category": "development",
           "tags": [
@@ -52801,7 +53298,7 @@
         {
           "id": "Au6GKyflvGk",
           "title": "htmx 4.0.0",
-          "views": 1239,
+          "views": 1240,
           "date": "2026-08-29T23:00:32Z",
           "category": "development",
           "tags": [
@@ -53088,7 +53585,7 @@
         {
           "id": "NuAqkcx6u-U",
           "title": "SpaceWasm: Executing WebAssembly in deep space environments",
-          "views": 50,
+          "views": 51,
           "date": "2026-08-18T23:00:13Z",
           "category": "development",
           "tags": [
@@ -53316,7 +53813,7 @@
         {
           "id": "0wth_46Vtmo",
           "title": "Parallel Agents in Zed",
-          "views": 374,
+          "views": 378,
           "date": "2026-08-04T23:00:17Z",
           "category": "development",
           "detail": {
@@ -53615,7 +54112,7 @@
         {
           "id": "2cuMV05Fang",
           "title": "The Performance Paradigm",
-          "views": 40,
+          "views": 42,
           "date": "2026-07-20T23:00:14Z",
           "category": "development",
           "tags": [
@@ -53683,7 +54180,7 @@
         {
           "id": "OeBgces_2_0",
           "title": "Networking Fundamentals: 0.0.0.0 vs. 127.0.0.1",
-          "views": 252,
+          "views": 255,
           "date": "2026-07-18T23:00:29Z",
           "category": "development",
           "tags": [
@@ -53749,7 +54246,7 @@
         {
           "id": "DTb0syknVSQ",
           "title": "Synthesizing Gleam Syntax with Rust Performance",
-          "views": 36,
+          "views": 37,
           "date": "2026-07-15T23:00:25Z",
           "category": "development",
           "tags": [
@@ -54041,7 +54538,7 @@
         {
           "id": "97zSu6wYF5w",
           "title": "Cross-Runtime Development with Rust and napi-rs",
-          "views": 94,
+          "views": 96,
           "date": "2026-07-10T23:00:35Z",
           "category": "development",
           "tags": [
@@ -54271,7 +54768,7 @@
         {
           "id": "33odiiNMGzQ",
           "title": "The Rust SPNEGO Hub",
-          "views": 36,
+          "views": 37,
           "date": "2026-07-03T23:00:26Z",
           "category": "development",
           "tags": [
@@ -54751,7 +55248,7 @@
         {
           "id": "4q9gLzti6Lk",
           "title": "Building Autonomous Agents with the Antigravity SDK",
-          "views": 411,
+          "views": 414,
           "date": "2026-06-22T23:00:39Z",
           "category": "development",
           "tags": [
@@ -55286,7 +55783,7 @@
         {
           "id": "KXx_6BhzOFE",
           "title": "The PyTorch Architecture Blueprint",
-          "views": 85,
+          "views": 86,
           "date": "2026-06-13T21:47:29Z",
           "category": "development",
           "tags": [
@@ -55435,7 +55932,7 @@
         {
           "id": "fWuJSwkdH6I",
           "title": "Quinn: A Pure-Rust QUIC Protocol Implementation",
-          "views": 165,
+          "views": 166,
           "date": "2026-06-09T23:00:25Z",
           "category": "development",
           "tags": [
@@ -55655,7 +56152,7 @@
         {
           "id": "3jMQWDNqsro",
           "title": "Architecting Ledger Systems in Rust",
-          "views": 56,
+          "views": 58,
           "date": "2026-06-05T23:00:10Z",
           "category": "development",
           "tags": [
@@ -55878,7 +56375,7 @@
         {
           "id": "SNgYSLZ2Ck4",
           "title": "The Architecture of Serde",
-          "views": 63,
+          "views": 65,
           "date": "2026-06-03T23:00:12Z",
           "category": "development",
           "tags": [
@@ -56039,7 +56536,7 @@
         {
           "id": "i8wjbDfxZTY",
           "title": "Why uv, ruff, and ty are mandatory",
-          "views": 162,
+          "views": 163,
           "date": "2026-06-02T05:10:54Z",
           "category": "development",
           "tags": [
@@ -56336,7 +56833,7 @@
         {
           "id": "L4YBdUVCFd4",
           "title": "Migrating to SolidJS 2.0",
-          "views": 635,
+          "views": 639,
           "date": "2026-05-30T22:00:08Z",
           "category": "development",
           "tags": [
@@ -56407,7 +56904,7 @@
         {
           "id": "cDNqrUa260k",
           "title": "Rust 1.96 Ecosystem Release",
-          "views": 62,
+          "views": 63,
           "date": "2026-05-30T10:00:22Z",
           "category": "development",
           "tags": [
@@ -56647,7 +57144,7 @@
         {
           "id": "Jf1VkCXsmwU",
           "title": "The GitHub Copilot SDK Blueprint",
-          "views": 146,
+          "views": 147,
           "date": "2026-05-28T11:46:10Z",
           "category": "development",
           "tags": [
@@ -57241,7 +57738,7 @@
         {
           "id": "nwAdb-PyRlo",
           "title": "Guiding Al to Build the Modern Web",
-          "views": 132,
+          "views": 133,
           "date": "2026-05-24T12:17:11Z",
           "category": "development",
           "tags": [
@@ -57948,7 +58445,7 @@
         {
           "id": "htpvlYnX77w",
           "title": "Mastering Machine Learning in Rust",
-          "views": 178,
+          "views": 180,
           "date": "2026-05-19T06:00:38Z",
           "category": "development",
           "tags": [
@@ -58026,7 +58523,7 @@
         {
           "id": "jrD_LGNsJXM",
           "title": "Async 1/0 in Zig 0.16, Today",
-          "views": 410,
+          "views": 411,
           "date": "2026-05-17T19:24:16Z",
           "category": "development",
           "tags": [
@@ -58792,7 +59289,7 @@
         {
           "id": "AvysIjFrTEw",
           "title": "Diagnostic Guide to Computer Vision Feature Detection",
-          "views": 35,
+          "views": 37,
           "date": "2026-05-12T00:01:43Z",
           "category": "development",
           "tags": [
@@ -58944,7 +59441,7 @@
         {
           "id": "B81dHVYOYJA",
           "title": "Inside the Typst Compiler Engine",
-          "views": 237,
+          "views": 240,
           "date": "2026-05-11T00:02:22Z",
           "category": "development",
           "tags": [
@@ -59099,7 +59596,7 @@
         {
           "id": "8PaVKQoDReY",
           "title": "Candle: A Minimalist Framework for Serverless ML Inference",
-          "views": 181,
+          "views": 182,
           "date": "2026-05-09T22:08:03Z",
           "category": "development",
           "tags": [
@@ -59184,7 +59681,7 @@
         {
           "id": "jOw6d5zH658",
           "title": "Engineering Al Agent Mastery with Waza",
-          "views": 586,
+          "views": 590,
           "date": "2026-05-09T14:32:47Z",
           "category": "development",
           "tags": [
@@ -59262,7 +59759,7 @@
         {
           "id": "qAHyv6G3a7M",
           "title": "Building the Unified Rust Backend",
-          "views": 771,
+          "views": 772,
           "date": "2026-05-09T07:32:42Z",
           "category": "development",
           "tags": [
@@ -59351,7 +59848,7 @@
         {
           "id": "_bFOZ51Q55Y",
           "title": "Burn: The Rust Deep Learning Framework",
-          "views": 2128,
+          "views": 2129,
           "date": "2026-05-09T02:40:33Z",
           "category": "development",
           "tags": [
@@ -59595,7 +60092,7 @@
         {
           "id": "ZUINk3dp9eA",
           "title": "The Architecture of Sequelize",
-          "views": 25,
+          "views": 26,
           "date": "2026-05-08T05:09:13Z",
           "category": "development",
           "tags": [
@@ -60297,7 +60794,7 @@
         {
           "id": "DwAOCljoNoc",
           "title": "Hyper: The Foundation of Fast HTTP in Rust",
-          "views": 124,
+          "views": 125,
           "date": "2026-05-02T18:35:37Z",
           "category": "development",
           "tags": [
@@ -61089,7 +61586,7 @@
         {
           "id": "BQ4wab0UtLg",
           "title": "From Louvain to Leiden",
-          "views": 303,
+          "views": 313,
           "date": "2026-04-26T15:40:42Z",
           "category": "development",
           "tags": [
@@ -63113,7 +63610,7 @@
         {
           "id": "TEGFwsAcxK8",
           "title": "Agent Skills for Flutter",
-          "views": 1445,
+          "views": 1461,
           "date": "2026-04-10T13:02:35Z",
           "category": "development",
           "tags": [
@@ -63935,7 +64432,7 @@
         {
           "id": "54lO6XE-AeQ",
           "title": "The Zero-Copy Architecture",
-          "views": 4641,
+          "views": 4651,
           "date": "2026-04-03T12:29:02Z",
           "category": "development",
           "tags": [
@@ -64657,7 +65154,7 @@
         {
           "id": "yCJDmGrk8sM",
           "title": "Advancing Go Garbage Collection with Green Tea",
-          "views": 253,
+          "views": 254,
           "date": "2026-03-24T22:59:50Z",
           "category": "development",
           "tags": [
@@ -64967,7 +65464,7 @@
         {
           "id": "vep9hSKc9I0",
           "title": "Dial9 Demo - Deep Observability in Async Rust",
-          "views": 156,
+          "views": 159,
           "date": "2026-03-22T10:40:21Z",
           "category": "development",
           "tags": [
@@ -65045,7 +65542,7 @@
         {
           "id": "wyIhJ3LMnRg",
           "title": "W3C Trace Context",
-          "views": 406,
+          "views": 422,
           "date": "2026-03-21T13:19:14Z",
           "category": "development",
           "tags": [
@@ -65918,7 +66415,7 @@
         {
           "id": "2iIi1H9V-Hg",
           "title": "Announcing Genkit Dart",
-          "views": 78,
+          "views": 80,
           "date": "2026-03-13T13:28:36Z",
           "category": "development",
           "tags": [
@@ -65988,7 +66485,7 @@
         {
           "id": "xfOATs8ncLM",
           "title": "Isolating Observability in Go",
-          "views": 18,
+          "views": 19,
           "date": "2026-03-12T22:39:00Z",
           "category": "development",
           "tags": [
@@ -67065,7 +67562,7 @@
         {
           "id": "00kCzR10M1w",
           "title": "The Road to SolidJS 2.0",
-          "views": 466,
+          "views": 469,
           "date": "2026-03-04T00:40:36Z",
           "category": "development",
           "tags": [
@@ -67281,7 +67778,7 @@
         {
           "id": "uqZ-mwxGf2c",
           "title": "Modern Observability in Go",
-          "views": 168,
+          "views": 172,
           "date": "2026-03-01T14:36:52Z",
           "category": "development",
           "tags": [
@@ -67433,7 +67930,7 @@
         {
           "id": "JeqaHMmSh1s",
           "title": "The Complete Guide to Building Skills for Claude",
-          "views": 744,
+          "views": 745,
           "date": "2026-02-28T05:29:43Z",
           "category": "development",
           "tags": [
@@ -68101,7 +68598,7 @@
         {
           "id": "SpNfrWmI8iE",
           "title": "Architecting Scalable Rust Backends",
-          "views": 107,
+          "views": 112,
           "date": "2026-02-22T10:43:18Z",
           "category": "development",
           "tags": [
@@ -68330,7 +68827,7 @@
         {
           "id": "QBUQvfZJpaM",
           "title": "Modern Cryptography Standards: A Guide to AEAD",
-          "views": 333,
+          "views": 334,
           "date": "2026-02-18T23:24:48Z",
           "category": "development",
           "tags": [
@@ -68536,7 +69033,7 @@
         {
           "id": "kQc99Io3pCo",
           "title": "HelixDB: The Unified Graph-Vector Database",
-          "views": 479,
+          "views": 482,
           "date": "2026-02-14T22:47:13Z",
           "category": "development",
           "tags": [
@@ -68754,7 +69251,7 @@
         {
           "id": "joYJ6rPN3UI",
           "title": "Burn: The Rust Deep Learning Framework",
-          "views": 1486,
+          "views": 1494,
           "date": "2026-02-13T15:08:23Z",
           "category": "development",
           "tags": [
@@ -68980,7 +69477,7 @@
         {
           "id": "IZX3_9rZeMU",
           "title": "The Hybrid TUI Architecture",
-          "views": 576,
+          "views": 577,
           "date": "2026-02-10T10:11:11Z",
           "category": "development",
           "tags": [
@@ -69795,7 +70292,7 @@
         {
           "id": "TDWC1fFhn9g",
           "title": "A DeepDive into SIMD & Zig",
-          "views": 148,
+          "views": 149,
           "date": "2026-01-31T19:35:42Z",
           "category": "development",
           "tags": [
@@ -70092,7 +70589,7 @@
         {
           "id": "RDa6WtZmW8E",
           "title": "Mastering Serde in Rust ",
-          "views": 165,
+          "views": 174,
           "date": "2026-01-29T05:20:28Z",
           "category": "development",
           "tags": [
@@ -70391,7 +70888,7 @@
         {
           "id": "US7oyxbcJCc",
           "title": "Cloth Simulation: A Performance Study",
-          "views": 17,
+          "views": 19,
           "date": "2026-01-26T04:41:26Z",
           "category": "development",
           "tags": [
@@ -73101,7 +73598,7 @@
         {
           "id": "TLqdeHlAo3A",
           "title": "From Bottlenecks to Breakthroughs:",
-          "views": 78,
+          "views": 82,
           "date": "2025-12-27T21:13:50Z",
           "category": "development",
           "tags": [
@@ -73179,7 +73676,7 @@
         "development"
       ],
       "videoCount": 29,
-      "totalViews": 1463,
+      "totalViews": 1478,
       "topTags": [
         {
           "tag": "idp",
@@ -74306,7 +74803,7 @@
             {
               "id": "AX1n6m8iZhQ",
               "title": "Securing the Rust Supply Chain",
-              "views": 86,
+              "views": 90,
               "date": "2026-09-18T23:00:33Z",
               "category": "security",
               "tags": [
@@ -74745,7 +75242,7 @@
             {
               "id": "AX1n6m8iZhQ",
               "title": "Securing the Rust Supply Chain",
-              "views": 86,
+              "views": 90,
               "date": "2026-09-18T23:00:33Z",
               "category": "security",
               "tags": [
@@ -75044,7 +75541,7 @@
             {
               "id": "ykfg8IbeMIk",
               "title": "The Architecture of Identity",
-              "views": 14,
+              "views": 15,
               "date": "2026-11-28T00:00:16Z",
               "category": "security",
               "tags": [
@@ -75413,7 +75910,7 @@
             {
               "id": "MFiVlaMYmwM",
               "title": "Microsoft Agent Governance Toolkit",
-              "views": 386,
+              "views": 385,
               "date": "2026-05-23T04:44:12Z",
               "category": "security",
               "tags": [
@@ -75498,7 +75995,7 @@
         {
           "id": "ykfg8IbeMIk",
           "title": "The Architecture of Identity",
-          "views": 14,
+          "views": 15,
           "date": "2026-11-28T00:00:16Z",
           "category": "security",
           "tags": [
@@ -75640,7 +76137,7 @@
         {
           "id": "w03Swz2xkOY",
           "title": "The Passwordless Future",
-          "views": 61,
+          "views": 63,
           "date": "2026-11-11T00:00:16Z",
           "category": "security",
           "tags": [
@@ -75944,7 +76441,7 @@
         {
           "id": "AX1n6m8iZhQ",
           "title": "Securing the Rust Supply Chain",
-          "views": 86,
+          "views": 90,
           "date": "2026-09-18T23:00:33Z",
           "category": "security",
           "tags": [
@@ -76379,7 +76876,7 @@
         {
           "id": "MzdV5hjPdsI",
           "title": "The 25519 Cryptographic Family",
-          "views": 66,
+          "views": 75,
           "date": "2026-06-28T23:00:29Z",
           "category": "security",
           "tags": [
@@ -76584,7 +77081,7 @@
         {
           "id": "MFiVlaMYmwM",
           "title": "Microsoft Agent Governance Toolkit",
-          "views": 386,
+          "views": 385,
           "date": "2026-05-23T04:44:12Z",
           "category": "security",
           "tags": [
@@ -78276,14 +78773,14 @@
         {
           "id": "BQ4wab0UtLg",
           "title": "From Louvain to Leiden",
-          "views": 303,
+          "views": 313,
           "date": "2026-04-26T15:40:42Z",
           "category": "development"
         },
         {
           "id": "sSIDBOrX_Ig",
           "title": "The Architecture of KataGo",
-          "views": 163,
+          "views": 164,
           "date": "2026-09-10T23:00:14Z",
           "category": "development"
         },
@@ -78367,9 +78864,16 @@
         {
           "id": "_LrmdP64y6A",
           "title": "The Pomology Field Guide",
-          "views": 60,
+          "views": 61,
           "date": "2026-03-19T22:13:16Z",
           "category": "finance"
+        },
+        {
+          "id": "3jMQWDNqsro",
+          "title": "Architecting Ledger Systems in Rust",
+          "views": 58,
+          "date": "2026-06-05T23:00:10Z",
+          "category": "development"
         },
         {
           "id": "yZLe26ZkBT4",
@@ -78377,13 +78881,6 @@
           "views": 56,
           "date": "2026-08-02T23:00:39Z",
           "category": "finance"
-        },
-        {
-          "id": "3jMQWDNqsro",
-          "title": "Architecting Ledger Systems in Rust",
-          "views": 56,
-          "date": "2026-06-05T23:00:10Z",
-          "category": "development"
         },
         {
           "id": "hsdOBMOGrDc",
@@ -78409,7 +78906,7 @@
         {
           "id": "NuAqkcx6u-U",
           "title": "SpaceWasm: Executing WebAssembly in deep space environments",
-          "views": 50,
+          "views": 51,
           "date": "2026-08-18T23:00:13Z",
           "category": "development"
         },
@@ -78785,6 +79282,13 @@
           "category": "finance"
         },
         {
+          "id": "_JvTqI4YFeE",
+          "title": "The Architecture of Decumulation",
+          "views": 3,
+          "date": "2026-12-08T00:00:00Z",
+          "category": "finance"
+        },
+        {
           "id": "vzwjAlEz_bI",
           "title": "The End of the American Penny",
           "views": 3,
@@ -78812,22 +79316,22 @@
         {
           "id": "Po5zwwf3vW4",
           "title": "Engineering The Agentic Stack",
-          "views": 333,
+          "views": 335,
           "date": "2026-10-04T23:00:17Z",
           "category": "kubernetes"
+        },
+        {
+          "id": "wz7yECSYIh4",
+          "title": "Go vs. Rust: The Architectural Decision Guide",
+          "views": 117,
+          "date": "2026-12-02T00:00:29Z",
+          "category": "development"
         },
         {
           "id": "FTR76_mdObI",
           "title": "The Clippy Configuration Playbook",
           "views": 115,
           "date": "2026-10-08T22:30:40Z",
-          "category": "development"
-        },
-        {
-          "id": "wz7yECSYIh4",
-          "title": "Go vs. Rust: The Architectural Decision Guide",
-          "views": 114,
-          "date": "2026-12-02T00:00:29Z",
           "category": "development"
         },
         {
@@ -78854,7 +79358,7 @@
         {
           "id": "AX1n6m8iZhQ",
           "title": "Securing the Rust Supply Chain",
-          "views": 86,
+          "views": 90,
           "date": "2026-09-18T23:00:33Z",
           "category": "security"
         },
@@ -78875,7 +79379,7 @@
         {
           "id": "wvErp3B-75E",
           "title": "Amp Orbs: The Architectural Blueprint",
-          "views": 66,
+          "views": 68,
           "date": "2026-11-08T00:00:21Z",
           "category": "kubernetes"
         },
@@ -78896,14 +79400,14 @@
         {
           "id": "ckSKHTb-wqw",
           "title": "Architecting for Speed",
-          "views": 64,
+          "views": 65,
           "date": "2026-11-05T00:00:01Z",
           "category": "development"
         },
         {
           "id": "w03Swz2xkOY",
           "title": "The Passwordless Future",
-          "views": 61,
+          "views": 63,
           "date": "2026-11-11T00:00:16Z",
           "category": "security"
         },
@@ -78971,6 +79475,13 @@
           "category": "development"
         },
         {
+          "id": "QzYWD2scWcc",
+          "title": "Infrastructure Governance in 2027",
+          "views": 27,
+          "date": "2026-12-06T00:00:33Z",
+          "category": "kubernetes"
+        },
+        {
           "id": "UtF4uEmMNQ0",
           "title": "The Architecture of Breathing Room",
           "views": 25,
@@ -79006,18 +79517,18 @@
           "category": "kubernetes"
         },
         {
+          "id": "ykfg8IbeMIk",
+          "title": "The Architecture of Identity",
+          "views": 15,
+          "date": "2026-11-28T00:00:16Z",
+          "category": "security"
+        },
+        {
           "id": "Ad_lLIeUN2w",
           "title": "Enterprise Data Security on a Lean Startup Budget",
           "views": 14,
           "date": "2026-11-17T00:00:20Z",
           "category": "kubernetes"
-        },
-        {
-          "id": "ykfg8IbeMIk",
-          "title": "The Architecture of Identity",
-          "views": 14,
-          "date": "2026-11-28T00:00:16Z",
-          "category": "security"
         },
         {
           "id": "g_ywAvwXmW4",
@@ -79061,14 +79572,14 @@
         {
           "id": "TEGFwsAcxK8",
           "title": "Agent Skills for Flutter",
-          "views": 1445,
+          "views": 1461,
           "date": "2026-04-10T13:02:35Z",
           "category": "development"
         },
         {
           "id": "JeqaHMmSh1s",
           "title": "The Complete Guide to Building Skills for Claude",
-          "views": 744,
+          "views": 745,
           "date": "2026-02-28T05:29:43Z",
           "category": "development"
         },
@@ -79103,7 +79614,7 @@
         {
           "id": "nwAdb-PyRlo",
           "title": "Guiding Al to Build the Modern Web",
-          "views": 132,
+          "views": 133,
           "date": "2026-05-24T12:17:11Z",
           "category": "development"
         },
@@ -79380,28 +79891,28 @@
         {
           "id": "_bFOZ51Q55Y",
           "title": "Burn: The Rust Deep Learning Framework",
-          "views": 2128,
+          "views": 2129,
           "date": "2026-05-09T02:40:33Z",
           "category": "development"
         },
         {
           "id": "joYJ6rPN3UI",
           "title": "Burn: The Rust Deep Learning Framework",
-          "views": 1486,
+          "views": 1494,
           "date": "2026-02-13T15:08:23Z",
           "category": "development"
         },
         {
           "id": "ooFl27dIomY",
           "title": "Rust for C#/NET Developers",
-          "views": 1261,
+          "views": 1368,
           "date": "2026-10-07T22:46:56Z",
           "category": "development"
         },
         {
           "id": "qAHyv6G3a7M",
           "title": "Building the Unified Rust Backend",
-          "views": 771,
+          "views": 772,
           "date": "2026-05-09T07:32:42Z",
           "category": "development"
         },
@@ -79415,7 +79926,7 @@
         {
           "id": "kQc99Io3pCo",
           "title": "HelixDB: The Unified Graph-Vector Database",
-          "views": 479,
+          "views": 482,
           "date": "2026-02-14T22:47:13Z",
           "category": "development"
         },
@@ -79443,7 +79954,7 @@
         {
           "id": "B81dHVYOYJA",
           "title": "Inside the Typst Compiler Engine",
-          "views": 237,
+          "views": 240,
           "date": "2026-05-11T00:02:22Z",
           "category": "development"
         },
@@ -79457,14 +79968,14 @@
         {
           "id": "O8yq5uB2hXY",
           "title": "Pushing the Boundary of Server Applications with Rust",
-          "views": 213,
+          "views": 216,
           "date": "2026-10-02T23:00:31Z",
           "category": "development"
         },
         {
           "id": "mizmm0BAH2w",
           "title": "Rust 1.100.0: The Milestone Release",
-          "views": 206,
+          "views": 207,
           "date": "2026-11-14T00:00:17Z",
           "category": "development"
         },
@@ -79478,15 +79989,22 @@
         {
           "id": "8PaVKQoDReY",
           "title": "Candle: A Minimalist Framework for Serverless ML Inference",
-          "views": 181,
+          "views": 182,
           "date": "2026-05-09T22:08:03Z",
           "category": "development"
         },
         {
           "id": "htpvlYnX77w",
           "title": "Mastering Machine Learning in Rust",
-          "views": 178,
+          "views": 180,
           "date": "2026-05-19T06:00:38Z",
+          "category": "development"
+        },
+        {
+          "id": "RDa6WtZmW8E",
+          "title": "Mastering Serde in Rust ",
+          "views": 174,
+          "date": "2026-01-29T05:20:28Z",
           "category": "development"
         },
         {
@@ -79499,21 +80017,14 @@
         {
           "id": "fWuJSwkdH6I",
           "title": "Quinn: A Pure-Rust QUIC Protocol Implementation",
-          "views": 165,
+          "views": 166,
           "date": "2026-06-09T23:00:25Z",
-          "category": "development"
-        },
-        {
-          "id": "RDa6WtZmW8E",
-          "title": "Mastering Serde in Rust ",
-          "views": 165,
-          "date": "2026-01-29T05:20:28Z",
           "category": "development"
         },
         {
           "id": "vep9hSKc9I0",
           "title": "Dial9 Demo - Deep Observability in Async Rust",
-          "views": 156,
+          "views": 159,
           "date": "2026-03-22T10:40:21Z",
           "category": "development"
         },
@@ -79541,7 +80052,7 @@
         {
           "id": "DwAOCljoNoc",
           "title": "Hyper: The Foundation of Fast HTTP in Rust",
-          "views": 124,
+          "views": 125,
           "date": "2026-05-02T18:35:37Z",
           "category": "development"
         },
@@ -79553,17 +80064,17 @@
           "category": "development"
         },
         {
+          "id": "wz7yECSYIh4",
+          "title": "Go vs. Rust: The Architectural Decision Guide",
+          "views": 117,
+          "date": "2026-12-02T00:00:29Z",
+          "category": "development"
+        },
+        {
           "id": "FTR76_mdObI",
           "title": "The Clippy Configuration Playbook",
           "views": 115,
           "date": "2026-10-08T22:30:40Z",
-          "category": "development"
-        },
-        {
-          "id": "wz7yECSYIh4",
-          "title": "Go vs. Rust: The Architectural Decision Guide",
-          "views": 114,
-          "date": "2026-12-02T00:00:29Z",
           "category": "development"
         },
         {
@@ -79581,6 +80092,13 @@
           "category": "development"
         },
         {
+          "id": "97zSu6wYF5w",
+          "title": "Cross-Runtime Development with Rust and napi-rs",
+          "views": 96,
+          "date": "2026-07-10T23:00:35Z",
+          "category": "development"
+        },
+        {
           "id": "7zFqW-ZcEbo",
           "title": "The Rust Architect's Sketchbook",
           "views": 96,
@@ -79595,11 +80113,11 @@
           "category": "development"
         },
         {
-          "id": "97zSu6wYF5w",
-          "title": "Cross-Runtime Development with Rust and napi-rs",
-          "views": 94,
-          "date": "2026-07-10T23:00:35Z",
-          "category": "development"
+          "id": "AX1n6m8iZhQ",
+          "title": "Securing the Rust Supply Chain",
+          "views": 90,
+          "date": "2026-09-18T23:00:33Z",
+          "category": "security"
         },
         {
           "id": "WdK7PED1ug8",
@@ -79607,13 +80125,6 @@
           "views": 86,
           "date": "2026-02-26T09:38:48Z",
           "category": "development"
-        },
-        {
-          "id": "AX1n6m8iZhQ",
-          "title": "Securing the Rust Supply Chain",
-          "views": 86,
-          "date": "2026-09-18T23:00:33Z",
-          "category": "security"
         },
         {
           "id": "nomIVRSBEG4",
@@ -79700,6 +80211,13 @@
           "category": "development"
         },
         {
+          "id": "SNgYSLZ2Ck4",
+          "title": "The Architecture of Serde",
+          "views": 65,
+          "date": "2026-06-03T23:00:12Z",
+          "category": "development"
+        },
+        {
           "id": "P_ITPKGLbc4",
           "title": "Math as the Ultimate Systems Optimization Tool",
           "views": 64,
@@ -79714,10 +80232,10 @@
           "category": "development"
         },
         {
-          "id": "SNgYSLZ2Ck4",
-          "title": "The Architecture of Serde",
+          "id": "cDNqrUa260k",
+          "title": "Rust 1.96 Ecosystem Release",
           "views": 63,
-          "date": "2026-06-03T23:00:12Z",
+          "date": "2026-05-30T10:00:22Z",
           "category": "development"
         },
         {
@@ -79728,10 +80246,10 @@
           "category": "development"
         },
         {
-          "id": "cDNqrUa260k",
-          "title": "Rust 1.96 Ecosystem Release",
-          "views": 62,
-          "date": "2026-05-30T10:00:22Z",
+          "id": "3jMQWDNqsro",
+          "title": "Architecting Ledger Systems in Rust",
+          "views": 58,
+          "date": "2026-06-05T23:00:10Z",
           "category": "development"
         },
         {
@@ -79739,13 +80257,6 @@
           "title": "Engineering a Unified Kubernetes Metrics Pipeline",
           "views": 56,
           "date": "2026-10-14T23:00:33Z",
-          "category": "development"
-        },
-        {
-          "id": "3jMQWDNqsro",
-          "title": "Architecting Ledger Systems in Rust",
-          "views": 56,
-          "date": "2026-06-05T23:00:10Z",
           "category": "development"
         },
         {
@@ -79779,7 +80290,7 @@
         {
           "id": "NuAqkcx6u-U",
           "title": "SpaceWasm: Executing WebAssembly in deep space environments",
-          "views": 50,
+          "views": 51,
           "date": "2026-08-18T23:00:13Z",
           "category": "development"
         },
@@ -79840,24 +80351,24 @@
           "category": "development"
         },
         {
-          "id": "ytA6gw6Tgaw",
-          "title": "SlideVoice Studio Desktop Shell Architecture",
-          "views": 37,
-          "date": "2026-05-17T18:33:33Z",
-          "category": "development"
-        },
-        {
           "id": "DTb0syknVSQ",
           "title": "Synthesizing Gleam Syntax with Rust Performance",
-          "views": 36,
+          "views": 37,
           "date": "2026-07-15T23:00:25Z",
           "category": "development"
         },
         {
           "id": "33odiiNMGzQ",
           "title": "The Rust SPNEGO Hub",
-          "views": 36,
+          "views": 37,
           "date": "2026-07-03T23:00:26Z",
+          "category": "development"
+        },
+        {
+          "id": "ytA6gw6Tgaw",
+          "title": "SlideVoice Studio Desktop Shell Architecture",
+          "views": 37,
+          "date": "2026-05-17T18:33:33Z",
           "category": "development"
         },
         {
@@ -80066,7 +80577,7 @@
         {
           "id": "dhAiZW-Umds",
           "title": "RVolP Architecture & Implementation",
-          "views": 5,
+          "views": 7,
           "date": "2026-12-05T00:00:34Z",
           "category": "development"
         }
@@ -80111,7 +80622,7 @@
         {
           "id": "iJnsRUJonzw",
           "title": "The Internal Developer Platform Blueprint",
-          "views": 80,
+          "views": 81,
           "date": "2026-07-25T23:00:22Z",
           "category": "kubernetes"
         },
@@ -80207,18 +80718,18 @@
           "category": "kubernetes"
         },
         {
+          "id": "3ToD8QxIQaI",
+          "title": "Securing AI Agents in Kubernetes",
+          "views": 14,
+          "date": "2026-12-03T00:00:39Z",
+          "category": "kubernetes"
+        },
+        {
           "id": "r_ZsUIfLLEY",
           "title": "2026 Cloud Economics Playbook",
           "views": 11,
           "date": "2026-11-23T00:00:14Z",
           "category": "finance"
-        },
-        {
-          "id": "3ToD8QxIQaI",
-          "title": "Securing AI Agents in Kubernetes",
-          "views": 10,
-          "date": "2026-12-03T00:00:39Z",
-          "category": "kubernetes"
         },
         {
           "id": "xPCR3ofxqsg",
@@ -80240,21 +80751,21 @@
         {
           "id": "TEGFwsAcxK8",
           "title": "Agent Skills for Flutter",
-          "views": 1445,
+          "views": 1461,
           "date": "2026-04-10T13:02:35Z",
           "category": "development"
         },
         {
           "id": "jOw6d5zH658",
           "title": "Engineering Al Agent Mastery with Waza",
-          "views": 586,
+          "views": 590,
           "date": "2026-05-09T14:32:47Z",
           "category": "development"
         },
         {
           "id": "MFiVlaMYmwM",
           "title": "Microsoft Agent Governance Toolkit",
-          "views": 386,
+          "views": 385,
           "date": "2026-05-23T04:44:12Z",
           "category": "security"
         },
@@ -80268,14 +80779,14 @@
         {
           "id": "Jf1VkCXsmwU",
           "title": "The GitHub Copilot SDK Blueprint",
-          "views": 146,
+          "views": 147,
           "date": "2026-05-28T11:46:10Z",
           "category": "development"
         },
         {
           "id": "6PnRBvLiQCs",
           "title": "Agent Mode in DuckDB v2.0",
-          "views": 103,
+          "views": 105,
           "date": "2026-10-21T23:00:36Z",
           "category": "development"
         },
@@ -80466,7 +80977,7 @@
         {
           "id": "uqZ-mwxGf2c",
           "title": "Modern Observability in Go",
-          "views": 168,
+          "views": 172,
           "date": "2026-03-01T14:36:52Z",
           "category": "development"
         },
@@ -80501,7 +81012,7 @@
         {
           "id": "xfOATs8ncLM",
           "title": "Isolating Observability in Go",
-          "views": 18,
+          "views": 19,
           "date": "2026-03-12T22:39:00Z",
           "category": "development"
         }
@@ -80584,7 +81095,7 @@
         {
           "id": "ykfg8IbeMIk",
           "title": "The Architecture of Identity",
-          "views": 14,
+          "views": 15,
           "date": "2026-11-28T00:00:16Z",
           "category": "security"
         }

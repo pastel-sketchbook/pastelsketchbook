@@ -2,7 +2,7 @@
 type: tag
 tags: [cloth-simulation]
 sources: 3
-updated: 2026-12-05
+updated: 2026-12-08
 ---
 
 # cloth simulation
@@ -12,8 +12,8 @@ Videos connected by the topic `cloth simulation`.
 ## Videos
 
 - [Hardening a Prototype](https://youtu.be/DCGTYftRGWE) — Development · 24 views · Jan 25, 2026 · [Details](../details/DCGTYftRGWE.md)
-- [Cloth Simulation: A Performance Study](https://youtu.be/US7oyxbcJCc) — Development · 17 views · Jan 25, 2026 · [Details](../details/US7oyxbcJCc.md)
+- [Cloth Simulation: A Performance Study](https://youtu.be/US7oyxbcJCc) — Development · 19 views · Jan 25, 2026 · [Details](../details/US7oyxbcJCc.md)
 - [Cloth Simulation ](https://youtu.be/3Fpey_L_XRU) — Development · 15 views · Jan 25, 2026 · [Details](../details/3Fpey_L_XRU.md)
 
 ---
-*Auto-generated on Dec 5, 2026. Back to [topic index](index.md).*
+*Auto-generated on Dec 8, 2026. Back to [topic index](index.md).*
