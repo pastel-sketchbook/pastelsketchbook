@@ -32,5 +32,9 @@ public/videos-metadata.json
 .vercel
 .env*.local
 
+# pnpm artifacts from Vercel CLI (project uses Bun)
+pnpm-lock.yaml
+pnpm-workspace.yaml
+
 # zmd index artifacts
 .qmd/
