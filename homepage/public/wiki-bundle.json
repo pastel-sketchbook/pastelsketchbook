@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-08T12:22:59.129Z",
-  "totalVideos": 568,
+  "generatedAt": "2026-12-11T15:34:33.362Z",
+  "totalVideos": 571,
   "categories": [
     {
       "name": "korea",
@@ -1457,7 +1457,7 @@
         "development"
       ],
       "videoCount": 68,
-      "totalViews": 1712,
+      "totalViews": 1721,
       "topTags": [
         {
           "tag": "curiosity",
@@ -2430,7 +2430,7 @@
             {
               "id": "_JvTqI4YFeE",
               "title": "The Architecture of Decumulation",
-              "views": 3,
+              "views": 4,
               "date": "2026-12-08T00:00:00Z",
               "category": "finance",
               "tags": [
@@ -2872,7 +2872,7 @@
             {
               "id": "P-QVC5lOMbU",
               "title": "The Architecture of Insurance Pricing",
-              "views": 51,
+              "views": 52,
               "date": "2026-06-03T11:00:02Z",
               "category": "finance",
               "tags": [
@@ -3207,7 +3207,7 @@
         {
           "id": "_JvTqI4YFeE",
           "title": "The Architecture of Decumulation",
-          "views": 3,
+          "views": 4,
           "date": "2026-12-08T00:00:00Z",
           "category": "finance",
           "tags": [
@@ -3290,7 +3290,7 @@
         {
           "id": "Qv42tUxottQ",
           "title": "The 2026 Autonomous Trading Blueprint",
-          "views": 17,
+          "views": 18,
           "date": "2026-12-01T00:00:17Z",
           "category": "finance",
           "tags": [
@@ -3354,7 +3354,7 @@
         {
           "id": "cgSO0G8annc",
           "title": "The Modern Strategic Ledger",
-          "views": 15,
+          "views": 16,
           "date": "2026-11-29T00:00:27Z",
           "category": "finance",
           "tags": [
@@ -3490,7 +3490,7 @@
         {
           "id": "r_ZsUIfLLEY",
           "title": "2026 Cloud Economics Playbook",
-          "views": 11,
+          "views": 12,
           "date": "2026-11-23T00:00:14Z",
           "category": "finance",
           "tags": [
@@ -4912,7 +4912,7 @@
         {
           "id": "yZLe26ZkBT4",
           "title": "SOMA: Unifying Parametric Human Body Models",
-          "views": 56,
+          "views": 58,
           "date": "2026-08-02T23:00:39Z",
           "category": "finance",
           "tags": [
@@ -5822,7 +5822,7 @@
         {
           "id": "P-QVC5lOMbU",
           "title": "The Architecture of Insurance Pricing",
-          "views": 51,
+          "views": 52,
           "date": "2026-06-03T11:00:02Z",
           "category": "finance",
           "tags": [
@@ -6912,7 +6912,7 @@
         {
           "id": "_LrmdP64y6A",
           "title": "The Pomology Field Guide",
-          "views": 61,
+          "views": 63,
           "date": "2026-03-19T22:13:16Z",
           "category": "finance",
           "tags": [
@@ -7906,7 +7906,7 @@
         "development"
       ],
       "videoCount": 120,
-      "totalViews": 5289,
+      "totalViews": 5320,
       "topTags": [
         {
           "tag": "aks",
@@ -8711,7 +8711,7 @@
             {
               "id": "3hSdKvqPcSE",
               "title": "Architecting AKS Node Auto-Provisioning",
-              "views": 87,
+              "views": 88,
               "date": "2026-02-25T23:24:20Z",
               "category": "kubernetes",
               "tags": [
@@ -9326,7 +9326,7 @@
             {
               "id": "C5HqbzLRYZ0",
               "title": "K8s Services  AKS & Istio",
-              "views": 91,
+              "views": 100,
               "date": "2026-01-10T16:26:22Z",
               "category": "kubernetes",
               "tags": [
@@ -10257,7 +10257,7 @@
             {
               "id": "quD4pyCwKB4",
               "title": "Enterprise Infrastructure as Code for Al Agents",
-              "views": 69,
+              "views": 70,
               "date": "2026-04-25T17:46:48Z",
               "category": "kubernetes",
               "tags": [
@@ -11901,7 +11901,7 @@
             {
               "id": "0QmlJNjUtGY",
               "title": "Migrating to RabbitMQ 4.4",
-              "views": 31,
+              "views": 32,
               "date": "2026-10-31T23:00:39Z",
               "category": "kubernetes",
               "tags": [
@@ -12126,7 +12126,7 @@
             {
               "id": "sZRIbxwHSCo",
               "title": "Engineering High-Performance Distributed Systems with Rust and AWS",
-              "views": 34,
+              "views": 36,
               "date": "2026-06-10T23:45:04Z",
               "category": "kubernetes",
               "tags": [
@@ -12848,7 +12848,7 @@
             {
               "id": "1rE1YjZjoFQ",
               "title": "Designing and Deploying Helm Charts",
-              "views": 17,
+              "views": 20,
               "date": "2026-12-07T00:00:11Z",
               "category": "kubernetes",
               "tags": [
@@ -12921,7 +12921,7 @@
             {
               "id": "oy3TyFA7Rzk",
               "title": "The Zero Cost Kubernetes Playbook",
-              "views": 22,
+              "views": 23,
               "date": "2026-11-22T00:00:21Z",
               "category": "kubernetes",
               "tags": [
@@ -14157,7 +14157,7 @@
             {
               "id": "KpSjLQpswW4",
               "title": "Secure Service-to-Service Authorization with SpiceDB",
-              "views": 39,
+              "views": 41,
               "date": "2026-01-27T11:21:16Z",
               "category": "kubernetes",
               "tags": [
@@ -14696,7 +14696,7 @@
             {
               "id": "nBg53bAuc9A",
               "title": "Zero-Trust Database Credentials in Kubernetes",
-              "views": 42,
+              "views": 43,
               "date": "2026-09-02T23:00:23Z",
               "category": "kubernetes",
               "tags": [
@@ -14925,7 +14925,7 @@
             {
               "id": "sZRIbxwHSCo",
               "title": "Engineering High-Performance Distributed Systems with Rust and AWS",
-              "views": 34,
+              "views": 36,
               "date": "2026-06-10T23:45:04Z",
               "category": "kubernetes",
               "tags": [
@@ -15493,7 +15493,7 @@
             {
               "id": "nBg53bAuc9A",
               "title": "Zero-Trust Database Credentials in Kubernetes",
-              "views": 42,
+              "views": 43,
               "date": "2026-09-02T23:00:23Z",
               "category": "kubernetes",
               "tags": [
@@ -15857,7 +15857,7 @@
             {
               "id": "eI2DXGISpbk",
               "title": "BadgerDB: The Go-Native Key-Value Store",
-              "views": 118,
+              "views": 123,
               "date": "2026-02-13T00:09:38Z",
               "category": "kubernetes",
               "tags": [
@@ -17058,7 +17058,7 @@
             {
               "id": "C5HqbzLRYZ0",
               "title": "K8s Services  AKS & Istio",
-              "views": 91,
+              "views": 100,
               "date": "2026-01-10T16:26:22Z",
               "category": "kubernetes",
               "tags": [
@@ -17145,7 +17145,7 @@
             {
               "id": "QzYWD2scWcc",
               "title": "Infrastructure Governance in 2027",
-              "views": 27,
+              "views": 28,
               "date": "2026-12-06T00:00:33Z",
               "category": "kubernetes",
               "tags": [
@@ -17704,7 +17704,7 @@
             {
               "id": "eI2DXGISpbk",
               "title": "BadgerDB: The Go-Native Key-Value Store",
-              "views": 118,
+              "views": 123,
               "date": "2026-02-13T00:09:38Z",
               "category": "kubernetes",
               "tags": [
@@ -18462,7 +18462,7 @@
             {
               "id": "to1PClyd0YA",
               "title": "Architecting Kubernetes with CUE",
-              "views": 52,
+              "views": 53,
               "date": "2026-03-17T00:52:39Z",
               "category": "kubernetes",
               "tags": [
@@ -19060,7 +19060,7 @@
         {
           "id": "1rE1YjZjoFQ",
           "title": "Designing and Deploying Helm Charts",
-          "views": 17,
+          "views": 20,
           "date": "2026-12-07T00:00:11Z",
           "category": "kubernetes",
           "tags": [
@@ -19133,7 +19133,7 @@
         {
           "id": "QzYWD2scWcc",
           "title": "Infrastructure Governance in 2027",
-          "views": 27,
+          "views": 28,
           "date": "2026-12-06T00:00:33Z",
           "category": "kubernetes",
           "tags": [
@@ -19373,7 +19373,7 @@
         {
           "id": "oy3TyFA7Rzk",
           "title": "The Zero Cost Kubernetes Playbook",
-          "views": 22,
+          "views": 23,
           "date": "2026-11-22T00:00:21Z",
           "category": "kubernetes",
           "tags": [
@@ -19679,7 +19679,7 @@
         {
           "id": "wvErp3B-75E",
           "title": "Amp Orbs: The Architectural Blueprint",
-          "views": 68,
+          "views": 69,
           "date": "2026-11-08T00:00:21Z",
           "category": "kubernetes",
           "tags": [
@@ -19757,7 +19757,7 @@
         {
           "id": "ki9Da8R7f5o",
           "title": "OpenTelemetry eBPF Instrumentation v1.0",
-          "views": 45,
+          "views": 47,
           "date": "2026-11-07T00:00:30Z",
           "category": "kubernetes",
           "tags": [
@@ -19900,7 +19900,7 @@
         {
           "id": "0QmlJNjUtGY",
           "title": "Migrating to RabbitMQ 4.4",
-          "views": 31,
+          "views": 32,
           "date": "2026-10-31T23:00:39Z",
           "category": "kubernetes",
           "tags": [
@@ -20891,7 +20891,7 @@
         {
           "id": "nBg53bAuc9A",
           "title": "Zero-Trust Database Credentials in Kubernetes",
-          "views": 42,
+          "views": 43,
           "date": "2026-09-02T23:00:23Z",
           "category": "kubernetes",
           "tags": [
@@ -22766,7 +22766,7 @@
         {
           "id": "sZRIbxwHSCo",
           "title": "Engineering High-Performance Distributed Systems with Rust and AWS",
-          "views": 34,
+          "views": 36,
           "date": "2026-06-10T23:45:04Z",
           "category": "kubernetes",
           "tags": [
@@ -23542,7 +23542,7 @@
         {
           "id": "quD4pyCwKB4",
           "title": "Enterprise Infrastructure as Code for Al Agents",
-          "views": 69,
+          "views": 70,
           "date": "2026-04-25T17:46:48Z",
           "category": "kubernetes",
           "tags": [
@@ -25155,7 +25155,7 @@
         {
           "id": "to1PClyd0YA",
           "title": "Architecting Kubernetes with CUE",
-          "views": 52,
+          "views": 53,
           "date": "2026-03-17T00:52:39Z",
           "category": "kubernetes",
           "tags": [
@@ -25687,7 +25687,7 @@
         {
           "id": "3hSdKvqPcSE",
           "title": "Architecting AKS Node Auto-Provisioning",
-          "views": 87,
+          "views": 88,
           "date": "2026-02-25T23:24:20Z",
           "category": "kubernetes",
           "tags": [
@@ -26335,7 +26335,7 @@
         {
           "id": "eI2DXGISpbk",
           "title": "BadgerDB: The Go-Native Key-Value Store",
-          "views": 118,
+          "views": 123,
           "date": "2026-02-13T00:09:38Z",
           "category": "kubernetes",
           "tags": [
@@ -26775,7 +26775,7 @@
         {
           "id": "KpSjLQpswW4",
           "title": "Secure Service-to-Service Authorization with SpiceDB",
-          "views": 39,
+          "views": 41,
           "date": "2026-01-27T11:21:16Z",
           "category": "kubernetes",
           "tags": [
@@ -27620,7 +27620,7 @@
         {
           "id": "C5HqbzLRYZ0",
           "title": "K8s Services  AKS & Istio",
-          "views": 91,
+          "views": 100,
           "date": "2026-01-10T16:26:22Z",
           "category": "kubernetes",
           "tags": [
@@ -28078,12 +28078,12 @@
         "programming",
         "security"
       ],
-      "videoCount": 322,
-      "totalViews": 47886,
+      "videoCount": 325,
+      "totalViews": 48229,
       "topTags": [
         {
           "tag": "rust",
-          "count": 92
+          "count": 94
         },
         {
           "tag": "ai",
@@ -28167,9 +28167,160 @@
           "name": "Rust",
           "videos": [
             {
+              "id": "WxkqLrF4KXU",
+              "title": "Rust, Post-Quantum Cryptography",
+              "views": 11,
+              "date": "2026-12-10T00:00:14Z",
+              "category": "development",
+              "tags": [
+                "post quantum",
+                "cryptography",
+                "rust",
+                "pqc"
+              ],
+              "detail": {
+                "summary": "The post-quantum transition has moved from planning to an active Rust ecosystem mobilization that began December 2, 2026, with the NSA, CISA, US government, Mozilla, AWS, Chrome, and Cloudflare all shortening timelines. The Rust response runs in three phases - alert on December 2, ecosystem mobilization on December 3, and ongoing execution backed by the Rust Foundation - and tracks readiness across cargo, rustup, rustls, hyper, reqwest, Quinn, and rcgen. Cargo has defaulted to PQC since 1.89 and rustls since 0.23.48, but ring has no PQC path, Quinn and rcgen still default to it, macOS native TLS and Windows cargo silently strip PQC, and `default-features = false` can disable it. The migration plan updates rustls, purges ring for aws-lc-rs, upgrades OpenSSL backends to 3.5+, and puts cargo-deny or cargo-audit in CI.",
+                "takeaways": [
+                  "The transition timeline accelerated sharply around December 2, 2026, with NSA guidance calling for immediate PQC migration to protect systems against future quantum threats.",
+                  "Cargo 1.89 (August 2025) enables PQC by default except on Windows, which still needs manual configuration; rustup 1.28.0 has PQC but versions 1.28.0-1.29.3 carry a prioritization bug slated for the next release.",
+                  "rustls 0.23.48+ defaults to post-quantum key exchange and deprecates ring; hyper, reqwest, and similar stacks inherit PQC through rustls or native-tls features.",
+                  "ring has no PQC support planned and must be migrated away from immediately; Quinn and rcgen still default to the legacy ring backend and require explicit aws-lc-rs feature flags.",
+                  "Three blind spots silently strip PQC: macOS native TLS uses the deprecated Secure Transport API with zero PQC, Windows cargo has no default PQC, and downstream `default-features = false` disables it unless `prefer-post-quantum` is re-enabled or rustls is upgraded to 0.23.48+.",
+                  "The four-step migration is: move every rustls consumer to 0.23.48+, purge ring/Quinn/rcgen in favor of PQC-capable libraries, upgrade ureq and OpenSSL to 3.5+, and wire cargo-deny or cargo-audit into CI.",
+                  "Audit commands include filtering `cargo tree` for missing PQC features, hunting direct and indirect ring usage, checking for OpenSSL-sys older than 3.5, and using `strings` plus grep on compiled binaries.",
+                  "The Rust Foundation is coordinating with maintainers and offers help through the `#security` channel on the Rust Zulip."
+                ],
+                "topics": [
+                  "post quantum cryptography",
+                  "rustls pqc defaults",
+                  "ring deprecation",
+                  "aws lc rs migration",
+                  "cargo deny audit",
+                  "openssl 3.5 upgrade",
+                  "macos secure transport gap",
+                  "pqc migration timeline"
+                ],
+                "related": [
+                  {
+                    "id": "cDNqrUa260k",
+                    "sharedTopics": [
+                      "migration",
+                      "cargo",
+                      "macos"
+                    ]
+                  },
+                  {
+                    "id": "P_ITPKGLbc4",
+                    "sharedTopics": [
+                      "ring",
+                      "migration"
+                    ]
+                  },
+                  {
+                    "id": "mizmm0BAH2w",
+                    "sharedTopics": [
+                      "cargo",
+                      "upgrade"
+                    ]
+                  },
+                  {
+                    "id": "lXwe6xeFmAE",
+                    "sharedTopics": [
+                      "aws",
+                      "migration"
+                    ]
+                  },
+                  {
+                    "id": "wKzz0jKiScM",
+                    "sharedTopics": [
+                      "migration"
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "id": "o0L15bEJvn4",
+              "title": "Native Shell (NSH): Architecture, Performance & Reactivity",
+              "views": 69,
+              "date": "2026-12-09T00:00:34Z",
+              "category": "development",
+              "tags": [
+                "nsh",
+                "rust"
+              ],
+              "detail": {
+                "summary": "Native Shell (NSH) is a Longbridge-built, Apache-2.0 framework that pairs Rust-native rendering with JSX and SolidJS-style reactivity under a \"build once, run natively everywhere\" model. Its pipeline runs TSX through the Rust-based Oxc type stripper, a JSX compiler that emits direct native renderer calls and bindings, and a Rust Rollup bundler that produces `.nshc` bytecode with no Node.js in the loop - an 886-byte bundle of application code. A dual-thread engine keeps the main thread drawing text, running native animations, and capturing gestures while a separate engine thread handles QuickJS logic, the Solid 1.9 reactive graph, the shadow tree, and Taffy layout, bringing a tap to about 0.12 ms in release builds. Layers separate Rust primitives, unstyled NSH Base behavior components, and the app's styled component library.",
+                "takeaways": [
+                  "NSH compiles TSX/JSX to native renderer calls through Oxc and a JSX compiler, bundles with a Rust Rollup, and ships `.nshc` bytecode - no JavaScript engine parses application code, and the app-specific bundle is only 886 bytes.",
+                  "The dual-thread split keeps the main thread from ever waiting on JavaScript: it applies mount batches, draws laid-out text, runs native animations, and captures raw gestures, while the engine thread runs logic, reactivity, shadow-tree work, and Taffy flexbox/grid layout.",
+                  "A release-build tap costs roughly 0.12 ms on macOS, with one JavaScript turn mapping to one commit, and native text layout and list virtualization avoid waking JavaScript for measurement or off-screen cells.",
+                  "Ten state setters in one handler are filtered and batched into a single mount batch, so unchanged styles and empty event masks never cross the thread boundary.",
+                  "NSH Base provides behavior-owning but unstyled components for state, focus, accessibility, and navigation; applications add styled components and business logic on top of the same Rust core.",
+                  "The six performance rules are minimal JavaScript, batched cross-thread communication, fine-grained updates, sending only changes, native animation on the UI thread, and native cell recycling for virtualized lists.",
+                  "Solid-style reactivity runs components once, updates only the affected bindings, and uses signals, computed values, effects with cleanup, a five-state resource machine (unresolved, pending, ready, refreshing, errored), `batch`, `untracked`, context, and error boundaries.",
+                  "Common anti-patterns are reading a signal directly in the component body and mutating arrays in place; bindings, JSX expressions, and computed derivations keep dependency tracking correct."
+                ],
+                "topics": [
+                  "native shell architecture",
+                  "rust jsx rendering",
+                  "dual thread ui engine",
+                  "solidjs fine grained reactivity",
+                  "oxc and rust rollup",
+                  "taffy layout engine",
+                  "native list virtualization",
+                  "cross thread batching"
+                ],
+                "related": [
+                  {
+                    "id": "TpyKC8_30xs",
+                    "sharedTopics": [
+                      "native",
+                      "shell",
+                      "architecture",
+                      "rendering"
+                    ]
+                  },
+                  {
+                    "id": "L4YBdUVCFd4",
+                    "sharedTopics": [
+                      "jsx",
+                      "solidjs",
+                      "reactivity",
+                      "batching"
+                    ]
+                  },
+                  {
+                    "id": "Ul0ixBpd5iM",
+                    "sharedTopics": [
+                      "native",
+                      "architecture",
+                      "rust"
+                    ]
+                  },
+                  {
+                    "id": "9HUPNhA3OrI",
+                    "sharedTopics": [
+                      "architecture",
+                      "rust",
+                      "thread"
+                    ]
+                  },
+                  {
+                    "id": "LnJbrb0EUaE",
+                    "sharedTopics": [
+                      "architecture",
+                      "rust",
+                      "engine"
+                    ]
+                  }
+                ]
+              }
+            },
+            {
               "id": "dhAiZW-Umds",
               "title": "RVolP Architecture & Implementation",
-              "views": 7,
+              "views": 8,
               "date": "2026-12-05T00:00:34Z",
               "category": "development",
               "tags": [
@@ -28242,7 +28393,7 @@
             {
               "id": "wz7yECSYIh4",
               "title": "Go vs. Rust: The Architectural Decision Guide",
-              "views": 117,
+              "views": 119,
               "date": "2026-12-02T00:00:29Z",
               "category": "development",
               "tags": [
@@ -28320,7 +28471,7 @@
             {
               "id": "TieF7B7Eakc",
               "title": "Jiff vs Chrono in Rust",
-              "views": 27,
+              "views": 30,
               "date": "2026-11-20T00:00:11Z",
               "category": "development",
               "tags": [
@@ -28395,7 +28546,7 @@
             {
               "id": "Ab6T48OMVVk",
               "title": "Frontier AI Engineering Playbook",
-              "views": 45,
+              "views": 46,
               "date": "2026-11-18T00:00:16Z",
               "category": "development",
               "tags": [
@@ -28467,7 +28618,7 @@
             {
               "id": "mizmm0BAH2w",
               "title": "Rust 1.100.0: The Milestone Release",
-              "views": 207,
+              "views": 211,
               "date": "2026-11-14T00:00:17Z",
               "category": "development",
               "tags": [
@@ -28688,7 +28839,7 @@
             {
               "id": "ooFl27dIomY",
               "title": "Rust for C#/NET Developers",
-              "views": 1368,
+              "views": 1418,
               "date": "2026-10-07T22:46:56Z",
               "category": "development",
               "tags": [
@@ -28899,11 +29050,11 @@
                     ]
                   },
                   {
-                    "id": "TpyKC8_30xs",
+                    "id": "o0L15bEJvn4",
                     "sharedTopics": [
                       "rendering",
-                      "server",
-                      "framework"
+                      "reactivity",
+                      "rust"
                     ]
                   }
                 ]
@@ -29197,7 +29348,7 @@
             {
               "id": "NuAqkcx6u-U",
               "title": "SpaceWasm: Executing WebAssembly in deep space environments",
-              "views": 51,
+              "views": 54,
               "date": "2026-08-18T23:00:13Z",
               "category": "development",
               "tags": [
@@ -29576,7 +29727,7 @@
             {
               "id": "gPnrk5TNKWg",
               "title": "The Rust Robotics Paradigm",
-              "views": 234,
+              "views": 239,
               "date": "2026-06-27T23:00:21Z",
               "category": "development",
               "tags": [
@@ -29821,7 +29972,7 @@
             {
               "id": "fWuJSwkdH6I",
               "title": "Quinn: A Pure-Rust QUIC Protocol Implementation",
-              "views": 166,
+              "views": 168,
               "date": "2026-06-09T23:00:25Z",
               "category": "development",
               "tags": [
@@ -30404,6 +30555,14 @@
                     ]
                   },
                   {
+                    "id": "WxkqLrF4KXU",
+                    "sharedTopics": [
+                      "migration",
+                      "cargo",
+                      "macos"
+                    ]
+                  },
+                  {
                     "id": "P_ITPKGLbc4",
                     "sharedTopics": [
                       "rust",
@@ -30417,13 +30576,6 @@
                       "rust",
                       "macro",
                       "build"
-                    ]
-                  },
-                  {
-                    "id": "guwVjGsg3h4",
-                    "sharedTopics": [
-                      "complexity",
-                      "optimization"
                     ]
                   }
                 ]
@@ -31220,7 +31372,7 @@
             {
               "id": "htpvlYnX77w",
               "title": "Mastering Machine Learning in Rust",
-              "views": 180,
+              "views": 183,
               "date": "2026-05-19T06:00:38Z",
               "category": "development",
               "tags": [
@@ -31516,19 +31668,19 @@
                     ]
                   },
                   {
+                    "id": "o0L15bEJvn4",
+                    "sharedTopics": [
+                      "dual",
+                      "architecture",
+                      "engine"
+                    ]
+                  },
+                  {
                     "id": "TqGOuGXb2iU",
                     "sharedTopics": [
                       "architecture",
                       "data",
                       "engine"
-                    ]
-                  },
-                  {
-                    "id": "eJV5hi3dggc",
-                    "sharedTopics": [
-                      "search",
-                      "rag",
-                      "retrieval"
                     ]
                   }
                 ]
@@ -31689,7 +31841,7 @@
             {
               "id": "B81dHVYOYJA",
               "title": "Inside the Typst Compiler Engine",
-              "views": 240,
+              "views": 243,
               "date": "2026-05-11T00:02:22Z",
               "category": "development",
               "tags": [
@@ -31760,7 +31912,7 @@
             {
               "id": "8PaVKQoDReY",
               "title": "Candle: A Minimalist Framework for Serverless ML Inference",
-              "views": 182,
+              "views": 183,
               "date": "2026-05-09T22:08:03Z",
               "category": "development",
               "tags": [
@@ -31934,7 +32086,7 @@
             {
               "id": "_bFOZ51Q55Y",
               "title": "Burn: The Rust Deep Learning Framework",
-              "views": 2129,
+              "views": 2131,
               "date": "2026-05-09T02:40:33Z",
               "category": "development",
               "tags": [
@@ -32343,7 +32495,7 @@
             {
               "id": "DwAOCljoNoc",
               "title": "Hyper: The Foundation of Fast HTTP in Rust",
-              "views": 125,
+              "views": 126,
               "date": "2026-05-02T18:35:37Z",
               "category": "development",
               "tags": [
@@ -33115,7 +33267,7 @@
             {
               "id": "54lO6XE-AeQ",
               "title": "The Zero-Copy Architecture",
-              "views": 4651,
+              "views": 4661,
               "date": "2026-04-03T12:29:02Z",
               "category": "development",
               "tags": [
@@ -33349,7 +33501,7 @@
             {
               "id": "vep9hSKc9I0",
               "title": "Dial9 Demo - Deep Observability in Async Rust",
-              "views": 159,
+              "views": 160,
               "date": "2026-03-22T10:40:21Z",
               "category": "development",
               "tags": [
@@ -33567,10 +33719,10 @@
                     ]
                   },
                   {
-                    "id": "AvysIjFrTEw",
+                    "id": "o0L15bEJvn4",
                     "sharedTopics": [
-                      "real-time",
-                      "detection"
+                      "engine",
+                      "rust"
                     ]
                   }
                 ]
@@ -33874,7 +34026,7 @@
             {
               "id": "WdK7PED1ug8",
               "title": "A Guide to Rust Smart Pointers",
-              "views": 86,
+              "views": 87,
               "date": "2026-02-26T09:38:48Z",
               "category": "development",
               "tags": [
@@ -34183,7 +34335,7 @@
             {
               "id": "kQc99Io3pCo",
               "title": "HelixDB: The Unified Graph-Vector Database",
-              "views": 482,
+              "views": 494,
               "date": "2026-02-14T22:47:13Z",
               "category": "development",
               "tags": [
@@ -34247,7 +34399,7 @@
             {
               "id": "joYJ6rPN3UI",
               "title": "Burn: The Rust Deep Learning Framework",
-              "views": 1494,
+              "views": 1504,
               "date": "2026-02-13T15:08:23Z",
               "category": "development",
               "tags": [
@@ -34625,7 +34777,7 @@
             {
               "id": "RDa6WtZmW8E",
               "title": "Mastering Serde in Rust ",
-              "views": 174,
+              "views": 176,
               "date": "2026-01-29T05:20:28Z",
               "category": "development",
               "tags": [
@@ -35481,7 +35633,7 @@
             {
               "id": "Ab6T48OMVVk",
               "title": "Frontier AI Engineering Playbook",
-              "views": 45,
+              "views": 46,
               "date": "2026-11-18T00:00:16Z",
               "category": "development",
               "tags": [
@@ -36032,15 +36184,16 @@
                     ]
                   },
                   {
-                    "id": "E8f87EV4k3A",
+                    "id": "o0L15bEJvn4",
                     "sharedTopics": [
-                      "layout"
+                      "layout",
+                      "engine"
                     ]
                   },
                   {
-                    "id": "NztD5fYpXcg",
+                    "id": "E8f87EV4k3A",
                     "sharedTopics": [
-                      "framework"
+                      "layout"
                     ]
                   }
                 ]
@@ -36128,7 +36281,7 @@
             {
               "id": "OKXt-PJUuzE",
               "title": "The Universal Engine for LLM Inference",
-              "views": 100,
+              "views": 101,
               "date": "2026-06-21T23:00:26Z",
               "category": "development",
               "tags": [
@@ -36313,6 +36466,15 @@
                 ],
                 "related": [
                   {
+                    "id": "wQz-f42wIKE",
+                    "sharedTopics": [
+                      "economics",
+                      "cloud",
+                      "cost",
+                      "comparison"
+                    ]
+                  },
+                  {
                     "id": "T-NdEF6btbg",
                     "sharedTopics": [
                       "token",
@@ -36342,14 +36504,6 @@
                     "sharedTopics": [
                       "paradox",
                       "enterprise",
-                      "architecture"
-                    ]
-                  },
-                  {
-                    "id": "7ygjuzLkdTE",
-                    "sharedTopics": [
-                      "programming",
-                      "language",
                       "architecture"
                     ]
                   }
@@ -37218,7 +37372,7 @@
             {
               "id": "htpvlYnX77w",
               "title": "Mastering Machine Learning in Rust",
-              "views": 180,
+              "views": 183,
               "date": "2026-05-19T06:00:38Z",
               "category": "development",
               "tags": [
@@ -37296,7 +37450,7 @@
             {
               "id": "8PaVKQoDReY",
               "title": "Candle: A Minimalist Framework for Serverless ML Inference",
-              "views": 182,
+              "views": 183,
               "date": "2026-05-09T22:08:03Z",
               "category": "development",
               "tags": [
@@ -37610,7 +37764,7 @@
             {
               "id": "BQ4wab0UtLg",
               "title": "From Louvain to Leiden",
-              "views": 313,
+              "views": 315,
               "date": "2026-04-26T15:40:42Z",
               "category": "development",
               "tags": [
@@ -38349,7 +38503,7 @@
             {
               "id": "TEGFwsAcxK8",
               "title": "Agent Skills for Flutter",
-              "views": 1461,
+              "views": 1475,
               "date": "2026-04-10T13:02:35Z",
               "category": "development",
               "tags": [
@@ -38425,7 +38579,7 @@
             {
               "id": "BzvpasWYESU",
               "title": "The LLM Wiki Paradigm",
-              "views": 3017,
+              "views": 3018,
               "date": "2026-04-09T22:17:25Z",
               "category": "development",
               "tags": [
@@ -38581,7 +38735,7 @@
             {
               "id": "T-NdEF6btbg",
               "title": "The Open Market of Al Coding",
-              "views": 98,
+              "views": 99,
               "date": "2026-04-05T12:38:23Z",
               "category": "development",
               "tags": [
@@ -39509,7 +39663,7 @@
             {
               "id": "JeqaHMmSh1s",
               "title": "The Complete Guide to Building Skills for Claude",
-              "views": 745,
+              "views": 746,
               "date": "2026-02-28T05:29:43Z",
               "category": "development",
               "tags": [
@@ -40364,9 +40518,87 @@
           "name": "Architecture",
           "videos": [
             {
+              "id": "o0L15bEJvn4",
+              "title": "Native Shell (NSH): Architecture, Performance & Reactivity",
+              "views": 69,
+              "date": "2026-12-09T00:00:34Z",
+              "category": "development",
+              "tags": [
+                "nsh",
+                "rust"
+              ],
+              "detail": {
+                "summary": "Native Shell (NSH) is a Longbridge-built, Apache-2.0 framework that pairs Rust-native rendering with JSX and SolidJS-style reactivity under a \"build once, run natively everywhere\" model. Its pipeline runs TSX through the Rust-based Oxc type stripper, a JSX compiler that emits direct native renderer calls and bindings, and a Rust Rollup bundler that produces `.nshc` bytecode with no Node.js in the loop - an 886-byte bundle of application code. A dual-thread engine keeps the main thread drawing text, running native animations, and capturing gestures while a separate engine thread handles QuickJS logic, the Solid 1.9 reactive graph, the shadow tree, and Taffy layout, bringing a tap to about 0.12 ms in release builds. Layers separate Rust primitives, unstyled NSH Base behavior components, and the app's styled component library.",
+                "takeaways": [
+                  "NSH compiles TSX/JSX to native renderer calls through Oxc and a JSX compiler, bundles with a Rust Rollup, and ships `.nshc` bytecode - no JavaScript engine parses application code, and the app-specific bundle is only 886 bytes.",
+                  "The dual-thread split keeps the main thread from ever waiting on JavaScript: it applies mount batches, draws laid-out text, runs native animations, and captures raw gestures, while the engine thread runs logic, reactivity, shadow-tree work, and Taffy flexbox/grid layout.",
+                  "A release-build tap costs roughly 0.12 ms on macOS, with one JavaScript turn mapping to one commit, and native text layout and list virtualization avoid waking JavaScript for measurement or off-screen cells.",
+                  "Ten state setters in one handler are filtered and batched into a single mount batch, so unchanged styles and empty event masks never cross the thread boundary.",
+                  "NSH Base provides behavior-owning but unstyled components for state, focus, accessibility, and navigation; applications add styled components and business logic on top of the same Rust core.",
+                  "The six performance rules are minimal JavaScript, batched cross-thread communication, fine-grained updates, sending only changes, native animation on the UI thread, and native cell recycling for virtualized lists.",
+                  "Solid-style reactivity runs components once, updates only the affected bindings, and uses signals, computed values, effects with cleanup, a five-state resource machine (unresolved, pending, ready, refreshing, errored), `batch`, `untracked`, context, and error boundaries.",
+                  "Common anti-patterns are reading a signal directly in the component body and mutating arrays in place; bindings, JSX expressions, and computed derivations keep dependency tracking correct."
+                ],
+                "topics": [
+                  "native shell architecture",
+                  "rust jsx rendering",
+                  "dual thread ui engine",
+                  "solidjs fine grained reactivity",
+                  "oxc and rust rollup",
+                  "taffy layout engine",
+                  "native list virtualization",
+                  "cross thread batching"
+                ],
+                "related": [
+                  {
+                    "id": "TpyKC8_30xs",
+                    "sharedTopics": [
+                      "native",
+                      "shell",
+                      "architecture",
+                      "rendering"
+                    ]
+                  },
+                  {
+                    "id": "L4YBdUVCFd4",
+                    "sharedTopics": [
+                      "jsx",
+                      "solidjs",
+                      "reactivity",
+                      "batching"
+                    ]
+                  },
+                  {
+                    "id": "Ul0ixBpd5iM",
+                    "sharedTopics": [
+                      "native",
+                      "architecture",
+                      "rust"
+                    ]
+                  },
+                  {
+                    "id": "9HUPNhA3OrI",
+                    "sharedTopics": [
+                      "architecture",
+                      "rust",
+                      "thread"
+                    ]
+                  },
+                  {
+                    "id": "LnJbrb0EUaE",
+                    "sharedTopics": [
+                      "architecture",
+                      "rust",
+                      "engine"
+                    ]
+                  }
+                ]
+              }
+            },
+            {
               "id": "dhAiZW-Umds",
               "title": "RVolP Architecture & Implementation",
-              "views": 7,
+              "views": 8,
               "date": "2026-12-05T00:00:34Z",
               "category": "development",
               "tags": [
@@ -40439,7 +40671,7 @@
             {
               "id": "HZD0de2MbY4",
               "title": "The Modern Compression Architecture",
-              "views": 169,
+              "views": 173,
               "date": "2026-11-25T00:00:10Z",
               "category": "development",
               "tags": [
@@ -40505,7 +40737,7 @@
             {
               "id": "AvbeQaGFbRc",
               "title": "The Hidden Architecture of Localhost",
-              "views": 17,
+              "views": 18,
               "date": "2026-11-21T00:00:22Z",
               "category": "development",
               "tags": [
@@ -41088,7 +41320,7 @@
             {
               "id": "sSIDBOrX_Ig",
               "title": "The Architecture of KataGo",
-              "views": 164,
+              "views": 171,
               "date": "2026-09-10T23:00:14Z",
               "category": "development",
               "tags": [
@@ -41235,7 +41467,7 @@
             {
               "id": "nSMpZpj6Jzc",
               "title": "DwarfStar DS4 Technical Architecture",
-              "views": 99,
+              "views": 100,
               "date": "2026-08-14T23:00:22Z",
               "category": "development",
               "tags": [
@@ -41480,7 +41712,7 @@
             {
               "id": "RJGNh8L-8rw",
               "title": "Clean Architecture in Angular",
-              "views": 73,
+              "views": 74,
               "date": "2026-06-23T11:00:37Z",
               "category": "development",
               "tags": [
@@ -43203,7 +43435,7 @@
             {
               "id": "GERT8PoS9Qk",
               "title": "The Architecture of Similarity",
-              "views": 30,
+              "views": 31,
               "date": "2026-04-29T12:35:21Z",
               "category": "development",
               "detail": {
@@ -43658,7 +43890,7 @@
             {
               "id": "54lO6XE-AeQ",
               "title": "The Zero-Copy Architecture",
-              "views": 4651,
+              "views": 4661,
               "date": "2026-04-03T12:29:02Z",
               "category": "development",
               "tags": [
@@ -44055,7 +44287,7 @@
             {
               "id": "wz7yECSYIh4",
               "title": "Go vs. Rust: The Architectural Decision Guide",
-              "views": 117,
+              "views": 119,
               "date": "2026-12-02T00:00:29Z",
               "category": "development",
               "tags": [
@@ -44133,7 +44365,7 @@
             {
               "id": "dnzuFvBCRDQ",
               "title": "Scaling Al Code with Mathematical Rigor",
-              "views": 116,
+              "views": 117,
               "date": "2026-11-30T00:00:19Z",
               "category": "development",
               "tags": [
@@ -44203,7 +44435,7 @@
             {
               "id": "xiznZqZX3yw",
               "title": "The Advanced Go Mindset",
-              "views": 93,
+              "views": 94,
               "date": "2026-11-26T00:00:13Z",
               "category": "development",
               "tags": [
@@ -44640,7 +44872,7 @@
             {
               "id": "sSIDBOrX_Ig",
               "title": "The Architecture of KataGo",
-              "views": 164,
+              "views": 171,
               "date": "2026-09-10T23:00:14Z",
               "category": "development",
               "tags": [
@@ -45007,7 +45239,7 @@
             {
               "id": "4q9gLzti6Lk",
               "title": "Building Autonomous Agents with the Antigravity SDK",
-              "views": 414,
+              "views": 423,
               "date": "2026-06-22T23:00:39Z",
               "category": "development",
               "tags": [
@@ -45083,7 +45315,7 @@
             {
               "id": "Z_TABCzmoQ0",
               "title": "High-Performance Compute Meets Developer Ergonomics",
-              "views": 92,
+              "views": 93,
               "date": "2026-06-15T23:00:33Z",
               "category": "development",
               "tags": [
@@ -45999,7 +46231,7 @@
             {
               "id": "_mwtz_8lBWc",
               "title": "The Geometry of Light",
-              "views": 30,
+              "views": 31,
               "date": "2026-03-21T12:19:50Z",
               "category": "development",
               "tags": [
@@ -47168,7 +47400,7 @@
             {
               "id": "A96r5gqwUrI",
               "title": "Zig Algorithms: The Art of Zero-Cost Abstraction",
-              "views": 38,
+              "views": 39,
               "date": "2026-02-06T13:03:31Z",
               "category": "development",
               "tags": [
@@ -47452,7 +47684,7 @@
             {
               "id": "6PnRBvLiQCs",
               "title": "Agent Mode in DuckDB v2.0",
-              "views": 105,
+              "views": 107,
               "date": "2026-10-21T23:00:36Z",
               "category": "development",
               "tags": [
@@ -48082,7 +48314,7 @@
             {
               "id": "ZBW6YozOu78",
               "title": "Serverless Analytics with DuckDB & Python",
-              "views": 110,
+              "views": 112,
               "date": "2026-03-15T01:12:59Z",
               "category": "development",
               "tags": [
@@ -48227,7 +48459,7 @@
             {
               "id": "kQc99Io3pCo",
               "title": "HelixDB: The Unified Graph-Vector Database",
-              "views": 482,
+              "views": 494,
               "date": "2026-02-14T22:47:13Z",
               "category": "development",
               "tags": [
@@ -48359,6 +48591,87 @@
         {
           "name": "Messaging",
           "videos": [
+            {
+              "id": "wQz-f42wIKE",
+              "title": "AWS vs Azure Cloud Messaging Blueprint",
+              "views": 2,
+              "date": "2026-12-11T00:00:16Z",
+              "category": "development",
+              "tags": [
+                "azure",
+                "aws",
+                "messaging",
+                "cost"
+              ],
+              "detail": {
+                "summary": "This blueprint compares AWS and Azure messaging services on capability, cost curve, and operational burden, using late-2026 US East pricing. The role map pairs SQS Standard with Queue Storage, SQS+SNS with Service Bus, EventBridge with Event Grid, and Kinesis/MSK with Event Hubs, while Amazon MQ covers AMQP and JMS lift-and-shifts. The economics differ structurally: SQS charges about $0.40 per million requests with 64 KB billing chunks, Queue Storage charges roughly $0.045 per GB-month but caps messages at 64 KB with seven-day retention, and Service Bus Premium jumps to about $677 per messaging unit per month. The guidance is to default to serverless queues and event routing for new workloads, reserve fixed-instance brokers for protocol or ordering requirements, and shrink request counts through batching, long polling, and free native routing.",
+                "takeaways": [
+                  "Evaluate messaging on three axes - native support for FIFO, fan-out, and replay; how pricing scales with volume; and the lifecycle cost of patching and scaling the service - because messaging is cheap but bad architecture is expensive.",
+                  "SQS is request-priced at about $0.40 per million with 256 KB messages billed in 64 KB chunks, while Azure Queue Storage is capacity-priced near $0.045 per GB-month with a 64 KB limit, seven-day retention, and no native topics, sessions, or true dead-letter queues.",
+                  "The AWS fan-out pattern pairs SQS FIFO with SNS at roughly $0.50 per million each and free SNS-to-SQS delivery, whereas Service Bus bundles sessions, transactions, duplicate detection, large messages, and native DLQs but Premium capacity reaches about $677 per unit per month.",
+                  "EventBridge charges about $1 per million custom events with AWS management events usually free, while Event Grid pushes Azure resource changes at roughly $0.60 per million after 100,000 free operations; cost only dominates at very high continuous throughput.",
+                  "Amazon MQ is instance-based, running $6-$700 per month for multi-node clusters plus storage and billing while idle, so it only makes sense when AMQP or JMS compatibility is mandatory; Event Hubs instead bills throughput or processing units and is Kafka-compatible.",
+                  "Fixed-instance services such as Amazon MQ and Service Bus Premium have flat baselines that are expensive at low volume, serverless queues scale linearly from zero, and throughput-based services step up in capacity units.",
+                  "Default new cloud-native workloads to SQS, SNS, and Event Grid; optimize payloads with batching, long polling, and smaller messages; and exploit free native integrations such as SNS fan-out to SQS or Lambda."
+                ],
+                "topics": [
+                  "aws azure messaging comparison",
+                  "sqs vs queue storage",
+                  "service bus premium cost",
+                  "eventbridge vs event grid",
+                  "kinesis msk event hubs",
+                  "amazon mq amqp jms",
+                  "serverless messaging economics",
+                  "cloud cost optimization"
+                ],
+                "related": [
+                  {
+                    "id": "N4nRAfBZ3BE",
+                    "sharedTopics": [
+                      "azure",
+                      "messaging",
+                      "service",
+                      "bus",
+                      "event"
+                    ]
+                  },
+                  {
+                    "id": "xwEN7oZFvdw",
+                    "sharedTopics": [
+                      "comparison",
+                      "cost",
+                      "economics",
+                      "cloud"
+                    ]
+                  },
+                  {
+                    "id": "lXwe6xeFmAE",
+                    "sharedTopics": [
+                      "aws",
+                      "azure",
+                      "economics",
+                      "cloud"
+                    ]
+                  },
+                  {
+                    "id": "IYfTi_HNDl4",
+                    "sharedTopics": [
+                      "messaging",
+                      "queue"
+                    ]
+                  },
+                  {
+                    "id": "VxWyvAO3qb8",
+                    "sharedTopics": [
+                      "azure",
+                      "messaging",
+                      "event",
+                      "hubs"
+                    ]
+                  }
+                ]
+              }
+            },
             {
               "id": "FIelcuTti-I",
               "title": "Local Change Data Capture at Scale",
@@ -48680,7 +48993,7 @@
             {
               "id": "wyIhJ3LMnRg",
               "title": "W3C Trace Context",
-              "views": 422,
+              "views": 434,
               "date": "2026-03-21T13:19:14Z",
               "category": "development",
               "tags": [
@@ -49529,7 +49842,7 @@
             {
               "id": "_mwtz_8lBWc",
               "title": "The Geometry of Light",
-              "views": 30,
+              "views": 31,
               "date": "2026-03-21T12:19:50Z",
               "category": "development",
               "tags": [
@@ -49598,7 +49911,7 @@
             {
               "id": "OeBgces_2_0",
               "title": "Networking Fundamentals: 0.0.0.0 vs. 127.0.0.1",
-              "views": 255,
+              "views": 256,
               "date": "2026-07-18T23:00:29Z",
               "category": "development",
               "tags": [
@@ -49749,9 +50062,241 @@
       ],
       "videos": [
         {
+          "id": "wQz-f42wIKE",
+          "title": "AWS vs Azure Cloud Messaging Blueprint",
+          "views": 2,
+          "date": "2026-12-11T00:00:16Z",
+          "category": "development",
+          "tags": [
+            "azure",
+            "aws",
+            "messaging",
+            "cost"
+          ],
+          "detail": {
+            "summary": "This blueprint compares AWS and Azure messaging services on capability, cost curve, and operational burden, using late-2026 US East pricing. The role map pairs SQS Standard with Queue Storage, SQS+SNS with Service Bus, EventBridge with Event Grid, and Kinesis/MSK with Event Hubs, while Amazon MQ covers AMQP and JMS lift-and-shifts. The economics differ structurally: SQS charges about $0.40 per million requests with 64 KB billing chunks, Queue Storage charges roughly $0.045 per GB-month but caps messages at 64 KB with seven-day retention, and Service Bus Premium jumps to about $677 per messaging unit per month. The guidance is to default to serverless queues and event routing for new workloads, reserve fixed-instance brokers for protocol or ordering requirements, and shrink request counts through batching, long polling, and free native routing.",
+            "takeaways": [
+              "Evaluate messaging on three axes - native support for FIFO, fan-out, and replay; how pricing scales with volume; and the lifecycle cost of patching and scaling the service - because messaging is cheap but bad architecture is expensive.",
+              "SQS is request-priced at about $0.40 per million with 256 KB messages billed in 64 KB chunks, while Azure Queue Storage is capacity-priced near $0.045 per GB-month with a 64 KB limit, seven-day retention, and no native topics, sessions, or true dead-letter queues.",
+              "The AWS fan-out pattern pairs SQS FIFO with SNS at roughly $0.50 per million each and free SNS-to-SQS delivery, whereas Service Bus bundles sessions, transactions, duplicate detection, large messages, and native DLQs but Premium capacity reaches about $677 per unit per month.",
+              "EventBridge charges about $1 per million custom events with AWS management events usually free, while Event Grid pushes Azure resource changes at roughly $0.60 per million after 100,000 free operations; cost only dominates at very high continuous throughput.",
+              "Amazon MQ is instance-based, running $6-$700 per month for multi-node clusters plus storage and billing while idle, so it only makes sense when AMQP or JMS compatibility is mandatory; Event Hubs instead bills throughput or processing units and is Kafka-compatible.",
+              "Fixed-instance services such as Amazon MQ and Service Bus Premium have flat baselines that are expensive at low volume, serverless queues scale linearly from zero, and throughput-based services step up in capacity units.",
+              "Default new cloud-native workloads to SQS, SNS, and Event Grid; optimize payloads with batching, long polling, and smaller messages; and exploit free native integrations such as SNS fan-out to SQS or Lambda."
+            ],
+            "topics": [
+              "aws azure messaging comparison",
+              "sqs vs queue storage",
+              "service bus premium cost",
+              "eventbridge vs event grid",
+              "kinesis msk event hubs",
+              "amazon mq amqp jms",
+              "serverless messaging economics",
+              "cloud cost optimization"
+            ],
+            "related": [
+              {
+                "id": "N4nRAfBZ3BE",
+                "sharedTopics": [
+                  "azure",
+                  "messaging",
+                  "service",
+                  "bus",
+                  "event"
+                ]
+              },
+              {
+                "id": "xwEN7oZFvdw",
+                "sharedTopics": [
+                  "comparison",
+                  "cost",
+                  "economics",
+                  "cloud"
+                ]
+              },
+              {
+                "id": "lXwe6xeFmAE",
+                "sharedTopics": [
+                  "aws",
+                  "azure",
+                  "economics",
+                  "cloud"
+                ]
+              },
+              {
+                "id": "IYfTi_HNDl4",
+                "sharedTopics": [
+                  "messaging",
+                  "queue"
+                ]
+              },
+              {
+                "id": "VxWyvAO3qb8",
+                "sharedTopics": [
+                  "azure",
+                  "messaging",
+                  "event",
+                  "hubs"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "WxkqLrF4KXU",
+          "title": "Rust, Post-Quantum Cryptography",
+          "views": 11,
+          "date": "2026-12-10T00:00:14Z",
+          "category": "development",
+          "tags": [
+            "post quantum",
+            "cryptography",
+            "rust",
+            "pqc"
+          ],
+          "detail": {
+            "summary": "The post-quantum transition has moved from planning to an active Rust ecosystem mobilization that began December 2, 2026, with the NSA, CISA, US government, Mozilla, AWS, Chrome, and Cloudflare all shortening timelines. The Rust response runs in three phases - alert on December 2, ecosystem mobilization on December 3, and ongoing execution backed by the Rust Foundation - and tracks readiness across cargo, rustup, rustls, hyper, reqwest, Quinn, and rcgen. Cargo has defaulted to PQC since 1.89 and rustls since 0.23.48, but ring has no PQC path, Quinn and rcgen still default to it, macOS native TLS and Windows cargo silently strip PQC, and `default-features = false` can disable it. The migration plan updates rustls, purges ring for aws-lc-rs, upgrades OpenSSL backends to 3.5+, and puts cargo-deny or cargo-audit in CI.",
+            "takeaways": [
+              "The transition timeline accelerated sharply around December 2, 2026, with NSA guidance calling for immediate PQC migration to protect systems against future quantum threats.",
+              "Cargo 1.89 (August 2025) enables PQC by default except on Windows, which still needs manual configuration; rustup 1.28.0 has PQC but versions 1.28.0-1.29.3 carry a prioritization bug slated for the next release.",
+              "rustls 0.23.48+ defaults to post-quantum key exchange and deprecates ring; hyper, reqwest, and similar stacks inherit PQC through rustls or native-tls features.",
+              "ring has no PQC support planned and must be migrated away from immediately; Quinn and rcgen still default to the legacy ring backend and require explicit aws-lc-rs feature flags.",
+              "Three blind spots silently strip PQC: macOS native TLS uses the deprecated Secure Transport API with zero PQC, Windows cargo has no default PQC, and downstream `default-features = false` disables it unless `prefer-post-quantum` is re-enabled or rustls is upgraded to 0.23.48+.",
+              "The four-step migration is: move every rustls consumer to 0.23.48+, purge ring/Quinn/rcgen in favor of PQC-capable libraries, upgrade ureq and OpenSSL to 3.5+, and wire cargo-deny or cargo-audit into CI.",
+              "Audit commands include filtering `cargo tree` for missing PQC features, hunting direct and indirect ring usage, checking for OpenSSL-sys older than 3.5, and using `strings` plus grep on compiled binaries.",
+              "The Rust Foundation is coordinating with maintainers and offers help through the `#security` channel on the Rust Zulip."
+            ],
+            "topics": [
+              "post quantum cryptography",
+              "rustls pqc defaults",
+              "ring deprecation",
+              "aws lc rs migration",
+              "cargo deny audit",
+              "openssl 3.5 upgrade",
+              "macos secure transport gap",
+              "pqc migration timeline"
+            ],
+            "related": [
+              {
+                "id": "cDNqrUa260k",
+                "sharedTopics": [
+                  "migration",
+                  "cargo",
+                  "macos"
+                ]
+              },
+              {
+                "id": "P_ITPKGLbc4",
+                "sharedTopics": [
+                  "ring",
+                  "migration"
+                ]
+              },
+              {
+                "id": "mizmm0BAH2w",
+                "sharedTopics": [
+                  "cargo",
+                  "upgrade"
+                ]
+              },
+              {
+                "id": "lXwe6xeFmAE",
+                "sharedTopics": [
+                  "aws",
+                  "migration"
+                ]
+              },
+              {
+                "id": "wKzz0jKiScM",
+                "sharedTopics": [
+                  "migration"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "o0L15bEJvn4",
+          "title": "Native Shell (NSH): Architecture, Performance & Reactivity",
+          "views": 69,
+          "date": "2026-12-09T00:00:34Z",
+          "category": "development",
+          "tags": [
+            "nsh",
+            "rust"
+          ],
+          "detail": {
+            "summary": "Native Shell (NSH) is a Longbridge-built, Apache-2.0 framework that pairs Rust-native rendering with JSX and SolidJS-style reactivity under a \"build once, run natively everywhere\" model. Its pipeline runs TSX through the Rust-based Oxc type stripper, a JSX compiler that emits direct native renderer calls and bindings, and a Rust Rollup bundler that produces `.nshc` bytecode with no Node.js in the loop - an 886-byte bundle of application code. A dual-thread engine keeps the main thread drawing text, running native animations, and capturing gestures while a separate engine thread handles QuickJS logic, the Solid 1.9 reactive graph, the shadow tree, and Taffy layout, bringing a tap to about 0.12 ms in release builds. Layers separate Rust primitives, unstyled NSH Base behavior components, and the app's styled component library.",
+            "takeaways": [
+              "NSH compiles TSX/JSX to native renderer calls through Oxc and a JSX compiler, bundles with a Rust Rollup, and ships `.nshc` bytecode - no JavaScript engine parses application code, and the app-specific bundle is only 886 bytes.",
+              "The dual-thread split keeps the main thread from ever waiting on JavaScript: it applies mount batches, draws laid-out text, runs native animations, and captures raw gestures, while the engine thread runs logic, reactivity, shadow-tree work, and Taffy flexbox/grid layout.",
+              "A release-build tap costs roughly 0.12 ms on macOS, with one JavaScript turn mapping to one commit, and native text layout and list virtualization avoid waking JavaScript for measurement or off-screen cells.",
+              "Ten state setters in one handler are filtered and batched into a single mount batch, so unchanged styles and empty event masks never cross the thread boundary.",
+              "NSH Base provides behavior-owning but unstyled components for state, focus, accessibility, and navigation; applications add styled components and business logic on top of the same Rust core.",
+              "The six performance rules are minimal JavaScript, batched cross-thread communication, fine-grained updates, sending only changes, native animation on the UI thread, and native cell recycling for virtualized lists.",
+              "Solid-style reactivity runs components once, updates only the affected bindings, and uses signals, computed values, effects with cleanup, a five-state resource machine (unresolved, pending, ready, refreshing, errored), `batch`, `untracked`, context, and error boundaries.",
+              "Common anti-patterns are reading a signal directly in the component body and mutating arrays in place; bindings, JSX expressions, and computed derivations keep dependency tracking correct."
+            ],
+            "topics": [
+              "native shell architecture",
+              "rust jsx rendering",
+              "dual thread ui engine",
+              "solidjs fine grained reactivity",
+              "oxc and rust rollup",
+              "taffy layout engine",
+              "native list virtualization",
+              "cross thread batching"
+            ],
+            "related": [
+              {
+                "id": "TpyKC8_30xs",
+                "sharedTopics": [
+                  "native",
+                  "shell",
+                  "architecture",
+                  "rendering"
+                ]
+              },
+              {
+                "id": "L4YBdUVCFd4",
+                "sharedTopics": [
+                  "jsx",
+                  "solidjs",
+                  "reactivity",
+                  "batching"
+                ]
+              },
+              {
+                "id": "Ul0ixBpd5iM",
+                "sharedTopics": [
+                  "native",
+                  "architecture",
+                  "rust"
+                ]
+              },
+              {
+                "id": "9HUPNhA3OrI",
+                "sharedTopics": [
+                  "architecture",
+                  "rust",
+                  "thread"
+                ]
+              },
+              {
+                "id": "LnJbrb0EUaE",
+                "sharedTopics": [
+                  "architecture",
+                  "rust",
+                  "engine"
+                ]
+              }
+            ]
+          }
+        },
+        {
           "id": "dhAiZW-Umds",
           "title": "RVolP Architecture & Implementation",
-          "views": 7,
+          "views": 8,
           "date": "2026-12-05T00:00:34Z",
           "category": "development",
           "tags": [
@@ -49824,7 +50369,7 @@
         {
           "id": "-jU97Oym2Rg",
           "title": "Unkernel Native Linux in the Browser",
-          "views": 363,
+          "views": 389,
           "date": "2026-12-04T00:00:38Z",
           "category": "development",
           "tags": [
@@ -49897,7 +50442,7 @@
         {
           "id": "wz7yECSYIh4",
           "title": "Go vs. Rust: The Architectural Decision Guide",
-          "views": 117,
+          "views": 119,
           "date": "2026-12-02T00:00:29Z",
           "category": "development",
           "tags": [
@@ -49975,7 +50520,7 @@
         {
           "id": "dnzuFvBCRDQ",
           "title": "Scaling Al Code with Mathematical Rigor",
-          "views": 116,
+          "views": 117,
           "date": "2026-11-30T00:00:19Z",
           "category": "development",
           "tags": [
@@ -50045,7 +50590,7 @@
         {
           "id": "xiznZqZX3yw",
           "title": "The Advanced Go Mindset",
-          "views": 93,
+          "views": 94,
           "date": "2026-11-26T00:00:13Z",
           "category": "development",
           "tags": [
@@ -50117,7 +50662,7 @@
         {
           "id": "HZD0de2MbY4",
           "title": "The Modern Compression Architecture",
-          "views": 169,
+          "views": 173,
           "date": "2026-11-25T00:00:10Z",
           "category": "development",
           "tags": [
@@ -50183,7 +50728,7 @@
         {
           "id": "AvbeQaGFbRc",
           "title": "The Hidden Architecture of Localhost",
-          "views": 17,
+          "views": 18,
           "date": "2026-11-21T00:00:22Z",
           "category": "development",
           "tags": [
@@ -50251,7 +50796,7 @@
         {
           "id": "TieF7B7Eakc",
           "title": "Jiff vs Chrono in Rust",
-          "views": 27,
+          "views": 30,
           "date": "2026-11-20T00:00:11Z",
           "category": "development",
           "tags": [
@@ -50326,7 +50871,7 @@
         {
           "id": "Ab6T48OMVVk",
           "title": "Frontier AI Engineering Playbook",
-          "views": 45,
+          "views": 46,
           "date": "2026-11-18T00:00:16Z",
           "category": "development",
           "tags": [
@@ -50398,7 +50943,7 @@
         {
           "id": "HNZ_A1B_kTg",
           "title": "Architecting Reliable Asynchronous Microservice",
-          "views": 18,
+          "views": 19,
           "date": "2026-11-16T00:00:19Z",
           "category": "development",
           "tags": [
@@ -50476,7 +51021,7 @@
         {
           "id": "mizmm0BAH2w",
           "title": "Rust 1.100.0: The Milestone Release",
-          "views": 207,
+          "views": 211,
           "date": "2026-11-14T00:00:17Z",
           "category": "development",
           "tags": [
@@ -50708,7 +51253,7 @@
         {
           "id": "ckSKHTb-wqw",
           "title": "Architecting for Speed",
-          "views": 65,
+          "views": 66,
           "date": "2026-11-05T00:00:01Z",
           "category": "development",
           "tags": [
@@ -50779,7 +51324,7 @@
         {
           "id": "eT4cwClcQqk",
           "title": "The Pragmatic FastAPI Refactoring Playbook",
-          "views": 22,
+          "views": 28,
           "date": "2026-10-30T23:00:26Z",
           "category": "development",
           "tags": [
@@ -50922,7 +51467,7 @@
         {
           "id": "gbnVdhdxuQY",
           "title": "Dynamic Workflows in Azure Functions Hosted Skills",
-          "views": 43,
+          "views": 44,
           "date": "2026-10-28T23:00:01Z",
           "category": "development",
           "tags": [
@@ -51276,7 +51821,7 @@
         {
           "id": "6PnRBvLiQCs",
           "title": "Agent Mode in DuckDB v2.0",
-          "views": 105,
+          "views": 107,
           "date": "2026-10-21T23:00:36Z",
           "category": "development",
           "tags": [
@@ -51349,7 +51894,7 @@
         {
           "id": "eJV5hi3dggc",
           "title": "Architecting Multimodal RAG with EmbeddingGemma 2",
-          "views": 71,
+          "views": 73,
           "date": "2026-10-18T23:00:07Z",
           "category": "development",
           "tags": [
@@ -51784,7 +52329,7 @@
         {
           "id": "ooFl27dIomY",
           "title": "Rust for C#/NET Developers",
-          "views": 1368,
+          "views": 1418,
           "date": "2026-10-07T22:46:56Z",
           "category": "development",
           "tags": [
@@ -52070,11 +52615,11 @@
                 ]
               },
               {
-                "id": "TpyKC8_30xs",
+                "id": "o0L15bEJvn4",
                 "sharedTopics": [
                   "rendering",
-                  "server",
-                  "framework"
+                  "reactivity",
+                  "rust"
                 ]
               }
             ]
@@ -53080,7 +53625,7 @@
         {
           "id": "sSIDBOrX_Ig",
           "title": "The Architecture of KataGo",
-          "views": 164,
+          "views": 171,
           "date": "2026-09-10T23:00:14Z",
           "category": "development",
           "tags": [
@@ -53298,7 +53843,7 @@
         {
           "id": "Au6GKyflvGk",
           "title": "htmx 4.0.0",
-          "views": 1240,
+          "views": 1243,
           "date": "2026-08-29T23:00:32Z",
           "category": "development",
           "tags": [
@@ -53585,7 +54130,7 @@
         {
           "id": "NuAqkcx6u-U",
           "title": "SpaceWasm: Executing WebAssembly in deep space environments",
-          "views": 51,
+          "views": 54,
           "date": "2026-08-18T23:00:13Z",
           "category": "development",
           "tags": [
@@ -53658,7 +54203,7 @@
         {
           "id": "nSMpZpj6Jzc",
           "title": "DwarfStar DS4 Technical Architecture",
-          "views": 99,
+          "views": 100,
           "date": "2026-08-14T23:00:22Z",
           "category": "development",
           "tags": [
@@ -53813,7 +54358,7 @@
         {
           "id": "0wth_46Vtmo",
           "title": "Parallel Agents in Zed",
-          "views": 378,
+          "views": 382,
           "date": "2026-08-04T23:00:17Z",
           "category": "development",
           "detail": {
@@ -53987,6 +54532,15 @@
             ],
             "related": [
               {
+                "id": "wQz-f42wIKE",
+                "sharedTopics": [
+                  "aws",
+                  "azure",
+                  "cloud",
+                  "economics"
+                ]
+              },
+              {
                 "id": "JWeu5aqAkR0",
                 "sharedTopics": [
                   "migration",
@@ -54013,13 +54567,6 @@
                 "sharedTopics": [
                   "tcp",
                   "udp"
-                ]
-              },
-              {
-                "id": "xwEN7oZFvdw",
-                "sharedTopics": [
-                  "cloud",
-                  "economics"
                 ]
               }
             ]
@@ -54180,7 +54727,7 @@
         {
           "id": "OeBgces_2_0",
           "title": "Networking Fundamentals: 0.0.0.0 vs. 127.0.0.1",
-          "views": 255,
+          "views": 256,
           "date": "2026-07-18T23:00:29Z",
           "category": "development",
           "tags": [
@@ -54445,15 +54992,16 @@
                 ]
               },
               {
-                "id": "E8f87EV4k3A",
+                "id": "o0L15bEJvn4",
                 "sharedTopics": [
-                  "layout"
+                  "layout",
+                  "engine"
                 ]
               },
               {
-                "id": "NztD5fYpXcg",
+                "id": "E8f87EV4k3A",
                 "sharedTopics": [
-                  "framework"
+                  "layout"
                 ]
               }
             ]
@@ -54919,7 +55467,7 @@
         {
           "id": "gPnrk5TNKWg",
           "title": "The Rust Robotics Paradigm",
-          "views": 234,
+          "views": 239,
           "date": "2026-06-27T23:00:21Z",
           "category": "development",
           "tags": [
@@ -55164,7 +55712,7 @@
         {
           "id": "RJGNh8L-8rw",
           "title": "Clean Architecture in Angular",
-          "views": 73,
+          "views": 74,
           "date": "2026-06-23T11:00:37Z",
           "category": "development",
           "tags": [
@@ -55248,7 +55796,7 @@
         {
           "id": "4q9gLzti6Lk",
           "title": "Building Autonomous Agents with the Antigravity SDK",
-          "views": 414,
+          "views": 423,
           "date": "2026-06-22T23:00:39Z",
           "category": "development",
           "tags": [
@@ -55324,7 +55872,7 @@
         {
           "id": "OKXt-PJUuzE",
           "title": "The Universal Engine for LLM Inference",
-          "views": 100,
+          "views": 101,
           "date": "2026-06-21T23:00:26Z",
           "category": "development",
           "tags": [
@@ -55629,7 +56177,7 @@
         {
           "id": "Z_TABCzmoQ0",
           "title": "High-Performance Compute Meets Developer Ergonomics",
-          "views": 92,
+          "views": 93,
           "date": "2026-06-15T23:00:33Z",
           "category": "development",
           "tags": [
@@ -55886,6 +56434,15 @@
             ],
             "related": [
               {
+                "id": "wQz-f42wIKE",
+                "sharedTopics": [
+                  "economics",
+                  "cloud",
+                  "cost",
+                  "comparison"
+                ]
+              },
+              {
                 "id": "T-NdEF6btbg",
                 "sharedTopics": [
                   "token",
@@ -55917,14 +56474,6 @@
                   "enterprise",
                   "architecture"
                 ]
-              },
-              {
-                "id": "7ygjuzLkdTE",
-                "sharedTopics": [
-                  "programming",
-                  "language",
-                  "architecture"
-                ]
               }
             ]
           }
@@ -55932,7 +56481,7 @@
         {
           "id": "fWuJSwkdH6I",
           "title": "Quinn: A Pure-Rust QUIC Protocol Implementation",
-          "views": 166,
+          "views": 168,
           "date": "2026-06-09T23:00:25Z",
           "category": "development",
           "tags": [
@@ -56536,7 +57085,7 @@
         {
           "id": "i8wjbDfxZTY",
           "title": "Why uv, ruff, and ty are mandatory",
-          "views": 163,
+          "views": 165,
           "date": "2026-06-02T05:10:54Z",
           "category": "development",
           "tags": [
@@ -56871,6 +57420,15 @@
                 ]
               },
               {
+                "id": "o0L15bEJvn4",
+                "sharedTopics": [
+                  "solidjs",
+                  "batching",
+                  "reactivity",
+                  "jsx"
+                ]
+              },
+              {
                 "id": "QOYXBkMcnYk",
                 "sharedTopics": [
                   "migration",
@@ -56889,13 +57447,6 @@
                 "sharedTopics": [
                   "migration",
                   "loading"
-                ]
-              },
-              {
-                "id": "O8yq5uB2hXY",
-                "sharedTopics": [
-                  "signals",
-                  "reactivity"
                 ]
               }
             ]
@@ -56952,6 +57503,14 @@
                 ]
               },
               {
+                "id": "WxkqLrF4KXU",
+                "sharedTopics": [
+                  "migration",
+                  "cargo",
+                  "macos"
+                ]
+              },
+              {
                 "id": "P_ITPKGLbc4",
                 "sharedTopics": [
                   "rust",
@@ -56965,13 +57524,6 @@
                   "rust",
                   "macro",
                   "build"
-                ]
-              },
-              {
-                "id": "guwVjGsg3h4",
-                "sharedTopics": [
-                  "complexity",
-                  "optimization"
                 ]
               }
             ]
@@ -58445,7 +58997,7 @@
         {
           "id": "htpvlYnX77w",
           "title": "Mastering Machine Learning in Rust",
-          "views": 180,
+          "views": 183,
           "date": "2026-05-19T06:00:38Z",
           "category": "development",
           "tags": [
@@ -58523,7 +59075,7 @@
         {
           "id": "jrD_LGNsJXM",
           "title": "Async 1/0 in Zig 0.16, Today",
-          "views": 411,
+          "views": 412,
           "date": "2026-05-17T19:24:16Z",
           "category": "development",
           "tags": [
@@ -58826,7 +59378,7 @@
         {
           "id": "BhzeYd4aqOQ",
           "title": "Architecting Network Layers with Dio",
-          "views": 27,
+          "views": 28,
           "date": "2026-05-16T06:21:52Z",
           "category": "development",
           "tags": [
@@ -59039,19 +59591,19 @@
                 ]
               },
               {
+                "id": "o0L15bEJvn4",
+                "sharedTopics": [
+                  "dual",
+                  "architecture",
+                  "engine"
+                ]
+              },
+              {
                 "id": "TqGOuGXb2iU",
                 "sharedTopics": [
                   "architecture",
                   "data",
                   "engine"
-                ]
-              },
-              {
-                "id": "eJV5hi3dggc",
-                "sharedTopics": [
-                  "search",
-                  "rag",
-                  "retrieval"
                 ]
               }
             ]
@@ -59441,7 +59993,7 @@
         {
           "id": "B81dHVYOYJA",
           "title": "Inside the Typst Compiler Engine",
-          "views": 240,
+          "views": 243,
           "date": "2026-05-11T00:02:22Z",
           "category": "development",
           "tags": [
@@ -59596,7 +60148,7 @@
         {
           "id": "8PaVKQoDReY",
           "title": "Candle: A Minimalist Framework for Serverless ML Inference",
-          "views": 182,
+          "views": 183,
           "date": "2026-05-09T22:08:03Z",
           "category": "development",
           "tags": [
@@ -59681,7 +60233,7 @@
         {
           "id": "jOw6d5zH658",
           "title": "Engineering Al Agent Mastery with Waza",
-          "views": 590,
+          "views": 592,
           "date": "2026-05-09T14:32:47Z",
           "category": "development",
           "tags": [
@@ -59848,7 +60400,7 @@
         {
           "id": "_bFOZ51Q55Y",
           "title": "Burn: The Rust Deep Learning Framework",
-          "views": 2129,
+          "views": 2131,
           "date": "2026-05-09T02:40:33Z",
           "category": "development",
           "tags": [
@@ -60794,7 +61346,7 @@
         {
           "id": "DwAOCljoNoc",
           "title": "Hyper: The Foundation of Fast HTTP in Rust",
-          "views": 125,
+          "views": 126,
           "date": "2026-05-02T18:35:37Z",
           "category": "development",
           "tags": [
@@ -61198,7 +61750,7 @@
         {
           "id": "GERT8PoS9Qk",
           "title": "The Architecture of Similarity",
-          "views": 30,
+          "views": 31,
           "date": "2026-04-29T12:35:21Z",
           "category": "development",
           "detail": {
@@ -61268,7 +61820,7 @@
         {
           "id": "4aAyFYemYD8",
           "title": "The Strangler Fig Pattern",
-          "views": 194,
+          "views": 197,
           "date": "2026-04-29T00:49:39Z",
           "category": "development",
           "tags": [
@@ -61586,7 +62138,7 @@
         {
           "id": "BQ4wab0UtLg",
           "title": "From Louvain to Leiden",
-          "views": 313,
+          "views": 315,
           "date": "2026-04-26T15:40:42Z",
           "category": "development",
           "tags": [
@@ -63541,7 +64093,7 @@
         {
           "id": "LackTxguXFg",
           "title": "The Programmer's Guide to Essential RFCs",
-          "views": 116,
+          "views": 119,
           "date": "2026-04-10T16:29:16Z",
           "category": "development",
           "tags": [
@@ -63610,7 +64162,7 @@
         {
           "id": "TEGFwsAcxK8",
           "title": "Agent Skills for Flutter",
-          "views": 1461,
+          "views": 1475,
           "date": "2026-04-10T13:02:35Z",
           "category": "development",
           "tags": [
@@ -63686,7 +64238,7 @@
         {
           "id": "BzvpasWYESU",
           "title": "The LLM Wiki Paradigm",
-          "views": 3017,
+          "views": 3018,
           "date": "2026-04-09T22:17:25Z",
           "category": "development",
           "tags": [
@@ -64205,7 +64757,7 @@
         {
           "id": "T-NdEF6btbg",
           "title": "The Open Market of Al Coding",
-          "views": 98,
+          "views": 99,
           "date": "2026-04-05T12:38:23Z",
           "category": "development",
           "tags": [
@@ -64432,7 +64984,7 @@
         {
           "id": "54lO6XE-AeQ",
           "title": "The Zero-Copy Architecture",
-          "views": 4651,
+          "views": 4661,
           "date": "2026-04-03T12:29:02Z",
           "category": "development",
           "tags": [
@@ -65464,7 +66016,7 @@
         {
           "id": "vep9hSKc9I0",
           "title": "Dial9 Demo - Deep Observability in Async Rust",
-          "views": 159,
+          "views": 160,
           "date": "2026-03-22T10:40:21Z",
           "category": "development",
           "tags": [
@@ -65542,7 +66094,7 @@
         {
           "id": "wyIhJ3LMnRg",
           "title": "W3C Trace Context",
-          "views": 422,
+          "views": 434,
           "date": "2026-03-21T13:19:14Z",
           "category": "development",
           "tags": [
@@ -65617,7 +66169,7 @@
         {
           "id": "_mwtz_8lBWc",
           "title": "The Geometry of Light",
-          "views": 30,
+          "views": 31,
           "date": "2026-03-21T12:19:50Z",
           "category": "development",
           "tags": [
@@ -65821,10 +66373,10 @@
                 ]
               },
               {
-                "id": "AvysIjFrTEw",
+                "id": "o0L15bEJvn4",
                 "sharedTopics": [
-                  "real-time",
-                  "detection"
+                  "engine",
+                  "rust"
                 ]
               }
             ]
@@ -66191,7 +66743,7 @@
         {
           "id": "ZBW6YozOu78",
           "title": "Serverless Analytics with DuckDB & Python",
-          "views": 110,
+          "views": 112,
           "date": "2026-03-15T01:12:59Z",
           "category": "development",
           "tags": [
@@ -67930,7 +68482,7 @@
         {
           "id": "JeqaHMmSh1s",
           "title": "The Complete Guide to Building Skills for Claude",
-          "views": 745,
+          "views": 746,
           "date": "2026-02-28T05:29:43Z",
           "category": "development",
           "tags": [
@@ -68083,7 +68635,7 @@
         {
           "id": "Wa0EHhhKV8Q",
           "title": "Architecting Action: 10 NotebookLM Prompts",
-          "views": 225,
+          "views": 227,
           "date": "2026-02-27T12:49:18Z",
           "category": "development",
           "tags": [
@@ -68226,7 +68778,7 @@
         {
           "id": "WdK7PED1ug8",
           "title": "A Guide to Rust Smart Pointers",
-          "views": 86,
+          "views": 87,
           "date": "2026-02-26T09:38:48Z",
           "category": "development",
           "tags": [
@@ -68827,7 +69379,7 @@
         {
           "id": "QBUQvfZJpaM",
           "title": "Modern Cryptography Standards: A Guide to AEAD",
-          "views": 334,
+          "views": 346,
           "date": "2026-02-18T23:24:48Z",
           "category": "development",
           "tags": [
@@ -69033,7 +69585,7 @@
         {
           "id": "kQc99Io3pCo",
           "title": "HelixDB: The Unified Graph-Vector Database",
-          "views": 482,
+          "views": 494,
           "date": "2026-02-14T22:47:13Z",
           "category": "development",
           "tags": [
@@ -69168,7 +69720,7 @@
         {
           "id": "cWozmWrqnxs",
           "title": "The Repository Pattern",
-          "views": 878,
+          "views": 879,
           "date": "2026-02-13T18:01:39Z",
           "category": "development",
           "tags": [
@@ -69251,7 +69803,7 @@
         {
           "id": "joYJ6rPN3UI",
           "title": "Burn: The Rust Deep Learning Framework",
-          "views": 1494,
+          "views": 1504,
           "date": "2026-02-13T15:08:23Z",
           "category": "development",
           "tags": [
@@ -69408,7 +69960,7 @@
         {
           "id": "cEwAbu6FFRo",
           "title": "Compound Engineering",
-          "views": 292,
+          "views": 294,
           "date": "2026-02-11T13:08:01Z",
           "category": "development",
           "tags": [
@@ -69771,7 +70323,7 @@
         {
           "id": "A96r5gqwUrI",
           "title": "Zig Algorithms: The Art of Zero-Cost Abstraction",
-          "views": 38,
+          "views": 39,
           "date": "2026-02-06T13:03:31Z",
           "category": "development",
           "tags": [
@@ -69917,7 +70469,7 @@
         {
           "id": "TmlqoKqMD2Y",
           "title": "Jujutsu (jj) for Git-compatible Workflow",
-          "views": 435,
+          "views": 438,
           "date": "2026-02-06T00:14:00Z",
           "category": "development",
           "tags": [
@@ -70292,7 +70844,7 @@
         {
           "id": "TDWC1fFhn9g",
           "title": "A DeepDive into SIMD & Zig",
-          "views": 149,
+          "views": 150,
           "date": "2026-01-31T19:35:42Z",
           "category": "development",
           "tags": [
@@ -70589,7 +71141,7 @@
         {
           "id": "RDa6WtZmW8E",
           "title": "Mastering Serde in Rust ",
-          "views": 174,
+          "views": 176,
           "date": "2026-01-29T05:20:28Z",
           "category": "development",
           "tags": [
@@ -73598,7 +74150,7 @@
         {
           "id": "TLqdeHlAo3A",
           "title": "From Bottlenecks to Breakthroughs:",
-          "views": 82,
+          "views": 83,
           "date": "2025-12-27T21:13:50Z",
           "category": "development",
           "tags": [
@@ -73676,7 +74228,7 @@
         "development"
       ],
       "videoCount": 29,
-      "totalViews": 1478,
+      "totalViews": 1487,
       "topTags": [
         {
           "tag": "idp",
@@ -75541,7 +76093,7 @@
             {
               "id": "ykfg8IbeMIk",
               "title": "The Architecture of Identity",
-              "views": 15,
+              "views": 16,
               "date": "2026-11-28T00:00:16Z",
               "category": "security",
               "tags": [
@@ -75910,7 +76462,7 @@
             {
               "id": "MFiVlaMYmwM",
               "title": "Microsoft Agent Governance Toolkit",
-              "views": 385,
+              "views": 386,
               "date": "2026-05-23T04:44:12Z",
               "category": "security",
               "tags": [
@@ -75995,7 +76547,7 @@
         {
           "id": "ykfg8IbeMIk",
           "title": "The Architecture of Identity",
-          "views": 15,
+          "views": 16,
           "date": "2026-11-28T00:00:16Z",
           "category": "security",
           "tags": [
@@ -76137,7 +76689,7 @@
         {
           "id": "w03Swz2xkOY",
           "title": "The Passwordless Future",
-          "views": 63,
+          "views": 64,
           "date": "2026-11-11T00:00:16Z",
           "category": "security",
           "tags": [
@@ -76663,7 +77215,7 @@
         {
           "id": "7dsz_yUpvqM",
           "title": "The Joy of Cryptography",
-          "views": 66,
+          "views": 67,
           "date": "2026-07-27T23:00:13Z",
           "category": "security",
           "tags": [
@@ -76876,7 +77428,7 @@
         {
           "id": "MzdV5hjPdsI",
           "title": "The 25519 Cryptographic Family",
-          "views": 75,
+          "views": 80,
           "date": "2026-06-28T23:00:29Z",
           "category": "security",
           "tags": [
@@ -77081,7 +77633,7 @@
         {
           "id": "MFiVlaMYmwM",
           "title": "Microsoft Agent Governance Toolkit",
-          "views": 385,
+          "views": 386,
           "date": "2026-05-23T04:44:12Z",
           "category": "security",
           "tags": [
@@ -78092,7 +78644,7 @@
         "development"
       ],
       "videoCount": 9,
-      "totalViews": 328,
+      "totalViews": 330,
       "topTags": [
         {
           "tag": "알고리즘",
@@ -78426,7 +78978,7 @@
         {
           "id": "qyqLjeu8Hng",
           "title": "영어 리스닝  3000시간의 법칙",
-          "views": 79,
+          "views": 81,
           "date": "2026-01-13T10:40:26Z",
           "category": "programming",
           "tags": [
@@ -78773,14 +79325,14 @@
         {
           "id": "BQ4wab0UtLg",
           "title": "From Louvain to Leiden",
-          "views": 313,
+          "views": 315,
           "date": "2026-04-26T15:40:42Z",
           "category": "development"
         },
         {
           "id": "sSIDBOrX_Ig",
           "title": "The Architecture of KataGo",
-          "views": 164,
+          "views": 171,
           "date": "2026-09-10T23:00:14Z",
           "category": "development"
         },
@@ -78801,7 +79353,7 @@
         {
           "id": "LackTxguXFg",
           "title": "The Programmer's Guide to Essential RFCs",
-          "views": 116,
+          "views": 119,
           "date": "2026-04-10T16:29:16Z",
           "category": "development"
         },
@@ -78850,7 +79402,7 @@
         {
           "id": "7dsz_yUpvqM",
           "title": "The Joy of Cryptography",
-          "views": 66,
+          "views": 67,
           "date": "2026-07-27T23:00:13Z",
           "category": "security"
         },
@@ -78864,8 +79416,15 @@
         {
           "id": "_LrmdP64y6A",
           "title": "The Pomology Field Guide",
-          "views": 61,
+          "views": 63,
           "date": "2026-03-19T22:13:16Z",
+          "category": "finance"
+        },
+        {
+          "id": "yZLe26ZkBT4",
+          "title": "SOMA: Unifying Parametric Human Body Models",
+          "views": 58,
+          "date": "2026-08-02T23:00:39Z",
           "category": "finance"
         },
         {
@@ -78876,11 +79435,11 @@
           "category": "development"
         },
         {
-          "id": "yZLe26ZkBT4",
-          "title": "SOMA: Unifying Parametric Human Body Models",
-          "views": 56,
-          "date": "2026-08-02T23:00:39Z",
-          "category": "finance"
+          "id": "NuAqkcx6u-U",
+          "title": "SpaceWasm: Executing WebAssembly in deep space environments",
+          "views": 54,
+          "date": "2026-08-18T23:00:13Z",
+          "category": "development"
         },
         {
           "id": "hsdOBMOGrDc",
@@ -78899,16 +79458,9 @@
         {
           "id": "P-QVC5lOMbU",
           "title": "The Architecture of Insurance Pricing",
-          "views": 51,
+          "views": 52,
           "date": "2026-06-03T11:00:02Z",
           "category": "finance"
-        },
-        {
-          "id": "NuAqkcx6u-U",
-          "title": "SpaceWasm: Executing WebAssembly in deep space environments",
-          "views": 51,
-          "date": "2026-08-18T23:00:13Z",
-          "category": "development"
         },
         {
           "id": "7ygjuzLkdTE",
@@ -78934,7 +79486,7 @@
         {
           "id": "Ab6T48OMVVk",
           "title": "Frontier AI Engineering Playbook",
-          "views": 45,
+          "views": 46,
           "date": "2026-11-18T00:00:16Z",
           "category": "development"
         },
@@ -79074,7 +79626,7 @@
         {
           "id": "oy3TyFA7Rzk",
           "title": "The Zero Cost Kubernetes Playbook",
-          "views": 22,
+          "views": 23,
           "date": "2026-11-22T00:00:21Z",
           "category": "kubernetes"
         },
@@ -79135,6 +79687,13 @@
           "category": "development"
         },
         {
+          "id": "Qv42tUxottQ",
+          "title": "The 2026 Autonomous Trading Blueprint",
+          "views": 18,
+          "date": "2026-12-01T00:00:17Z",
+          "category": "finance"
+        },
+        {
           "id": "ue0m0p5b41w",
           "title": "The Architecture of Al Compute",
           "views": 18,
@@ -79163,13 +79722,6 @@
           "category": "finance"
         },
         {
-          "id": "Qv42tUxottQ",
-          "title": "The 2026 Autonomous Trading Blueprint",
-          "views": 17,
-          "date": "2026-12-01T00:00:17Z",
-          "category": "finance"
-        },
-        {
           "id": "lEzp0tdrfFc",
           "title": "Kimi K3 Infrastructure Economics",
           "views": 17,
@@ -79177,17 +79729,17 @@
           "category": "finance"
         },
         {
+          "id": "cgSO0G8annc",
+          "title": "The Modern Strategic Ledger",
+          "views": 16,
+          "date": "2026-11-29T00:00:27Z",
+          "category": "finance"
+        },
+        {
           "id": "SRwWBbsaQH4",
           "title": "Nationwide Data Coverage & Auto-Filing Feasibility",
           "views": 16,
           "date": "2026-05-13T07:23:27Z",
-          "category": "finance"
-        },
-        {
-          "id": "cgSO0G8annc",
-          "title": "The Modern Strategic Ledger",
-          "views": 15,
-          "date": "2026-11-29T00:00:27Z",
           "category": "finance"
         },
         {
@@ -79207,7 +79759,7 @@
         {
           "id": "r_ZsUIfLLEY",
           "title": "2026 Cloud Economics Playbook",
-          "views": 11,
+          "views": 12,
           "date": "2026-11-23T00:00:14Z",
           "category": "finance"
         },
@@ -79284,7 +79836,7 @@
         {
           "id": "_JvTqI4YFeE",
           "title": "The Architecture of Decumulation",
-          "views": 3,
+          "views": 4,
           "date": "2026-12-08T00:00:00Z",
           "category": "finance"
         },
@@ -79323,7 +79875,7 @@
         {
           "id": "wz7yECSYIh4",
           "title": "Go vs. Rust: The Architectural Decision Guide",
-          "views": 117,
+          "views": 119,
           "date": "2026-12-02T00:00:29Z",
           "category": "development"
         },
@@ -79344,7 +79896,7 @@
         {
           "id": "xiznZqZX3yw",
           "title": "The Advanced Go Mindset",
-          "views": 93,
+          "views": 94,
           "date": "2026-11-26T00:00:13Z",
           "category": "development"
         },
@@ -79379,7 +79931,7 @@
         {
           "id": "wvErp3B-75E",
           "title": "Amp Orbs: The Architectural Blueprint",
-          "views": 68,
+          "views": 69,
           "date": "2026-11-08T00:00:21Z",
           "category": "kubernetes"
         },
@@ -79391,6 +79943,13 @@
           "category": "kubernetes"
         },
         {
+          "id": "ckSKHTb-wqw",
+          "title": "Architecting for Speed",
+          "views": 66,
+          "date": "2026-11-05T00:00:01Z",
+          "category": "development"
+        },
+        {
           "id": "y31idN_ZC0Q",
           "title": "Transitioning to Go",
           "views": 65,
@@ -79398,16 +79957,9 @@
           "category": "development"
         },
         {
-          "id": "ckSKHTb-wqw",
-          "title": "Architecting for Speed",
-          "views": 65,
-          "date": "2026-11-05T00:00:01Z",
-          "category": "development"
-        },
-        {
           "id": "w03Swz2xkOY",
           "title": "The Passwordless Future",
-          "views": 63,
+          "views": 64,
           "date": "2026-11-11T00:00:16Z",
           "category": "security"
         },
@@ -79477,7 +80029,7 @@
         {
           "id": "QzYWD2scWcc",
           "title": "Infrastructure Governance in 2027",
-          "views": 27,
+          "views": 28,
           "date": "2026-12-06T00:00:33Z",
           "category": "kubernetes"
         },
@@ -79498,7 +80050,7 @@
         {
           "id": "HNZ_A1B_kTg",
           "title": "Architecting Reliable Asynchronous Microservice",
-          "views": 18,
+          "views": 19,
           "date": "2026-11-16T00:00:19Z",
           "category": "development"
         },
@@ -79519,7 +80071,7 @@
         {
           "id": "ykfg8IbeMIk",
           "title": "The Architecture of Identity",
-          "views": 15,
+          "views": 16,
           "date": "2026-11-28T00:00:16Z",
           "category": "security"
         },
@@ -79540,7 +80092,7 @@
         {
           "id": "r_ZsUIfLLEY",
           "title": "2026 Cloud Economics Playbook",
-          "views": 11,
+          "views": 12,
           "date": "2026-11-23T00:00:14Z",
           "category": "finance"
         },
@@ -79565,21 +80117,21 @@
         {
           "id": "BzvpasWYESU",
           "title": "The LLM Wiki Paradigm",
-          "views": 3017,
+          "views": 3018,
           "date": "2026-04-09T22:17:25Z",
           "category": "development"
         },
         {
           "id": "TEGFwsAcxK8",
           "title": "Agent Skills for Flutter",
-          "views": 1461,
+          "views": 1475,
           "date": "2026-04-10T13:02:35Z",
           "category": "development"
         },
         {
           "id": "JeqaHMmSh1s",
           "title": "The Complete Guide to Building Skills for Claude",
-          "views": 745,
+          "views": 746,
           "date": "2026-02-28T05:29:43Z",
           "category": "development"
         },
@@ -79628,7 +80180,7 @@
         {
           "id": "T-NdEF6btbg",
           "title": "The Open Market of Al Coding",
-          "views": 98,
+          "views": 99,
           "date": "2026-04-05T12:38:23Z",
           "category": "development"
         },
@@ -79663,7 +80215,7 @@
         {
           "id": "quD4pyCwKB4",
           "title": "Enterprise Infrastructure as Code for Al Agents",
-          "views": 69,
+          "views": 70,
           "date": "2026-04-25T17:46:48Z",
           "category": "kubernetes"
         },
@@ -79891,21 +80443,21 @@
         {
           "id": "_bFOZ51Q55Y",
           "title": "Burn: The Rust Deep Learning Framework",
-          "views": 2129,
+          "views": 2131,
           "date": "2026-05-09T02:40:33Z",
           "category": "development"
         },
         {
           "id": "joYJ6rPN3UI",
           "title": "Burn: The Rust Deep Learning Framework",
-          "views": 1494,
+          "views": 1504,
           "date": "2026-02-13T15:08:23Z",
           "category": "development"
         },
         {
           "id": "ooFl27dIomY",
           "title": "Rust for C#/NET Developers",
-          "views": 1368,
+          "views": 1418,
           "date": "2026-10-07T22:46:56Z",
           "category": "development"
         },
@@ -79926,7 +80478,7 @@
         {
           "id": "kQc99Io3pCo",
           "title": "HelixDB: The Unified Graph-Vector Database",
-          "views": 482,
+          "views": 494,
           "date": "2026-02-14T22:47:13Z",
           "category": "development"
         },
@@ -79954,14 +80506,14 @@
         {
           "id": "B81dHVYOYJA",
           "title": "Inside the Typst Compiler Engine",
-          "views": 240,
+          "views": 243,
           "date": "2026-05-11T00:02:22Z",
           "category": "development"
         },
         {
           "id": "gPnrk5TNKWg",
           "title": "The Rust Robotics Paradigm",
-          "views": 234,
+          "views": 239,
           "date": "2026-06-27T23:00:21Z",
           "category": "development"
         },
@@ -79975,7 +80527,7 @@
         {
           "id": "mizmm0BAH2w",
           "title": "Rust 1.100.0: The Milestone Release",
-          "views": 207,
+          "views": 211,
           "date": "2026-11-14T00:00:17Z",
           "category": "development"
         },
@@ -79987,23 +80539,23 @@
           "category": "development"
         },
         {
-          "id": "8PaVKQoDReY",
-          "title": "Candle: A Minimalist Framework for Serverless ML Inference",
-          "views": 182,
-          "date": "2026-05-09T22:08:03Z",
+          "id": "htpvlYnX77w",
+          "title": "Mastering Machine Learning in Rust",
+          "views": 183,
+          "date": "2026-05-19T06:00:38Z",
           "category": "development"
         },
         {
-          "id": "htpvlYnX77w",
-          "title": "Mastering Machine Learning in Rust",
-          "views": 180,
-          "date": "2026-05-19T06:00:38Z",
+          "id": "8PaVKQoDReY",
+          "title": "Candle: A Minimalist Framework for Serverless ML Inference",
+          "views": 183,
+          "date": "2026-05-09T22:08:03Z",
           "category": "development"
         },
         {
           "id": "RDa6WtZmW8E",
           "title": "Mastering Serde in Rust ",
-          "views": 174,
+          "views": 176,
           "date": "2026-01-29T05:20:28Z",
           "category": "development"
         },
@@ -80017,14 +80569,14 @@
         {
           "id": "fWuJSwkdH6I",
           "title": "Quinn: A Pure-Rust QUIC Protocol Implementation",
-          "views": 166,
+          "views": 168,
           "date": "2026-06-09T23:00:25Z",
           "category": "development"
         },
         {
           "id": "vep9hSKc9I0",
           "title": "Dial9 Demo - Deep Observability in Async Rust",
-          "views": 159,
+          "views": 160,
           "date": "2026-03-22T10:40:21Z",
           "category": "development"
         },
@@ -80052,8 +80604,15 @@
         {
           "id": "DwAOCljoNoc",
           "title": "Hyper: The Foundation of Fast HTTP in Rust",
-          "views": 125,
+          "views": 126,
           "date": "2026-05-02T18:35:37Z",
+          "category": "development"
+        },
+        {
+          "id": "wz7yECSYIh4",
+          "title": "Go vs. Rust: The Architectural Decision Guide",
+          "views": 119,
+          "date": "2026-12-02T00:00:29Z",
           "category": "development"
         },
         {
@@ -80061,13 +80620,6 @@
           "title": "The Future of Al Programming:  2031 Strategic Outlook",
           "views": 118,
           "date": "2026-02-09T13:26:58Z",
-          "category": "development"
-        },
-        {
-          "id": "wz7yECSYIh4",
-          "title": "Go vs. Rust: The Architectural Decision Guide",
-          "views": 117,
-          "date": "2026-12-02T00:00:29Z",
           "category": "development"
         },
         {
@@ -80122,7 +80674,7 @@
         {
           "id": "WdK7PED1ug8",
           "title": "A Guide to Rust Smart Pointers",
-          "views": 86,
+          "views": 87,
           "date": "2026-02-26T09:38:48Z",
           "category": "development"
         },
@@ -80204,6 +80756,13 @@
           "category": "development"
         },
         {
+          "id": "o0L15bEJvn4",
+          "title": "Native Shell (NSH): Architecture, Performance & Reactivity",
+          "views": 69,
+          "date": "2026-12-09T00:00:34Z",
+          "category": "development"
+        },
+        {
           "id": "cJl2cchaHL8",
           "title": "pastel-hn",
           "views": 66,
@@ -80274,6 +80833,13 @@
           "category": "development"
         },
         {
+          "id": "NuAqkcx6u-U",
+          "title": "SpaceWasm: Executing WebAssembly in deep space environments",
+          "views": 54,
+          "date": "2026-08-18T23:00:13Z",
+          "category": "development"
+        },
+        {
           "id": "Qv9X3ZY474U",
           "title": "Architectural Evolution of a Vision Tool",
           "views": 53,
@@ -80285,13 +80851,6 @@
           "title": "Architectural Principles of Fearless Concurrency",
           "views": 52,
           "date": "2026-03-28T22:00:43Z",
-          "category": "development"
-        },
-        {
-          "id": "NuAqkcx6u-U",
-          "title": "SpaceWasm: Executing WebAssembly in deep space environments",
-          "views": 51,
-          "date": "2026-08-18T23:00:13Z",
           "category": "development"
         },
         {
@@ -80311,7 +80870,7 @@
         {
           "id": "Ab6T48OMVVk",
           "title": "Frontier AI Engineering Playbook",
-          "views": 45,
+          "views": 46,
           "date": "2026-11-18T00:00:16Z",
           "category": "development"
         },
@@ -80400,6 +80959,13 @@
           "category": "development"
         },
         {
+          "id": "TieF7B7Eakc",
+          "title": "Jiff vs Chrono in Rust",
+          "views": 30,
+          "date": "2026-11-20T00:00:11Z",
+          "category": "development"
+        },
+        {
           "id": "QJORdrOMpQo",
           "title": "The Mathematics of Invisible Intersections",
           "views": 30,
@@ -80432,13 +80998,6 @@
           "title": "Mastering Rust Error Handling",
           "views": 28,
           "date": "2026-02-06T12:28:35Z",
-          "category": "development"
-        },
-        {
-          "id": "TieF7B7Eakc",
-          "title": "Jiff vs Chrono in Rust",
-          "views": 27,
-          "date": "2026-11-20T00:00:11Z",
           "category": "development"
         },
         {
@@ -80540,6 +81099,13 @@
           "category": "development"
         },
         {
+          "id": "WxkqLrF4KXU",
+          "title": "Rust, Post-Quantum Cryptography",
+          "views": 11,
+          "date": "2026-12-10T00:00:14Z",
+          "category": "development"
+        },
+        {
           "id": "o3ba6XdMQA0",
           "title": "Architecture Blueprint: tn-svs",
           "views": 10,
@@ -80568,17 +81134,17 @@
           "category": "development"
         },
         {
+          "id": "dhAiZW-Umds",
+          "title": "RVolP Architecture & Implementation",
+          "views": 8,
+          "date": "2026-12-05T00:00:34Z",
+          "category": "development"
+        },
+        {
           "id": "AbCc2yfz2uw",
           "title": "RB Simulation Architecture",
           "views": 8,
           "date": "2026-06-30T22:01:56Z",
-          "category": "development"
-        },
-        {
-          "id": "dhAiZW-Umds",
-          "title": "RVolP Architecture & Implementation",
-          "views": 7,
-          "date": "2026-12-05T00:00:34Z",
           "category": "development"
         }
       ]
@@ -80643,7 +81209,7 @@
         {
           "id": "nBg53bAuc9A",
           "title": "Zero-Trust Database Credentials in Kubernetes",
-          "views": 42,
+          "views": 43,
           "date": "2026-09-02T23:00:23Z",
           "category": "kubernetes"
         },
@@ -80727,7 +81293,7 @@
         {
           "id": "r_ZsUIfLLEY",
           "title": "2026 Cloud Economics Playbook",
-          "views": 11,
+          "views": 12,
           "date": "2026-11-23T00:00:14Z",
           "category": "finance"
         },
@@ -80751,21 +81317,21 @@
         {
           "id": "TEGFwsAcxK8",
           "title": "Agent Skills for Flutter",
-          "views": 1461,
+          "views": 1475,
           "date": "2026-04-10T13:02:35Z",
           "category": "development"
         },
         {
           "id": "jOw6d5zH658",
           "title": "Engineering Al Agent Mastery with Waza",
-          "views": 590,
+          "views": 592,
           "date": "2026-05-09T14:32:47Z",
           "category": "development"
         },
         {
           "id": "MFiVlaMYmwM",
           "title": "Microsoft Agent Governance Toolkit",
-          "views": 385,
+          "views": 386,
           "date": "2026-05-23T04:44:12Z",
           "category": "security"
         },
@@ -80786,7 +81352,7 @@
         {
           "id": "6PnRBvLiQCs",
           "title": "Agent Mode in DuckDB v2.0",
-          "views": 105,
+          "views": 107,
           "date": "2026-10-21T23:00:36Z",
           "category": "development"
         },
@@ -80807,7 +81373,7 @@
         {
           "id": "quD4pyCwKB4",
           "title": "Enterprise Infrastructure as Code for Al Agents",
-          "views": 69,
+          "views": 70,
           "date": "2026-04-25T17:46:48Z",
           "category": "kubernetes"
         },
@@ -80904,6 +81470,79 @@
           "views": 28,
           "date": "2026-03-08T22:36:56Z",
           "category": "security"
+        }
+      ]
+    },
+    {
+      "tag": "aws",
+      "categories": [
+        "kubernetes",
+        "development",
+        "security"
+      ],
+      "videos": [
+        {
+          "id": "sZRIbxwHSCo",
+          "title": "Engineering High-Performance Distributed Systems with Rust and AWS",
+          "views": 36,
+          "date": "2026-06-10T23:45:04Z",
+          "category": "kubernetes"
+        },
+        {
+          "id": "NCL_9PdUCc8",
+          "title": "Deploying and Operating ClickHouse on AWS EKS",
+          "views": 35,
+          "date": "2026-08-19T23:00:35Z",
+          "category": "kubernetes"
+        },
+        {
+          "id": "PMgUhFxrjPc",
+          "title": "The Cloud Rosetta Stone",
+          "views": 26,
+          "date": "2026-04-18T15:16:01Z",
+          "category": "kubernetes"
+        },
+        {
+          "id": "JrCT7Xu-aGU",
+          "title": "Architecting Enterprise Secret Management in Rust",
+          "views": 22,
+          "date": "2026-06-25T23:00:26Z",
+          "category": "kubernetes"
+        },
+        {
+          "id": "78Sm363xiIw",
+          "title": "AWS Database Selection Blueprint",
+          "views": 17,
+          "date": "2026-06-12T23:00:29Z",
+          "category": "kubernetes"
+        },
+        {
+          "id": "RLlEbcXO6k8",
+          "title": "Migrating Workloads from AWS to Azure",
+          "views": 16,
+          "date": "2026-03-22T22:39:06Z",
+          "category": "kubernetes"
+        },
+        {
+          "id": "hs7CiLpLgnY",
+          "title": "Deploying Istio Service Mesh on AWS",
+          "views": 9,
+          "date": "2026-07-23T23:00:27Z",
+          "category": "kubernetes"
+        },
+        {
+          "id": "Hwa2vM9c2Xc",
+          "title": "Architecting Ephemeral Access",
+          "views": 6,
+          "date": "2026-06-29T23:00:17Z",
+          "category": "security"
+        },
+        {
+          "id": "wQz-f42wIKE",
+          "title": "AWS vs Azure Cloud Messaging Blueprint",
+          "views": 2,
+          "date": "2026-12-11T00:00:16Z",
+          "category": "development"
         }
       ]
     },
@@ -81019,6 +81658,86 @@
       ]
     },
     {
+      "tag": "azure",
+      "categories": [
+        "kubernetes",
+        "development",
+        "security"
+      ],
+      "videos": [
+        {
+          "id": "mGMaqTvWrCc",
+          "title": "Building an End-to-End MLOps Pipeline",
+          "views": 67,
+          "date": "2026-04-14T23:21:34Z",
+          "category": "kubernetes"
+        },
+        {
+          "id": "o9x4daXS4Rk",
+          "title": "Azure Linux 4.0 and the Al-Native Cloud Era",
+          "views": 44,
+          "date": "2026-07-05T23:00:06Z",
+          "category": "kubernetes"
+        },
+        {
+          "id": "PMgUhFxrjPc",
+          "title": "The Cloud Rosetta Stone",
+          "views": 26,
+          "date": "2026-04-18T15:16:01Z",
+          "category": "kubernetes"
+        },
+        {
+          "id": "eaPXjvB194w",
+          "title": "Architecting Cost Efficiency for Al Workloads",
+          "views": 25,
+          "date": "2026-04-26T01:05:16Z",
+          "category": "kubernetes"
+        },
+        {
+          "id": "_NXyqfM6TXg",
+          "title": "Azure Sentinel & M365 Defender",
+          "views": 22,
+          "date": "2026-04-28T07:22:44Z",
+          "category": "security"
+        },
+        {
+          "id": "R2zktRqz81U",
+          "title": "A Blueprint for Secure Azure Authentication in Go",
+          "views": 20,
+          "date": "2026-01-13T00:32:55Z",
+          "category": "kubernetes"
+        },
+        {
+          "id": "RLlEbcXO6k8",
+          "title": "Migrating Workloads from AWS to Azure",
+          "views": 16,
+          "date": "2026-03-22T22:39:06Z",
+          "category": "kubernetes"
+        },
+        {
+          "id": "tcrNdx1yH_E",
+          "title": "Continuous Flow",
+          "views": 15,
+          "date": "2026-03-22T14:47:34Z",
+          "category": "kubernetes"
+        },
+        {
+          "id": "fMjflPvjaJ8",
+          "title": "Azure Enterprise Edge Lab",
+          "views": 9,
+          "date": "2026-03-31T07:48:06Z",
+          "category": "kubernetes"
+        },
+        {
+          "id": "wQz-f42wIKE",
+          "title": "AWS vs Azure Cloud Messaging Blueprint",
+          "views": 2,
+          "date": "2026-12-11T00:00:16Z",
+          "category": "development"
+        }
+      ]
+    },
+    {
       "tag": "shift left",
       "categories": [
         "kubernetes",
@@ -81095,7 +81814,7 @@
         {
           "id": "ykfg8IbeMIk",
           "title": "The Architecture of Identity",
-          "views": 15,
+          "views": 16,
           "date": "2026-11-28T00:00:16Z",
           "category": "security"
         }
@@ -81111,14 +81830,14 @@
         {
           "id": "gPnrk5TNKWg",
           "title": "The Rust Robotics Paradigm",
-          "views": 234,
+          "views": 239,
           "date": "2026-06-27T23:00:21Z",
           "category": "development"
         },
         {
           "id": "yZLe26ZkBT4",
           "title": "SOMA: Unifying Parametric Human Body Models",
-          "views": 56,
+          "views": 58,
           "date": "2026-08-02T23:00:39Z",
           "category": "finance"
         },
@@ -81171,66 +81890,6 @@
           "title": "The 2026 State of Al Agents",
           "views": 4,
           "date": "2026-01-08T09:41:38Z",
-          "category": "development"
-        }
-      ]
-    },
-    {
-      "tag": "levy",
-      "categories": [
-        "finance",
-        "development"
-      ],
-      "videos": [
-        {
-          "id": "n9Ebc-0E478",
-          "title": "Building the Multimodal Al Lakehouse",
-          "views": 26,
-          "date": "2026-05-14T12:06:25Z",
-          "category": "development"
-        },
-        {
-          "id": "SRwWBbsaQH4",
-          "title": "Nationwide Data Coverage & Auto-Filing Feasibility",
-          "views": 16,
-          "date": "2026-05-13T07:23:27Z",
-          "category": "finance"
-        },
-        {
-          "id": "i2YEYgVx0AA",
-          "title": "Integrating LanceDB & Defining Data Engine Roles",
-          "views": 15,
-          "date": "2026-05-15T12:08:04Z",
-          "category": "development"
-        }
-      ]
-    },
-    {
-      "tag": "notebooklm",
-      "categories": [
-        "finance",
-        "development"
-      ],
-      "videos": [
-        {
-          "id": "Wa0EHhhKV8Q",
-          "title": "Architecting Action: 10 NotebookLM Prompts",
-          "views": 225,
-          "date": "2026-02-27T12:49:18Z",
-          "category": "development"
-        },
-        {
-          "id": "tPDFgVAp4c4",
-          "title": "Breakout Stars and Dominant Titans",
-          "views": 48,
-          "date": "2025-12-26T10:48:59Z",
-          "category": "finance"
-        },
-        {
-          "id": "IF5sNQH-01c",
-          "title": "NotebookLM's Intelligence Flow",
-          "views": 48,
-          "date": "2025-12-28T08:31:48Z",
           "category": "development"
         }
       ]

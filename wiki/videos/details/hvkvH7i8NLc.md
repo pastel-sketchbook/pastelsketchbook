@@ -34,7 +34,7 @@ This structural guide for engineering leaders walks from Custom Resource Definit
 - [Kubernetes Auto-Scaling Strategies](https://youtu.be/y3WwL48DLYw) — Kubernetes · 30 views · Feb 23, 2026 · [Details](y3WwL48DLYw.md) (shared: `kubernetes` · `resource` · `stateful`)
 - [Mastering StatefulSet Updates](https://youtu.be/xPCR3ofxqsg) — Kubernetes · 9 views · Nov 26, 2026 · [Details](xPCR3ofxqsg.md) (shared: `kubernetes operators` · `kubernetes` · `operators`)
 - [Orchestrating Distributed Al on Kubernetes](https://youtu.be/W_rZivDmMRY) — Kubernetes · 21 views · Jul 30, 2026 · [Details](W_rZivDmMRY.md) (shared: `kubernetes` · `custom` · `resources`)
-- [Zero-Trust Database Credentials in Kubernetes](https://youtu.be/nBg53bAuc9A) — Kubernetes · 42 views · Sep 2, 2026 · [Details](nBg53bAuc9A.md) (shared: `kubernetes` · `pattern` · `workload`)
+- [Zero-Trust Database Credentials in Kubernetes](https://youtu.be/nBg53bAuc9A) — Kubernetes · 43 views · Sep 2, 2026 · [Details](nBg53bAuc9A.md) (shared: `kubernetes` · `pattern` · `workload`)
 - [Seamless GitOps on Azure](https://youtu.be/9ga0NT3ZohQ) — Kubernetes · 22 views · May 22, 2026 · [Details](9ga0NT3ZohQ.md) (shared: `kubernetes` · `workload` · `automation`)
 
 ---

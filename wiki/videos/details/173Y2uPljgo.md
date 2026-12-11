@@ -31,7 +31,7 @@ This blueprint dissects the internal architecture of NestJS, showing how a metad
 
 ## Related Videos
 
-- [Architecting Network Layers with Dio](https://youtu.be/BhzeYd4aqOQ) — Development · 27 views · May 16, 2026 · [Details](BhzeYd4aqOQ.md) (shared: `request` · `pipeline` · `http`)
+- [Architecting Network Layers with Dio](https://youtu.be/BhzeYd4aqOQ) — Development · 28 views · May 16, 2026 · [Details](BhzeYd4aqOQ.md) (shared: `request` · `pipeline` · `http`)
 - [The Pragmatic Go Developer](https://youtu.be/oxNF_GNuWpE) — Development · 45 views · Mar 10, 2026 · [Details](oxNF_GNuWpE.md) (shared: `dependency` · `http` · `context`)
 - [Design Patterns in Go](https://youtu.be/DazzkNtnzec) — Development · 120 views · Feb 24, 2026 · [Details](DazzkNtnzec.md) (shared: `decorators` · `dependency` · `injection`)
 - [Cross-Runtime Development with Rust and napi-rs](https://youtu.be/97zSu6wYF5w) — Development · 96 views · Jul 10, 2026 · [Details](97zSu6wYF5w.md) (shared: `module` · `pipeline` · `hybrid`)

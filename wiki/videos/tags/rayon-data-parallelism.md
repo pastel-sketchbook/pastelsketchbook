@@ -2,7 +2,7 @@
 type: tag
 tags: [rayon-data-parallelism]
 sources: 2
-updated: 2026-12-08
+updated: 2026-12-11
 ---
 
 # rayon data parallelism
@@ -15,4 +15,4 @@ Videos connected by the topic `rayon data parallelism`.
 - [Architectural Principles of Fearless Concurrency](https://youtu.be/F59lTcC6xJ0) — Development · 52 views · Mar 28, 2026 · [Details](../details/F59lTcC6xJ0.md)
 
 ---
-*Auto-generated on Dec 8, 2026. Back to [topic index](index.md).*
+*Auto-generated on Dec 11, 2026. Back to [topic index](index.md).*

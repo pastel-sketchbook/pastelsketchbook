@@ -2,7 +2,7 @@
 type: tag
 tags: [revsets]
 sources: 2
-updated: 2026-12-08
+updated: 2026-12-11
 ---
 
 # revsets
@@ -11,8 +11,8 @@ Videos connected by the topic `revsets`.
 
 ## Videos
 
-- [Jujutsu (jj) for Git-compatible Workflow](https://youtu.be/TmlqoKqMD2Y) — Development · 435 views · Feb 5, 2026 · [Details](../details/TmlqoKqMD2Y.md)
+- [Jujutsu (jj) for Git-compatible Workflow](https://youtu.be/TmlqoKqMD2Y) — Development · 438 views · Feb 5, 2026 · [Details](../details/TmlqoKqMD2Y.md)
 - [Jujutsu (jj):  An Introduction of its Paradigm Shift](https://youtu.be/5st-kLcNrE8) — Development · 128 views · Feb 5, 2026 · [Details](../details/5st-kLcNrE8.md)
 
 ---
-*Auto-generated on Dec 8, 2026. Back to [topic index](index.md).*
+*Auto-generated on Dec 11, 2026. Back to [topic index](index.md).*

@@ -38,7 +38,7 @@ The OpenTofu/Terraform split has moved from a licensing argument to a structural
 
 ## Related Videos
 
-- [Enterprise Infrastructure as Code for Al Agents](https://youtu.be/quD4pyCwKB4) — Kubernetes · 69 views · Apr 25, 2026 · [Details](quD4pyCwKB4.md) (shared: `opentofu` · `terraform` · `infrastructure`)
+- [Enterprise Infrastructure as Code for Al Agents](https://youtu.be/quD4pyCwKB4) — Kubernetes · 70 views · Apr 25, 2026 · [Details](quD4pyCwKB4.md) (shared: `opentofu` · `terraform` · `infrastructure`)
 - [Modern Hybrid Identity ](https://youtu.be/nJ10P-fRqZQ) — Kubernetes · 8 views · Mar 17, 2026 · [Details](nJ10P-fRqZQ.md) (shared: `terraform` · `migration` · `code`)
 - [Azure Enterprise Edge Lab](https://youtu.be/fMjflPvjaJ8) — Kubernetes · 9 views · Mar 31, 2026 · [Details](fMjflPvjaJ8.md) (shared: `infrastructure` · `sentinel` · `code`)
 - [The Internal Developer Platform Blueprint](https://youtu.be/iJnsRUJonzw) — Kubernetes · 81 views · Jul 25, 2026 · [Details](iJnsRUJonzw.md) (shared: `terraform` · `governance` · `policy`)

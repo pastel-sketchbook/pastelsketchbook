@@ -1158,3 +1158,20 @@ Exported 1 transcript files (single: _JvTqI4YFeE) to `wiki/raw/transcripts`.
 All are full-length (durationSec 1133/834/776, none < 120s → not Shorts). For each: raw transcript exported to `wiki/raw/transcripts/{id}.md` (19.1/14.7/13.8KB, well above the ~2.5KB Shorts fallback), public mirror byte-identical (`homepage/public/transcripts/{id}.md`), detail page complete (Summary, Key Takeaways, Topics Covered; `## Related Videos` auto-upserted by `generate-wiki.ts`), and placed in `books.json`. Book placement: _JvTqI4YFeE → Architect's Sketchbook Ch7 (The Architecture of Wealth, retirement-red-zone and final-five-years siblings); 1rE1YjZjoFQ → Ch6 (The Modern Delivery Flywheel, deployment and GitOps siblings); QzYWD2scWcc → Ch8 (The 2026 Architectural Standard, future/IDP-governance siblings including the Internal Developer Platform blueprint).
 Backlog check ("and backwardly"): every one of the 568 non-hidden videos now has a detail page; all but `1PH7UB24xps` (Architecting AKS Networking) have raw transcripts. That item remains the sole known gap with `NoCaptionTracks` from YouTube.
 Bundle: 568 videos, 568 with detail (Missing: 0). Showcase gates pass for all 3 (`allVideoIds` membership, category assigned, `!HIDDEN_VIDEO_IDS.has(id)`, metadata present/non-short, bundle detail present) → each `WILL APPEAR`.
+
+## [2026-12-11] ingest | Video Metadata Sync
+
+Synced 571 videos across 6 categories (korea=20, finance=68, kubernetes=120, development=325, security=29, programming=9).
+
+## [2026-12-11] ingest | Video Transcripts
+
+Exported 1 transcript files (single: wQz-f42wIKE) to `wiki/raw/transcripts`.
+
+## [2026-12-11] ingest | 3 new videos (2026-12-08..12-10) — transcripts + detail wikis, released from hidden
+
+- wQz-f42wIKE (AWS vs Azure Cloud Messaging Blueprint, development, 2026-12-11) — azure/aws/messaging/cost; released from `HIDDEN_VIDEO_IDS`.
+- WxkqLrF4KXU (Rust, Post-Quantum Cryptography, development, 2026-12-10) — post quantum/cryptography/rust/pqc; released from `HIDDEN_VIDEO_IDS`.
+- o0L15bEJvn4 (Native Shell (NSH): Architecture, Performance & Reactivity, development, 2026-12-09) — nsh/rust; released from `HIDDEN_VIDEO_IDS`.
+
+All are full-length (durationSec 492/350/804, none < 120s → not Shorts). For each: raw transcript exported to `wiki/raw/transcripts/{id}.md` (8.8/5.9/14.2KB, well above the ~2.5KB Shorts fallback), public mirror byte-identical (`homepage/public/transcripts/{id}.md`), detail page complete (Summary, Key Takeaways, Topics Covered; `## Related Videos` auto-upserted by `generate-wiki.ts`), and placed in `books.json`. Book placement: wQz-f42wIKE → Architect's Sketchbook Ch4 (The Microservices Communication Playbook, messaging/event siblings); o0L15bEJvn4 → Ch11 (The Frontend & Desktop Shell Architecture, SolidJS/desktop-shell siblings); WxkqLrF4KXU → Internals Companion Ch16 (Cryptography Engineering, crypto/NIST siblings).
+Bundle: 571 videos, 571 with detail (Missing: 0). Showcase gates pass for all 3 (`allVideoIds` membership, category assigned, `!HIDDEN_VIDEO_IDS.has(id)`, metadata present/non-short, bundle detail present) → each `WILL APPEAR`. Backlog remains clean: every non-hidden video has a detail page, and only `1PH7UB24xps` still lacks a transcript due to `NoCaptionTracks`.

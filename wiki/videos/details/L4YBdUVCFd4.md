@@ -32,10 +32,10 @@ A technical blueprint for migrating a SolidJS 1.x application to the `2.0.0-beta
 ## Related Videos
 
 - [The Road to SolidJS 2.0](https://youtu.be/00kCzR10M1w) — Development · 469 views · Mar 3, 2026 · [Details](00kCzR10M1w.md) (shared: `signals` · `batching` · `reactivity`)
+- [Native Shell (NSH): Architecture, Performance & Reactivity](https://youtu.be/o0L15bEJvn4) — Development · 69 views · Dec 8, 2026 · [Details](o0L15bEJvn4.md) (shared: `solidjs` · `batching` · `reactivity`)
 - [The Echo Web Framework](https://youtu.be/QOYXBkMcnYk) — Development · 52 views · May 3, 2026 · [Details](QOYXBkMcnYk.md) (shared: `migration` · `lifecycle`)
-- [The Universal Engine for LLM Inference](https://youtu.be/OKXt-PJUuzE) — Development · 100 views · Jun 21, 2026 · [Details](OKXt-PJUuzE.md) (shared: `batching` · `compute`)
+- [The Universal Engine for LLM Inference](https://youtu.be/OKXt-PJUuzE) — Development · 101 views · Jun 21, 2026 · [Details](OKXt-PJUuzE.md) (shared: `batching` · `compute`)
 - [Architecting Modern JavaScript Modules](https://youtu.be/Fqokr0P2_ag) — Development · 25 views · May 25, 2026 · [Details](Fqokr0P2_ag.md) (shared: `migration` · `loading`)
-- [Pushing the Boundary of Server Applications with Rust](https://youtu.be/O8yq5uB2hXY) — Development · 216 views · Oct 2, 2026 · [Details](O8yq5uB2hXY.md) (shared: `signals` · `reactivity`)
 
 ---
 *Auto-generated on Jun 2, 2026. Back to [development](../development.md) · [index](../index.md).*

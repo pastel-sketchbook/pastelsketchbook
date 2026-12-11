@@ -2,7 +2,7 @@
 type: tag
 tags: [domain-driven-design]
 sources: 2
-updated: 2026-12-08
+updated: 2026-12-11
 ---
 
 # domain-driven design
@@ -11,8 +11,8 @@ Videos connected by the topic `domain-driven design`.
 
 ## Videos
 
-- [The Repository Pattern](https://youtu.be/cWozmWrqnxs) — Development · 878 views · Feb 13, 2026 · [Details](../details/cWozmWrqnxs.md)
+- [The Repository Pattern](https://youtu.be/cWozmWrqnxs) — Development · 879 views · Feb 13, 2026 · [Details](../details/cWozmWrqnxs.md)
 - [The Blueprint for Al-Augmented Agile](https://youtu.be/WCqusmhtteU) — Development · 51 views · Sep 20, 2026 · [Details](../details/WCqusmhtteU.md)
 
 ---
-*Auto-generated on Dec 8, 2026. Back to [topic index](index.md).*
+*Auto-generated on Dec 11, 2026. Back to [topic index](index.md).*

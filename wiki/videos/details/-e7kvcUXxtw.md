@@ -37,7 +37,7 @@ A blueprint for embedding continuous security across the AKS application lifecyc
 
 - [The Complete Codebase Lifecycle](https://youtu.be/C6wLm6NRZW4) — Kubernetes · 6 views · Jan 14, 2026 · [Details](C6wLm6NRZW4.md) (shared: `lifecycle` · `azure` · `governance`)
 - [Seamless GitOps on Azure](https://youtu.be/9ga0NT3ZohQ) — Kubernetes · 22 views · May 22, 2026 · [Details](9ga0NT3ZohQ.md) (shared: `image` · `gitops` · `deployment`)
-- [Infrastructure Governance in 2027](https://youtu.be/QzYWD2scWcc) — Kubernetes · 27 views · Dec 5, 2026 · [Details](QzYWD2scWcc.md) (shared: `policy` · `governance` · `sentinel`)
+- [Infrastructure Governance in 2027](https://youtu.be/QzYWD2scWcc) — Kubernetes · 28 views · Dec 5, 2026 · [Details](QzYWD2scWcc.md) (shared: `policy` · `governance` · `sentinel`)
 - [Securing AI Agents in Kubernetes](https://youtu.be/3ToD8QxIQaI) — Kubernetes · 14 views · Dec 2, 2026 · [Details](3ToD8QxIQaI.md) (shared: `verification` · `cilium` · `policy`)
 - [The Codebase Lifecycle](https://youtu.be/ctKLD4d146g) — Kubernetes · 16 views · Jan 13, 2026 · [Details](ctKLD4d146g.md) (shared: `lifecycle` · `deployment`)
 

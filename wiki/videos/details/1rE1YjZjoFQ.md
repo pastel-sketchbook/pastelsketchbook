@@ -40,7 +40,7 @@ Helm packages interdependent Kubernetes manifests into one versioned chart, rend
 
 - [The 100+ Service Problem](https://youtu.be/_sxPf3tHq3s) — Kubernetes · 27 views · Jan 16, 2026 · [Details](_sxPf3tHq3s.md) (shared: `helm` · `chart` · `kubernetes`)
 - [Bridging Helm and CUE for Deterministic Value Composition](https://youtu.be/7eoxSgjwYlM) — Kubernetes · 28 views · Feb 19, 2026 · [Details](7eoxSgjwYlM.md) (shared: `helm` · `management`)
-- [K8s Services  AKS & Istio](https://youtu.be/C5HqbzLRYZ0) — Kubernetes · 91 views · Jan 10, 2026 · [Details](C5HqbzLRYZ0.md) (shared: `management` · `kubernetes`)
+- [K8s Services  AKS & Istio](https://youtu.be/C5HqbzLRYZ0) — Kubernetes · 100 views · Jan 10, 2026 · [Details](C5HqbzLRYZ0.md) (shared: `management` · `kubernetes`)
 - [Kubernetes Auto-Scaling Strategies](https://youtu.be/y3WwL48DLYw) — Kubernetes · 30 views · Feb 23, 2026 · [Details](y3WwL48DLYw.md) (shared: `management` · `kubernetes`)
 - [CUE: Navigating the Core Features](https://youtu.be/LUOX5xkSyi0) — Kubernetes · 31 views · Mar 16, 2026 · [Details](LUOX5xkSyi0.md) (shared: `management` · `validation`)
 

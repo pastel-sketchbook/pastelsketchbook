@@ -1,7 +1,7 @@
 ---
 type: index
-sources: 568
-updated: 2026-12-08
+sources: 571
+updated: 2026-12-11
 ---
 
 # Video Wiki Index
@@ -13,10 +13,10 @@ The LLM reads this index first to locate relevant pages when answering queries.
 
 | Metric | Value |
 |--------|-------|
-| Total Videos | 568 |
-| Total Views | 56.9K |
+| Total Videos | 571 |
+| Total Views | 57.3K |
 | Categories | 6 |
-| Last Updated | Dec 8, 2026 |
+| Last Updated | Dec 11, 2026 |
 
 ## Categories
 
@@ -36,7 +36,7 @@ Videos on Kubernetes, container orchestration, and cloud-native infrastructure. 
 
 ### [Development](development.md)
 
-Videos about software development, tools, workflows, and engineering practices. 322 videos, 47.9K total views.
+Videos about software development, tools, workflows, and engineering practices. 325 videos, 48.2K total views.
 
 ### [Security](security.md)
 
@@ -44,7 +44,7 @@ Videos on cybersecurity, application security, and security engineering. 29 vide
 
 ### [Programming](programming.md)
 
-Videos about programming languages, paradigms, and computer science concepts. 9 videos, 328 total views.
+Videos about programming languages, paradigms, and computer science concepts. 9 videos, 330 total views.
 
 ## Cross-Category Tags
 
@@ -59,14 +59,14 @@ Tags appearing in multiple categories (potential synthesis targets):
 | `k8s` | [Finance](finance.md), [Kubernetes](kubernetes.md), [Development](development.md) |
 | `agent` | [Kubernetes](kubernetes.md), [Development](development.md), [Security](security.md) |
 | `resilience` | [Kubernetes](kubernetes.md), [Development](development.md), [Security](security.md) |
+| `aws` | [Kubernetes](kubernetes.md), [Development](development.md), [Security](security.md) |
 | `zero trust` | [Kubernetes](kubernetes.md), [Development](development.md), [Security](security.md) |
 | `observability` | [Kubernetes](kubernetes.md), [Development](development.md), [Security](security.md) |
+| `azure` | [Kubernetes](kubernetes.md), [Development](development.md), [Security](security.md) |
 | `shift left` | [Kubernetes](kubernetes.md), [Development](development.md), [Security](security.md) |
 | `oidc` | [Kubernetes](kubernetes.md), [Development](development.md), [Security](security.md) |
 | `robotics` | [Finance](finance.md), [Development](development.md) |
 | `2026` | [Finance](finance.md), [Development](development.md) |
-| `levy` | [Finance](finance.md), [Development](development.md) |
-| `notebooklm` | [Finance](finance.md), [Development](development.md) |
 
 ---
-*Auto-generated on Dec 8, 2026. See [wiki index](../index.md).*
+*Auto-generated on Dec 11, 2026. See [wiki index](../index.md).*
