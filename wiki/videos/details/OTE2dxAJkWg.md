@@ -34,7 +34,7 @@ This talk breaks down Flutter's layout engine through the "constraints go down, 
 - [Announcing Genkit Dart](https://youtu.be/2iIi1H9V-Hg) — Development · 80 views · Mar 13, 2026 · [Details](2iIi1H9V-Hg.md) (shared: `flutter` · `framework`)
 - [Data Centric Flutter Apps](https://youtu.be/4_mBGmXA244) — Development · 32 views · Jan 9, 2026 · [Details](4_mBGmXA244.md) (shared: `flutter` · `package`)
 - [The Universal Engine for LLM Inference](https://youtu.be/OKXt-PJUuzE) — Development · 101 views · Jun 21, 2026 · [Details](OKXt-PJUuzE.md) (shared: `engine` · `constraints`)
-- [Native Shell (NSH): Architecture, Performance & Reactivity](https://youtu.be/o0L15bEJvn4) — Development · 69 views · Dec 8, 2026 · [Details](o0L15bEJvn4.md) (shared: `layout` · `engine`)
+- [Native Shell (NSH): Architecture, Performance & Reactivity](https://youtu.be/o0L15bEJvn4) — Development · 86 views · Dec 8, 2026 · [Details](o0L15bEJvn4.md) (shared: `layout` · `engine`)
 - [A Compiler, Not a Renderer](https://youtu.be/E8f87EV4k3A) — Development · 159 views · Apr 17, 2026 · [Details](E8f87EV4k3A.md) (shared: `layout`)
 
 ---

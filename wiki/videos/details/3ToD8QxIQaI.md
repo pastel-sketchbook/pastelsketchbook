@@ -36,11 +36,11 @@ This blueprint layers two boundaries around autonomous AI agents: Kata Container
 
 ## Related Videos
 
+- [OpenShell on Kubernetes: The Platform Engineer's Guide](https://youtu.be/yAc0B3OQHuA) — Kubernetes · 27 views · Dec 12, 2026 · [Details](yAc0B3OQHuA.md) (shared: `isolation` · `egress` · `policy`)
 - [Zero Trust in Kubernetes](https://youtu.be/4b-H6ZaoNUE) — Kubernetes · 52 views · Jan 17, 2026 · [Details](4b-H6ZaoNUE.md) (shared: `cilium` · `network` · `policy`)
 - [Building The Modern Cloud Virtualization Stack](https://youtu.be/NA70_k873dY) — Kubernetes · 27 views · Oct 16, 2026 · [Details](NA70_k873dY.md) (shared: `kata` · `containers` · `microvm`)
 - [Engineering The Agentic Stack](https://youtu.be/Po5zwwf3vW4) — Kubernetes · 335 views · Oct 4, 2026 · [Details](Po5zwwf3vW4.md) (shared: `kata` · `containers` · `isolation`)
 - [Securing Service-to-Service Communication in Kubernetes](https://youtu.be/A4-foXsdQiA) — Kubernetes · 24 views · Jan 14, 2026 · [Details](A4-foXsdQiA.md) (shared: `kubernetes` · `security` · `verification`)
-- [Enterprise Data Security on a Lean Startup Budget](https://youtu.be/Ad_lLIeUN2w) — Kubernetes · 14 views · Nov 16, 2026 · [Details](Ad_lLIeUN2w.md) (shared: `egress` · `policy` · `cloud`)
 
 ---
 *Auto-generated on Dec 5, 2026. Back to [kubernetes](../kubernetes.md) · [index](../index.md).*

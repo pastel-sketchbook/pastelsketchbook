@@ -30,7 +30,7 @@ This presentation explores MotherDuck's hybrid query processing architecture bas
 
 ## Related Videos
 
-- [Serverless Analytics with DuckDB & Python](https://youtu.be/ZBW6YozOu78) — Development · 112 views · Mar 14, 2026 · [Details](ZBW6YozOu78.md) (shared: `duckdb` · `query` · `serverless analytics`)
+- [Serverless Analytics with DuckDB & Python](https://youtu.be/ZBW6YozOu78) — Development · 113 views · Mar 14, 2026 · [Details](ZBW6YozOu78.md) (shared: `duckdb` · `query` · `serverless analytics`)
 - [The Data Singularity in Microsoft Fabric](https://youtu.be/u60g2nMtVi4) — Kubernetes · 22 views · Mar 13, 2026 · [Details](u60g2nMtVi4.md) (shared: `duckdb` · `analytics` · `single-node`)
 - [The 2026 Architectural Standard](https://youtu.be/WHonjixQgBY) — Kubernetes · 54 views · Jan 31, 2026 · [Details](WHonjixQgBY.md) (shared: `architecture` · `analytics`)
 - [Enterprise Data Security on a Lean Startup Budget](https://youtu.be/Ad_lLIeUN2w) — Kubernetes · 14 views · Nov 16, 2026 · [Details](Ad_lLIeUN2w.md) (shared: `hybrid` · `architecture` · `serverless`)

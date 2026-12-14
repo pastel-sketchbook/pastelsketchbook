@@ -1,7 +1,7 @@
 ---
 type: index
-sources: 571
-updated: 2026-12-11
+sources: 574
+updated: 2026-12-14
 ---
 
 # Video Wiki Index
@@ -13,10 +13,10 @@ The LLM reads this index first to locate relevant pages when answering queries.
 
 | Metric | Value |
 |--------|-------|
-| Total Videos | 571 |
-| Total Views | 57.3K |
+| Total Videos | 574 |
+| Total Views | 58.2K |
 | Categories | 6 |
-| Last Updated | Dec 11, 2026 |
+| Last Updated | Dec 13, 2026 |
 
 ## Categories
 
@@ -32,11 +32,11 @@ Videos covering personal finance, investing, and economics. 68 videos, 1.7K tota
 
 ### [Kubernetes](kubernetes.md)
 
-Videos on Kubernetes, container orchestration, and cloud-native infrastructure. 120 videos, 5.3K total views.
+Videos on Kubernetes, container orchestration, and cloud-native infrastructure. 121 videos, 5.4K total views.
 
 ### [Development](development.md)
 
-Videos about software development, tools, workflows, and engineering practices. 325 videos, 48.2K total views.
+Videos about software development, tools, workflows, and engineering practices. 327 videos, 49.0K total views.
 
 ### [Security](security.md)
 
@@ -69,4 +69,4 @@ Tags appearing in multiple categories (potential synthesis targets):
 | `2026` | [Finance](finance.md), [Development](development.md) |
 
 ---
-*Auto-generated on Dec 11, 2026. See [wiki index](../index.md).*
+*Auto-generated on Dec 13, 2026. See [wiki index](../index.md).*

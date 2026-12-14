@@ -2,7 +2,7 @@
 type: tag
 tags: [git-compatibility]
 sources: 2
-updated: 2026-12-11
+updated: 2026-12-14
 ---
 
 # git compatibility
@@ -15,4 +15,4 @@ Videos connected by the topic `git compatibility`.
 - [Jujutsu (jj):  An Introduction of its Paradigm Shift](https://youtu.be/5st-kLcNrE8) — Development · 128 views · Feb 5, 2026 · [Details](../details/5st-kLcNrE8.md)
 
 ---
-*Auto-generated on Dec 11, 2026. Back to [topic index](index.md).*
+*Auto-generated on Dec 13, 2026. Back to [topic index](index.md).*

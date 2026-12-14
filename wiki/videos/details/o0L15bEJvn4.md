@@ -39,7 +39,7 @@ Native Shell (NSH) is a Longbridge-built, Apache-2.0 framework that pairs Rust-n
 ## Related Videos
 
 - [The Burn Book App Architecture](https://youtu.be/TpyKC8_30xs) — Development · 22 views · May 23, 2026 · [Details](TpyKC8_30xs.md) (shared: `native` · `shell` · `architecture`)
-- [Migrating to SolidJS 2.0](https://youtu.be/L4YBdUVCFd4) — Development · 639 views · May 30, 2026 · [Details](L4YBdUVCFd4.md) (shared: `jsx` · `solidjs` · `reactivity`)
+- [Migrating to SolidJS 2.0](https://youtu.be/L4YBdUVCFd4) — Development · 644 views · May 30, 2026 · [Details](L4YBdUVCFd4.md) (shared: `jsx` · `solidjs` · `reactivity`)
 - [Velox: Bring Tauri to Swift](https://youtu.be/Ul0ixBpd5iM) — Development · 52 views · Jan 27, 2026 · [Details](Ul0ixBpd5iM.md) (shared: `native` · `architecture` · `rust`)
 - [The Tokio Architecture Blueprint](https://youtu.be/9HUPNhA3OrI) — Development · 75 views · May 15, 2026 · [Details](9HUPNhA3OrI.md) (shared: `architecture` · `rust` · `thread`)
 - [The Prisma Ecosystem Architecture](https://youtu.be/LnJbrb0EUaE) — Development · 17 views · May 8, 2026 · [Details](LnJbrb0EUaE.md) (shared: `architecture` · `rust` · `engine`)

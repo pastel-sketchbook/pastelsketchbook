@@ -34,7 +34,7 @@ This video presents the AI Copilot Era Equation as a framework for balancing AI 
 
 ## Related Videos
 
-- [AWS vs Azure Cloud Messaging Blueprint](https://youtu.be/wQz-f42wIKE) — Development · 2 views · Dec 10, 2026 · [Details](wQz-f42wIKE.md) (shared: `economics` · `cloud` · `cost`)
+- [AWS vs Azure Cloud Messaging Blueprint](https://youtu.be/wQz-f42wIKE) — Development · 6 views · Dec 10, 2026 · [Details](wQz-f42wIKE.md) (shared: `economics` · `cloud` · `cost`)
 - [The Open Market of Al Coding](https://youtu.be/T-NdEF6btbg) — Development · 99 views · Apr 5, 2026 · [Details](T-NdEF6btbg.md) (shared: `token` · `language` · `model`)
 - [Swift Firefly](https://youtu.be/P58Zt8A_1Mc) — Development · 113 views · Jan 24, 2026 · [Details](P58Zt8A_1Mc.md) (shared: `programming` · `language` · `architecture`)
 - [The Universal Engine for LLM Inference](https://youtu.be/OKXt-PJUuzE) — Development · 101 views · Jun 21, 2026 · [Details](OKXt-PJUuzE.md) (shared: `compute` · `model` · `architecture`)

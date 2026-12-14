@@ -39,7 +39,7 @@ This session delivers an evaluator's playbook for Rust software composition anal
 - [Architecting the AI Security Stack](https://youtu.be/bkNYrlwcVxo) — Security · 35 views · Nov 1, 2026 · [Details](bkNYrlwcVxo.md) (shared: `security` · `audit` · `pipeline`)
 - [Shannon: Autonomous Penetration Testing](https://youtu.be/JfGgWiiCTA0) — Security · 92 views · Feb 14, 2026 · [Details](JfGgWiiCTA0.md) (shared: `security` · `vulnerability`)
 - [ZAP: Getting Started with Software Security Testing](https://youtu.be/infh5ZZwvLU) — Security · 25 views · Apr 30, 2026 · [Details](infh5ZZwvLU.md) (shared: `security` · `vulnerability`)
-- [Black-Hat LLMs: The End of the 20-Year Security Balance](https://youtu.be/Zeg8zSOvoyE) — Security · 86 views · Mar 31, 2026 · [Details](Zeg8zSOvoyE.md) (shared: `security` · `vulnerability`)
+- [Black-Hat LLMs: The End of the 20-Year Security Balance](https://youtu.be/Zeg8zSOvoyE) — Security · 87 views · Mar 31, 2026 · [Details](Zeg8zSOvoyE.md) (shared: `security` · `vulnerability`)
 
 ---
 *Auto-generated on Sep 19, 2026. Back to [security](../security.md) · [index](../index.md).*

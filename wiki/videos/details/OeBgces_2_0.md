@@ -32,7 +32,7 @@ A developer's guide to the two special IPv4 addresses 127.0.0.1 and 0.0.0.0, con
 
 - [Building Dynamic Al Interfaces with GenUl](https://youtu.be/CqBZBJTAo3I) — Development · 126 views · May 31, 2026 · [Details](CqBZBJTAo3I.md) (shared: `binding` · `server`)
 - [The Hidden Architecture of Localhost](https://youtu.be/AvbeQaGFbRc) — Development · 18 views · Nov 20, 2026 · [Details](AvbeQaGFbRc.md) (shared: `loopback` · `address`)
-- [The Architecture of KataGo](https://youtu.be/sSIDBOrX_Ig) — Development · 171 views · Sep 10, 2026 · [Details](sSIDBOrX_Ig.md) (shared: `network` · `interface`)
+- [The Architecture of KataGo](https://youtu.be/sSIDBOrX_Ig) — Development · 172 views · Sep 10, 2026 · [Details](sSIDBOrX_Ig.md) (shared: `network` · `interface`)
 - [Isolating Observability in Go](https://youtu.be/xfOATs8ncLM) — Development · 19 views · Mar 12, 2026 · [Details](xfOATs8ncLM.md) (shared: `server`)
 - [The Local SOTA Engine for Your Digital Brain](https://youtu.be/j8lMpSezavQ) — Development · 63 views · Apr 13, 2026 · [Details](j8lMpSezavQ.md) (shared: `server`)
 

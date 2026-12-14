@@ -2,7 +2,7 @@
 type: tag
 tags: [kv-cache-management]
 sources: 3
-updated: 2026-12-11
+updated: 2026-12-14
 ---
 
 # kv cache management
@@ -16,4 +16,4 @@ Videos connected by the topic `kv cache management`.
 - [Architecting LLM Inference at Scale](https://youtu.be/WI8yUaPon0w) — Kubernetes · 31 views · Jul 31, 2026 · [Details](../details/WI8yUaPon0w.md)
 
 ---
-*Auto-generated on Dec 11, 2026. Back to [topic index](index.md).*
+*Auto-generated on Dec 13, 2026. Back to [topic index](index.md).*

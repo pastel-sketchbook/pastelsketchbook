@@ -39,7 +39,7 @@ RVoIP v0.5 and beyond splits a pure-Rust communications stack into three layers:
 - [Dual Core Actor Architecture](https://youtu.be/70lTdNGjhuk) — Development · 42 views · Oct 6, 2026 · [Details](70lTdNGjhuk.md) (shared: `state` · `gateway` · `escalation`)
 - [Modern Dart](https://youtu.be/JBh6rzeS-Qc) — Development · 86 views · Jan 20, 2026 · [Details](JBh6rzeS-Qc.md) (shared: `feature` · `records`)
 - [Go 1.27: Future-Proofing the Foundation](https://youtu.be/g0b4WhDKyE8) — Development · 428 views · Aug 20, 2026 · [Details](g0b4WhDKyE8.md) (shared: `state` · `machine`)
-- [Quinn: A Pure-Rust QUIC Protocol Implementation](https://youtu.be/fWuJSwkdH6I) — Development · 168 views · Jun 9, 2026 · [Details](fWuJSwkdH6I.md) (shared: `state` · `machine`)
+- [Quinn: A Pure-Rust QUIC Protocol Implementation](https://youtu.be/fWuJSwkdH6I) — Development · 171 views · Jun 9, 2026 · [Details](fWuJSwkdH6I.md) (shared: `state` · `machine`)
 - [A Desktop-First Export Strategy for SlideVoice Studio](https://youtu.be/78hLFt3_Gh4) — Development · 32 views · May 29, 2026 · [Details](78hLFt3_Gh4.md) (shared: `state` · `media`)
 
 ---

@@ -1,13 +1,13 @@
 ---
 type: index
-updated: 2026-12-11
+updated: 2026-12-14
 ---
 
 # Topic Index
 
 Auto-generated index of topics extracted from per-video detail pages.
 
-Total topics: 188
+Total topics: 189
 
 ## Topics
 
@@ -19,10 +19,10 @@ Total topics: 188
 - [zero trust](zero-trust.md) (7)
 - [change data capture](change-data-capture.md) (6)
 - [memory management](memory-management.md) (6)
+- [model context protocol](model-context-protocol.md) (6)
 - [repository pattern](repository-pattern.md) (6)
 - [dependency injection](dependency-injection.md) (5)
 - [distributed tracing](distributed-tracing.md) (5)
-- [model context protocol](model-context-protocol.md) (5)
 - [rust](rust.md) (5)
 - [tokio async runtime](tokio-async-runtime.md) (5)
 - [vector search](vector-search.md) (5)
@@ -55,6 +55,7 @@ Total topics: 188
 - [joseon dynasty](joseon-dynasty.md) (3)
 - [korean history](korean-history.md) (3)
 - [korean programming tutorial](korean-programming-tutorial.md) (3)
+- [kubernetes security](kubernetes-security.md) (3)
 - [kv cache management](kv-cache-management.md) (3)
 - [paseto tokens](paseto-tokens.md) (3)
 - [platform engineering](platform-engineering.md) (3)
@@ -72,6 +73,7 @@ Total topics: 188
 - [workload identity](workload-identity.md) (3)
 - [zero-cost abstractions](zero-cost-abstractions.md) (3)
 - [zig programming](zig-programming.md) (3)
+- [agent substrate](agent-substrate.md) (2)
 - [agentic orchestration](agentic-orchestration.md) (2)
 - [ai agents](ai-agents.md) (2)
 - [aks networking](aks-networking.md) (2)
@@ -135,7 +137,6 @@ Total topics: 188
 - [kubernetes architecture](kubernetes-architecture.md) (2)
 - [kubernetes operators](kubernetes-operators.md) (2)
 - [kubernetes orchestration](kubernetes-orchestration.md) (2)
-- [kubernetes security](kubernetes-security.md) (2)
 - [kubernetes services](kubernetes-services.md) (2)
 - [local-first search](local-first-search.md) (2)
 - [lsp](lsp.md) (2)
@@ -201,4 +202,4 @@ Total topics: 188
 - [write-ahead log](write-ahead-log.md) (2)
 
 ---
-*Auto-generated on Dec 11, 2026. Back to [videos index](../index.md).*
+*Auto-generated on Dec 13, 2026. Back to [videos index](../index.md).*

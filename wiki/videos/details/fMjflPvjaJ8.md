@@ -34,7 +34,7 @@ This video introduces the Azure Enterprise Edge Lab, a one-click deployable secu
 - [Enterprise Infrastructure as Code for Al Agents](https://youtu.be/quD4pyCwKB4) — Kubernetes · 70 views · Apr 25, 2026 · [Details](quD4pyCwKB4.md) (shared: `integration` · `infrastructure as code` · `infrastructure`)
 - [Securely Exposing AKS Applications](https://youtu.be/A7eoKD5m6Ek) — Kubernetes · 10 views · Jan 8, 2026 · [Details](A7eoKD5m6Ek.md) (shared: `azure` · `waf` · `security`)
 - [CUE: Navigating the Core Features](https://youtu.be/LUOX5xkSyi0) — Kubernetes · 31 views · Mar 16, 2026 · [Details](LUOX5xkSyi0.md) (shared: `infrastructure as code` · `infrastructure` · `code`)
-- [Infrastructure Governance in 2027](https://youtu.be/QzYWD2scWcc) — Kubernetes · 28 views · Dec 5, 2026 · [Details](QzYWD2scWcc.md) (shared: `sentinel` · `infrastructure` · `code`)
+- [Infrastructure Governance in 2027](https://youtu.be/QzYWD2scWcc) — Kubernetes · 30 views · Dec 5, 2026 · [Details](QzYWD2scWcc.md) (shared: `sentinel` · `infrastructure` · `code`)
 
 ---
 *Auto-generated on Apr 16, 2026. Back to [kubernetes](../kubernetes.md) · [index](../index.md).*

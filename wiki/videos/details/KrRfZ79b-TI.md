@@ -36,10 +36,10 @@ This session traces how Mexican-inspired cuisine scales from Austin food trucks 
 ## Related Videos
 
 - [The Mystery of the Nickel Coke](https://youtu.be/l9UUqD2Bz2E) — Finance · 18 views · Apr 10, 2026 · [Details](l9UUqD2Bz2E.md) (shared: `consumer` · `economics`)
-- [The Modern Strategic Ledger](https://youtu.be/cgSO0G8annc) — Finance · 16 views · Nov 28, 2026 · [Details](cgSO0G8annc.md) (shared: `strategy` · `economics`)
+- [The Modern Strategic Ledger](https://youtu.be/cgSO0G8annc) — Finance · 17 views · Nov 28, 2026 · [Details](cgSO0G8annc.md) (shared: `strategy` · `economics`)
 - [The Economics of Global Cyber Risk](https://youtu.be/ZUEwbQBJcjY) — Finance · 21 views · Oct 23, 2026 · [Details](ZUEwbQBJcjY.md) (shared: `market` · `economics`)
 - [The Human Lapidary](https://youtu.be/hsdOBMOGrDc) — Finance · 53 views · Sep 15, 2026 · [Details](hsdOBMOGrDc.md) (shared: `market` · `economics`)
-- [Global Gigawatt: The Engineering & Architecture of Mega-Scale Al Data Centers](https://youtu.be/BZm2J9sLEp8) — Finance · 52 views · Jul 29, 2026 · [Details](BZm2J9sLEp8.md) (shared: `market` · `fast`)
+- [Global Gigawatt: The Engineering & Architecture of Mega-Scale Al Data Centers](https://youtu.be/BZm2J9sLEp8) — Finance · 53 views · Jul 29, 2026 · [Details](BZm2J9sLEp8.md) (shared: `market` · `fast`)
 
 ---
 *Auto-generated on Sep 24, 2026. Back to [finance](../finance.md) · [index](../index.md).*

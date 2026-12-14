@@ -1175,3 +1175,21 @@ Exported 1 transcript files (single: wQz-f42wIKE) to `wiki/raw/transcripts`.
 
 All are full-length (durationSec 492/350/804, none < 120s → not Shorts). For each: raw transcript exported to `wiki/raw/transcripts/{id}.md` (8.8/5.9/14.2KB, well above the ~2.5KB Shorts fallback), public mirror byte-identical (`homepage/public/transcripts/{id}.md`), detail page complete (Summary, Key Takeaways, Topics Covered; `## Related Videos` auto-upserted by `generate-wiki.ts`), and placed in `books.json`. Book placement: wQz-f42wIKE → Architect's Sketchbook Ch4 (The Microservices Communication Playbook, messaging/event siblings); o0L15bEJvn4 → Ch11 (The Frontend & Desktop Shell Architecture, SolidJS/desktop-shell siblings); WxkqLrF4KXU → Internals Companion Ch16 (Cryptography Engineering, crypto/NIST siblings).
 Bundle: 571 videos, 571 with detail (Missing: 0). Showcase gates pass for all 3 (`allVideoIds` membership, category assigned, `!HIDDEN_VIDEO_IDS.has(id)`, metadata present/non-short, bundle detail present) → each `WILL APPEAR`. Backlog remains clean: every non-hidden video has a detail page, and only `1PH7UB24xps` still lacks a transcript due to `NoCaptionTracks`.
+
+## [2026-12-14] ingest | Video Metadata Sync
+
+Synced 574 videos across 6 categories (korea=20, finance=68, kubernetes=121, development=327, security=29, programming=9).
+
+## [2026-12-14] ingest | Video Transcripts
+
+Exported 1 transcript files (single: iseyg9ZDmW0) to `wiki/raw/transcripts`.
+
+## [2026-12-14] ingest | 3 new videos (2026-12-11..12-13) — transcripts + detail wikis
+
+- iseyg9ZDmW0 (Blood Systems Programming Language, development, 2026-12-12) — blood/curiosity; was already public (never hidden) but had no transcript or detail page, so both were backfilled.
+- yAc0B3OQHuA (OpenShell on Kubernetes: The Platform Engineer's Guide, kubernetes, 2026-12-13) — k8s/openshell/agents; released from `HIDDEN_VIDEO_IDS`.
+- RtvziV3-l5M (Agentic Data Analytics with Claude & Databricks, development, 2026-12-14) — azure foundry/databricks/claude cowork; released from `HIDDEN_VIDEO_IDS`.
+
+All are full-length (durationSec 486/539/360, none < 120s → not Shorts). For each: raw transcript exported to `wiki/raw/transcripts/{id}.md` (8.6/9.5/6.6KB, well above the ~2.5KB Shorts fallback), public mirror byte-identical (`homepage/public/transcripts/{id}.md`), detail page complete (Summary, Key Takeaways, Topics Covered; `## Related Videos` auto-upserted by `generate-wiki.ts`), and placed in `books.json`. Book placement: yAc0B3OQHuA → Architect's Sketchbook Ch2 (Zero Trust as First Principle, beside "Securing AI Agents in Kubernetes"); RtvziV3-l5M → Architect's Sketchbook Ch3 (The Enterprise AI Pipeline, Azure/Foundry/Databricks siblings); iseyg9ZDmW0 → Internals Companion Ch17 (The Performance-Ergonomics Convergence, language-design/LLVM/memory-ownership siblings).
+Caption note: the yAc0B3OQHuA auto-transcript renders the product as "OpenShift" in several places; the video and repository are about **OpenShell**, so the detail page normalizes the name.
+Bundle: 574 videos, 574 with detail (Missing: 0). Showcase gates pass for all 3 (`allVideoIds` membership, category assigned, `!HIDDEN_VIDEO_IDS.has(id)`, metadata present/non-short, bundle detail present) → each `WILL APPEAR`. Backlog remains clean: every non-hidden video has a detail page, and only `1PH7UB24xps` still lacks a transcript due to `NoCaptionTracks`.

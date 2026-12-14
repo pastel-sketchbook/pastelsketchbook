@@ -38,10 +38,10 @@ This session documents the architecture of Amp Orbs — dedicated remote isolate
 ## Related Videos
 
 - [Engineering The Agentic Stack](https://youtu.be/Po5zwwf3vW4) — Kubernetes · 335 views · Oct 4, 2026 · [Details](Po5zwwf3vW4.md) (shared: `agent` · `execution` · `state`)
+- [OpenShell on Kubernetes: The Platform Engineer's Guide](https://youtu.be/yAc0B3OQHuA) — Kubernetes · 27 views · Dec 12, 2026 · [Details](yAc0B3OQHuA.md) (shared: `agent` · `security` · `substrate`)
 - [The Kubernetes Agent Operating System](https://youtu.be/wZUGqLOEEuA) — Kubernetes · 85 views · Sep 8, 2026 · [Details](wZUGqLOEEuA.md) (shared: `agent` · `substrate` · `gvisor`)
 - [Orchestrating Red Hat Satellite](https://youtu.be/doS_Ii1uIRA) — Kubernetes · 41 views · Aug 31, 2026 · [Details](doS_Ii1uIRA.md) (shared: `remote` · `execution` · `lifecycle`)
-- [The Zero Cost Kubernetes Playbook](https://youtu.be/oy3TyFA7Rzk) — Kubernetes · 23 views · Nov 21, 2026 · [Details](oy3TyFA7Rzk.md) (shared: `local` · `tier` · `provider`)
-- [Powering Open Infrastructure for Autonomous Agents](https://youtu.be/QaqZcVKUcBQ) — Kubernetes · 63 views · Nov 11, 2026 · [Details](QaqZcVKUcBQ.md) (shared: `agent` · `substrate` · `gvisor`)
+- [The Zero Cost Kubernetes Playbook](https://youtu.be/oy3TyFA7Rzk) — Kubernetes · 25 views · Nov 21, 2026 · [Details](oy3TyFA7Rzk.md) (shared: `local` · `tier` · `provider`)
 
 ---
 *Auto-generated on Nov 10, 2026. Back to [kubernetes](../kubernetes.md) · [index](../index.md).*

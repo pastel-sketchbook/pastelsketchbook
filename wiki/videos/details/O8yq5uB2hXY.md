@@ -39,7 +39,7 @@ This session pushes server-application boundaries with Rust through the Topcoat 
 - [The Architect's ORM Blueprint](https://youtu.be/E30riOZ-YVo) — Development · 40 views · May 5, 2026 · [Details](E30riOZ-YVo.md) (shared: `database` · `orm` · `patterns`)
 - [The Microservices Communication Playbook](https://youtu.be/L9ypC5863yA) — Development · 132 views · Apr 24, 2026 · [Details](L9ypC5863yA.md) (shared: `streaming` · `rust` · `patterns`)
 - [Architecting the Next Evolution of the Local Database](https://youtu.be/EWwk29GzHgg) — Development · 134 views · Apr 27, 2026 · [Details](EWwk29GzHgg.md) (shared: `database` · `server` · `rust`)
-- [Native Shell (NSH): Architecture, Performance & Reactivity](https://youtu.be/o0L15bEJvn4) — Development · 69 views · Dec 8, 2026 · [Details](o0L15bEJvn4.md) (shared: `rendering` · `reactivity` · `rust`)
+- [Native Shell (NSH): Architecture, Performance & Reactivity](https://youtu.be/o0L15bEJvn4) — Development · 86 views · Dec 8, 2026 · [Details](o0L15bEJvn4.md) (shared: `rendering` · `reactivity` · `rust`)
 
 ---
 *Auto-generated on Oct 3, 2026. Back to [development](../development.md) · [index](../index.md).*

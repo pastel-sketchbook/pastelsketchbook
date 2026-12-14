@@ -35,7 +35,7 @@ This video introduces the Terraform skill blueprint, a context-engineering layer
 
 ## Related Videos
 
-- [Infrastructure Governance in 2027](https://youtu.be/QzYWD2scWcc) — Kubernetes · 28 views · Dec 5, 2026 · [Details](QzYWD2scWcc.md) (shared: `terraform` · `infrastructure` · `code`)
+- [Infrastructure Governance in 2027](https://youtu.be/QzYWD2scWcc) — Kubernetes · 30 views · Dec 5, 2026 · [Details](QzYWD2scWcc.md) (shared: `terraform` · `infrastructure` · `code`)
 - [CUE: Navigating the Core Features](https://youtu.be/LUOX5xkSyi0) — Kubernetes · 31 views · Mar 16, 2026 · [Details](LUOX5xkSyi0.md) (shared: `infrastructure as code` · `infrastructure` · `code`)
 - [Azure Enterprise Edge Lab](https://youtu.be/fMjflPvjaJ8) — Kubernetes · 9 views · Mar 31, 2026 · [Details](fMjflPvjaJ8.md) (shared: `infrastructure as code` · `infrastructure` · `code`)
 - [Azure Linux 4.0 and the Al-Native Cloud Era](https://youtu.be/o9x4daXS4Rk) — Kubernetes · 44 views · Jul 5, 2026 · [Details](o9x4daXS4Rk.md) (shared: `infrastructure as code` · `infrastructure` · `code`)

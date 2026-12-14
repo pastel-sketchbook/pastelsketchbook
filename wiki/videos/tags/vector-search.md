@@ -2,7 +2,7 @@
 type: tag
 tags: [vector-search]
 sources: 5
-updated: 2026-12-11
+updated: 2026-12-14
 ---
 
 # vector search
@@ -13,9 +13,9 @@ Videos connected by the topic `vector search`.
 
 - [Architecting the Next Evolution of the Local Database](https://youtu.be/EWwk29GzHgg) — Development · 134 views · Apr 27, 2026 · [Details](../details/EWwk29GzHgg.md)
 - [The Architecture of Similarity](https://youtu.be/GERT8PoS9Qk) — Development · 31 views · Apr 29, 2026 · [Details](../details/GERT8PoS9Qk.md)
-- [minikv: Distributed Systems Meets Data Science](https://youtu.be/a8heWpae5p0) — Kubernetes · 25 views · Apr 11, 2026 · [Details](../details/a8heWpae5p0.md)
+- [minikv: Distributed Systems Meets Data Science](https://youtu.be/a8heWpae5p0) — Kubernetes · 26 views · Apr 11, 2026 · [Details](../details/a8heWpae5p0.md)
 - [Architecting Cost Efficiency for Al Workloads](https://youtu.be/eaPXjvB194w) — Kubernetes · 25 views · Apr 25, 2026 · [Details](../details/eaPXjvB194w.md)
 - [Integrating LanceDB & Defining Data Engine Roles](https://youtu.be/i2YEYgVx0AA) — Development · 15 views · May 15, 2026 · [Details](../details/i2YEYgVx0AA.md)
 
 ---
-*Auto-generated on Dec 11, 2026. Back to [topic index](index.md).*
+*Auto-generated on Dec 13, 2026. Back to [topic index](index.md).*
