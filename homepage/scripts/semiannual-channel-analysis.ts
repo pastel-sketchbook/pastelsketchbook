@@ -94,7 +94,7 @@ function appendLog(dateIso: string, period: string, count: number): void {
 function buildMarkdown(
   metadata: MetadataFile,
   period: string,
-  categoryCounts: Record<string, number>,
+  categoryCounts: Record<string, number>
 ): string {
   const videos = [...metadata.videos]
   const totalViews = videos.reduce((sum, v) => sum + v.views, 0)
@@ -114,9 +114,7 @@ function buildMarkdown(
       tagCounts.set(tag, (tagCounts.get(tag) || 0) + 1)
     }
   }
-  const topTags = [...tagCounts.entries()]
-    .sort((a, b) => b[1] - a[1])
-    .slice(0, 12)
+  const topTags = [...tagCounts.entries()].sort((a, b) => b[1] - a[1]).slice(0, 12)
 
   const categoryRows = Object.keys(VIDEO_CONFIG)
     .map((category) => {
@@ -132,9 +130,7 @@ function buildMarkdown(
     })
     .join('\n')
 
-  const topTagLine = topTags
-    .map(([tag, count]) => `\`${tag}\` (${count})`)
-    .join(' . ')
+  const topTagLine = topTags.map(([tag, count]) => `\`${tag}\` (${count})`).join(' . ')
 
   return [
     '---',

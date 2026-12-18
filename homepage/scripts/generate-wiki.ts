@@ -111,7 +111,7 @@ function loadVideoDetails(): Map<string, VideoDetail> {
     const fallback = loadDetailsFromCommittedBundle()
     if (fallback.size > 0) {
       console.log(
-        '  wiki/videos/details empty; reusing details from committed public/wiki-bundle.json',
+        '  wiki/videos/details empty; reusing details from committed public/wiki-bundle.json'
       )
       return fallback
     }
@@ -144,10 +144,7 @@ function loadDetailsFromCommittedBundle(): Map<string, VideoDetail> {
 
 /** Extract text between ## heading and the next ## or end of file. */
 function extractSection(md: string, heading: string): string | null {
-  const regex = new RegExp(
-    `^## ${heading}\\s*\\n([\\s\\S]*?)(?=^## |^---\\s*$)`,
-    'mg',
-  )
+  const regex = new RegExp(`^## ${heading}\\s*\\n([\\s\\S]*?)(?=^## |^---\\s*$)`, 'mg')
   const match = regex.exec(md)
   return match ? match[1].trim() : null
 }
@@ -158,13 +155,9 @@ const WIKI_TAGS = resolve(WIKI_ROOT, 'videos', 'tags')
 const WIKI_DETAILS = resolve(WIKI_ROOT, 'videos', 'details')
 const METADATA_PATH = resolve('public', 'videos-metadata.json')
 
-const CATEGORY_META: Record<
-  string,
-  { description: string; related: string[] }
-> = {
+const CATEGORY_META: Record<string, { description: string; related: string[] }> = {
   korea: {
-    description:
-      'Korean travel vlogs narrated in Spanish, plus Spanish language learning guides.',
+    description: 'Korean travel vlogs narrated in Spanish, plus Spanish language learning guides.',
     related: ['finance'],
   },
   finance: {
@@ -172,23 +165,19 @@ const CATEGORY_META: Record<
     related: ['korea', 'development'],
   },
   kubernetes: {
-    description:
-      'Videos on Kubernetes, container orchestration, and cloud-native infrastructure.',
+    description: 'Videos on Kubernetes, container orchestration, and cloud-native infrastructure.',
     related: ['security', 'development'],
   },
   development: {
-    description:
-      'Videos about software development, tools, workflows, and engineering practices.',
+    description: 'Videos about software development, tools, workflows, and engineering practices.',
     related: ['kubernetes', 'programming', 'security'],
   },
   security: {
-    description:
-      'Videos on cybersecurity, application security, and security engineering.',
+    description: 'Videos on cybersecurity, application security, and security engineering.',
     related: ['kubernetes', 'development'],
   },
   programming: {
-    description:
-      'Videos about programming languages, paradigms, and computer science concepts.',
+    description: 'Videos about programming languages, paradigms, and computer science concepts.',
     related: ['development'],
   },
 }
@@ -232,10 +221,7 @@ function label(s: string): string {
 }
 
 function normalizeTopic(topic: string): string {
-  return topic
-    .trim()
-    .toLowerCase()
-    .replace(/\s+/g, ' ')
+  return topic.trim().toLowerCase().replace(/\s+/g, ' ')
 }
 
 function topicVariants(topic: string): string[] {
@@ -288,22 +274,8 @@ const CLUSTER_KEYWORDS: Record<string, string[]> = {
   'AKS & Networking': ['aks', 'networking', 'cni', 'ingress', 'load balancer'],
   'Service Mesh': ['istio', 'service mesh', 'mtls', 'envoy', 'linkerd'],
   'AI & ML': ['ai', 'ml', 'gemini', 'genai', 'llm', 'copilot', 'generative'],
-  'Identity & Auth': [
-    'identity',
-    'oauth',
-    'authentication',
-    'azure ad',
-    'entra',
-    'zero trust',
-  ],
-  'CI/CD & DevOps': [
-    'ci/cd',
-    'pipeline',
-    'deployment',
-    'blue-green',
-    'gitops',
-    'helm',
-  ],
+  'Identity & Auth': ['identity', 'oauth', 'authentication', 'azure ad', 'entra', 'zero trust'],
+  'CI/CD & DevOps': ['ci/cd', 'pipeline', 'deployment', 'blue-green', 'gitops', 'helm'],
   'Data & Databases': [
     'database',
     'duckdb',
@@ -314,23 +286,12 @@ const CLUSTER_KEYWORDS: Record<string, string[]> = {
     'meilisearch',
     'fabric',
   ],
-  'Rust': ['rust', 'fearless concurrency', 'zero-copy'],
-  'Go': ['go', 'golang'],
-  'Architecture': [
-    'architecture',
-    'microservices',
-    'event-driven',
-    'platform',
-  ],
-  'Security': [
-    'security',
-    'spicedb',
-    'authorization',
-    'secure',
-    'zero trust',
-  ],
-  'Messaging': ['rabbitmq', 'nats', 'event hubs', 'messaging', 'kafka'],
-  'CUE': ['cue'],
+  Rust: ['rust', 'fearless concurrency', 'zero-copy'],
+  Go: ['go', 'golang'],
+  Architecture: ['architecture', 'microservices', 'event-driven', 'platform'],
+  Security: ['security', 'spicedb', 'authorization', 'secure', 'zero trust'],
+  Messaging: ['rabbitmq', 'nats', 'event hubs', 'messaging', 'kafka'],
+  CUE: ['cue'],
   'Containers & Docker': ['docker', 'traefik', 'container'],
 }
 
@@ -338,10 +299,9 @@ function clusterVideos(videos: VideoMetadata[]): TopicCluster[] {
   const clusters = new Map<string, TopicCluster>()
 
   for (const v of videos) {
-    const haystack = [
-      v.title.toLowerCase(),
-      ...(v.tags || []).map((t) => t.toLowerCase()),
-    ].join(' ')
+    const haystack = [v.title.toLowerCase(), ...(v.tags || []).map((t) => t.toLowerCase())].join(
+      ' '
+    )
 
     for (const [clusterName, keywords] of Object.entries(CLUSTER_KEYWORDS)) {
       if (keywords.some((kw) => haystack.includes(kw))) {
@@ -367,7 +327,7 @@ function clusterVideos(videos: VideoMetadata[]): TopicCluster[] {
 // -- Cross-category tag overlap --
 
 function findSharedTags(
-  allCategoryTags: Record<string, Map<string, number>>,
+  allCategoryTags: Record<string, Map<string, number>>
 ): { tag: string; categories: string[] }[] {
   const tagToCats = new Map<string, string[]>()
   for (const [cat, tags] of Object.entries(allCategoryTags)) {
@@ -390,7 +350,7 @@ function generateCategoryPage(
   lookup: Map<string, VideoMetadata>,
   generatedAt: string,
   allCategoryTags: Record<string, Map<string, number>>,
-  detailIds: Set<string>,
+  detailIds: Set<string>
 ): string {
   const meta = CATEGORY_META[category] || {
     description: `Videos in the ${category} category.`,
@@ -435,16 +395,11 @@ function generateCategoryPage(
   if (clusters.length > 0) {
     lines.push('', '## Topic Clusters', '')
     for (const c of clusters) {
-      lines.push(
-        `### ${c.name} (${c.videos.length} videos)`,
-        '',
-      )
+      lines.push(`### ${c.name} (${c.videos.length} videos)`, '')
       for (const v of c.videos) {
-        const detailLink = detailIds.has(v.id)
-          ? ` · [Details](details/${v.id}.md)`
-          : ''
+        const detailLink = detailIds.has(v.id) ? ` · [Details](details/${v.id}.md)` : ''
         lines.push(
-          `- [${v.title}](https://youtu.be/${v.id}) -- ${fmtViews(v.views)} views, ${fmtDate(v.date)}${detailLink}`,
+          `- [${v.title}](https://youtu.be/${v.id}) -- ${fmtViews(v.views)} views, ${fmtDate(v.date)}${detailLink}`
         )
       }
       lines.push('')
@@ -456,15 +411,13 @@ function generateCategoryPage(
     '## All Videos',
     '',
     '| # | Title | Views | Published | Link | Detail |',
-    '|---|-------|-------|-----------|------|--------|',
+    '|---|-------|-------|-----------|------|--------|'
   )
   for (let i = 0; i < videos.length; i++) {
     const v = videos[i]
-    const detailCell = detailIds.has(v.id)
-      ? `[Wiki](details/${v.id}.md)`
-      : ''
+    const detailCell = detailIds.has(v.id) ? `[Wiki](details/${v.id}.md)` : ''
     lines.push(
-      `| ${i + 1} | ${v.title} | ${fmtViews(v.views)} | ${fmtDate(v.date)} | [Watch](https://youtu.be/${v.id}) | ${detailCell} |`,
+      `| ${i + 1} | ${v.title} | ${fmtViews(v.views)} | ${fmtDate(v.date)} | [Watch](https://youtu.be/${v.id}) | ${detailCell} |`
     )
   }
 
@@ -477,40 +430,31 @@ function generateCategoryPage(
       topTags
         .slice(0, 20)
         .map(([tag, count]) => `\`${tag}\` (${count})`)
-        .join(' . '),
+        .join(' . ')
     )
   }
 
   // Cross-references
   const sharedTags = findSharedTags(allCategoryTags).filter((st) =>
-    st.categories.includes(category),
+    st.categories.includes(category)
   )
   const relatedCats = new Set([
     ...meta.related,
-    ...sharedTags.flatMap((st) =>
-      st.categories.filter((c) => c !== category),
-    ),
+    ...sharedTags.flatMap((st) => st.categories.filter((c) => c !== category)),
   ])
 
   if (relatedCats.size > 0) {
     lines.push('', '## See Also', '')
     for (const rel of relatedCats) {
       const shared = sharedTags
-        .filter(
-          (st) => st.categories.includes(rel) && st.categories.includes(category),
-        )
+        .filter((st) => st.categories.includes(rel) && st.categories.includes(category))
         .map((st) => `\`${st.tag}\``)
-      const suffix =
-        shared.length > 0 ? ` -- shared tags: ${shared.join(', ')}` : ''
+      const suffix = shared.length > 0 ? ` -- shared tags: ${shared.join(', ')}` : ''
       lines.push(`- [${label(rel)}](${rel}.md)${suffix}`)
     }
   }
 
-  lines.push(
-    '',
-    '---',
-    `*Auto-generated on ${fmtDate(generatedAt)}. Back to [index](index.md).*`,
-  )
+  lines.push('', '---', `*Auto-generated on ${fmtDate(generatedAt)}. Back to [index](index.md).*`)
 
   return lines.join('\n')
 }
@@ -529,7 +473,7 @@ function generateVideosIndex(
   stats: { name: string; count: number; totalViews: number; description: string }[],
   generatedAt: string,
   totalVideos: number,
-  sharedTags: { tag: string; categories: string[] }[],
+  sharedTags: { tag: string; categories: string[] }[]
 ): string {
   const totalViews = stats.reduce((s, c) => s + c.totalViews, 0)
 
@@ -565,22 +509,19 @@ function generateVideosIndex(
       `### [${label(cat.name)}](${cat.name}.md)`,
       '',
       `${cat.description} ${cat.count} videos, ${fmtViews(cat.totalViews)} total views.`,
-      '',
+      ''
     )
   }
 
   // Cross-category tags
   if (sharedTags.length > 0) {
     lines.push('## Cross-Category Tags', '')
-    lines.push(
-      'Tags appearing in multiple categories (potential synthesis targets):',
-      '',
-    )
+    lines.push('Tags appearing in multiple categories (potential synthesis targets):', '')
     lines.push('| Tag | Categories |')
     lines.push('|-----|------------|')
     for (const st of sharedTags.slice(0, 15)) {
       lines.push(
-        `| \`${st.tag}\` | ${st.categories.map((c) => `[${label(c)}](${c}.md)`).join(', ')} |`,
+        `| \`${st.tag}\` | ${st.categories.map((c) => `[${label(c)}](${c}.md)`).join(', ')} |`
       )
     }
   }
@@ -588,7 +529,7 @@ function generateVideosIndex(
   lines.push(
     '',
     '---',
-    `*Auto-generated on ${fmtDate(generatedAt)}. See [wiki index](../index.md).*`,
+    `*Auto-generated on ${fmtDate(generatedAt)}. See [wiki index](../index.md).*`
   )
 
   return lines.join('\n')
@@ -597,7 +538,7 @@ function generateVideosIndex(
 function generateTopLevelIndex(
   generatedAt: string,
   totalVideos: number,
-  categoryCount: number,
+  categoryCount: number
 ): string {
   const lines: string[] = [
     '---',
@@ -637,7 +578,7 @@ function generateTopLevelIndex(
 function appendLog(
   generatedAt: string,
   totalVideos: number,
-  categoryCounts: Record<string, number>,
+  categoryCounts: Record<string, number>
 ): void {
   const logPath = resolve(WIKI_ROOT, 'log.md')
   const date = isoDate(generatedAt)
@@ -657,7 +598,7 @@ function appendLog(
   } else {
     writeFileSync(
       logPath,
-      `---\ntype: log\n---\n\n# Wiki Log\n\nAppend-only chronological record of wiki operations.\n\n${entry}`,
+      `---\ntype: log\n---\n\n# Wiki Log\n\nAppend-only chronological record of wiki operations.\n\n${entry}`
     )
   }
 }
@@ -674,7 +615,7 @@ function computeRelated(
   videoDetails: Map<string, VideoDetail>,
   idToCategory: Map<string, string>,
   forId: string,
-  max: number,
+  max: number
 ): RelatedVideo[] {
   const seed = videoDetails.get(forId)
   if (!seed || seed.topics.length === 0) return []
@@ -705,26 +646,21 @@ function computeRelated(
     scored.push({ id, score: jaccard + boost, sharedTopics: shared })
   }
 
-  return scored
-    .sort((a, b) => b.score - a.score)
-    .slice(0, max)
+  return scored.sort((a, b) => b.score - a.score).slice(0, max)
 }
 
 function upsertRelatedSection(
   detailPath: string,
   related: RelatedVideo[],
   lookup: Map<string, VideoMetadata>,
-  idToCategory: Map<string, string>,
+  idToCategory: Map<string, string>
 ): void {
   if (!existsSync(detailPath)) return
 
   const original = readFileSync(detailPath, 'utf-8')
 
   // Remove existing related section if present.
-  const withoutRelated = original.replace(
-    /^## Related Videos\s*\n[\s\S]*?(?=^## |^---\s*$)/gm,
-    '',
-  )
+  const withoutRelated = original.replace(/^## Related Videos\s*\n[\s\S]*?(?=^## |^---\s*$)/gm, '')
 
   if (related.length === 0) {
     // No related videos; write only if we removed something.
@@ -740,10 +676,13 @@ function upsertRelatedSection(
     const views = meta?.views ?? 0
     const date = meta?.date || new Date().toISOString()
     const category = idToCategory.get(r.id) || 'uncategorized'
-    const shared = r.sharedTopics.slice(0, 3).map((t) => `\`${t}\``).join(' · ')
+    const shared = r.sharedTopics
+      .slice(0, 3)
+      .map((t) => `\`${t}\``)
+      .join(' · ')
     lines.push(
       `- [${title}](https://youtu.be/${r.id}) — ${label(category)} · ${fmtViews(views)} views · ${fmtDetailDate(date)} · [Details](${r.id}.md)` +
-        (shared ? ` (shared: ${shared})` : ''),
+        (shared ? ` (shared: ${shared})` : '')
     )
   }
   lines.push('')
@@ -764,7 +703,7 @@ function upsertRelatedSection(
 
 function generateTopicIndexPage(
   generatedAt: string,
-  topics: { slug: string; topic: string; count: number }[],
+  topics: { slug: string; topic: string; count: number }[]
 ): string {
   const lines: string[] = [
     '---',
@@ -789,7 +728,7 @@ function generateTopicIndexPage(
   lines.push(
     '',
     '---',
-    `*Auto-generated on ${fmtDate(generatedAt)}. Back to [videos index](../index.md).*`,
+    `*Auto-generated on ${fmtDate(generatedAt)}. Back to [videos index](../index.md).*`
   )
   return lines.join('\n')
 }
@@ -799,7 +738,7 @@ function generateTopicPage(
   topic: string,
   videos: VideoMetadata[],
   idToCategory: Map<string, string>,
-  slug: string,
+  slug: string
 ): string {
   const lines: string[] = [
     '---',
@@ -820,14 +759,14 @@ function generateTopicPage(
   for (const v of videos) {
     const category = idToCategory.get(v.id) || 'uncategorized'
     lines.push(
-      `- [${v.title}](https://youtu.be/${v.id}) — ${label(category)} · ${fmtViews(v.views)} views · ${fmtDate(v.date)} · [Details](../details/${v.id}.md)`,
+      `- [${v.title}](https://youtu.be/${v.id}) — ${label(category)} · ${fmtViews(v.views)} views · ${fmtDate(v.date)} · [Details](../details/${v.id}.md)`
     )
   }
 
   lines.push(
     '',
     '---',
-    `*Auto-generated on ${fmtDate(generatedAt)}. Back to [topic index](index.md).*`,
+    `*Auto-generated on ${fmtDate(generatedAt)}. Back to [topic index](index.md).*`
   )
   return lines.join('\n')
 }
@@ -876,9 +815,7 @@ function main() {
       name: category,
       count: videos.length,
       totalViews,
-      description:
-        CATEGORY_META[category]?.description ||
-        `Videos in the ${category} category.`,
+      description: CATEGORY_META[category]?.description || `Videos in the ${category} category.`,
     })
     categoryCounts[category] = videos.length
   }
@@ -896,7 +833,7 @@ function main() {
       lookup,
       metadata.generatedAt,
       allCategoryTags,
-      detailIds,
+      detailIds
     )
     writeFileSync(resolve(WIKI_VIDEOS, `${category}.md`), page)
     console.log(`  ${category}.md (${categoryCounts[category]} videos)`)
@@ -907,17 +844,13 @@ function main() {
     categoryStats,
     metadata.generatedAt,
     metadata.count,
-    sharedTags,
+    sharedTags
   )
   writeFileSync(resolve(WIKI_VIDEOS, 'index.md'), videosIndex)
   console.log('  videos/index.md')
 
   // Top-level wiki index
-  const topIndex = generateTopLevelIndex(
-    metadata.generatedAt,
-    metadata.count,
-    categoryStats.length,
-  )
+  const topIndex = generateTopLevelIndex(metadata.generatedAt, metadata.count, categoryStats.length)
   writeFileSync(resolve(WIKI_ROOT, 'index.md'), topIndex)
   console.log('  index.md')
 
@@ -979,7 +912,10 @@ function main() {
     return { slug, topic, count: ids.size }
   })
 
-  writeFileSync(resolve(WIKI_TAGS, 'index.md'), generateTopicIndexPage(metadata.generatedAt, topicIndex))
+  writeFileSync(
+    resolve(WIKI_TAGS, 'index.md'),
+    generateTopicIndexPage(metadata.generatedAt, topicIndex)
+  )
   console.log(`  videos/tags/index.md (${topicIndex.length} topics)`)
 
   // Upsert "Related Videos" section in each detail page.
@@ -992,7 +928,7 @@ function main() {
     if (related.length > 0) {
       relatedById.set(
         id,
-        related.map((r) => ({ id: r.id, sharedTopics: r.sharedTopics.slice(0, 5) })),
+        related.map((r) => ({ id: r.id, sharedTopics: r.sharedTopics.slice(0, 5) }))
       )
     }
   }
@@ -1025,10 +961,7 @@ function main() {
       const videos = videoIds
         .map((id) => lookup.get(id))
         .filter((v): v is VideoMetadata => v !== undefined)
-        .sort(
-          (a, b) =>
-            new Date(b.date).getTime() - new Date(a.date).getTime(),
-        )
+        .sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime())
       const totalViews = videos.reduce((sum, v) => sum + v.views, 0)
       const clusters = clusterVideos(videos)
       const tags = collectTags(videos)
@@ -1053,7 +986,8 @@ function main() {
     }),
     crossCategoryTags: sharedTags.slice(0, 15).map((st) => {
       // Collect videos that carry this tag across all categories
-      const vids: { id: string; title: string; views: number; date: string; category: string }[] = []
+      const vids: { id: string; title: string; views: number; date: string; category: string }[] =
+        []
       for (const [category, videoIds] of Object.entries(VIDEO_CONFIG)) {
         if (!st.categories.includes(category)) continue
         for (const id of videoIds) {
@@ -1078,7 +1012,7 @@ function main() {
   console.log('  public/wiki-bundle.json')
 
   console.log(
-    `\nWiki generated: ${categoryStats.length} categories, ${metadata.count} videos, ${sharedTags.length} cross-category tags`,
+    `\nWiki generated: ${categoryStats.length} categories, ${metadata.count} videos, ${sharedTags.length} cross-category tags`
   )
 }
 

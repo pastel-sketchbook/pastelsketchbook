@@ -5,7 +5,7 @@ import { ChunkErrorBoundary } from '../src/components/ui/ChunkErrorBoundary'
 import { fetchWikiBundle } from '../src/utils/wiki'
 
 const WikiGraph = lazy(() =>
-  import('../src/components/WikiGraph').then((m) => ({ default: m.WikiGraph })),
+  import('../src/components/WikiGraph').then((m) => ({ default: m.WikiGraph }))
 )
 
 export const Route = createFileRoute('/wiki/graph')({
@@ -52,9 +52,7 @@ function GraphPage() {
               />
             </svg>
           </div>
-          <h2 className="text-xl font-serif italic text-[#1e232b] mb-2">
-            Failed to load graph
-          </h2>
+          <h2 className="text-xl font-serif italic text-[#1e232b] mb-2">Failed to load graph</h2>
           <p className="text-sm text-[#1e232b]/50 mb-6 max-w-md mx-auto">
             Something went wrong loading the graph. Please try again.
           </p>
@@ -113,7 +111,12 @@ function GraphPage() {
           className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#1e232b]/10 backdrop-blur-sm text-[#1e232b]/70 text-xs font-bold uppercase tracking-widest hover:bg-[#1e232b]/20 transition-all"
         >
           <svg className="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M15 19l-7-7 7-7" />
+            <path
+              strokeLinecap="round"
+              strokeLinejoin="round"
+              strokeWidth="2"
+              d="M15 19l-7-7 7-7"
+            />
           </svg>
           Back to Wiki
         </Link>
@@ -123,7 +126,10 @@ function GraphPage() {
 
       <Suspense
         fallback={
-          <div className="w-full flex items-center justify-center" style={{ height: 'calc(100vh - 80px)' }}>
+          <div
+            className="w-full flex items-center justify-center"
+            style={{ height: 'calc(100vh - 80px)' }}
+          >
             <div className="w-8 h-8 border-4 border-[#5F7D61] border-t-[#E76F51] rounded-full animate-spin" />
           </div>
         }

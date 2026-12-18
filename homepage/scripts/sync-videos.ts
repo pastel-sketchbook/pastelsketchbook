@@ -64,21 +64,16 @@ const PLAYLISTS: PlaylistConfig[] = [
   { id: 'PLOZ1_i7WA_EAeKcYgHWr9MjHlK8JCDJKr', name: 'kubernetes' },
   { id: 'PLOZ1_i7WA_EC7ePuZp2f1TPtjdyIdKwtc', name: 'development' },
   { id: 'PLOZ1_i7WA_EC5yyJi_oSJ44bA2Ek7JcD0', name: 'security' },
-  { id: 'PLOZ1_i7WA_EDVKibanO4XgyJJxa1ryWbE', name: 'programming' }
+  { id: 'PLOZ1_i7WA_EDVKibanO4XgyJJxa1ryWbE', name: 'programming' },
 ]
 
-async function fetchPlaylistVideos(
-  playlistId: string,
-  apiKey: string
-): Promise<PlaylistVideo[]> {
+async function fetchPlaylistVideos(playlistId: string, apiKey: string): Promise<PlaylistVideo[]> {
   const videos: PlaylistVideo[] = []
   let pageToken = ''
 
   try {
     while (true) {
-      const url = new URL(
-        'https://www.googleapis.com/youtube/v3/playlistItems'
-      )
+      const url = new URL('https://www.googleapis.com/youtube/v3/playlistItems')
       url.searchParams.set('playlistId', playlistId)
       url.searchParams.set('part', 'snippet')
       url.searchParams.set('maxResults', '50')
@@ -87,9 +82,7 @@ async function fetchPlaylistVideos(
 
       const response = await fetch(url.toString())
       if (!response.ok) {
-        throw new Error(
-          `API error: ${response.status} ${response.statusText}`
-        )
+        throw new Error(`API error: ${response.status} ${response.statusText}`)
       }
 
       const data = await response.json()
@@ -128,10 +121,7 @@ interface FetchResult {
   shortIds: string[]
 }
 
-async function fetchVideoMetadata(
-  videoIds: string[],
-  apiKey: string
-): Promise<FetchResult> {
+async function fetchVideoMetadata(videoIds: string[], apiKey: string): Promise<FetchResult> {
   if (videoIds.length === 0) return { metadata: [], hiddenIds: [], shortIds: [] }
 
   const allMetadata: VideoMetadata[] = []
@@ -150,9 +140,7 @@ async function fetchVideoMetadata(
       const response = await fetch(url)
 
       if (!response.ok) {
-        throw new Error(
-          `YouTube API error: ${response.status} ${response.statusText}`
-        )
+        throw new Error(`YouTube API error: ${response.status} ${response.statusText}`)
       }
 
       const data = await response.json()
@@ -190,7 +178,7 @@ async function fetchVideoMetadata(
           date: item.snippet.publishedAt || new Date().toISOString(),
           tags: (item.snippet.tags || []).map((tag: string) => tag.toLowerCase()),
           ...(durationSec != null ? { durationSec } : {}),
-          isShort: short
+          isShort: short,
         })
       }
     }
@@ -204,10 +192,7 @@ async function fetchVideoMetadata(
     const hiddenIds = [...nonPublicIds, ...missingIds]
     return { metadata: allMetadata, hiddenIds, shortIds }
   } catch (error) {
-    console.error(
-      'Failed to fetch video metadata:',
-      error instanceof Error ? error.message : error
-    )
+    console.error('Failed to fetch video metadata:', error instanceof Error ? error.message : error)
     return { metadata: [], hiddenIds: [], shortIds: [] }
   }
 }
@@ -219,8 +204,8 @@ async function syncVideos() {
   if (!apiKey) {
     console.warn(
       '⚠️  VITE_YOUTUBE_API_KEY not set.\n' +
-      '   Falling back to offline metadata sync from existing JSON + raw transcripts.\n' +
-      '   To refresh from YouTube, set VITE_YOUTUBE_API_KEY in .env.local (dev) or Vercel project settings (prod).',
+        '   Falling back to offline metadata sync from existing JSON + raw transcripts.\n' +
+        '   To refresh from YouTube, set VITE_YOUTUBE_API_KEY in .env.local (dev) or Vercel project settings (prod).'
     )
 
     const outputPath = resolve('public/videos-metadata.json')
@@ -282,8 +267,8 @@ async function syncVideos() {
       JSON.stringify(
         { videos, generatedAt: new Date().toISOString(), count: videos.length },
         null,
-        2,
-      ),
+        2
+      )
     )
     console.log(`  ✓ Offline metadata sync complete (${videos.length} videos)`)
     return
@@ -301,10 +286,7 @@ async function syncVideos() {
   // Extract current video IDs
   const currentIds: Record<string, Set<string>> = {}
   for (const playlist of PLAYLISTS) {
-    const regex = new RegExp(
-      `${playlist.name}:\\s*\\[([^\\]]+)\\]`,
-      's'
-    )
+    const regex = new RegExp(`${playlist.name}:\\s*\\[([^\\]]+)\\]`, 's')
     const match = currentConfig.match(regex)
     if (match) {
       const ids = match[1]
@@ -327,18 +309,13 @@ async function syncVideos() {
 
     if (newIds.length > 0) {
       newVideosFound[playlist.name] = newIds
-      console.log(
-        `    ✓ Found ${videos.length} videos (${newIds.length} new)`
-      )
+      console.log(`    ✓ Found ${videos.length} videos (${newIds.length} new)`)
     } else {
       console.log(`    ✓ Found ${videos.length} videos (no new)`)
     }
   }
 
-  const totalNewVideos = Object.values(newVideosFound).reduce(
-    (sum, arr) => sum + arr.length,
-    0
-  )
+  const totalNewVideos = Object.values(newVideosFound).reduce((sum, arr) => sum + arr.length, 0)
 
   // Preserve videos from committed config that aren't in any playlist (manual additions)
   const manualIds: Record<string, string[]> = {}
@@ -358,10 +335,11 @@ async function syncVideos() {
   // Fetch metadata for all videos (do this before config write to detect hidden IDs + Shorts)
   console.log('\n🎥 Fetching video metadata (incl. contentDetails.duration for Shorts)...')
   const allPlaylistVideoIds = Object.values(playlistData).flat()
-  const { metadata: videos, hiddenIds, shortIds } = await fetchVideoMetadata(
-    allPlaylistVideoIds,
-    apiKey
-  )
+  const {
+    metadata: videos,
+    hiddenIds,
+    shortIds,
+  } = await fetchVideoMetadata(allPlaylistVideoIds, apiKey)
 
   if (videos.length === 0) {
     console.warn('⚠️  No video metadata fetched')
@@ -400,8 +378,7 @@ async function syncVideos() {
   // Update config if there are new videos or hidden IDs changed
   const prevHiddenSorted = [...existingHiddenIds].sort().join(',')
   const nextHiddenSorted = [...allHiddenIds].sort().join(',')
-  const configNeedsUpdate =
-    totalNewVideos > 0 || prevHiddenSorted !== nextHiddenSorted
+  const configNeedsUpdate = totalNewVideos > 0 || prevHiddenSorted !== nextHiddenSorted
   if (configNeedsUpdate) {
     const reason = [
       totalNewVideos > 0 ? `${totalNewVideos} new videos` : null,
@@ -500,11 +477,13 @@ Object.entries(VIDEO_CONFIG).forEach(([category, ids]) => {
   const output = {
     videos: publicVideos,
     generatedAt: new Date().toISOString(),
-    count: publicVideos.length
+    count: publicVideos.length,
   }
 
   writeFileSync(outputPath, JSON.stringify(output, null, 2))
-  console.log(`  ✓ Generated ${publicVideos.length} public video metadata (excluded ${shortIds.length} Shorts)`)
+  console.log(
+    `  ✓ Generated ${publicVideos.length} public video metadata (excluded ${shortIds.length} Shorts)`
+  )
   console.log(`  ✓ Saved to ${outputPath}`)
 
   // Print summary
@@ -517,7 +496,9 @@ Object.entries(VIDEO_CONFIG).forEach(([category, ids]) => {
     }
   }
   if (shortIds.length > 0) {
-    console.log(`\n🩳 Shorts auto-hidden via duration < 2 min (title tags not required): ${shortIds.length}`)
+    console.log(
+      `\n🩳 Shorts auto-hidden via duration < 2 min (title tags not required): ${shortIds.length}`
+    )
   }
 }
 

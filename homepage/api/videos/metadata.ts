@@ -1,4 +1,4 @@
-import { VercelRequest, VercelResponse } from '@vercel/node'
+import type { VercelRequest, VercelResponse } from '@vercel/node'
 
 /**
  * Simple structured logging for API monitoring
@@ -9,7 +9,7 @@ function logApiCall(message: string, metadata?: Record<string, any>) {
     timestamp: new Date().toISOString(),
     level: 'info',
     message,
-    ...(metadata && { metadata })
+    ...(metadata && { metadata }),
   }
   console.log(JSON.stringify(logEntry))
 }
@@ -22,9 +22,9 @@ function logApiError(message: string, error?: Error | string, metadata?: Record<
     ...metadata,
     ...(error instanceof Error && {
       errorMessage: error.message,
-      errorStack: error.stack
+      errorStack: error.stack,
     }),
-    ...(typeof error === 'string' && { error })
+    ...(typeof error === 'string' && { error }),
   }
   console.error(JSON.stringify(logEntry))
 }
@@ -35,13 +35,15 @@ function logApiError(message: string, error?: Error | string, metadata?: Record<
  */
 function setCorsHeaders(req: VercelRequest, res: VercelResponse) {
   // Allow specific origins (or localhost for development)
-  const allowedOrigins = (process.env.ALLOWED_ORIGINS || 'http://localhost:3000,https://pastelsketchbook.org').split(',')
+  const allowedOrigins = (
+    process.env.ALLOWED_ORIGINS || 'http://localhost:3000,https://pastelsketchbook.org'
+  ).split(',')
   const origin = req.headers.origin
-  
+
   if (origin && allowedOrigins.includes(origin)) {
     res.setHeader('Access-Control-Allow-Origin', origin)
   }
-  
+
   res.setHeader('Access-Control-Allow-Methods', 'GET, OPTIONS')
   res.setHeader('Access-Control-Allow-Headers', 'Content-Type')
   res.setHeader('Access-Control-Max-Age', '3600') // 1 hour
@@ -162,18 +164,15 @@ function checkRateLimit(ip: string): boolean {
   return true
 }
 
-export default async function handler(
-  req: VercelRequest,
-  res: VercelResponse
-) {
+export default async function handler(req: VercelRequest, res: VercelResponse) {
   // Set CORS headers for all responses
   setCorsHeaders(req, res)
-  
+
   // Handle preflight OPTIONS request
   if (req.method === 'OPTIONS') {
     return res.status(200).end()
   }
-  
+
   // Only accept GET requests
   if (req.method !== 'GET') {
     return res.status(405).json({ error: 'Method not allowed' })
@@ -242,7 +241,7 @@ export default async function handler(
         statusCode: response.status,
         statusText: response.statusText,
         durationMs: duration,
-        videoCount: idList.length
+        videoCount: idList.length,
       })
       return res.status(response.status).json({ error: 'YouTube API request failed' })
     }
@@ -260,17 +259,17 @@ export default async function handler(
         return true
       })
       .map((item: YouTubeApiItem) => ({
-      id: item.id,
-      title: item.snippet.title || '',
-      views: Number(item.statistics.viewCount) || 0,
-      date: item.snippet.publishedAt || new Date().toISOString(),
-      tags: (item.snippet.tags || []).map((tag: string) => tag.toLowerCase())
-    }))
+        id: item.id,
+        title: item.snippet.title || '',
+        views: Number(item.statistics.viewCount) || 0,
+        date: item.snippet.publishedAt || new Date().toISOString(),
+        tags: (item.snippet.tags || []).map((tag: string) => tag.toLowerCase()),
+      }))
 
     const duration = Date.now() - startTime
     logApiCall('YouTube metadata fetched successfully', {
       videoCount: videos.length,
-      durationMs: duration
+      durationMs: duration,
     })
 
     // Set cache headers: 6 hours (21600 seconds)
@@ -279,17 +278,16 @@ export default async function handler(
 
     return res.status(200).json({
       videos,
-      timestamp: new Date().toISOString()
+      timestamp: new Date().toISOString(),
     })
   } catch (error) {
     const duration = Date.now() - startTime
-    logApiError(
-      'Error fetching YouTube metadata',
-      error instanceof Error ? error : String(error),
-      { durationMs: duration, videoCount: idList.length }
-    )
+    logApiError('Error fetching YouTube metadata', error instanceof Error ? error : String(error), {
+      durationMs: duration,
+      videoCount: idList.length,
+    })
     return res.status(500).json({
-      error: 'Internal server error'
+      error: 'Internal server error',
     })
   }
 }

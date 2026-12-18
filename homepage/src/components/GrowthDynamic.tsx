@@ -1,6 +1,6 @@
 import { lazy, Suspense } from 'react'
 
-const GrowthComponent = lazy(() => import('./Growth').then(m => ({ default: m.Growth })))
+const GrowthComponent = lazy(() => import('./Growth').then((m) => ({ default: m.Growth })))
 
 /**
  * Dynamically imported Growth component

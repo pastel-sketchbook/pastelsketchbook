@@ -22,7 +22,7 @@ function VideoDetailWithErrorBoundary() {
 
 function findVideo(
   categories: { name: string; videos: WikiVideo[] }[],
-  id: string,
+  id: string
 ): WikiVideo | null {
   for (const cat of categories) {
     const v = cat.videos.find((v) => v.id === id)
@@ -31,7 +31,9 @@ function findVideo(
   return null
 }
 
-function buildVideoLookup(categories: { name: string; videos: WikiVideo[] }[]): Map<string, WikiVideo> {
+function buildVideoLookup(
+  categories: { name: string; videos: WikiVideo[] }[]
+): Map<string, WikiVideo> {
   const m = new Map<string, WikiVideo>()
   for (const cat of categories) {
     for (const v of cat.videos) m.set(v.id, v)
@@ -98,12 +100,8 @@ function VideoDetail() {
     return (
       <div className="min-h-screen pt-32 pb-24 px-6">
         <div className="max-w-6xl mx-auto text-center">
-          <h2 className="text-2xl font-serif italic text-[#1B3022] mb-2">
-            Failed to load video
-          </h2>
-          <p className="text-sm text-[#1B3022]/50 mb-6">
-            Something went wrong. Please try again.
-          </p>
+          <h2 className="text-2xl font-serif italic text-[#1B3022] mb-2">Failed to load video</h2>
+          <p className="text-sm text-[#1B3022]/50 mb-6">Something went wrong. Please try again.</p>
           <Link
             to="/wiki"
             search={{ tag: undefined }}
@@ -138,9 +136,7 @@ function VideoDetail() {
               />
             </svg>
           </div>
-          <h2 className="text-2xl font-serif italic text-[#1B3022] mb-2">
-            Video not found
-          </h2>
+          <h2 className="text-2xl font-serif italic text-[#1B3022] mb-2">Video not found</h2>
           <p className="text-sm text-[#1B3022]/50 mb-6">
             No video with ID &ldquo;{id}&rdquo; exists in the wiki.
           </p>
@@ -187,9 +183,7 @@ function VideoDetail() {
               <span>/</span>
             </>
           )}
-          <span className="text-[#1B3022]/60 truncate max-w-[200px]">
-            {video.title}
-          </span>
+          <span className="text-[#1B3022]/60 truncate max-w-[200px]">{video.title}</span>
         </motion.nav>
 
         {/* Title */}
@@ -265,12 +259,7 @@ function VideoDetail() {
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-[#5F7D61] hover:text-[#1B3022] transition-colors"
             >
-              <svg
-                className="w-4 h-4"
-                fill="none"
-                stroke="currentColor"
-                viewBox="0 0 24 24"
-              >
+              <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path
                   strokeLinecap="round"
                   strokeLinejoin="round"
@@ -287,15 +276,31 @@ function VideoDetail() {
             >
               {copied ? (
                 <>
-                  <svg className="w-4 h-4 text-[#5F7D61]" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
+                  <svg
+                    className="w-4 h-4 text-[#5F7D61]"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="2"
+                    viewBox="0 0 24 24"
+                  >
                     <path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" />
                   </svg>
                   Copied!
                 </>
               ) : (
                 <>
-                  <svg className="w-4 h-4" fill="none" stroke="currentColor" strokeWidth="1.5" viewBox="0 0 24 24">
-                    <path strokeLinecap="round" strokeLinejoin="round" d="M13.19 8.688a4.5 4.5 0 011.242 7.244l-4.5 4.5a4.5 4.5 0 01-6.364-6.364l1.757-1.757m9.193-9.193a4.5 4.5 0 00-6.364 0l-4.5 4.5a4.5 4.5 0 001.242 7.244" />
+                  <svg
+                    className="w-4 h-4"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="1.5"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      d="M13.19 8.688a4.5 4.5 0 011.242 7.244l-4.5 4.5a4.5 4.5 0 01-6.364-6.364l1.757-1.757m9.193-9.193a4.5 4.5 0 00-6.364 0l-4.5 4.5a4.5 4.5 0 001.242 7.244"
+                    />
                   </svg>
                   Copy URL
                 </>
@@ -317,9 +322,7 @@ function VideoDetail() {
                 Summary
               </h2>
               <div className="bg-white rounded-xl sketch-border border-[#1B3022]/5 p-6">
-                <p className="text-[#1B3022] leading-relaxed font-serif">
-                  {detail.summary}
-                </p>
+                <p className="text-[#1B3022] leading-relaxed font-serif">{detail.summary}</p>
               </div>
             </section>
 
@@ -338,9 +341,7 @@ function VideoDetail() {
                       <span className="flex-shrink-0 w-7 h-7 rounded-full bg-[#E76F51]/10 text-[#E76F51] text-xs font-bold flex items-center justify-center mt-0.5">
                         {i + 1}
                       </span>
-                      <span className="text-[#1B3022]/80 leading-relaxed">
-                        {t}
-                      </span>
+                      <span className="text-[#1B3022]/80 leading-relaxed">{t}</span>
                     </div>
                   ))}
                 </div>
@@ -480,8 +481,18 @@ function VideoDetail() {
                 >
                   <div className="flex items-center gap-3">
                     <div className="w-10 h-10 rounded-lg bg-[#D4A373]/10 flex items-center justify-center flex-shrink-0">
-                      <svg className="w-5 h-5 text-[#D4A373]" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5">
-                        <path strokeLinecap="round" strokeLinejoin="round" d="M2.25 21h19.5m-18-18v18m10.5-18v18m6-13.5V21M6.75 6.75h.75m-.75 3h.75m-.75 3h.75m3-6h.75m-.75 3h.75m-.75 3h.75M6.75 21v-3.375c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21M3 3h12m-.75 4.5H21m-3.75 7.5h.008v.008h-.008v-.008zm0 3h.008v.008h-.008v-.008z" />
+                      <svg
+                        className="w-5 h-5 text-[#D4A373]"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        strokeWidth="1.5"
+                      >
+                        <path
+                          strokeLinecap="round"
+                          strokeLinejoin="round"
+                          d="M2.25 21h19.5m-18-18v18m10.5-18v18m6-13.5V21M6.75 6.75h.75m-.75 3h.75m-.75 3h.75m3-6h.75m-.75 3h.75m-.75 3h.75M6.75 21v-3.375c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21M3 3h12m-.75 4.5H21m-3.75 7.5h.008v.008h-.008v-.008zm0 3h.008v.008h-.008v-.008z"
+                        />
                       </svg>
                     </div>
                     <div>
@@ -492,8 +503,18 @@ function VideoDetail() {
                         Chapter {ref.chapterNumber}: {ref.chapterTitle}
                       </p>
                     </div>
-                    <svg className="w-4 h-4 text-[#1B3022]/20 ml-auto flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M9 5l7 7-7 7" />
+                    <svg
+                      className="w-4 h-4 text-[#1B3022]/20 ml-auto flex-shrink-0"
+                      fill="none"
+                      stroke="currentColor"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                        strokeWidth="2"
+                        d="M9 5l7 7-7 7"
+                      />
                     </svg>
                   </div>
                 </Link>
@@ -514,12 +535,7 @@ function VideoDetail() {
             search={{ tag: undefined }}
             className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-[#1B3022]/40 hover:text-[#5F7D61] transition-colors"
           >
-            <svg
-              className="w-4 h-4"
-              fill="none"
-              stroke="currentColor"
-              viewBox="0 0 24 24"
-            >
+            <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path
                 strokeLinecap="round"
                 strokeLinejoin="round"
@@ -529,9 +545,7 @@ function VideoDetail() {
             </svg>
             Back to Wiki
           </Link>
-          <span className="text-xs text-[#1B3022]/30">
-            {video.id}
-          </span>
+          <span className="text-xs text-[#1B3022]/30">{video.id}</span>
         </motion.div>
       </div>
     </div>

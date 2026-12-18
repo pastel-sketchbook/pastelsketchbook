@@ -6,7 +6,7 @@ import { VideoModal } from '../src/components/VideoModal'
 describe('VideoModal - Zoom Controls', () => {
   const defaultProps = {
     videoId: 'V2cZl5s4EKU',
-    onClose: mock(() => {})
+    onClose: mock(() => {}),
   }
 
   describe('Zoom Functionality', () => {
@@ -142,7 +142,7 @@ describe('VideoModal - Zoom Controls', () => {
       render(<VideoModal {...defaultProps} />)
 
       const controlGroup = screen.getByRole('group', {
-        name: /Video player zoom controls/i
+        name: /Video player zoom controls/i,
       })
       expect(controlGroup).toBeInTheDocument()
     })
@@ -158,9 +158,9 @@ describe('VideoModal - Zoom Controls', () => {
   describe('Hover Behavior', () => {
     it('should render controls initially', () => {
       render(<VideoModal {...defaultProps} />)
-      
+
       const controlGroup = screen.getByRole('group', {
-        name: /Video player zoom controls/i
+        name: /Video player zoom controls/i,
       })
       expect(controlGroup).toBeInTheDocument()
     })

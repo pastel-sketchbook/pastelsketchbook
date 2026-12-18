@@ -91,7 +91,7 @@ function writeFailedReport(
   runLabel: string,
   totalSelected: number,
   generated: number,
-  skipped: number,
+  skipped: number
 ): void {
   const payload = {
     generatedAt: new Date().toISOString(),
@@ -135,7 +135,11 @@ function hasFullDetailContent(detailPath: string): boolean {
   // In transcript-only mode, "complete" means:
   // - we either have a transcript embedded, or we explicitly recorded it's unavailable.
   // - the corresponding raw transcript file exists (if transcript was available).
-  return hasSummary && (hasTranscript || transcriptUnavailable) && (hasRawTranscript || transcriptUnavailable)
+  return (
+    hasSummary &&
+    (hasTranscript || transcriptUnavailable) &&
+    (hasRawTranscript || transcriptUnavailable)
+  )
 }
 
 function parseArgs(): {
@@ -177,16 +181,20 @@ async function getTranscript(videoId: string): Promise<string | null> {
     try {
       const result = execSync(
         `${YT_TRANSCRIPT_BIN} ${videoId} --max-chars ${MAX_TRANSCRIPT_CHARS}`,
-        { encoding: 'utf-8', timeout: 30_000, stdio: ['pipe', 'pipe', 'pipe'] },
+        { encoding: 'utf-8', timeout: 30_000, stdio: ['pipe', 'pipe', 'pipe'] }
       )
       return result.trim()
     } catch (err) {
       const msg = err instanceof Error ? err.message : String(err)
       if (attempt < TRANSCRIPT_RETRIES) {
-        console.warn(`    [warn] Transcript attempt ${attempt}/${TRANSCRIPT_RETRIES} failed: ${msg}`)
+        console.warn(
+          `    [warn] Transcript attempt ${attempt}/${TRANSCRIPT_RETRIES} failed: ${msg}`
+        )
         await sleep(TRANSCRIPT_RETRY_DELAY * attempt)
       } else {
-        console.warn(`    [warn] Transcript unavailable after ${TRANSCRIPT_RETRIES} attempts: ${msg}`)
+        console.warn(
+          `    [warn] Transcript unavailable after ${TRANSCRIPT_RETRIES} attempts: ${msg}`
+        )
       }
     }
   }
@@ -199,7 +207,7 @@ function generateDetailPage(
   video: VideoMetadata,
   category: string,
   transcriptAvailable: boolean,
-  transcript: string | null,
+  transcript: string | null
 ): string {
   const now = new Date().toISOString()
   const tags = video.tags || []
@@ -235,34 +243,27 @@ function generateDetailPage(
       '```',
       transcript.substring(0, 5000),
       '```',
-      '',
+      ''
     )
     if (transcript.length > 5000) {
-      lines.push(`*Transcript truncated (${transcript.length} chars). Full transcript in [raw wiki](../raw/transcripts/${video.id}.md).*`, '')
+      lines.push(
+        `*Transcript truncated (${transcript.length} chars). Full transcript in [raw wiki](../raw/transcripts/${video.id}.md).*`,
+        ''
+      )
     }
   } else {
-    lines.push(
-      '## Summary',
-      '',
-      '*Pending LLM enrichment from raw transcript.*',
-      '',
-    )
+    lines.push('## Summary', '', '*Pending LLM enrichment from raw transcript.*', '')
   }
 
   lines.push('')
 
   if (tags.length > 0) {
-    lines.push(
-      '## Tags',
-      '',
-      tags.map((t) => `[${t}](../tags/${t}.md)`).join(' · '),
-      '',
-    )
+    lines.push('## Tags', '', tags.map((t) => `[${t}](../tags/${t}.md)`).join(' · '), '')
   }
 
   lines.push(
     '---',
-    `*Auto-generated on ${fmtDate(now)}. Back to [${category}](../${category}.md) · [index](../index.md).*`,
+    `*Auto-generated on ${fmtDate(now)}. Back to [${category}](../${category}.md) · [index](../index.md).*`
   )
 
   return lines.join('\n')
@@ -285,7 +286,6 @@ function appendLog(count: number, label: string) {
 // -- Main --
 
 async function main() {
-
   if (!existsSync(METADATA_PATH)) {
     console.error('[error] videos-metadata.json not found. Run sync:videos first.')
     process.exit(1)
@@ -332,7 +332,9 @@ async function main() {
   }
 
   if (excludedShorts > 0) {
-    console.log(`Skipping ${excludedShorts} Shorts/hidden videos (duration < 2 min or HIDDEN_VIDEO_IDS)`)
+    console.log(
+      `Skipping ${excludedShorts} Shorts/hidden videos (duration < 2 min or HIDDEN_VIDEO_IDS)`
+    )
   }
 
   if (selected.length === 0) {
@@ -358,15 +360,18 @@ async function main() {
 
     const rawTranscriptExists = existsSync(resolve(RAW_TRANSCRIPTS_DIR, `${video.id}.md`))
     const detailExists = existsSync(outPath)
-    const transcriptKnownUnavailable = detailExists
-      && readFileSync(outPath, 'utf-8').includes('*Transcript unavailable for this video.*')
+    const transcriptKnownUnavailable =
+      detailExists &&
+      readFileSync(outPath, 'utf-8').includes('*Transcript unavailable for this video.*')
     if (detailExists && !args.force && (rawTranscriptExists || transcriptKnownUnavailable)) {
       console.log(`  [${i + 1}/${selected.length}] Skipping: ${video.title} (exists)`)
       skipped++
       continue
     }
     if (detailExists && !args.force && !rawTranscriptExists) {
-      console.log(`  [${i + 1}/${selected.length}] Regenerating: ${video.title} (missing raw transcript)`)
+      console.log(
+        `  [${i + 1}/${selected.length}] Regenerating: ${video.title} (missing raw transcript)`
+      )
     }
 
     if (args.force && hasFullDetailContent(outPath)) {
@@ -376,7 +381,9 @@ async function main() {
       continue
     }
 
-    console.log(`  [${i + 1}/${selected.length}] Processing: ${video.title} (${fmtViews(video.views)} views)`)
+    console.log(
+      `  [${i + 1}/${selected.length}] Processing: ${video.title} (${fmtViews(video.views)} views)`
+    )
 
     const category = resolveCategory(video.id)
 
@@ -410,7 +417,9 @@ async function main() {
   if (args.force) {
     console.log(`Force-mode complete skips: ${skippedComplete}`)
   }
-  console.log(`Transcript source: raw=${loadedFromRaw}, youtube=${fetchedFromYoutube}, missing=${missingTranscript}`)
+  console.log(
+    `Transcript source: raw=${loadedFromRaw}, youtube=${fetchedFromYoutube}, missing=${missingTranscript}`
+  )
   console.log(`Failed detail report: ${FAILED_REPORT_PATH} (${failed.length} failures)`)
 
   // Re-run wiki generation so category pages and wiki-bundle.json
@@ -424,7 +433,7 @@ async function main() {
       })
     } catch (err) {
       console.warn(
-        `[warn] Wiki regeneration failed: ${err instanceof Error ? err.message : String(err)}`,
+        `[warn] Wiki regeneration failed: ${err instanceof Error ? err.message : String(err)}`
       )
     }
   }

@@ -1,4 +1,4 @@
-import React, { Component, ErrorInfo, ReactNode } from 'react'
+import React, { Component, type ErrorInfo, type ReactNode } from 'react'
 import { SketchBox } from './SketchBox'
 import { logger, MetricsLogger } from '../../lib/logger'
 
@@ -20,7 +20,7 @@ export class SketchErrorBoundary extends Component<Props, State> {
   private metricsLogger = new MetricsLogger()
 
   public state: State = {
-    hasError: false
+    hasError: false,
   }
 
   public static getDerivedStateFromError(_: Error): State {
@@ -29,12 +29,12 @@ export class SketchErrorBoundary extends Component<Props, State> {
 
   public componentDidCatch(error: Error, errorInfo: ErrorInfo) {
     const componentName = this.props.name || 'Component'
-    
+
     this.metricsLogger.recordErrorBoundaryActivation(componentName, error)
-    
+
     logger.error(`Error in ${componentName}`, error, {
       componentStack: errorInfo.componentStack,
-      errorBoundaryName: componentName
+      errorBoundaryName: componentName,
     })
   }
 
@@ -51,8 +51,8 @@ export class SketchErrorBoundary extends Component<Props, State> {
             Something didn't quite grow right.
           </h3>
           <p className="text-red-600/70 font-serif italic">
-            The {this.props.name || 'section'} is currently resting.
-            Please refresh or try again later.
+            The {this.props.name || 'section'} is currently resting. Please refresh or try again
+            later.
           </p>
           <button
             onClick={() => this.setState({ hasError: false })}
@@ -68,4 +68,3 @@ export class SketchErrorBoundary extends Component<Props, State> {
     return this.props.children
   }
 }
-

@@ -9,9 +9,9 @@ function createMockRequest(overrides: Partial<VercelRequest> = {}): VercelReques
     headers: {},
     query: {},
     socket: {
-      remoteAddress: '127.0.0.1'
+      remoteAddress: '127.0.0.1',
     } as any,
-    ...overrides
+    ...overrides,
   } as VercelRequest
 }
 
@@ -28,7 +28,7 @@ function createMockResponse(): VercelResponse & { _getData: () => any } {
           data.body = body
           data.statusCode = statusCode
           return undefined
-        })
+        }),
       } as any
     }),
     json: mock((body: any) => {
@@ -37,7 +37,7 @@ function createMockResponse(): VercelResponse & { _getData: () => any } {
       return undefined
     }),
     _getData: () => data,
-    _getStatusCode: () => statusCode
+    _getStatusCode: () => statusCode,
   } as any
 }
 
@@ -52,12 +52,14 @@ describe('API Routes: /api/health', () => {
     it('should return status object with required fields', async () => {
       process.env.VITE_YOUTUBE_API_KEY = 'test-key'
 
-      mockFetch(mock(() =>
-        Promise.resolve({
-          ok: true,
-          status: 200
-        } as any)
-      ))
+      mockFetch(
+        mock(() =>
+          Promise.resolve({
+            ok: true,
+            status: 200,
+          } as any)
+        )
+      )
 
       const req = createMockRequest()
       const res = createMockResponse()
@@ -76,12 +78,14 @@ describe('API Routes: /api/health', () => {
     it('should return HTTP 200 when healthy', async () => {
       process.env.VITE_YOUTUBE_API_KEY = 'test-key'
 
-      mockFetch(mock(() =>
-        Promise.resolve({
-          ok: true,
-          status: 200
-        } as any)
-      ))
+      mockFetch(
+        mock(() =>
+          Promise.resolve({
+            ok: true,
+            status: 200,
+          } as any)
+        )
+      )
 
       const req = createMockRequest()
       const res = createMockResponse()
@@ -96,9 +100,7 @@ describe('API Routes: /api/health', () => {
     it('should return HTTP 503 when degraded', async () => {
       process.env.VITE_YOUTUBE_API_KEY = undefined
 
-      mockFetch(mock(() =>
-        Promise.reject(new Error('Network error'))
-      ))
+      mockFetch(mock(() => Promise.reject(new Error('Network error'))))
 
       const req = createMockRequest()
       const res = createMockResponse()
@@ -115,9 +117,7 @@ describe('API Routes: /api/health', () => {
     it('should return HTTP 500 when unhealthy', async () => {
       process.env.VITE_YOUTUBE_API_KEY = undefined
 
-      mockFetch(mock(() =>
-        Promise.reject(new Error('API error'))
-      ))
+      mockFetch(mock(() => Promise.reject(new Error('API error'))))
 
       const req = createMockRequest()
       const res = createMockResponse()
@@ -137,11 +137,13 @@ describe('API Routes: /api/health', () => {
       const savedEnv = process.env.VITE_YOUTUBE_API_KEY
       delete process.env.VITE_YOUTUBE_API_KEY
 
-      mockFetch(mock(() =>
-        Promise.resolve({
-          ok: true
-        } as any)
-      ))
+      mockFetch(
+        mock(() =>
+          Promise.resolve({
+            ok: true,
+          } as any)
+        )
+      )
 
       const req = createMockRequest()
       const res = createMockResponse()
@@ -160,11 +162,13 @@ describe('API Routes: /api/health', () => {
     it('should mark environment as ok if API key present', async () => {
       process.env.VITE_YOUTUBE_API_KEY = 'test-key'
 
-      mockFetch(mock(() =>
-        Promise.resolve({
-          ok: true
-        } as any)
-      ))
+      mockFetch(
+        mock(() =>
+          Promise.resolve({
+            ok: true,
+          } as any)
+        )
+      )
 
       const req = createMockRequest()
       const res = createMockResponse()
@@ -180,12 +184,14 @@ describe('API Routes: /api/health', () => {
     it('should mark API as ok if YouTube API succeeds', async () => {
       process.env.VITE_YOUTUBE_API_KEY = 'test-key'
 
-      mockFetch(mock(() =>
-        Promise.resolve({
-          ok: true,
-          status: 200
-        } as any)
-      ))
+      mockFetch(
+        mock(() =>
+          Promise.resolve({
+            ok: true,
+            status: 200,
+          } as any)
+        )
+      )
 
       const req = createMockRequest()
       const res = createMockResponse()
@@ -200,12 +206,14 @@ describe('API Routes: /api/health', () => {
     it('should mark API as failed if YouTube API returns error', async () => {
       process.env.VITE_YOUTUBE_API_KEY = 'test-key'
 
-      mockFetch(mock(() =>
-        Promise.resolve({
-          ok: false,
-          status: 403
-        } as any)
-      ))
+      mockFetch(
+        mock(() =>
+          Promise.resolve({
+            ok: false,
+            status: 403,
+          } as any)
+        )
+      )
 
       const req = createMockRequest()
       const res = createMockResponse()
@@ -219,9 +227,7 @@ describe('API Routes: /api/health', () => {
     it('should mark API as failed if fetch throws', async () => {
       process.env.VITE_YOUTUBE_API_KEY = 'test-key'
 
-      mockFetch(mock(() =>
-        Promise.reject(new Error('Network timeout'))
-      ))
+      mockFetch(mock(() => Promise.reject(new Error('Network timeout'))))
 
       const req = createMockRequest()
       const res = createMockResponse()
@@ -235,19 +241,21 @@ describe('API Routes: /api/health', () => {
     it('should include response time in API check', async () => {
       process.env.VITE_YOUTUBE_API_KEY = 'test-key'
 
-      mockFetch(mock(
-        () =>
-          new Promise<Response>((resolve) => {
-            setTimeout(
-              () =>
-                resolve({
-                  ok: true,
-                  status: 200
-                } as Response),
-              10
-            )
-          })
-      ))
+      mockFetch(
+        mock(
+          () =>
+            new Promise<Response>((resolve) => {
+              setTimeout(
+                () =>
+                  resolve({
+                    ok: true,
+                    status: 200,
+                  } as Response),
+                10
+              )
+            })
+        )
+      )
 
       const req = createMockRequest()
       const res = createMockResponse()
@@ -263,11 +271,13 @@ describe('API Routes: /api/health', () => {
     it('should mark fallback as ok by default', async () => {
       process.env.VITE_YOUTUBE_API_KEY = 'test-key'
 
-      mockFetch(mock(() =>
-        Promise.resolve({
-          ok: true
-        } as any)
-      ))
+      mockFetch(
+        mock(() =>
+          Promise.resolve({
+            ok: true,
+          } as any)
+        )
+      )
 
       const req = createMockRequest()
       const res = createMockResponse()
@@ -283,11 +293,13 @@ describe('API Routes: /api/health', () => {
     it('should be healthy when all checks pass', async () => {
       process.env.VITE_YOUTUBE_API_KEY = 'test-key'
 
-      mockFetch(mock(() =>
-        Promise.resolve({
-          ok: true
-        } as any)
-      ))
+      mockFetch(
+        mock(() =>
+          Promise.resolve({
+            ok: true,
+          } as any)
+        )
+      )
 
       const req = createMockRequest()
       const res = createMockResponse()
@@ -302,11 +314,13 @@ describe('API Routes: /api/health', () => {
     it('should be degraded when one check fails', async () => {
       process.env.VITE_YOUTUBE_API_KEY = undefined
 
-      mockFetch(mock(() =>
-        Promise.resolve({
-          ok: true
-        } as any)
-      ))
+      mockFetch(
+        mock(() =>
+          Promise.resolve({
+            ok: true,
+          } as any)
+        )
+      )
 
       const req = createMockRequest()
       const res = createMockResponse()
@@ -321,9 +335,7 @@ describe('API Routes: /api/health', () => {
     it('should be unhealthy when multiple checks fail', async () => {
       process.env.VITE_YOUTUBE_API_KEY = undefined
 
-      mockFetch(mock(() =>
-        Promise.reject(new Error('Network error'))
-      ))
+      mockFetch(mock(() => Promise.reject(new Error('Network error'))))
 
       const req = createMockRequest()
       const res = createMockResponse()
@@ -342,31 +354,32 @@ describe('API Routes: /api/health', () => {
     it('should set Content-Type header', async () => {
       process.env.VITE_YOUTUBE_API_KEY = 'test-key'
 
-      mockFetch(mock(() =>
-        Promise.resolve({
-          ok: true
-        } as any)
-      ))
+      mockFetch(
+        mock(() =>
+          Promise.resolve({
+            ok: true,
+          } as any)
+        )
+      )
 
       const req = createMockRequest()
       const res = createMockResponse()
 
       await health(req, res)
 
-      expect(res.setHeader).toHaveBeenCalledWith(
-        'Content-Type',
-        'application/json'
-      )
+      expect(res.setHeader).toHaveBeenCalledWith('Content-Type', 'application/json')
     })
 
     it('should set Cache-Control to no-cache', async () => {
       process.env.VITE_YOUTUBE_API_KEY = 'test-key'
 
-      mockFetch(mock(() =>
-        Promise.resolve({
-          ok: true
-        } as any)
-      ))
+      mockFetch(
+        mock(() =>
+          Promise.resolve({
+            ok: true,
+          } as any)
+        )
+      )
 
       const req = createMockRequest()
       const res = createMockResponse()
@@ -381,11 +394,13 @@ describe('API Routes: /api/health', () => {
     it('should include ISO 8601 timestamp', async () => {
       process.env.VITE_YOUTUBE_API_KEY = 'test-key'
 
-      mockFetch(mock(() =>
-        Promise.resolve({
-          ok: true
-        } as any)
-      ))
+      mockFetch(
+        mock(() =>
+          Promise.resolve({
+            ok: true,
+          } as any)
+        )
+      )
 
       const req = createMockRequest()
       const res = createMockResponse()

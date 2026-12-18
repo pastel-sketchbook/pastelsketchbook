@@ -28,12 +28,7 @@ function Books() {
   const [expandedChapter, setExpandedChapter] = useState<string | null>(null)
   const [playingVideoId, setPlayingVideoId] = useState<string | null>(null)
 
-  const {
-    data,
-    isLoading,
-    isError,
-    refetch,
-  } = useQuery({
+  const { data, isLoading, isError, refetch } = useQuery({
     queryKey: ['books'],
     queryFn: fetchBooks,
     staleTime: 3600000,
@@ -56,13 +51,43 @@ function Books() {
     return map
   }, [wiki])
 
+  const bookStats = useMemo(() => {
+    if (!data) return []
+    return data.books.map((book) => {
+      const chapterViews = book.chapters.map((ch) => {
+        let views = 0
+        const categories = new Set<string>()
+        for (const vid of ch.videoIds) {
+          const info = videoLookup.get(vid)
+          if (info) {
+            views += info.views
+            if (info.category) categories.add(info.category)
+          }
+        }
+        return { chapterNumber: ch.number, views, categories: [...categories].sort() }
+      })
+      const totalViews = chapterViews.reduce((s, cv) => s + cv.views, 0)
+      return { bookId: book.id, totalViews, chapterViews }
+    })
+  }, [data, videoLookup])
+
   if (isError) {
     return (
       <div className="min-h-screen pt-32 pb-24 px-6">
         <div className="max-w-6xl mx-auto text-center">
           <div className="inline-flex items-center justify-center w-16 h-16 mb-6 rounded-full bg-[#E76F51]/10">
-            <svg className="w-8 h-8 text-[#E76F51]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M12 9v2m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+            <svg
+              className="w-8 h-8 text-[#E76F51]"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                strokeWidth="2"
+                d="M12 9v2m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"
+              />
             </svg>
           </div>
           <h2 className="text-2xl font-serif italic text-[#1B3022] mb-2">Failed to load books</h2>
@@ -100,27 +125,8 @@ function Books() {
   const totalChapters = data.books.reduce((s, b) => s + b.chapters.length, 0)
   const totalVideos = data.books.reduce(
     (s, b) => s + b.chapters.reduce((cs, c) => cs + c.videoIds.length, 0),
-    0,
+    0
   )
-
-  const bookStats = useMemo(() => {
-    return data.books.map((book) => {
-      const chapterViews = book.chapters.map((ch) => {
-        let views = 0
-        const categories = new Set<string>()
-        for (const vid of ch.videoIds) {
-          const info = videoLookup.get(vid)
-          if (info) {
-            views += info.views
-            if (info.category) categories.add(info.category)
-          }
-        }
-        return { chapterNumber: ch.number, views, categories: [...categories].sort() }
-      })
-      const totalViews = chapterViews.reduce((s, cv) => s + cv.views, 0)
-      return { bookId: book.id, totalViews, chapterViews }
-    })
-  }, [data, videoLookup])
 
   return (
     <div className="min-h-screen pt-32 pb-24 px-6">
@@ -148,8 +154,8 @@ function Books() {
             transition={{ delay: 0.3 }}
             className="text-sm text-[#1B3022]/40 max-w-xl mx-auto"
           >
-            Book 1 maps the territory — platform blueprints, system design, strategic thinking.
-            Book 2 explores the terrain — RFCs, algorithms, memory models, library internals.
+            Book 1 maps the territory — platform blueprints, system design, strategic thinking. Book
+            2 explores the terrain — RFCs, algorithms, memory models, library internals.
           </motion.p>
         </header>
 
@@ -162,21 +168,29 @@ function Books() {
         >
           <div className="bg-white p-6 rounded-xl sketch-border border-[#1B3022]/5 text-center">
             <div className="text-3xl font-bold text-[#1B3022]">{data.books.length}</div>
-            <div className="text-xs font-bold uppercase tracking-widest text-[#1B3022]/40 mt-1">Books</div>
+            <div className="text-xs font-bold uppercase tracking-widest text-[#1B3022]/40 mt-1">
+              Books
+            </div>
           </div>
           <div className="bg-white p-6 rounded-xl sketch-border border-[#1B3022]/5 text-center">
             <div className="text-3xl font-bold text-[#1B3022]">{totalChapters}</div>
-            <div className="text-xs font-bold uppercase tracking-widest text-[#1B3022]/40 mt-1">Chapters</div>
+            <div className="text-xs font-bold uppercase tracking-widest text-[#1B3022]/40 mt-1">
+              Chapters
+            </div>
           </div>
           <div className="bg-white p-6 rounded-xl sketch-border border-[#1B3022]/5 text-center">
             <div className="text-3xl font-bold text-[#1B3022]">{totalVideos}</div>
-            <div className="text-xs font-bold uppercase tracking-widest text-[#1B3022]/40 mt-1">Source Videos</div>
+            <div className="text-xs font-bold uppercase tracking-widest text-[#1B3022]/40 mt-1">
+              Source Videos
+            </div>
           </div>
           <div className="bg-white p-6 rounded-xl sketch-border border-[#1B3022]/5 text-center">
             <div className="text-3xl font-bold text-[#1B3022]">
               {fmtViews(bookStats.reduce((s, bs) => s + bs.totalViews, 0))}
             </div>
-            <div className="text-xs font-bold uppercase tracking-widest text-[#1B3022]/40 mt-1">Total Views</div>
+            <div className="text-xs font-bold uppercase tracking-widest text-[#1B3022]/40 mt-1">
+              Total Views
+            </div>
           </div>
         </motion.div>
 
@@ -196,27 +210,49 @@ function Books() {
               }`}
             >
               <div className="flex items-start gap-4 mb-4">
-                <div className={`w-12 h-12 rounded-lg flex items-center justify-center flex-shrink-0 ${
-                  activeBook === book.id ? 'bg-white/10' : 'bg-[#D4A373]/10'
-                }`}>
-                  <svg className={`w-6 h-6 ${activeBook === book.id ? 'text-white' : 'text-[#D4A373]'}`} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5">
+                <div
+                  className={`w-12 h-12 rounded-lg flex items-center justify-center flex-shrink-0 ${
+                    activeBook === book.id ? 'bg-white/10' : 'bg-[#D4A373]/10'
+                  }`}
+                >
+                  <svg
+                    className={`w-6 h-6 ${activeBook === book.id ? 'text-white' : 'text-[#D4A373]'}`}
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="1.5"
+                  >
                     {i === 0 ? (
-                      <path strokeLinecap="round" strokeLinejoin="round" d="M2.25 21h19.5m-18-18v18m10.5-18v18m6-13.5V21M6.75 6.75h.75m-.75 3h.75m-.75 3h.75m3-6h.75m-.75 3h.75m-.75 3h.75M6.75 21v-3.375c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21M3 3h12m-.75 4.5H21m-3.75 7.5h.008v.008h-.008v-.008zm0 3h.008v.008h-.008v-.008z" />
+                      <path
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                        d="M2.25 21h19.5m-18-18v18m10.5-18v18m6-13.5V21M6.75 6.75h.75m-.75 3h.75m-.75 3h.75m3-6h.75m-.75 3h.75m-.75 3h.75M6.75 21v-3.375c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21M3 3h12m-.75 4.5H21m-3.75 7.5h.008v.008h-.008v-.008zm0 3h.008v.008h-.008v-.008z"
+                      />
                     ) : (
-                      <path strokeLinecap="round" strokeLinejoin="round" d="M11.42 15.17l-5.384 3.18A1 1 0 015 17.482V6.518a1 1 0 011.036-.868l5.384 3.18m0 0l5.384-3.18A1 1 0 0118 6.518v10.964a1 1 0 01-1.036.868l-5.384-3.18m0-6.346v6.346" />
+                      <path
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                        d="M11.42 15.17l-5.384 3.18A1 1 0 015 17.482V6.518a1 1 0 011.036-.868l5.384 3.18m0 0l5.384-3.18A1 1 0 0118 6.518v10.964a1 1 0 01-1.036.868l-5.384-3.18m0-6.346v6.346"
+                      />
                     )}
                   </svg>
                 </div>
                 <div>
-                  <h3 className={`font-serif italic text-xl mb-1 ${activeBook === book.id ? 'text-white' : 'text-[#1B3022]'}`}>
+                  <h3
+                    className={`font-serif italic text-xl mb-1 ${activeBook === book.id ? 'text-white' : 'text-[#1B3022]'}`}
+                  >
                     {book.title}
                   </h3>
-                  <p className={`text-xs font-bold uppercase tracking-widest ${activeBook === book.id ? 'text-white/50' : 'text-[#D4A373]'}`}>
+                  <p
+                    className={`text-xs font-bold uppercase tracking-widest ${activeBook === book.id ? 'text-white/50' : 'text-[#D4A373]'}`}
+                  >
                     {book.subtitle}
                   </p>
                 </div>
               </div>
-              <p className={`text-sm leading-relaxed mb-4 ${activeBook === book.id ? 'text-white/70' : 'text-[#1B3022]/60'}`}>
+              <p
+                className={`text-sm leading-relaxed mb-4 ${activeBook === book.id ? 'text-white/70' : 'text-[#1B3022]/60'}`}
+              >
                 {book.description}
               </p>
               <div className="flex gap-4 text-xs font-bold uppercase tracking-widest flex-wrap">
@@ -265,14 +301,18 @@ function Books() {
                             {String(ch.number).padStart(2, '0')}
                           </span>
                           <div className="min-w-0">
-                            <h3 className="font-serif italic text-[#1B3022] truncate">{ch.title}</h3>
+                            <h3 className="font-serif italic text-[#1B3022] truncate">
+                              {ch.title}
+                            </h3>
                             <div className="flex items-center gap-2 mt-0.5">
                               <span className="px-2 py-0.5 rounded-full bg-[#5F7D61]/10 text-[10px] font-bold uppercase tracking-widest text-[#5F7D61]">
                                 {ch.videoIds.length} videos
                               </span>
                               {(() => {
                                 const bs = bookStats.find((s) => s.bookId === selected.id)
-                                const cv = bs?.chapterViews.find((c) => c.chapterNumber === ch.number)
+                                const cv = bs?.chapterViews.find(
+                                  (c) => c.chapterNumber === ch.number
+                                )
                                 if (!cv) return null
                                 return (
                                   <>
@@ -301,7 +341,12 @@ function Books() {
                           stroke="currentColor"
                           viewBox="0 0 24 24"
                         >
-                          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M19 9l-7 7-7-7" />
+                          <path
+                            strokeLinecap="round"
+                            strokeLinejoin="round"
+                            strokeWidth="2"
+                            d="M19 9l-7 7-7-7"
+                          />
                         </motion.svg>
                       </button>
                       <AnimatePresence>
@@ -332,53 +377,71 @@ function Books() {
                                   const info = videoLookup.get(vid)
                                   const detail = info?.detail
                                   return (
-                                  <div
-                                    key={vid}
-                                    className="rounded-lg border border-[#1B3022]/5 overflow-hidden"
-                                  >
-                                    <div className="flex items-center gap-3 py-3 px-3 hover:bg-[#FAF9F6] transition-colors group">
-                                      <button
-                                        onClick={() => setPlayingVideoId(vid)}
-                                        className="flex-shrink-0 w-7 h-7 rounded-full bg-[#E76F51]/10 text-[#E76F51] flex items-center justify-center hover:bg-[#E76F51]/20 transition-colors"
-                                        aria-label={`Play video ${info?.title ?? vid}`}
-                                      >
-                                        <svg className="w-3 h-3 ml-0.5" fill="currentColor" viewBox="0 0 24 24">
-                                          <path d="M8 5v14l11-7z" />
-                                        </svg>
-                                      </button>
-                                      <Link
-                                        to="/wiki/video/$id"
-                                        params={{ id: vid }}
-                                        className="text-base font-semibold text-[#1B3022] group-hover:text-[#5F7D61] transition-colors truncate flex items-center gap-1.5"
-                                      >
-                                        {info?.title ?? vid}
-                                        {detail && (
-                                          <svg className="w-4 h-4 text-[#E76F51] flex-shrink-0" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24" aria-label="Has wiki detail">
-                                            <path strokeLinecap="round" strokeLinejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+                                    <div
+                                      key={vid}
+                                      className="rounded-lg border border-[#1B3022]/5 overflow-hidden"
+                                    >
+                                      <div className="flex items-center gap-3 py-3 px-3 hover:bg-[#FAF9F6] transition-colors group">
+                                        <button
+                                          onClick={() => setPlayingVideoId(vid)}
+                                          className="flex-shrink-0 w-7 h-7 rounded-full bg-[#E76F51]/10 text-[#E76F51] flex items-center justify-center hover:bg-[#E76F51]/20 transition-colors"
+                                          aria-label={`Play video ${info?.title ?? vid}`}
+                                        >
+                                          <svg
+                                            className="w-3 h-3 ml-0.5"
+                                            fill="currentColor"
+                                            viewBox="0 0 24 24"
+                                          >
+                                            <path d="M8 5v14l11-7z" />
                                           </svg>
-                                        )}
-                                      </Link>
-                                    </div>
-                                    {detail && (
-                                      <div className="px-3 pb-3 border-t border-[#1B3022]/5">
-                                        <p className="text-[17px] text-[#1B3022] leading-relaxed font-serif font-semibold mt-2 mb-2">
-                                          {detail.summary}
-                                        </p>
-                                        {detail.takeaways.length > 0 && (
-                                          <ul className="space-y-1.5">
-                                            {detail.takeaways.map((t, i) => (
-                                              <li key={i} className="flex gap-2 text-[#1B3022]/80 leading-relaxed">
-                                                <span className="flex-shrink-0 w-4 h-4 rounded-full bg-[#5F7D61]/10 text-[#5F7D61] text-[11px] font-bold flex items-center justify-center mt-0.5">
-                                                  {i + 1}
-                                                </span>
-                                                <span>{t}</span>
-                                              </li>
-                                            ))}
-                                          </ul>
-                                        )}
+                                        </button>
+                                        <Link
+                                          to="/wiki/video/$id"
+                                          params={{ id: vid }}
+                                          className="text-base font-semibold text-[#1B3022] group-hover:text-[#5F7D61] transition-colors truncate flex items-center gap-1.5"
+                                        >
+                                          {info?.title ?? vid}
+                                          {detail && (
+                                            <svg
+                                              className="w-4 h-4 text-[#E76F51] flex-shrink-0"
+                                              fill="none"
+                                              stroke="currentColor"
+                                              strokeWidth="2"
+                                              viewBox="0 0 24 24"
+                                              aria-label="Has wiki detail"
+                                            >
+                                              <path
+                                                strokeLinecap="round"
+                                                strokeLinejoin="round"
+                                                d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"
+                                              />
+                                            </svg>
+                                          )}
+                                        </Link>
                                       </div>
-                                    )}
-                                  </div>
+                                      {detail && (
+                                        <div className="px-3 pb-3 border-t border-[#1B3022]/5">
+                                          <p className="text-[17px] text-[#1B3022] leading-relaxed font-serif font-semibold mt-2 mb-2">
+                                            {detail.summary}
+                                          </p>
+                                          {detail.takeaways.length > 0 && (
+                                            <ul className="space-y-1.5">
+                                              {detail.takeaways.map((t, i) => (
+                                                <li
+                                                  key={i}
+                                                  className="flex gap-2 text-[#1B3022]/80 leading-relaxed"
+                                                >
+                                                  <span className="flex-shrink-0 w-4 h-4 rounded-full bg-[#5F7D61]/10 text-[#5F7D61] text-[11px] font-bold flex items-center justify-center mt-0.5">
+                                                    {i + 1}
+                                                  </span>
+                                                  <span>{t}</span>
+                                                </li>
+                                              ))}
+                                            </ul>
+                                          )}
+                                        </div>
+                                      )}
+                                    </div>
                                   )
                                 })}
                               </div>
@@ -395,10 +458,7 @@ function Books() {
         </AnimatePresence>
       </div>
 
-      <VideoModal
-        videoId={playingVideoId}
-        onClose={() => setPlayingVideoId(null)}
-      />
+      <VideoModal videoId={playingVideoId} onClose={() => setPlayingVideoId(null)} />
     </div>
   )
 }

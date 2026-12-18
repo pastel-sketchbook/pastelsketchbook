@@ -16,7 +16,7 @@ The homepage app is the first application in this monorepo. It's a React-based l
 - **Styling**: Tailwind CSS 4.1.18
 - **Charts**: Recharts 3.6.0
 - **AI**: Google GenAI SDK 1.34.0
-- **Linting/Formatting**: Biome (latest)
+- **Linting/Formatting**: Bun 1.5+ built-ins (`bun fmt`, `bun lint`)
 
 ## Project Structure
 
@@ -34,8 +34,7 @@ homepage/
 ├── index.css            # Global styles with Tailwind directives
 ├── vite.config.ts       # Vite configuration
 ├── tailwind.config.js   # Tailwind CSS configuration
-├── biome.json           # Biome formatting and linting config
-├── .biomeignore        # Biome ignore patterns
+├── bunfig.toml          # Bun config: [fmt], [lint], [test] settings
 ├── tsconfig.json        # TypeScript configuration
 ├── package.json         # Dependencies and scripts
 └── .env.example         # Environment variables template
@@ -159,16 +158,17 @@ bun run lint            # Check for linting errors
 bun run lint:fix        # Fix linting errors
 bun run check           # Type check the project with Bun
 bun run typecheck       # Alias for bun run check
-bun run check:biome     # Run both format and lint checks with Biome
+bun run check:bun       # Run both format and lint checks with Bun
 bun run check:fix       # Fix all format and lint issues
 ```
 
-**Biome Configuration**:
+**Bun fmt/lint configuration** (`bunfig.toml`):
 - Single quotes for strings (double for JSX)
 - No semicolons (as needed)
 - 2-space indentation
 - 100 character line width
-- Config: `biome.json`
+- Source files only (markdown, CSS/HTML, generated `public/` and `routeTree.gen.ts` are ignored)
+- ESLint + typescript-eslint defaults, plus `consistent-type-imports`, `no-explicit-any`, `no-param-reassign`
 
 ### Testing
 ```bash
@@ -292,7 +292,7 @@ VITE_YOUTUBE_API_KEY=your-youtube-api-key-here
 - JSX: react-jsx
 - Path alias: `@/*` maps to homepage root
 - Strict mode enabled
-- All files formatted with Biome (single quotes, no semicolons)
+- All source files formatted with `bun fmt` (single quotes, no semicolons)
 
 ## Build Output
 
@@ -325,7 +325,7 @@ bun run check:all
 ```
 
 This ensures:
-- ✅ Code formatting compliance (Biome)
+- ✅ Code formatting compliance (`bun fmt --check`)
 - ✅ Linting passes (zero issues)
 - ✅ Type checking passes (`bun check`)
 - ✅ All tests passing (256 tests)

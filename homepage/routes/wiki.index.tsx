@@ -27,9 +27,7 @@ function WikiWithErrorBoundary() {
 function Wiki() {
   const { tag } = useSearch({ from: '/wiki/' })
   const [activeCategory, setActiveCategory] = useState<string | null>(null)
-  const [expandedClusters, setExpandedClusters] = useState<Set<string>>(
-    new Set(),
-  )
+  const [expandedClusters, setExpandedClusters] = useState<Set<string>>(new Set())
   const [playingVideoId, setPlayingVideoId] = useState<string | null>(null)
 
   const {
@@ -59,7 +57,7 @@ function Wiki() {
   useEffect(() => {
     if (!tag || !wiki) return
     const match = wiki.categories.find((c) =>
-      c.topTags?.some((t) => t.tag.toLowerCase() === tag.toLowerCase()),
+      c.topTags?.some((t) => t.tag.toLowerCase() === tag.toLowerCase())
     )
     if (match) setActiveCategory(match.name)
   }, [tag, wiki])
@@ -83,9 +81,7 @@ function Wiki() {
               />
             </svg>
           </div>
-          <h2 className="text-2xl font-serif italic text-[#1B3022] mb-2">
-            Failed to load wiki
-          </h2>
+          <h2 className="text-2xl font-serif italic text-[#1B3022] mb-2">Failed to load wiki</h2>
           <p className="text-sm text-[#1B3022]/50 mb-6 max-w-md mx-auto">
             Something went wrong loading the wiki. Please try again.
           </p>
@@ -109,10 +105,7 @@ function Wiki() {
             <div className="h-6 bg-[#1B3022]/5 rounded w-96" />
             <div className="grid grid-cols-2 md:grid-cols-3 gap-4 mt-12">
               {Array.from({ length: 6 }).map((_, i) => (
-                <div
-                  key={`skel-${i}`}
-                  className="h-32 bg-[#1B3022]/5 rounded-xl"
-                />
+                <div key={`skel-${i}`} className="h-32 bg-[#1B3022]/5 rounded-xl" />
               ))}
             </div>
           </div>
@@ -123,11 +116,9 @@ function Wiki() {
 
   const totalViews = wiki.categories.reduce((s, c) => s + c.totalViews, 0)
   const detailIds = new Set(
-    wiki.categories.flatMap((c) => c.videos.filter((v) => v.detail).map((v) => v.id)),
+    wiki.categories.flatMap((c) => c.videos.filter((v) => v.detail).map((v) => v.id))
   )
-  const selected = activeCategory
-    ? wiki.categories.find((c) => c.name === activeCategory)
-    : null
+  const selected = activeCategory ? wiki.categories.find((c) => c.name === activeCategory) : null
 
   const toggleCluster = (name: string) => {
     setExpandedClusters((prev) => {
@@ -156,8 +147,8 @@ function Wiki() {
             transition={{ delay: 0.2 }}
             className="text-xl md:text-2xl text-[#1B3022]/60 font-serif italic max-w-2xl mx-auto mb-8"
           >
-            A living knowledge base of {wiki.totalVideos} videos across{' '}
-            {wiki.categories.length} categories.
+            A living knowledge base of {wiki.totalVideos} videos across {wiki.categories.length}{' '}
+            categories.
           </motion.p>
           <div className="flex items-center justify-center gap-3 flex-wrap">
             <Link
@@ -165,7 +156,12 @@ function Wiki() {
               className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#5F7D61] text-white text-xs font-bold uppercase tracking-widest hover:bg-[#4a6a4c] hover:scale-105 transition-all shadow-md"
             >
               <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4" />
+                <path
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  strokeWidth="2"
+                  d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"
+                />
               </svg>
               Learning Plan
             </Link>
@@ -194,25 +190,19 @@ function Wiki() {
           className="grid grid-cols-3 gap-4 mb-12"
         >
           <div className="bg-white p-6 rounded-xl sketch-border border-[#1B3022]/5 text-center">
-            <div className="text-3xl font-bold text-[#1B3022]">
-              {wiki.totalVideos}
-            </div>
+            <div className="text-3xl font-bold text-[#1B3022]">{wiki.totalVideos}</div>
             <div className="text-xs font-bold uppercase tracking-widest text-[#1B3022]/40 mt-1">
               Videos
             </div>
           </div>
           <div className="bg-white p-6 rounded-xl sketch-border border-[#1B3022]/5 text-center">
-            <div className="text-3xl font-bold text-[#1B3022]">
-              {fmtViews(totalViews)}
-            </div>
+            <div className="text-3xl font-bold text-[#1B3022]">{fmtViews(totalViews)}</div>
             <div className="text-xs font-bold uppercase tracking-widest text-[#1B3022]/40 mt-1">
               Total Views
             </div>
           </div>
           <div className="bg-white p-6 rounded-xl sketch-border border-[#1B3022]/5 text-center">
-            <div className="text-3xl font-bold text-[#1B3022]">
-              {wiki.categories.length}
-            </div>
+            <div className="text-3xl font-bold text-[#1B3022]">{wiki.categories.length}</div>
             <div className="text-xs font-bold uppercase tracking-widest text-[#1B3022]/40 mt-1">
               Categories
             </div>
@@ -221,64 +211,50 @@ function Wiki() {
 
         {/* Category Cards */}
         <div className="grid grid-cols-2 md:grid-cols-3 gap-4 mb-12">
-          {[...wiki.categories].sort((a, b) => b.videoCount - a.videoCount).map((cat, i) => (
-            <motion.button
-              key={cat.name}
-              initial={{ opacity: 0, y: 10 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ delay: 0.3 + i * 0.05 }}
-              onClick={() =>
-                setActiveCategory(
-                  activeCategory === cat.name ? null : cat.name,
-                )
-              }
-              className={`text-left p-6 rounded-xl sketch-border transition-all duration-300 ${
-                activeCategory === cat.name
-                  ? 'bg-[#1B3022] text-white shadow-lg scale-[1.02]'
-                  : 'bg-white border-[#1B3022]/5 hover:bg-white hover:shadow-md'
-              }`}
-            >
-              <h3
-                className={`font-serif italic text-lg mb-1 ${activeCategory === cat.name ? 'text-white' : 'text-[#1B3022]'}`}
+          {[...wiki.categories]
+            .sort((a, b) => b.videoCount - a.videoCount)
+            .map((cat, i) => (
+              <motion.button
+                key={cat.name}
+                initial={{ opacity: 0, y: 10 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ delay: 0.3 + i * 0.05 }}
+                onClick={() => setActiveCategory(activeCategory === cat.name ? null : cat.name)}
+                className={`text-left p-6 rounded-xl sketch-border transition-all duration-300 ${
+                  activeCategory === cat.name
+                    ? 'bg-[#1B3022] text-white shadow-lg scale-[1.02]'
+                    : 'bg-white border-[#1B3022]/5 hover:bg-white hover:shadow-md'
+                }`}
               >
-                {catLabel(cat.name)}
-              </h3>
-              <p
-                className={`text-xs mb-3 line-clamp-2 ${activeCategory === cat.name ? 'text-white/70' : 'text-[#1B3022]/50'}`}
-              >
-                {cat.description}
-              </p>
-              <div className="flex gap-4 text-xs font-bold uppercase tracking-widest">
-                <span
-                  className={
-                    activeCategory === cat.name
-                      ? 'text-white/60'
-                      : 'text-[#5F7D61]'
-                  }
+                <h3
+                  className={`font-serif italic text-lg mb-1 ${activeCategory === cat.name ? 'text-white' : 'text-[#1B3022]'}`}
                 >
-                  {cat.videoCount} videos
-                </span>
-                <span
-                  className={
-                    activeCategory === cat.name
-                      ? 'text-white/60'
-                      : 'text-[#D4A373]'
-                  }
+                  {catLabel(cat.name)}
+                </h3>
+                <p
+                  className={`text-xs mb-3 line-clamp-2 ${activeCategory === cat.name ? 'text-white/70' : 'text-[#1B3022]/50'}`}
                 >
-                  {fmtViews(cat.totalViews)} views
-                </span>
-              </div>
-            </motion.button>
-          ))}
+                  {cat.description}
+                </p>
+                <div className="flex gap-4 text-xs font-bold uppercase tracking-widest">
+                  <span
+                    className={activeCategory === cat.name ? 'text-white/60' : 'text-[#5F7D61]'}
+                  >
+                    {cat.videoCount} videos
+                  </span>
+                  <span
+                    className={activeCategory === cat.name ? 'text-white/60' : 'text-[#D4A373]'}
+                  >
+                    {fmtViews(cat.totalViews)} views
+                  </span>
+                </div>
+              </motion.button>
+            ))}
         </div>
 
         {/* Cross-Category Tags */}
         {!activeCategory && wiki.crossCategoryTags.length > 0 && (
-          <motion.div
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            className="mb-12"
-          >
+          <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} className="mb-12">
             <h2 className="text-sm font-bold uppercase tracking-widest text-[#1B3022]/40 mb-4">
               Cross-Category Tags
             </h2>
@@ -335,18 +311,14 @@ function Wiki() {
                           className="w-full flex items-center justify-between p-4 text-left hover:bg-white/50 transition-colors"
                         >
                           <div className="flex items-center gap-3">
-                            <h3 className="font-serif italic text-[#1B3022]">
-                              {cluster.name}
-                            </h3>
+                            <h3 className="font-serif italic text-[#1B3022]">{cluster.name}</h3>
                             <span className="px-2 py-0.5 rounded-full bg-[#5F7D61]/10 text-[10px] font-bold uppercase tracking-widest text-[#5F7D61]">
                               {cluster.videos.length} videos
                             </span>
                           </div>
                           <motion.svg
                             animate={{
-                              rotate: expandedClusters.has(cluster.name)
-                                ? 180
-                                : 0,
+                              rotate: expandedClusters.has(cluster.name) ? 180 : 0,
                             }}
                             transition={{ duration: 0.2 }}
                             className="w-4 h-4 text-[#1B3022]/30"
@@ -383,7 +355,11 @@ function Wiki() {
                                         className="flex-shrink-0 w-7 h-7 rounded-full bg-[#E76F51]/10 text-[#E76F51] flex items-center justify-center hover:bg-[#E76F51]/20 transition-colors mr-3"
                                         aria-label={`Play ${v.title}`}
                                       >
-                                        <svg className="w-3 h-3 ml-0.5" fill="currentColor" viewBox="0 0 24 24">
+                                        <svg
+                                          className="w-3 h-3 ml-0.5"
+                                          fill="currentColor"
+                                          viewBox="0 0 24 24"
+                                        >
                                           <path d="M8 5v14l11-7z" />
                                         </svg>
                                       </button>
@@ -394,8 +370,19 @@ function Wiki() {
                                       >
                                         {v.title}
                                         {v.detail && (
-                                          <svg className="w-4 h-4 text-[#E76F51] flex-shrink-0" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24" aria-label="Has wiki summary">
-                                            <path strokeLinecap="round" strokeLinejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+                                          <svg
+                                            className="w-4 h-4 text-[#E76F51] flex-shrink-0"
+                                            fill="none"
+                                            stroke="currentColor"
+                                            strokeWidth="2"
+                                            viewBox="0 0 24 24"
+                                            aria-label="Has wiki summary"
+                                          >
+                                            <path
+                                              strokeLinecap="round"
+                                              strokeLinejoin="round"
+                                              d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"
+                                            />
                                           </svg>
                                         )}
                                       </Link>
@@ -432,8 +419,7 @@ function Wiki() {
                         key={t.tag}
                         className="px-3 py-1.5 rounded-full text-[10px] font-bold uppercase tracking-wider bg-white/50 border border-[#5F7D61]/20 text-[#5F7D61]"
                       >
-                        {t.tag}{' '}
-                        <span className="text-[#1B3022]/30">({t.count})</span>
+                        {t.tag} <span className="text-[#1B3022]/30">({t.count})</span>
                       </span>
                     ))}
                   </div>
@@ -444,8 +430,9 @@ function Wiki() {
               {(() => {
                 const bookRefs = categoryBookLookup.get(selected.name)
                 if (!bookRefs || bookRefs.length === 0) return null
-                const uniqueBooks = Array.from(new Set(bookRefs.map((r) => r.bookId)))
-                  .map((bid) => bookRefs.find((r) => r.bookId === bid)!)
+                const uniqueBooks = Array.from(new Set(bookRefs.map((r) => r.bookId))).map((bid) =>
+                  bookRefs.find((r) => r.bookId === bid)!
+                )
                 return (
                   <div className="mb-8">
                     <h2 className="text-sm font-bold uppercase tracking-widest text-[#1B3022]/40 mb-4">
@@ -460,8 +447,18 @@ function Wiki() {
                         >
                           <div className="flex items-center gap-3">
                             <div className="w-9 h-9 rounded-lg bg-[#D4A373]/10 flex items-center justify-center flex-shrink-0">
-                              <svg className="w-4 h-4 text-[#D4A373]" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5">
-                                <path strokeLinecap="round" strokeLinejoin="round" d="M2.25 21h19.5m-18-18v18m10.5-18v18m6-13.5V21M6.75 6.75h.75m-.75 3h.75m-.75 3h.75m3-6h.75m-.75 3h.75m-.75 3h.75M6.75 21v-3.375c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21M3 3h12m-.75 4.5H21m-3.75 7.5h.008v.008h-.008v-.008zm0 3h.008v.008h-.008v-.008z" />
+                              <svg
+                                className="w-4 h-4 text-[#D4A373]"
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                stroke="currentColor"
+                                strokeWidth="1.5"
+                              >
+                                <path
+                                  strokeLinecap="round"
+                                  strokeLinejoin="round"
+                                  d="M2.25 21h19.5m-18-18v18m10.5-18v18m6-13.5V21M6.75 6.75h.75m-.75 3h.75m-.75 3h.75m3-6h.75m-.75 3h.75m-.75 3h.75M6.75 21v-3.375c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21M3 3h12m-.75 4.5H21m-3.75 7.5h.008v.008h-.008v-.008zm0 3h.008v.008h-.008v-.008z"
+                                />
                               </svg>
                             </div>
                             <div>
@@ -469,11 +466,22 @@ function Wiki() {
                                 {ref.bookTitle}
                               </p>
                               <p className="text-xs text-[#1B3022]/50">
-                                {bookRefs.filter((r) => r.bookId === ref.bookId).length} chapters referenced
+                                {bookRefs.filter((r) => r.bookId === ref.bookId).length} chapters
+                                referenced
                               </p>
                             </div>
-                            <svg className="w-4 h-4 text-[#1B3022]/20 ml-auto flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M9 5l7 7-7 7" />
+                            <svg
+                              className="w-4 h-4 text-[#1B3022]/20 ml-auto flex-shrink-0"
+                              fill="none"
+                              stroke="currentColor"
+                              viewBox="0 0 24 24"
+                            >
+                              <path
+                                strokeLinecap="round"
+                                strokeLinejoin="round"
+                                strokeWidth="2"
+                                d="M9 5l7 7-7 7"
+                              />
                             </svg>
                           </div>
                         </Link>
@@ -491,10 +499,7 @@ function Wiki() {
                 <div className="bg-white rounded-xl sketch-border border-[#1B3022]/5 overflow-hidden">
                   <div className="divide-y divide-[#1B3022]/5">
                     {selected.videos.map((v, i) => (
-                      <div
-                        key={v.id}
-                        className="p-4 hover:bg-[#FAF9F6] transition-colors group"
-                      >
+                      <div key={v.id} className="p-4 hover:bg-[#FAF9F6] transition-colors group">
                         <div className="flex items-center gap-4">
                           <span className="text-xs text-[#1B3022]/20 font-bold w-8 text-right flex-shrink-0">
                             {i + 1}
@@ -515,8 +520,19 @@ function Wiki() {
                           >
                             {v.title}
                             {v.detail && (
-                              <svg className="w-4 h-4 text-[#E76F51] flex-shrink-0" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24" aria-label="Has wiki summary">
-                                <path strokeLinecap="round" strokeLinejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+                              <svg
+                                className="w-4 h-4 text-[#E76F51] flex-shrink-0"
+                                fill="none"
+                                stroke="currentColor"
+                                strokeWidth="2"
+                                viewBox="0 0 24 24"
+                                aria-label="Has wiki summary"
+                              >
+                                <path
+                                  strokeLinecap="round"
+                                  strokeLinejoin="round"
+                                  d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"
+                                />
                               </svg>
                             )}
                           </Link>
@@ -547,10 +563,7 @@ function Wiki() {
         </div>
       </div>
 
-      <VideoModal
-        videoId={playingVideoId}
-        onClose={() => setPlayingVideoId(null)}
-      />
+      <VideoModal videoId={playingVideoId} onClose={() => setPlayingVideoId(null)} />
     </div>
   )
 }
@@ -586,12 +599,7 @@ function CrossCategoryTag({
           stroke="currentColor"
           viewBox="0 0 24 24"
         >
-          <path
-            strokeLinecap="round"
-            strokeLinejoin="round"
-            strokeWidth="2"
-            d="M19 9l-7 7-7-7"
-          />
+          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M19 9l-7 7-7-7" />
         </svg>
       </button>
 
@@ -606,10 +614,7 @@ function CrossCategoryTag({
           >
             <div className="px-4 pb-3 space-y-2 border-t border-[#1B3022]/5">
               {videos.map((v) => (
-                <div
-                  key={v.id}
-                  className="flex items-center justify-between py-2 first:pt-3"
-                >
+                <div key={v.id} className="flex items-center justify-between py-2 first:pt-3">
                   <div className="flex items-center gap-3 min-w-0">
                     <span className="px-2 py-0.5 rounded-full bg-[#5F7D61]/10 text-[#5F7D61] text-[10px] font-bold uppercase tracking-wider flex-shrink-0">
                       {catLabel(v.category)}
@@ -629,7 +634,11 @@ function CrossCategoryTag({
                           viewBox="0 0 24 24"
                           aria-label="Wiki detail available"
                         >
-                          <path strokeLinecap="round" strokeLinejoin="round" d="M19.5 14.25v-2.625a3.375 3.375 0 00-3.375-3.375h-1.5A1.125 1.125 0 0113.5 7.125v-1.5a3.375 3.375 0 00-3.375-3.375H8.25m0 12.75h7.5m-7.5 3H12M10.5 2.25H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 00-9-9z" />
+                          <path
+                            strokeLinecap="round"
+                            strokeLinejoin="round"
+                            d="M19.5 14.25v-2.625a3.375 3.375 0 00-3.375-3.375h-1.5A1.125 1.125 0 0113.5 7.125v-1.5a3.375 3.375 0 00-3.375-3.375H8.25m0 12.75h7.5m-7.5 3H12M10.5 2.25H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 00-9-9z"
+                          />
                         </svg>
                       )}
                     </Link>

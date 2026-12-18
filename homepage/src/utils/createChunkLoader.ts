@@ -1,4 +1,4 @@
-import { lazy, ComponentType, LazyExoticComponent } from 'react'
+import { lazy, type ComponentType, type LazyExoticComponent } from 'react'
 import { logger, MetricsLogger } from '../lib/logger'
 
 interface ChunkLoaderOptions {
@@ -38,24 +38,18 @@ export function createChunkLoader<P extends object>(
       try {
         // Create a promise that rejects after timeout
         const timeoutPromise = new Promise<never>((_, reject) =>
-          setTimeout(
-            () => reject(new Error(`Chunk load timeout after ${timeout}ms`)),
-            timeout
-          )
+          setTimeout(() => reject(new Error(`Chunk load timeout after ${timeout}ms`)), timeout)
         )
 
         // Race between actual load and timeout
-        const result = await Promise.race([
-          componentLoader(),
-          timeoutPromise
-        ])
+        const result = await Promise.race([componentLoader(), timeoutPromise])
 
         const duration = Date.now() - startTime
         metricsLogger.recordChunkLoadSuccess(chunkName, duration)
 
         logger.info(`Successfully loaded chunk: ${chunkName}`, {
           duration,
-          retries: retryCount
+          retries: retryCount,
         })
 
         return result
@@ -76,11 +70,11 @@ export function createChunkLoader<P extends object>(
             chunk: chunkName,
             attempt: retryCount,
             maxRetries,
-            duration
+            duration,
           })
 
           // Wait before retrying
-          await new Promise(resolve => setTimeout(resolve, backoffMs))
+          await new Promise((resolve) => setTimeout(resolve, backoffMs))
           return attemptLoad()
         } else {
           // Max retries exceeded
@@ -90,12 +84,13 @@ export function createChunkLoader<P extends object>(
             retryCount
           )
 
-          logger.error(`Chunk load failed after ${maxRetries} retries`,
+          logger.error(
+            `Chunk load failed after ${maxRetries} retries`,
             error instanceof Error ? error : new Error(String(error)),
             {
               chunk: chunkName,
               totalDuration: duration,
-              attempts: retryCount + 1
+              attempts: retryCount + 1,
             }
           )
 

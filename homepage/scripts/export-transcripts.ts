@@ -120,17 +120,21 @@ async function getTranscript(videoId: string, maxChars: number): Promise<Transcr
       const result = execFileSync(
         YT_TRANSCRIPT_BIN,
         ['--max-chars', String(maxChars), '--', videoId],
-        { encoding: 'utf-8', timeout: 30_000, stdio: ['pipe', 'pipe', 'pipe'] },
+        { encoding: 'utf-8', timeout: 30_000, stdio: ['pipe', 'pipe', 'pipe'] }
       )
       return { transcript: result.trim(), error: null }
     } catch (err) {
       const msg = err instanceof Error ? err.message : String(err)
       lastError = msg
       if (attempt < TRANSCRIPT_RETRIES) {
-        console.warn(`    [warn] Transcript attempt ${attempt}/${TRANSCRIPT_RETRIES} failed: ${msg}`)
+        console.warn(
+          `    [warn] Transcript attempt ${attempt}/${TRANSCRIPT_RETRIES} failed: ${msg}`
+        )
         await sleep(TRANSCRIPT_RETRY_DELAY * attempt)
       } else {
-        console.warn(`    [warn] Transcript unavailable after ${TRANSCRIPT_RETRIES} attempts: ${msg}`)
+        console.warn(
+          `    [warn] Transcript unavailable after ${TRANSCRIPT_RETRIES} attempts: ${msg}`
+        )
       }
     }
   }
@@ -142,7 +146,7 @@ function writeFailedReport(
   runLabel: string,
   attempted: number,
   written: number,
-  skipped: number,
+  skipped: number
 ): void {
   const payload = {
     generatedAt: new Date().toISOString(),
@@ -156,7 +160,11 @@ function writeFailedReport(
   writeFileSync(FAILED_REPORT_PATH, `${JSON.stringify(payload, null, 2)}\n`)
 }
 
-function generateTranscriptPage(video: VideoMetadata, category: string, transcript: string): string {
+function generateTranscriptPage(
+  video: VideoMetadata,
+  category: string,
+  transcript: string
+): string {
   const now = new Date().toISOString()
   const lines: string[] = [
     '---',
@@ -199,7 +207,7 @@ function appendLog(count: number, label: string) {
 
   writeFileSync(
     logPath,
-    `---\ntype: log\n---\n\n# Wiki Log\n\nAppend-only chronological record of wiki operations.\n\n${entry}`,
+    `---\ntype: log\n---\n\n# Wiki Log\n\nAppend-only chronological record of wiki operations.\n\n${entry}`
   )
 }
 
@@ -210,7 +218,9 @@ async function main() {
   }
 
   if (!existsSync(YT_TRANSCRIPT_BIN)) {
-    console.error(`[error] yt-transcript binary not found at ${YT_TRANSCRIPT_BIN}. Run task tools:yt-transcript first.`)
+    console.error(
+      `[error] yt-transcript binary not found at ${YT_TRANSCRIPT_BIN}. Run task tools:yt-transcript first.`
+    )
     process.exit(1)
   }
 
@@ -256,7 +266,9 @@ async function main() {
   }
 
   if (excludedShorts > 0) {
-    console.log(`Skipping ${excludedShorts} Shorts/hidden videos (duration < 2 min or HIDDEN_VIDEO_IDS)`)
+    console.log(
+      `Skipping ${excludedShorts} Shorts/hidden videos (duration < 2 min or HIDDEN_VIDEO_IDS)`
+    )
   }
 
   if (selected.length === 0) {

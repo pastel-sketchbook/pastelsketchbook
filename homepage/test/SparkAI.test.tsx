@@ -12,16 +12,16 @@ mock.module('@google/genai', () => ({
           topic: 'Learning JavaScript',
           creation: 'Create a tutorial series',
           platform: 'YouTube',
-          impact: 'Educate thousands of developers'
-        })
-      }))
-    }
+          impact: 'Educate thousands of developers',
+        }),
+      })),
+    },
   })),
   Type: {
     OBJECT: 'object',
     STRING: 'string',
-    ARRAY: 'array'
-  }
+    ARRAY: 'array',
+  },
 }))
 
 describe('SparkAI Component', () => {
@@ -50,7 +50,7 @@ describe('SparkAI Component', () => {
   it('should accept topic input', async () => {
     render(<SparkAI />)
     const input = screen.getByPlaceholderText(/e.g. Learning Spanish/) as HTMLInputElement
-    
+
     await userEvent.type(input, 'JavaScript')
     expect(input.value).toBe('JavaScript')
   })
@@ -65,7 +65,7 @@ describe('SparkAI Component', () => {
     render(<SparkAI />)
     const input = screen.getByPlaceholderText(/e.g. Learning Spanish/)
     const button = screen.getByRole('button', { name: /Spark an Idea/i })
-    
+
     await userEvent.type(input, 'Learning')
     expect(button).not.toBeDisabled()
   })
@@ -137,10 +137,10 @@ describe('SparkAI Component', () => {
   it('should support text clearing', async () => {
     render(<SparkAI />)
     const input = screen.getByPlaceholderText(/e.g. Learning Spanish/) as HTMLInputElement
-    
+
     await userEvent.type(input, 'Test')
     expect(input.value).toBe('Test')
-    
+
     await userEvent.clear(input)
     expect(input.value).toBe('')
   })

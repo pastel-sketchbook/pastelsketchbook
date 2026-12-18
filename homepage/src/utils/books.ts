@@ -53,7 +53,10 @@ export function buildBookVideoLookup(books: BooksData): Map<string, BookRef[]> {
   return map
 }
 
-export function buildCategoryBookLookup(books: BooksData, wiki: WikiBundle): Map<string, BookRef[]> {
+export function buildCategoryBookLookup(
+  books: BooksData,
+  wiki: WikiBundle
+): Map<string, BookRef[]> {
   const videoToRefs = buildBookVideoLookup(books)
   const categoryMap = new Map<string, BookRef[]>()
   for (const cat of wiki.categories) {
@@ -62,7 +65,12 @@ export function buildCategoryBookLookup(books: BooksData, wiki: WikiBundle): Map
       const videoRefs = videoToRefs.get(v.id)
       if (videoRefs) {
         for (const r of videoRefs) {
-          if (!refs.some((existing) => existing.bookId === r.bookId && existing.chapterNumber === r.chapterNumber)) {
+          if (
+            !refs.some(
+              (existing) =>
+                existing.bookId === r.bookId && existing.chapterNumber === r.chapterNumber
+            )
+          ) {
             refs.push(r)
           }
         }

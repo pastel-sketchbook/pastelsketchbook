@@ -1,9 +1,9 @@
-import { createFileRoute } from "@tanstack/react-router"
-import { PodcastPlayer } from "../src/components/PodcastPlayer"
-import { ChunkErrorBoundary } from "../src/components/ui/ChunkErrorBoundary"
+import { createFileRoute } from '@tanstack/react-router'
+import { PodcastPlayer } from '../src/components/PodcastPlayer'
+import { ChunkErrorBoundary } from '../src/components/ui/ChunkErrorBoundary'
 
-export const Route = createFileRoute("/podcast")({
-  component: PodcastWithErrorBoundary
+export const Route = createFileRoute('/podcast')({
+  component: PodcastWithErrorBoundary,
 })
 
 function PodcastWithErrorBoundary() {
@@ -26,4 +26,3 @@ function PodcastPage() {
     </div>
   )
 }
-

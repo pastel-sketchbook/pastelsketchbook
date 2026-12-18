@@ -12,23 +12,23 @@ describe('YouTube Metadata API', () => {
         id: 'V2cZl5s4EKU',
         snippet: {
           title: 'Test Video 1',
-          publishedAt: '2025-12-26T23:35:15Z'
+          publishedAt: '2025-12-26T23:35:15Z',
         },
         statistics: {
-          viewCount: '100'
-        }
+          viewCount: '100',
+        },
       },
       {
         id: 'L9sxbq8ugoU',
         snippet: {
           title: 'Test Video 2',
-          publishedAt: '2026-01-01T19:49:51Z'
+          publishedAt: '2026-01-01T19:49:51Z',
         },
         statistics: {
-          viewCount: '50'
-        }
-      }
-    ]
+          viewCount: '50',
+        },
+      },
+    ],
   }
 
   describe('Response Format', () => {
@@ -37,7 +37,7 @@ describe('YouTube Metadata API', () => {
         id: item.id,
         title: item.snippet.title || '',
         views: Number(item.statistics.viewCount) || 0,
-        date: item.snippet.publishedAt || new Date().toISOString()
+        date: item.snippet.publishedAt || new Date().toISOString(),
       }))
 
       expect(videos).toHaveLength(2)
@@ -52,7 +52,7 @@ describe('YouTube Metadata API', () => {
         id: 'V2cZl5s4EKU',
         title: 'Test',
         views: Number('100'),
-        date: '2025-12-26T23:35:15Z'
+        date: '2025-12-26T23:35:15Z',
       }
 
       expect(typeof video.views).toBe('number')
@@ -63,14 +63,14 @@ describe('YouTube Metadata API', () => {
       const mockItem = {
         id: 'test-id',
         snippet: { title: 'Test', publishedAt: '2025-12-26T23:35:15Z' },
-        statistics: { viewCount: undefined }
+        statistics: { viewCount: undefined },
       }
 
       const video = {
         id: mockItem.id,
         title: mockItem.snippet.title,
         views: Number(mockItem.statistics.viewCount) || 0,
-        date: mockItem.snippet.publishedAt
+        date: mockItem.snippet.publishedAt,
       }
 
       expect(video.views).toBe(0)
@@ -80,7 +80,7 @@ describe('YouTube Metadata API', () => {
       const timestamp = new Date().toISOString()
       const response = {
         videos: [],
-        timestamp
+        timestamp,
       }
 
       expect(response).toHaveProperty('timestamp')

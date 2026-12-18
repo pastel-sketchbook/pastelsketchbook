@@ -1,54 +1,50 @@
-import { useState, useEffect } from "react";
-import type { SparkResult, SavedSpark } from "../../types";
-import { SketchBox } from "./ui/SketchBox";
-import { SketchButton } from "./ui/SketchButton";
-import { motion, AnimatePresence } from "framer-motion";
-import { useLocalStorage } from "../hooks/useLocalStorage";
+import { useState, useEffect } from 'react'
+import type { SparkResult, SavedSpark } from '../../types'
+import { SketchBox } from './ui/SketchBox'
+import { SketchButton } from './ui/SketchButton'
+import { motion, AnimatePresence } from 'framer-motion'
+import { useLocalStorage } from '../hooks/useLocalStorage'
 
-const STORAGE_KEY = "pastel_sketchbook_sparks";
+const STORAGE_KEY = 'pastel_sketchbook_sparks'
 
 export function SparkAI() {
-  const [topic, setTopic] = useState("");
-  const [loading, setLoading] = useState(false);
-  const [result, setResult] = useState<SparkResult | null>(null);
-  const [savedSparks, setSavedSparks] = useLocalStorage<SavedSpark[]>(
-    STORAGE_KEY,
-    [],
-  );
-  const [error, setError] = useState<string | null>(null);
-  const [isTyping, setIsTyping] = useState(false);
-  const [showSaveSuccess, setShowSaveSuccess] = useState(false);
+  const [topic, setTopic] = useState('')
+  const [loading, setLoading] = useState(false)
+  const [result, setResult] = useState<SparkResult | null>(null)
+  const [savedSparks, setSavedSparks] = useLocalStorage<SavedSpark[]>(STORAGE_KEY, [])
+  const [error, setError] = useState<string | null>(null)
+  const [isTyping, setIsTyping] = useState(false)
+  const [showSaveSuccess, setShowSaveSuccess] = useState(false)
 
   useEffect(() => {
     if (topic.length > 0) {
-      setIsTyping(true);
-      const timer = setTimeout(() => setIsTyping(false), 300);
-      return () => clearTimeout(timer);
+      setIsTyping(true)
+      const timer = setTimeout(() => setIsTyping(false), 300)
+      return () => clearTimeout(timer)
     }
-  }, [topic]);
+  }, [topic])
 
   const generateSpark = async () => {
-    if (!topic.trim()) return;
-    setLoading(true);
-    setError(null);
-    setResult(null);
-    setShowSaveSuccess(false);
+    if (!topic.trim()) return
+    setLoading(true)
+    setError(null)
+    setResult(null)
+    setShowSaveSuccess(false)
 
     try {
       // Dynamic import to reduce initial bundle size
-      const { GoogleGenAI, Type } = await import("@google/genai");
+      const { GoogleGenAI, Type } = await import('@google/genai')
       const ai = new GoogleGenAI({
         apiKey: import.meta.env.VITE_GEMINI_API_KEY,
-      });
+      })
       const response = await ai.models.generateContent({
-        model:
-          import.meta.env.VITE_GEMINI_API_MODEL || "gemini-3-flash-preview",
+        model: import.meta.env.VITE_GEMINI_API_MODEL || 'gemini-3-flash-preview',
         contents: `I want to learn about: ${topic}. Based on the 'Pastel Sketchbook' model, describe:
 1. A specific content piece (Creation) I could make.
 2. Where it would be shared (Platform).
 3. The collective impact (Impact) it would have.`,
         config: {
-          responseMimeType: "application/json",
+          responseMimeType: 'application/json',
           responseSchema: {
             type: Type.OBJECT,
             properties: {
@@ -57,60 +53,57 @@ export function SparkAI() {
               platform: { type: Type.STRING },
               impact: { type: Type.STRING },
             },
-            required: ["topic", "creation", "platform", "impact"],
+            required: ['topic', 'creation', 'platform', 'impact'],
           },
         },
-      });
+      })
 
-      const text = response.text;
+      const text = response.text
       if (text) {
-        const data = JSON.parse(text);
-        setResult(data as SparkResult);
+        const data = JSON.parse(text)
+        setResult(data as SparkResult)
       }
     } catch (err) {
       // Log error for debugging but don't expose details to user
-      const errorMessage = err instanceof Error ? err.message : String(err);
-      console.error("SparkAI generation error:", errorMessage);
-      setError("The garden is resting. Please try again in a moment.");
+      const errorMessage = err instanceof Error ? err.message : String(err)
+      console.error('SparkAI generation error:', errorMessage)
+      setError('The garden is resting. Please try again in a moment.')
     } finally {
-      setLoading(false);
+      setLoading(false)
     }
-  };
+  }
 
   const handleClear = () => {
-    setTopic("");
-    setResult(null);
-    setError(null);
-    setShowSaveSuccess(false);
-  };
+    setTopic('')
+    setResult(null)
+    setError(null)
+    setShowSaveSuccess(false)
+  }
 
   const saveSpark = () => {
-    if (!result) return;
+    if (!result) return
     const newSpark: SavedSpark = {
       ...result,
       id: crypto.randomUUID(),
       date: Date.now(),
-    };
-    setSavedSparks([newSpark, ...savedSparks]);
-    setShowSaveSuccess(true);
-    setTimeout(() => setShowSaveSuccess(false), 3000);
-  };
+    }
+    setSavedSparks([newSpark, ...savedSparks])
+    setShowSaveSuccess(true)
+    setTimeout(() => setShowSaveSuccess(false), 3000)
+  }
 
   const removeSavedSpark = (id: string) => {
-    setSavedSparks(savedSparks.filter((s) => s.id !== id));
-  };
+    setSavedSparks(savedSparks.filter((s) => s.id !== id))
+  }
 
   const copyToClipboard = () => {
-    if (!result) return;
-    const text = `Topic: ${result.topic}\nCreation: ${result.creation}\nPlatform: ${result.platform}\nImpact: ${result.impact}`;
-    navigator.clipboard.writeText(text);
-  };
+    if (!result) return
+    const text = `Topic: ${result.topic}\nCreation: ${result.creation}\nPlatform: ${result.platform}\nImpact: ${result.impact}`
+    navigator.clipboard.writeText(text)
+  }
 
   return (
-    <section
-      id="spark"
-      className="py-32 px-6 border-y border-pastel-dark/5"
-    >
+    <section id="spark" className="py-32 px-6 border-y border-pastel-dark/5">
       <motion.div
         initial={{ opacity: 0 }}
         whileInView={{ opacity: 1 }}
@@ -122,33 +115,27 @@ export function SparkAI() {
             Let's follow an idea...
           </h2>
           <p className="text-pastel-dark/50 text-xl font-serif">
-            Enter something you're curious about, and let's see how it seeds the
-            garden.
+            Enter something you're curious about, and let's see how it seeds the garden.
           </p>
         </div>
 
         <div className="flex flex-col md:flex-row gap-6 mb-20 items-center">
-          <motion.div
-            className="relative flex-1 w-full group"
-            whileFocus={{ scale: 1.01 }}
-          >
+          <motion.div className="relative flex-1 w-full group" whileFocus={{ scale: 1.01 }}>
             <motion.input
               type="text"
               value={topic}
-              onChange={(e: React.ChangeEvent<HTMLInputElement>) =>
-                setTopic(e.target.value)
-              }
+              onChange={(e: React.ChangeEvent<HTMLInputElement>) => setTopic(e.target.value)}
               onKeyDown={(e: React.KeyboardEvent<HTMLInputElement>) =>
-                e.key === "Enter" && generateSpark()
+                e.key === 'Enter' && generateSpark()
               }
               placeholder="e.g. Learning Spanish, Quantum Physics, Vegan Baking..."
-              whileFocus={{ boxShadow: "0 0 0 3px rgba(95, 125, 97, 0.1)" }}
+              whileFocus={{ boxShadow: '0 0 0 3px rgba(95, 125, 97, 0.1)' }}
               className={`
                 w-full px-10 py-6 rounded-full bg-white border-2 border-pastel-dark/5
                 outline-none transition-all duration-300 shadow-sm
                 sketch-hover sketch-focus text-xl text-pastel-dark placeholder-pastel-dark/20
-                ${isTyping ? "animate-pop" : ""}
-                ${topic.length > 0 ? "bg-white pr-16" : "bg-white"}
+                ${isTyping ? 'animate-pop' : ''}
+                ${topic.length > 0 ? 'bg-white pr-16' : 'bg-white'}
               `}
             />
             <AnimatePresence>
@@ -211,7 +198,7 @@ export function SparkAI() {
                 Planting...
               </>
             ) : (
-              "Spark an Idea"
+              'Spark an Idea'
             )}
           </SketchButton>
         </div>
@@ -253,36 +240,36 @@ export function SparkAI() {
                 <div className="grid grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-12 mb-12">
                   {[
                     {
-                      icon: "💡",
-                      title: "The Spark",
+                      icon: '💡',
+                      title: 'The Spark',
                       desc: `Learns ${result.topic}`,
-                      color: "text-pastel-terracotta",
-                      bg: "bg-pastel-terracotta/5",
-                      border: "border-pastel-terracotta/20",
+                      color: 'text-pastel-terracotta',
+                      bg: 'bg-pastel-terracotta/5',
+                      border: 'border-pastel-terracotta/20',
                     },
                     {
-                      icon: "🎨",
-                      title: "The Creation",
+                      icon: '🎨',
+                      title: 'The Creation',
                       desc: result.creation,
-                      color: "text-pastel-tan",
-                      bg: "bg-pastel-tan/5",
-                      border: "border-pastel-tan/20",
+                      color: 'text-pastel-tan',
+                      bg: 'bg-pastel-tan/5',
+                      border: 'border-pastel-tan/20',
                     },
                     {
-                      icon: "📺",
-                      title: "The Platform",
+                      icon: '📺',
+                      title: 'The Platform',
                       desc: result.platform,
-                      color: "text-pastel-yellow",
-                      bg: "bg-pastel-yellow/5",
-                      border: "border-pastel-yellow/20",
+                      color: 'text-pastel-yellow',
+                      bg: 'bg-pastel-yellow/5',
+                      border: 'border-pastel-yellow/20',
                     },
                     {
-                      icon: "📈",
-                      title: "The Impact",
+                      icon: '📈',
+                      title: 'The Impact',
                       desc: result.impact,
-                      color: "text-pastel-medium",
-                      bg: "bg-pastel-medium/5",
-                      border: "border-pastel-medium/20",
+                      color: 'text-pastel-medium',
+                      bg: 'bg-pastel-medium/5',
+                      border: 'border-pastel-medium/20',
                     },
                   ].map((item, i) => (
                     <motion.div
@@ -293,7 +280,7 @@ export function SparkAI() {
                       className="text-center group"
                     >
                       <div
-                        className={`w-20 h-20 mx-auto ${item.bg} rounded-full flex items-center justify-center mb-6 text-3xl sketch-border ${item.border} transition-all group-hover:scale-110 group-hover:shadow-md duration-300 transform ${i % 2 === 0 ? "rotate-3" : "-rotate-3"}`}
+                        className={`w-20 h-20 mx-auto ${item.bg} rounded-full flex items-center justify-center mb-6 text-3xl sketch-border ${item.border} transition-all group-hover:scale-110 group-hover:shadow-md duration-300 transform ${i % 2 === 0 ? 'rotate-3' : '-rotate-3'}`}
                       >
                         {item.icon}
                       </div>
@@ -310,16 +297,13 @@ export function SparkAI() {
                 </div>
 
                 <div className="flex flex-col sm:flex-row justify-center gap-4">
-                  <motion.div
-                    whileHover={{ scale: 1.05 }}
-                    whileTap={{ scale: 0.98 }}
-                  >
+                  <motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.98 }}>
                     <SketchButton
                       variant="outline"
                       onClick={saveSpark}
                       className={`
                             px-10 py-3 duration-500
-                            ${showSaveSuccess ? "bg-pastel-medium border-pastel-medium! text-white!" : ""}
+                            ${showSaveSuccess ? 'bg-pastel-medium border-pastel-medium! text-white!' : ''}
                           `}
                     >
                       {showSaveSuccess ? (
@@ -327,7 +311,7 @@ export function SparkAI() {
                           key="success"
                           initial={{ scale: 0 }}
                           animate={{ scale: 1 }}
-                          transition={{ type: "spring", stiffness: 300 }}
+                          transition={{ type: 'spring', stiffness: 300 }}
                           className="inline-flex items-center gap-2"
                         >
                           <span>✓</span> Seeded to Sketchbook
@@ -342,12 +326,7 @@ export function SparkAI() {
                     onClick={copyToClipboard}
                     className="text-pastel-dark/40 hover:text-pastel-dark text-xs font-bold uppercase tracking-widest flex items-center justify-center gap-2 transition-colors px-6"
                   >
-                    <svg
-                      className="w-4 h-4"
-                      fill="none"
-                      stroke="currentColor"
-                      viewBox="0 0 24 24"
-                    >
+                    <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path
                         strokeLinecap="round"
                         strokeLinejoin="round"
@@ -367,9 +346,7 @@ export function SparkAI() {
           <div className="mt-20 border-t border-pastel-dark/5 pt-16">
             <div className="flex justify-between items-center mb-10">
               <div>
-                <h3 className="text-3xl italic text-pastel-dark mb-2">
-                  The Seed Collection
-                </h3>
+                <h3 className="text-3xl italic text-pastel-dark mb-2">The Seed Collection</h3>
                 <p className="text-sm text-pastel-dark/40 font-serif lowercase italic">
                   Ideas planted for future growth.
                 </p>
@@ -387,19 +364,14 @@ export function SparkAI() {
               {savedSparks.map((spark, idx) => (
                 <SketchBox
                   key={spark.id}
-                  className={`bg-white p-8 relative transition-all hover:-translate-y-1 hover:shadow-xl group ${idx % 2 === 0 ? "rotate-1" : "-rotate-1"}`}
+                  className={`bg-white p-8 relative transition-all hover:-translate-y-1 hover:shadow-xl group ${idx % 2 === 0 ? 'rotate-1' : '-rotate-1'}`}
                 >
                   <button
                     onClick={() => removeSavedSpark(spark.id)}
                     className="absolute top-4 right-4 w-8 h-8 flex items-center justify-center rounded-full bg-red-50 text-red-300 opacity-0 group-hover:opacity-100 transition-all hover:bg-pastel-terracotta hover:text-white"
                     title="Remove seed"
                   >
-                    <svg
-                      className="w-4 h-4"
-                      fill="none"
-                      stroke="currentColor"
-                      viewBox="0 0 24 24"
-                    >
+                    <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path
                         strokeLinecap="round"
                         strokeLinejoin="round"
@@ -441,8 +413,8 @@ export function SparkAI() {
                       </div>
                       <span className="text-[10px] text-pastel-dark/20 font-serif italic">
                         {new Date(spark.date).toLocaleDateString(undefined, {
-                          month: "short",
-                          day: "numeric",
+                          month: 'short',
+                          day: 'numeric',
                         })}
                       </span>
                     </div>
@@ -454,5 +426,5 @@ export function SparkAI() {
         )}
       </motion.div>
     </section>
-  );
+  )
 }

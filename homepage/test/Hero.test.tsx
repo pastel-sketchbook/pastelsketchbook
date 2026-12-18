@@ -32,7 +32,13 @@ describe('Hero Component', () => {
   it('should apply correct styling classes', () => {
     const { container } = render(<Hero />)
     const section = container.querySelector('#hero')
-    expect(section).toHaveClass('min-h-screen', 'flex', 'flex-col', 'items-center', 'justify-center')
+    expect(section).toHaveClass(
+      'min-h-screen',
+      'flex',
+      'flex-col',
+      'items-center',
+      'justify-center'
+    )
   })
 
   it('should contain SVG illustration', () => {

@@ -8,13 +8,13 @@ function createMockRequest(overrides: Partial<VercelRequest> = {}): VercelReques
   return {
     method: 'GET',
     headers: {
-      origin: 'http://localhost:3000'
+      origin: 'http://localhost:3000',
     },
     query: {},
     socket: {
-      remoteAddress: '127.0.0.1'
+      remoteAddress: '127.0.0.1',
     } as any,
-    ...overrides
+    ...overrides,
   } as VercelRequest
 }
 
@@ -32,7 +32,7 @@ function createMockResponse(): VercelResponse & { _getData: () => any } {
     end: mock(() => {
       data.statusCode = statusCode
       return statusChain
-    })
+    }),
   }
 
   return {
@@ -52,7 +52,7 @@ function createMockResponse(): VercelResponse & { _getData: () => any } {
     end: mock(),
     _getData: () => data,
     _getHeaders: () => headers,
-    _getStatusCode: () => statusCode
+    _getStatusCode: () => statusCode,
   } as any
 }
 
@@ -65,7 +65,7 @@ describe('API Routes: /api/videos/metadata', () => {
   describe('Request Validation', () => {
     it('should return 400 for missing ids parameter', async () => {
       const req = createMockRequest({
-        query: {}
+        query: {},
       })
       const res = createMockResponse()
 
@@ -78,7 +78,7 @@ describe('API Routes: /api/videos/metadata', () => {
 
     it('should return 400 for empty ids string', async () => {
       const req = createMockRequest({
-        query: { ids: '' }
+        query: { ids: '' },
       })
       const res = createMockResponse()
 
@@ -89,7 +89,7 @@ describe('API Routes: /api/videos/metadata', () => {
 
     it('should return 400 for whitespace-only ids', async () => {
       const req = createMockRequest({
-        query: { ids: '   ' }
+        query: { ids: '   ' },
       })
       const res = createMockResponse()
 
@@ -100,7 +100,7 @@ describe('API Routes: /api/videos/metadata', () => {
 
     it('should return 400 for invalid video ID format', async () => {
       const req = createMockRequest({
-        query: { ids: 'invalid-id' }
+        query: { ids: 'invalid-id' },
       })
       const res = createMockResponse()
 
@@ -113,7 +113,7 @@ describe('API Routes: /api/videos/metadata', () => {
 
     it('should return 400 if any video ID is invalid', async () => {
       const req = createMockRequest({
-        query: { ids: 'dQw4w9WgXcQ,invalid-id,V2cZl5s4EKU' }
+        query: { ids: 'dQw4w9WgXcQ,invalid-id,V2cZl5s4EKU' },
       })
       const res = createMockResponse()
 
@@ -129,7 +129,7 @@ describe('API Routes: /api/videos/metadata', () => {
         .join(',')
 
       const req = createMockRequest({
-        query: { ids: tooManyIds }
+        query: { ids: tooManyIds },
       })
       const res = createMockResponse()
 
@@ -142,31 +142,33 @@ describe('API Routes: /api/videos/metadata', () => {
 
     it('should accept valid video IDs', async () => {
       const req = createMockRequest({
-        query: { ids: 'dQw4w9WgXcQ' }
+        query: { ids: 'dQw4w9WgXcQ' },
       })
       const res = createMockResponse()
 
       // Mock the YouTube API response
-      mockFetch(mock(() =>
-        Promise.resolve({
-          ok: true,
-          json: () =>
-            Promise.resolve({
-              items: [
-                {
-                  id: 'dQw4w9WgXcQ',
-                  snippet: {
-                    title: 'Test Video',
-                    publishedAt: '2009-10-25T06:57:33Z'
+      mockFetch(
+        mock(() =>
+          Promise.resolve({
+            ok: true,
+            json: () =>
+              Promise.resolve({
+                items: [
+                  {
+                    id: 'dQw4w9WgXcQ',
+                    snippet: {
+                      title: 'Test Video',
+                      publishedAt: '2009-10-25T06:57:33Z',
+                    },
+                    statistics: {
+                      viewCount: '1234567890',
+                    },
                   },
-                  statistics: {
-                    viewCount: '1234567890'
-                  }
-                }
-              ]
-            })
-        } as any)
-      ))
+                ],
+              }),
+          } as any)
+        )
+      )
 
       await metadata(req, res)
 
@@ -178,17 +180,18 @@ describe('API Routes: /api/videos/metadata', () => {
     it('should accept GET requests', async () => {
       const req = createMockRequest({
         method: 'GET',
-        query: { ids: 'dQw4w9WgXcQ' }
+        query: { ids: 'dQw4w9WgXcQ' },
       })
       const res = createMockResponse()
 
-      mockFetch(mock(() =>
-        Promise.resolve({
-          ok: true,
-          json: () =>
-            Promise.resolve({ items: [] })
-        } as any)
-      ))
+      mockFetch(
+        mock(() =>
+          Promise.resolve({
+            ok: true,
+            json: () => Promise.resolve({ items: [] }),
+          } as any)
+        )
+      )
 
       await metadata(req, res)
 
@@ -197,7 +200,7 @@ describe('API Routes: /api/videos/metadata', () => {
 
     it('should handle OPTIONS preflight requests', async () => {
       const req = createMockRequest({
-        method: 'OPTIONS'
+        method: 'OPTIONS',
       })
       const res = createMockResponse()
 
@@ -210,7 +213,7 @@ describe('API Routes: /api/videos/metadata', () => {
     it('should reject POST requests', async () => {
       const req = createMockRequest({
         method: 'POST',
-        query: { ids: 'dQw4w9WgXcQ' }
+        query: { ids: 'dQw4w9WgXcQ' },
       })
       const res = createMockResponse()
 
@@ -224,7 +227,7 @@ describe('API Routes: /api/videos/metadata', () => {
     it('should reject DELETE requests', async () => {
       const req = createMockRequest({
         method: 'DELETE',
-        query: { ids: 'dQw4w9WgXcQ' }
+        query: { ids: 'dQw4w9WgXcQ' },
       })
       const res = createMockResponse()
 
@@ -238,26 +241,24 @@ describe('API Routes: /api/videos/metadata', () => {
     it('should set CORS headers for allowed origin', async () => {
       const req = createMockRequest({
         headers: {
-          origin: 'http://localhost:3000'
+          origin: 'http://localhost:3000',
         },
-        query: { ids: 'dQw4w9WgXcQ' }
+        query: { ids: 'dQw4w9WgXcQ' },
       })
       const res = createMockResponse()
 
-      mockFetch(mock(() =>
-        Promise.resolve({
-          ok: true,
-          json: () =>
-            Promise.resolve({ items: [] })
-        } as any)
-      ))
+      mockFetch(
+        mock(() =>
+          Promise.resolve({
+            ok: true,
+            json: () => Promise.resolve({ items: [] }),
+          } as any)
+        )
+      )
 
       await metadata(req, res)
 
-      expect(res.setHeader).toHaveBeenCalledWith(
-        'Access-Control-Allow-Origin',
-        expect.any(String)
-      )
+      expect(res.setHeader).toHaveBeenCalledWith('Access-Control-Allow-Origin', expect.any(String))
       expect(res.setHeader).toHaveBeenCalledWith(
         'Access-Control-Allow-Methods',
         expect.stringContaining('GET')
@@ -266,17 +267,18 @@ describe('API Routes: /api/videos/metadata', () => {
 
     it('should set cache headers', async () => {
       const req = createMockRequest({
-        query: { ids: 'dQw4w9WgXcQ' }
+        query: { ids: 'dQw4w9WgXcQ' },
       })
       const res = createMockResponse()
 
-      mockFetch(mock(() =>
-        Promise.resolve({
-          ok: true,
-          json: () =>
-            Promise.resolve({ items: [] })
-        } as any)
-      ))
+      mockFetch(
+        mock(() =>
+          Promise.resolve({
+            ok: true,
+            json: () => Promise.resolve({ items: [] }),
+          } as any)
+        )
+      )
 
       await metadata(req, res)
 
@@ -293,7 +295,7 @@ describe('API Routes: /api/videos/metadata', () => {
       delete process.env.VITE_YOUTUBE_API_KEY
 
       const req = createMockRequest({
-        query: { ids: 'dQw4w9WgXcQ' }
+        query: { ids: 'dQw4w9WgXcQ' },
       })
       const res = createMockResponse()
 
@@ -311,19 +313,21 @@ describe('API Routes: /api/videos/metadata', () => {
 
     it('should handle YouTube API errors gracefully', async () => {
       const req = createMockRequest({
-        query: { ids: 'dQw4w9WgXcQ' }
+        query: { ids: 'dQw4w9WgXcQ' },
       })
       const res = createMockResponse()
 
       process.env.VITE_YOUTUBE_API_KEY = 'test-key'
 
-      mockFetch(mock(() =>
-        Promise.resolve({
-          ok: false,
-          status: 403,
-          statusText: 'Forbidden'
-        } as any)
-      ))
+      mockFetch(
+        mock(() =>
+          Promise.resolve({
+            ok: false,
+            status: 403,
+            statusText: 'Forbidden',
+          } as any)
+        )
+      )
 
       await metadata(req, res)
 
@@ -334,15 +338,13 @@ describe('API Routes: /api/videos/metadata', () => {
 
     it('should handle fetch exceptions', async () => {
       const req = createMockRequest({
-        query: { ids: 'dQw4w9WgXcQ' }
+        query: { ids: 'dQw4w9WgXcQ' },
       })
       const res = createMockResponse()
 
       process.env.VITE_YOUTUBE_API_KEY = 'test-key'
 
-      mockFetch(mock(() =>
-        Promise.reject(new Error('Network error'))
-      ))
+      mockFetch(mock(() => Promise.reject(new Error('Network error'))))
 
       await metadata(req, res)
 
@@ -353,15 +355,13 @@ describe('API Routes: /api/videos/metadata', () => {
 
     it('should return generic error messages (no details to client)', async () => {
       const req = createMockRequest({
-        query: { ids: 'dQw4w9WgXcQ' }
+        query: { ids: 'dQw4w9WgXcQ' },
       })
       const res = createMockResponse()
 
       process.env.VITE_YOUTUBE_API_KEY = 'test-key'
 
-      mockFetch(mock(() =>
-        Promise.reject(new Error('Sensitive error details'))
-      ))
+      mockFetch(mock(() => Promise.reject(new Error('Sensitive error details'))))
 
       await metadata(req, res)
 
@@ -374,32 +374,34 @@ describe('API Routes: /api/videos/metadata', () => {
   describe('Response Format', () => {
     it('should return correct response structure', async () => {
       const req = createMockRequest({
-        query: { ids: 'dQw4w9WgXcQ' }
+        query: { ids: 'dQw4w9WgXcQ' },
       })
       const res = createMockResponse()
 
       process.env.VITE_YOUTUBE_API_KEY = 'test-key'
 
-      mockFetch(mock(() =>
-        Promise.resolve({
-          ok: true,
-          json: () =>
-            Promise.resolve({
-              items: [
-                {
-                  id: 'dQw4w9WgXcQ',
-                  snippet: {
-                    title: 'Never Gonna Give You Up',
-                    publishedAt: '2009-10-25T06:57:33Z'
+      mockFetch(
+        mock(() =>
+          Promise.resolve({
+            ok: true,
+            json: () =>
+              Promise.resolve({
+                items: [
+                  {
+                    id: 'dQw4w9WgXcQ',
+                    snippet: {
+                      title: 'Never Gonna Give You Up',
+                      publishedAt: '2009-10-25T06:57:33Z',
+                    },
+                    statistics: {
+                      viewCount: '1234567890',
+                    },
                   },
-                  statistics: {
-                    viewCount: '1234567890'
-                  }
-                }
-              ]
-            })
-        } as any)
-      ))
+                ],
+              }),
+          } as any)
+        )
+      )
 
       await metadata(req, res)
 

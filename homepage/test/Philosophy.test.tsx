@@ -73,9 +73,9 @@ describe('Philosophy Component', () => {
       'Create & Share',
       'Grow Audience',
       'Invest Collectively',
-      'Compound Wealth'
+      'Compound Wealth',
     ]
-    steps.forEach(step => {
+    steps.forEach((step) => {
       expect(screen.getByText(step)).toBeInTheDocument()
     })
   })

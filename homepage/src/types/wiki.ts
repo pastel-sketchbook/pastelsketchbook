@@ -11,7 +11,7 @@ export const WikiVideoDetailSchema = z.object({
       z.object({
         id: z.string(),
         sharedTopics: z.array(z.string()),
-      }),
+      })
     )
     .optional(),
 })
@@ -58,10 +58,10 @@ export const WikiBundleSchema = z.object({
             views: z.number().nonnegative(),
             date: z.string(),
             category: z.string(),
-          }),
+          })
         )
         .optional(),
-    }),
+    })
   ),
 })
 

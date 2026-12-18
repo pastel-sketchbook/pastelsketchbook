@@ -15,7 +15,9 @@ const PUBLIC = resolve(ROOT, 'public')
 // -- Load --
 
 const books = JSON.parse(readFileSync(resolve(PUBLIC, 'books.json'), 'utf-8'))
-const classification = JSON.parse(readFileSync(resolve(PUBLIC, 'book-classification.json'), 'utf-8'))
+const classification = JSON.parse(
+  readFileSync(resolve(PUBLIC, 'book-classification.json'), 'utf-8')
+)
 
 interface BookChapter {
   number: number
@@ -98,8 +100,9 @@ for (const book of books.books) {
 // -- Compute new stats --
 const addedVideos = additions.length
 const totalVideos = books.books.reduce(
-  (s: number, b: Book) => s + b.chapters.reduce((cs: number, c: BookChapter) => cs + c.videoIds.length, 0),
-  0,
+  (s: number, b: Book) =>
+    s + b.chapters.reduce((cs: number, c: BookChapter) => cs + c.videoIds.length, 0),
+  0
 )
 const totalChapters = books.books.reduce((s: number, b: Book) => s + b.chapters.length, 0)
 
@@ -126,18 +129,25 @@ for (const book of books.books) {
   const bookAdded = additions.filter((a) => {
     const chapters = bookLookup.get(book.id)
     return chapters?.has(
-      classification.classified.find((c: { videoId: string }) => c.videoId === a.videoId)?.chapterNumber ?? 0,
+      classification.classified.find((c: { videoId: string }) => c.videoId === a.videoId)
+        ?.chapterNumber ?? 0
     )
   })
   const chBreakdown = book.chapters
     .map((ch: BookChapter) => {
       const chAdditions = additions.filter((a) => {
         const entry = classification.classified.find(
-          (c: { videoId: string }) => c.videoId === a.videoId,
+          (c: { videoId: string }) => c.videoId === a.videoId
         )
         return entry && entry.bookId === book.id && entry.chapterNumber === ch.number
       })
-      return { num: ch.number, title: ch.title, before: ch.videoIds.length - chAdditions.length, after: ch.videoIds.length, added: chAdditions.length }
+      return {
+        num: ch.number,
+        title: ch.title,
+        before: ch.videoIds.length - chAdditions.length,
+        after: ch.videoIds.length,
+        added: chAdditions.length,
+      }
     })
     .filter((c: { added: number }) => c.added > 0)
 
@@ -152,7 +162,9 @@ for (const book of books.books) {
 }
 
 if (noChapterMatch.length > 0) {
-  console.log(`⚠ ${noChapterMatch.length} videos could not be placed (check bookId/chapter mismatch):`)
+  console.log(
+    `⚠ ${noChapterMatch.length} videos could not be placed (check bookId/chapter mismatch):`
+  )
   for (const n of noChapterMatch.slice(0, 5)) {
     console.log(`  - [${n.category}] ${n.title} → ${n.bookId} ch${n.chapterNumber}`)
   }

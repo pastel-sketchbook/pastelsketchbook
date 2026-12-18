@@ -20,7 +20,7 @@ async function generateMetadata() {
   if (!apiKey) {
     console.log(
       'ℹ️  Skipping metadata generation: VITE_YOUTUBE_API_KEY not set.\n' +
-      '   Using fallback from public/videos-metadata.json'
+        '   Using fallback from public/videos-metadata.json'
     )
     return
   }
@@ -35,9 +35,7 @@ async function generateMetadata() {
     const response = await fetch(url)
 
     if (!response.ok) {
-      throw new Error(
-        `YouTube API error: ${response.status} ${response.statusText}`
-      )
+      throw new Error(`YouTube API error: ${response.status} ${response.statusText}`)
     }
 
     const data = await response.json()
@@ -47,36 +45,37 @@ async function generateMetadata() {
     }
 
     // Transform response
-    const videos = (data.items || []).map((item: { id: string; snippet: { title: string; publishedAt: string }; statistics: { viewCount: string } }) => ({
-      id: item.id,
-      title: item.snippet.title || '',
-      views: Number(item.statistics.viewCount) || 0,
-      date: item.snippet.publishedAt || new Date().toISOString()
-    }))
+    const videos = (data.items || []).map(
+      (item: {
+        id: string
+        snippet: { title: string; publishedAt: string }
+        statistics: { viewCount: string }
+      }) => ({
+        id: item.id,
+        title: item.snippet.title || '',
+        views: Number(item.statistics.viewCount) || 0,
+        date: item.snippet.publishedAt || new Date().toISOString(),
+      })
+    )
 
     // Write to public directory
     const outputPath = resolve('public/videos-metadata.json')
     const output = {
       videos,
       generatedAt: new Date().toISOString(),
-      count: videos.length
+      count: videos.length,
     }
 
     writeFileSync(outputPath, JSON.stringify(output, null, 2))
 
     console.log(`✓ Generated ${videos.length} video metadata`)
     console.log(`✓ Saved to ${outputPath}`)
-    console.log(
-      `✓ Fallback JSON ready (generated at ${output.generatedAt})`
-    )
+    console.log(`✓ Fallback JSON ready (generated at ${output.generatedAt})`)
   } catch (error) {
-    console.warn(
-      '⚠️  Failed to generate metadata:',
-      error instanceof Error ? error.message : error
-    )
+    console.warn('⚠️  Failed to generate metadata:', error instanceof Error ? error.message : error)
     console.warn('   Build will proceed with existing fallback JSON')
   }
-  }
+}
 
 generateMetadata().catch((err) => {
   console.error('Fatal error:', err instanceof Error ? err.message : String(err))

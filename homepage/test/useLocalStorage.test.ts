@@ -50,7 +50,7 @@ describe('useLocalStorage hook', () => {
   it('should handle complex nested objects', () => {
     const initial = {
       user: { name: 'John', email: 'john@example.com' },
-      preferences: { theme: 'dark', notifications: true }
+      preferences: { theme: 'dark', notifications: true },
     }
     const { result } = renderHook(() => useLocalStorage('config', initial))
 
@@ -114,7 +114,7 @@ describe('useLocalStorage hook', () => {
     act(() => {
       result1.current[1]('updated1')
     })
-    
+
     act(() => {
       result2.current[1]('value2')
     })
@@ -153,11 +153,11 @@ describe('useLocalStorage hook', () => {
     const { result } = renderHook(() => useLocalStorage('special', specialValue))
 
     expect(result.current[0]).toBe(specialValue)
-    
+
     act(() => {
       result.current[1](specialValue)
     })
-    
+
     expect(localStorage.getItem('special')).toBe(JSON.stringify(specialValue))
   })
 
@@ -166,18 +166,18 @@ describe('useLocalStorage hook', () => {
     const { result } = renderHook(() => useLocalStorage('unicode', unicodeValue))
 
     expect(result.current[0]).toBe(unicodeValue)
-    
+
     act(() => {
       result.current[1](unicodeValue)
     })
-    
+
     expect(localStorage.getItem('unicode')).toBe(JSON.stringify(unicodeValue))
   })
 
   it('should warn on read errors and fallback to initial value', () => {
     // Store invalid JSON
     localStorage.setItem('error-key', 'not json')
-    
+
     const { result } = renderHook(() => useLocalStorage('error-key', 'fallback'))
     expect(result.current[0]).toBe('fallback')
     // Console is mocked globally via setup.ts
@@ -185,9 +185,9 @@ describe('useLocalStorage hook', () => {
 
   it('should sync across multiple hook instances with same key', () => {
     const { result: result1 } = renderHook(() => useLocalStorage('shared', 'initial'))
-    
+
     localStorage.setItem('shared', JSON.stringify('external update'))
-    
+
     const { result: result2 } = renderHook(() => useLocalStorage('shared', 'initial'))
     expect(result2.current[0]).toBe('external update')
   })
@@ -204,11 +204,11 @@ describe('useLocalStorage hook', () => {
         level2: {
           level3: {
             level4: {
-              value: 'deep'
-            }
-          }
-        }
-      }
+              value: 'deep',
+            },
+          },
+        },
+      },
     }
     const { result } = renderHook(() => useLocalStorage('deep', deepStructure))
     expect(result.current[0]).toEqual(deepStructure)

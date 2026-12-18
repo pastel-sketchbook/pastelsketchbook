@@ -2,7 +2,6 @@ import { describe, it, expect, beforeEach } from 'bun:test'
 import { logger, MetricsLogger, type LogLevel } from '../src/lib/logger'
 
 describe('Logger utility', () => {
-
   describe('Logger class', () => {
     it('should log debug messages', () => {
       logger.debug('test message')
@@ -39,7 +38,7 @@ describe('Logger utility', () => {
       logger.debug('test', {
         prop1: 'value1',
         prop2: 'value2',
-        prop3: 123
+        prop3: 123,
       })
       expect(console.log).toHaveBeenCalled()
     })
@@ -107,7 +106,7 @@ describe('Logger utility', () => {
     const levels: LogLevel[] = ['debug', 'info', 'warn', 'error']
 
     it('should support all log levels', () => {
-      levels.forEach(level => {
+      levels.forEach((level) => {
         const method = level as keyof typeof logger
         expect(typeof logger[method]).toBe('function')
       })

@@ -23,7 +23,7 @@ async function fetchRepos() {
   while (true) {
     const response = await fetch(
       `https://api.github.com/orgs/${GITHUB_ORG}/repos?per_page=100&sort=pushed&direction=desc&page=${page}`,
-      { headers: { Accept: 'application/vnd.github.v3+json' } },
+      { headers: { Accept: 'application/vnd.github.v3+json' } }
     )
 
     if (!response.ok) {

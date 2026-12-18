@@ -24,7 +24,7 @@ class Logger {
       level,
       message,
       ...(metadata && { metadata }),
-      ...(this.isDevelopment && { stack: new Error().stack })
+      ...(this.isDevelopment && { stack: new Error().stack }),
     }
   }
 
@@ -47,7 +47,7 @@ class Logger {
       debug: '\x1b[36m', // cyan
       info: '\x1b[32m', // green
       warn: '\x1b[33m', // yellow
-      error: '\x1b[31m' // red
+      error: '\x1b[31m', // red
     }
     return colors[level]
   }
@@ -75,9 +75,9 @@ class Logger {
       ...(error instanceof Error && {
         errorName: error.name,
         errorMessage: error.message,
-        errorStack: error.stack
+        errorStack: error.stack,
       }),
-      ...(typeof error === 'string' && { error })
+      ...(typeof error === 'string' && { error }),
     })
     this.output(entry)
   }
@@ -85,14 +85,11 @@ class Logger {
   private detectErrorType(error?: Error | string): ErrorType {
     if (!error) return 'unknown'
     const message = error instanceof Error ? error.message : error
-    
-    if (message.includes('Failed to fetch') || message.includes('NetworkError'))
-      return 'network'
-    if (message.includes('chunk') || message.includes('dynamic import'))
-      return 'chunk_load'
-    if (message.includes('API') || message.includes('fetch'))
-      return 'api'
-    
+
+    if (message.includes('Failed to fetch') || message.includes('NetworkError')) return 'network'
+    if (message.includes('chunk') || message.includes('dynamic import')) return 'chunk_load'
+    if (message.includes('API') || message.includes('fetch')) return 'api'
+
     return 'runtime'
   }
 }
@@ -123,7 +120,7 @@ export class MetricsLogger {
       method,
       endpoint,
       statusCode,
-      durationMs: duration
+      durationMs: duration,
     })
   }
 
@@ -131,7 +128,7 @@ export class MetricsLogger {
     logger.info('YouTube API request', {
       videoCount,
       durationMs: duration,
-      success
+      success,
     })
   }
 
@@ -140,14 +137,14 @@ export class MetricsLogger {
       ip,
       requestCount,
       maxRequests,
-      allowed
+      allowed,
     })
   }
 
   recordFallback(source: 'api' | 'static' | 'placeholder', reason?: string) {
     logger.warn('Using fallback source', {
       source,
-      reason
+      reason,
     })
   }
 
@@ -156,7 +153,7 @@ export class MetricsLogger {
       logger.warn('High YouTube API quota usage', {
         estimatedUsage,
         dailyLimit,
-        percentUsed: `${percentUsed}%`
+        percentUsed: `${percentUsed}%`,
       })
     }
   }
@@ -164,14 +161,14 @@ export class MetricsLogger {
   recordChunkLoadStart(chunkName: string) {
     logger.debug('Chunk load started', {
       chunk: chunkName,
-      timestamp: Date.now()
+      timestamp: Date.now(),
     })
   }
 
   recordChunkLoadSuccess(chunkName: string, duration: number) {
     logger.info('Chunk loaded successfully', {
       chunk: chunkName,
-      durationMs: duration
+      durationMs: duration,
     })
   }
 
@@ -181,14 +178,14 @@ export class MetricsLogger {
       errorType: 'chunk_load',
       attemptNumber: retry || 1,
       errorId: errorId || 'unknown',
-      userAgent: typeof navigator !== 'undefined' ? navigator.userAgent : 'unknown'
+      userAgent: typeof navigator !== 'undefined' ? navigator.userAgent : 'unknown',
     })
   }
 
   recordErrorBoundaryActivation(componentName: string, error: Error) {
     logger.error('Error boundary activated', error, {
       component: componentName,
-      errorType: 'runtime'
+      errorType: 'runtime',
     })
   }
 }

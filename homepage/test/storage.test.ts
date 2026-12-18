@@ -57,9 +57,30 @@ describe('localStorage persistence', () => {
 
   it('should remove spark by id', () => {
     const sparks = [
-      { id: '1', topic: 'Topic 1', creation: 'Creation 1', platform: 'Platform 1', impact: 'Impact 1', date: 1 },
-      { id: '2', topic: 'Topic 2', creation: 'Creation 2', platform: 'Platform 2', impact: 'Impact 2', date: 2 },
-      { id: '3', topic: 'Topic 3', creation: 'Creation 3', platform: 'Platform 3', impact: 'Impact 3', date: 3 },
+      {
+        id: '1',
+        topic: 'Topic 1',
+        creation: 'Creation 1',
+        platform: 'Platform 1',
+        impact: 'Impact 1',
+        date: 1,
+      },
+      {
+        id: '2',
+        topic: 'Topic 2',
+        creation: 'Creation 2',
+        platform: 'Platform 2',
+        impact: 'Impact 2',
+        date: 2,
+      },
+      {
+        id: '3',
+        topic: 'Topic 3',
+        creation: 'Creation 3',
+        platform: 'Platform 3',
+        impact: 'Impact 3',
+        date: 3,
+      },
     ]
 
     localStorage.setItem(STORAGE_KEY, JSON.stringify(sparks))

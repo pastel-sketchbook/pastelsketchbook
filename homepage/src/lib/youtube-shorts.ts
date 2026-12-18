@@ -67,9 +67,7 @@ export function isYouTubeShort(input: ShortsDetectionInput): boolean {
       ? parseIso8601Duration(input.durationIso ?? undefined)
       : null
   const durationSec =
-    input.durationSec != null && Number.isFinite(input.durationSec)
-      ? input.durationSec
-      : fromIso
+    input.durationSec != null && Number.isFinite(input.durationSec) ? input.durationSec : fromIso
 
   if (durationSec != null && durationSec > 0) {
     // Strictly under 2 minutes (durationSec < 120)

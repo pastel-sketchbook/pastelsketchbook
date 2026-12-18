@@ -1,4 +1,4 @@
-import React, { Component, ErrorInfo, ReactNode } from 'react'
+import React, { Component, type ErrorInfo, type ReactNode } from 'react'
 import { SketchBox } from './SketchBox'
 import { logger, MetricsLogger } from '../../lib/logger'
 import { v7 as uuidv7 } from 'uuid'
@@ -30,7 +30,7 @@ export class ChunkErrorBoundary extends Component<Props, State> {
     hasError: false,
     retryCount: 0,
     isRetrying: false,
-    errorId: ''
+    errorId: '',
   }
 
   componentDidMount() {
@@ -43,10 +43,7 @@ export class ChunkErrorBoundary extends Component<Props, State> {
     // Log successful chunk load
     if (prevState.hasError && !this.state.hasError && this.chunkStartTime) {
       const duration = Date.now() - this.chunkStartTime
-      this.metricsLogger?.recordChunkLoadSuccess(
-        this.props.chunkName,
-        duration
-      )
+      this.metricsLogger?.recordChunkLoadSuccess(this.props.chunkName, duration)
     }
   }
 
@@ -61,7 +58,7 @@ export class ChunkErrorBoundary extends Component<Props, State> {
       hasError: true,
       retryCount: 0,
       isRetrying: false,
-      errorId: uuidv7()
+      errorId: uuidv7(),
     }
   }
 
@@ -81,7 +78,7 @@ export class ChunkErrorBoundary extends Component<Props, State> {
     logger.error(`Chunk load error for ${this.props.chunkName}`, error, {
       componentStack: errorInfo.componentStack,
       isChunkError,
-      retryCount: this.state.retryCount
+      retryCount: this.state.retryCount,
     })
   }
 
@@ -92,7 +89,7 @@ export class ChunkErrorBoundary extends Component<Props, State> {
     if (nextRetry > 3) {
       logger.error('Chunk load failed after max retries', new Error('Max retries exceeded'), {
         chunk: this.props.chunkName,
-        maxRetries: 3
+        maxRetries: 3,
       })
       return
     }
@@ -102,7 +99,7 @@ export class ChunkErrorBoundary extends Component<Props, State> {
     logger.info('Retrying chunk load', {
       chunk: this.props.chunkName,
       attempt: nextRetry,
-      backoffMs
+      backoffMs,
     })
 
     this.setState({ isRetrying: true })
@@ -111,7 +108,7 @@ export class ChunkErrorBoundary extends Component<Props, State> {
       this.setState({
         hasError: false,
         retryCount: nextRetry,
-        isRetrying: false
+        isRetrying: false,
       })
       this.props.onRetry?.()
     }, backoffMs)
@@ -152,8 +149,8 @@ export class ChunkErrorBoundary extends Component<Props, State> {
               The page is resting
             </h2>
             <p className="text-amber-700 font-serif italic mb-6">
-              We had trouble loading the <span className="font-semibold">{this.props.chunkName}</span> page.
-              {' '}
+              We had trouble loading the{' '}
+              <span className="font-semibold">{this.props.chunkName}</span> page.{' '}
               {this.state.retryCount > 0 &&
                 `We've tried ${this.state.retryCount} time${this.state.retryCount > 1 ? 's' : ''}.`}
             </p>

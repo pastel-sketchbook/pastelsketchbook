@@ -25,7 +25,7 @@ The homepage is the first application in this monorepo. It's a React-based landi
 - **Validation**: Zod 4.4
 - **AI**: Google GenAI SDK 2.6
 - **Testing**: `bun:test` + Happy DOM 20 + Testing Library 16.3
-- **Linting/Formatting**: Biome 2.4
+- **Linting/Formatting**: Bun built-ins (`bun fmt` / `bun lint`, Bun 1.5+)
 - **Deployment**: Vercel 54.4 (`@vercel/node` 5.8)
 
 ## Getting Started
@@ -137,12 +137,12 @@ All scripts are invoked through `bun run` (no `npm`, `pnpm`, `yarn`, or `node`).
 | `bun run wiki:generate` | Regenerate wiki markdown pages and `public/wiki-bundle.json` |
 | `bun run wiki:analysis` | Generate the semiannual channel analysis now |
 | `bun run wiki:analysis:if-due` | Generate the semiannual channel analysis only when due (Apr/Oct) |
-| `bun run format` | Format all files with Biome |
+| `bun run format` | Format source files with `bun fmt` |
 | `bun run format:check` | Check formatting without changes |
 | `bun run lint` | Check for linting errors |
 | `bun run lint:fix` | Fix linting errors |
 | `bun run check` | Type check the project with Bun (alias: `bun run typecheck`) |
-| `bun run check:biome` | Run both format and lint checks with Biome |
+| `bun run check:bun` | Run both format and lint checks with Bun |
 | `bun run check:fix` | Fix all format and lint issues |
 | `bun run test` | Run tests once |
 | `bun run test:run` | Run tests once (CI alias) |

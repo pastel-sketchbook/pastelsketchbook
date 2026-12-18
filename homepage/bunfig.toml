@@ -1,2 +1,37 @@
 [test]
 preload = ["./test/setup.ts"]
+
+[fmt]
+printWidth = 100
+tabWidth = 2
+useTabs = false
+semi = false
+singleQuote = true
+jsxSingleQuote = false
+quoteProps = "as-needed"
+trailingComma = "es5"
+bracketSpacing = true
+bracketSameLine = false
+arrowParens = "always"
+endOfLine = "lf"
+insertFinalNewline = true
+# Keep formatting scoped to source files (same intent as the old Biome config).
+ignorePatterns = [
+  "**/*.md",
+  "**/*.css",
+  "**/*.html",
+  "**/*.toml",
+  "**/*.yml",
+  "**/*.yaml",
+  "**/routeTree.gen.ts",
+  "public/**",
+]
+
+[lint]
+# Bun defaults: eslint + typescript-eslint recommended, React hooks, bun:test.
+
+[lint.rules]
+# Rules previously configured in biome.json.
+"@typescript-eslint/consistent-type-imports" = "error"
+"@typescript-eslint/no-explicit-any" = "warn"
+"no-param-reassign" = "warn"

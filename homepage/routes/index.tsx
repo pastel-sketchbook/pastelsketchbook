@@ -1,13 +1,13 @@
-import { createFileRoute } from "@tanstack/react-router";
-import { Hero } from "../src/components/Hero";
-import { Philosophy } from "../src/components/Philosophy";
-import { SparkAI } from "../src/components/SparkAI";
-import { GrowthDynamic } from "../src/components/GrowthDynamic";
-import { SketchErrorBoundary } from "../src/components/ui/SketchErrorBoundary";
+import { createFileRoute } from '@tanstack/react-router'
+import { Hero } from '../src/components/Hero'
+import { Philosophy } from '../src/components/Philosophy'
+import { SparkAI } from '../src/components/SparkAI'
+import { GrowthDynamic } from '../src/components/GrowthDynamic'
+import { SketchErrorBoundary } from '../src/components/ui/SketchErrorBoundary'
 
-export const Route = createFileRoute("/")({
+export const Route = createFileRoute('/')({
   component: Index,
-});
+})
 
 function Index() {
   return (
@@ -21,5 +21,5 @@ function Index() {
         <GrowthDynamic />
       </SketchErrorBoundary>
     </div>
-  );
+  )
 }

@@ -32,7 +32,7 @@ interface ClassificationOutput {
 // -- Load classification --
 
 const classification = JSON.parse(
-  readFileSync(resolve(ROOT, 'public', 'book-classification.json'), 'utf-8'),
+  readFileSync(resolve(ROOT, 'public', 'book-classification.json'), 'utf-8')
 ) as ClassificationOutput
 
 const BOOK_LABELS: Record<string, string> = {
@@ -87,7 +87,10 @@ function writeBookIndex() {
     const total = [...chapters.values()].reduce((s, v) => s + v.length, 0)
     const totalViews = [...chapters.values()]
       .flat()
-      .reduce((s, v) => s + (classification.classified.find((c) => c.videoId === v.videoId) ? 1 : 0), 0)
+      .reduce(
+        (s, v) => s + (classification.classified.find((c) => c.videoId === v.videoId) ? 1 : 0),
+        0
+      )
     lines.push(`## ${bookLabel}`)
     lines.push('')
     lines.push(`| Chapter | Videos | Top Picks |`)
@@ -158,7 +161,7 @@ function writeChapterPages() {
           const cat = catLabel(e.category)
           const score = e.score.toFixed(3)
           lines.push(
-            `| ${i + 1} | ${vidLink} | ${cat} | ${score} | [detail](zmd://wiki/videos/details/${e.videoId}.md) | ${e.matchReason || '-'} |`,
+            `| ${i + 1} | ${vidLink} | ${cat} | ${score} | [detail](zmd://wiki/videos/details/${e.videoId}.md) | ${e.matchReason || '-'} |`
           )
         })
 
@@ -192,7 +195,9 @@ function writeBookOverviewPages() {
     const sortedCh = [...chapters.entries()].sort((a, b) => a[0] - b[0])
     for (const [chNum, entries] of sortedCh) {
       const count = entries.length
-      lines.push(`- [Chapter ${chNum}](zmd://wiki/books/${mdBookId}-ch${chNum}.md) — ${count} videos`)
+      lines.push(
+        `- [Chapter ${chNum}](zmd://wiki/books/${mdBookId}-ch${chNum}.md) — ${count} videos`
+      )
     }
 
     lines.push('')

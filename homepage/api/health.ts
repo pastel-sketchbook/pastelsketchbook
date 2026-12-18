@@ -1,4 +1,4 @@
-import { VercelRequest, VercelResponse } from '@vercel/node'
+import type { VercelRequest, VercelResponse } from '@vercel/node'
 import { logger } from '../src/lib/logger'
 import { VideoMetadataResponseSchema } from '../src/config/videos'
 
@@ -28,8 +28,8 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
     checks: {
       api: { status: 'ok' },
       fallback: { status: 'ok' },
-      environment: { status: 'ok' }
-    }
+      environment: { status: 'ok' },
+    },
   }
 
   // Check environment variables
@@ -61,25 +61,28 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
       health.status = 'degraded'
       logger.warn('Health check: YouTube API failed', {
         status: apiResponse.status,
-        responseTime: apiResponseTime
+        responseTime: apiResponseTime,
       })
     } else {
       health.checks.api.responseTime = apiResponseTime
       logger.info('Health check: YouTube API healthy', {
-        responseTime: apiResponseTime
+        responseTime: apiResponseTime,
       })
     }
   } catch (error) {
     health.checks.api.status = 'failed'
     health.status = 'degraded'
-    logger.error('Health check: YouTube API error', error instanceof Error ? error.message : String(error))
+    logger.error(
+      'Health check: YouTube API error',
+      error instanceof Error ? error.message : String(error)
+    )
   }
 
   // Fallback metadata is always available if the function is running
   health.checks.fallback.status = 'ok'
 
   // Determine overall status
-  const failedChecks = Object.values(health.checks).filter(c => c.status === 'failed').length
+  const failedChecks = Object.values(health.checks).filter((c) => c.status === 'failed').length
   if (failedChecks > 1) {
     health.status = 'unhealthy'
   } else if (failedChecks === 1) {
@@ -94,6 +97,6 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
 
   logger.info('Health check completed', {
     status: health.status,
-    totalTime: Date.now() - startTime
+    totalTime: Date.now() - startTime,
   })
 }

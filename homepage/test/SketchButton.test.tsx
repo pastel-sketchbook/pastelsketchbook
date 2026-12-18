@@ -38,17 +38,13 @@ describe('SketchButton Component', () => {
   })
 
   it('should support variant prop for styling', () => {
-    const { container } = render(
-      <SketchButton variant="primary">Primary</SketchButton>
-    )
+    const { container } = render(<SketchButton variant="primary">Primary</SketchButton>)
     const button = container.querySelector('button')
     expect(button).toBeInTheDocument()
   })
 
   it('should support className prop for custom styling', () => {
-    const { container } = render(
-      <SketchButton className="custom-class">Button</SketchButton>
-    )
+    const { container } = render(<SketchButton className="custom-class">Button</SketchButton>)
     const button = container.querySelector('button')
     expect(button).toHaveClass('custom-class')
   })
@@ -60,9 +56,7 @@ describe('SketchButton Component', () => {
   })
 
   it('should support type prop', () => {
-    const { container } = render(
-      <SketchButton type="submit">Submit</SketchButton>
-    )
+    const { container } = render(<SketchButton type="submit">Submit</SketchButton>)
     const button = container.querySelector('button')
     expect(button).toHaveAttribute('type', 'submit')
   })

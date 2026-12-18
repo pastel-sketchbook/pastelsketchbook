@@ -73,9 +73,7 @@ function buildLearningPlan(wiki: WikiBundle): LearningModule[] {
 
       const detailCount = steps.filter((s) => s.hasDetail).length
       const topicSnippet = steps
-        .flatMap((s) =>
-          s.topics.length > 0 ? s.topics.slice(0, 2) : s.tags.slice(0, 2),
-        )
+        .flatMap((s) => (s.topics.length > 0 ? s.topics.slice(0, 2) : s.tags.slice(0, 2)))
         .filter((t, i, a) => a.indexOf(t) === i)
         .slice(0, 4)
 
@@ -126,16 +124,14 @@ function LearningPlanPage() {
   const [playingVideoId, setPlayingVideoId] = useState<string | null>(null)
   const [expandedModule, setExpandedModule] = useState<string | null>(null)
   const [activeFilter, setActiveFilter] = useState<string | null>(null)
-  const [completedSteps, setCompletedSteps] = useState<Set<string>>(
-    () => {
-      try {
-        const saved = localStorage.getItem('ps-learning-completed')
-        return saved ? new Set(JSON.parse(saved)) : new Set<string>()
-      } catch {
-        return new Set<string>()
-      }
-    },
-  )
+  const [completedSteps, setCompletedSteps] = useState<Set<string>>(() => {
+    try {
+      const saved = localStorage.getItem('ps-learning-completed')
+      return saved ? new Set(JSON.parse(saved)) : new Set<string>()
+    } catch {
+      return new Set<string>()
+    }
+  })
 
   const {
     data: wiki,
@@ -152,11 +148,8 @@ function LearningPlanPage() {
   const modules = useMemo(() => (wiki ? buildLearningPlan(wiki) : []), [wiki])
 
   const filteredModules = useMemo(
-    () =>
-      activeFilter
-        ? modules.filter((m) => m.category === activeFilter)
-        : modules,
-    [modules, activeFilter],
+    () => (activeFilter ? modules.filter((m) => m.category === activeFilter) : modules),
+    [modules, activeFilter]
   )
 
   const totalSteps = modules.reduce((s, m) => s + m.steps.length, 0)
@@ -170,10 +163,7 @@ function LearningPlanPage() {
       if (next.has(id)) next.delete(id)
       else next.add(id)
       try {
-        localStorage.setItem(
-          'ps-learning-completed',
-          JSON.stringify([...next]),
-        )
+        localStorage.setItem('ps-learning-completed', JSON.stringify([...next]))
       } catch {}
       return next
     })
@@ -214,9 +204,7 @@ function LearningPlanPage() {
       <div className="min-h-screen pt-32 pb-24 px-6 flex items-center justify-center">
         <div className="text-center">
           <div className="w-8 h-8 border-4 border-[#5F7D61] border-t-[#E76F51] rounded-full animate-spin mx-auto mb-4" />
-          <p className="text-[#1B3022]/60 font-serif italic">
-            Building your learning plan...
-          </p>
+          <p className="text-[#1B3022]/60 font-serif italic">Building your learning plan...</p>
         </div>
       </div>
     )
@@ -231,12 +219,7 @@ function LearningPlanPage() {
           search={{ tag: undefined }}
           className="inline-flex items-center gap-2 mb-8 text-xs font-bold uppercase tracking-widest text-[#1B3022]/40 hover:text-[#1B3022]/70 transition-colors"
         >
-          <svg
-            className="w-3 h-3"
-            fill="none"
-            stroke="currentColor"
-            viewBox="0 0 24 24"
-          >
+          <svg className="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path
               strokeLinecap="round"
               strokeLinejoin="round"
@@ -262,8 +245,7 @@ function LearningPlanPage() {
             transition={{ delay: 0.15 }}
             className="text-xl md:text-2xl text-[#1B3022]/60 font-serif italic mx-auto mb-6"
           >
-            A structured path through {totalSteps} videos across Development &
-            Kubernetes
+            A structured path through {totalSteps} videos across Development & Kubernetes
           </motion.p>
 
           {/* Progress */}
@@ -284,10 +266,7 @@ function LearningPlanPage() {
                 className="h-full bg-[#5F7D61] rounded-full"
                 initial={{ width: 0 }}
                 animate={{
-                  width:
-                    totalSteps > 0
-                      ? `${(completedCount / totalSteps) * 100}%`
-                      : '0%',
+                  width: totalSteps > 0 ? `${(completedCount / totalSteps) * 100}%` : '0%',
                 }}
                 transition={{ duration: 0.5 }}
               />
@@ -327,11 +306,8 @@ function LearningPlanPage() {
           {filteredModules.map((mod, mi) => {
             const modKey = `${mod.category}-${mod.name}`
             const isExpanded = expandedModule === modKey
-            const modCompleted = mod.steps.filter((s) =>
-              completedSteps.has(s.id),
-            ).length
-            const modProgress =
-              mod.steps.length > 0 ? modCompleted / mod.steps.length : 0
+            const modCompleted = mod.steps.filter((s) => completedSteps.has(s.id)).length
+            const modProgress = mod.steps.length > 0 ? modCompleted / mod.steps.length : 0
 
             return (
               <motion.div
@@ -342,17 +318,12 @@ function LearningPlanPage() {
                 className="bg-white rounded-xl sketch-border border-[#1B3022]/5 overflow-hidden"
               >
                 <button
-                  onClick={() =>
-                    setExpandedModule(isExpanded ? null : modKey)
-                  }
+                  onClick={() => setExpandedModule(isExpanded ? null : modKey)}
                   className="w-full flex items-center gap-4 p-5 text-left hover:bg-[#FAF9F6] transition-colors"
                 >
                   {/* Progress ring */}
                   <div className="relative w-10 h-10 flex-shrink-0">
-                    <svg
-                      viewBox="0 0 36 36"
-                      className="w-10 h-10 -rotate-90"
-                    >
+                    <svg viewBox="0 0 36 36" className="w-10 h-10 -rotate-90">
                       <circle
                         cx="18"
                         cy="18"
@@ -367,11 +338,7 @@ function LearningPlanPage() {
                         cy="18"
                         r="16"
                         fill="none"
-                        stroke={
-                          modProgress === 1
-                            ? '#5F7D61'
-                            : '#E76F51'
-                        }
+                        stroke={modProgress === 1 ? '#5F7D61' : '#E76F51'}
                         strokeWidth="3"
                         strokeDasharray={`${modProgress * 100.5} 100.5`}
                         strokeLinecap="round"
@@ -384,9 +351,7 @@ function LearningPlanPage() {
 
                   <div className="flex-1 min-w-0">
                     <div className="flex items-center gap-2 mb-1">
-                      <h3 className="font-serif italic text-[#1B3022] truncate">
-                        {mod.name}
-                      </h3>
+                      <h3 className="font-serif italic text-[#1B3022] truncate">{mod.name}</h3>
                       <span className="px-2 py-0.5 rounded-full bg-[#5F7D61]/10 text-[10px] font-bold uppercase tracking-widest text-[#5F7D61] flex-shrink-0">
                         {catLabel(mod.category)}
                       </span>
@@ -396,9 +361,7 @@ function LearningPlanPage() {
                         </span>
                       )}
                     </div>
-                    <p className="text-xs text-[#1B3022]/40 truncate">
-                      {mod.description}
-                    </p>
+                    <p className="text-xs text-[#1B3022]/40 truncate">{mod.description}</p>
                   </div>
 
                   <motion.svg
@@ -483,8 +446,19 @@ function LearningPlanPage() {
                                       {step.title}
                                     </Link>
                                     {step.hasDetail && (
-                                      <svg className="w-3.5 h-3.5 text-[#E76F51] flex-shrink-0" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24" aria-label="Has wiki summary">
-                                        <path strokeLinecap="round" strokeLinejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+                                      <svg
+                                        className="w-3.5 h-3.5 text-[#E76F51] flex-shrink-0"
+                                        fill="none"
+                                        stroke="currentColor"
+                                        strokeWidth="2"
+                                        viewBox="0 0 24 24"
+                                        aria-label="Has wiki summary"
+                                      >
+                                        <path
+                                          strokeLinecap="round"
+                                          strokeLinejoin="round"
+                                          d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"
+                                        />
                                       </svg>
                                     )}
                                     <span className="text-[10px] text-[#5F7D61] font-semibold flex-shrink-0">
@@ -527,9 +501,7 @@ function LearningPlanPage() {
 
                                 {/* Play button */}
                                 <button
-                                  onClick={() =>
-                                    setPlayingVideoId(step.videoId)
-                                  }
+                                  onClick={() => setPlayingVideoId(step.videoId)}
                                   className="flex-shrink-0 w-7 h-7 rounded-full bg-[#E76F51]/10 text-[#E76F51] flex items-center justify-center hover:bg-[#E76F51]/20 transition-colors"
                                   aria-label={`Play ${step.title}`}
                                 >
@@ -556,9 +528,7 @@ function LearningPlanPage() {
 
         {filteredModules.length === 0 && (
           <div className="text-center py-16 text-[#1B3022]/40">
-            <p className="font-serif italic text-lg">
-              No modules found with video details.
-            </p>
+            <p className="font-serif italic text-lg">No modules found with video details.</p>
             <p className="text-xs mt-2">
               Run <code>task wiki:details</code> to generate video summaries.
             </p>
@@ -566,10 +536,7 @@ function LearningPlanPage() {
         )}
       </div>
 
-      <VideoModal
-        videoId={playingVideoId}
-        onClose={() => setPlayingVideoId(null)}
-      />
+      <VideoModal videoId={playingVideoId} onClose={() => setPlayingVideoId(null)} />
     </div>
   )
 }

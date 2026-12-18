@@ -4,32 +4,24 @@ import { SketchBox } from '../src/components/ui/SketchBox'
 
 describe('SketchBox Component', () => {
   it('should render children content', () => {
-    const { getByText } = render(
-      <SketchBox>Test Content</SketchBox>
-    )
+    const { getByText } = render(<SketchBox>Test Content</SketchBox>)
     expect(getByText('Test Content')).toBeInTheDocument()
   })
 
   it('should apply sketch-border class', () => {
-    const { container } = render(
-      <SketchBox>Content</SketchBox>
-    )
+    const { container } = render(<SketchBox>Content</SketchBox>)
     const box = container.firstChild as HTMLElement
     expect(box).toHaveClass('sketch-border')
   })
 
   it('should support className prop', () => {
-    const { container } = render(
-      <SketchBox className="custom-class">Content</SketchBox>
-    )
+    const { container } = render(<SketchBox className="custom-class">Content</SketchBox>)
     const box = container.firstChild as HTMLElement
     expect(box).toHaveClass('custom-class')
   })
 
   it('should combine sketch-border with custom className', () => {
-    const { container } = render(
-      <SketchBox className="bg-white p-8">Content</SketchBox>
-    )
+    const { container } = render(<SketchBox className="bg-white p-8">Content</SketchBox>)
     const box = container.firstChild as HTMLElement
     expect(box).toHaveClass('sketch-border')
     expect(box).toHaveClass('bg-white')
@@ -37,9 +29,7 @@ describe('SketchBox Component', () => {
   })
 
   it('should render as a div element', () => {
-    const { container } = render(
-      <SketchBox>Content</SketchBox>
-    )
+    const { container } = render(<SketchBox>Content</SketchBox>)
     const box = container.firstChild
     expect(box?.nodeName).toBe('DIV')
   })
@@ -68,34 +58,26 @@ describe('SketchBox Component', () => {
   })
 
   it('should maintain border styling for organic design', () => {
-    const { container } = render(
-      <SketchBox className="border-[#1B3022]/20">Content</SketchBox>
-    )
+    const { container } = render(<SketchBox className="border-[#1B3022]/20">Content</SketchBox>)
     const box = container.firstChild as HTMLElement
     expect(box).toHaveClass('sketch-border')
   })
 
   it('should work with various background colors', () => {
-    const { container } = render(
-      <SketchBox className="bg-white">White Box</SketchBox>
-    )
+    const { container } = render(<SketchBox className="bg-white">White Box</SketchBox>)
     const box = container.firstChild as HTMLElement
     expect(box).toHaveClass('bg-white')
   })
 
   it('should support padding classes', () => {
-    const { container } = render(
-      <SketchBox className="p-8 md:p-12">Padded Content</SketchBox>
-    )
+    const { container } = render(<SketchBox className="p-8 md:p-12">Padded Content</SketchBox>)
     const box = container.firstChild as HTMLElement
     expect(box).toHaveClass('p-8')
     expect(box).toHaveClass('md:p-12')
   })
 
   it('should support responsive classes', () => {
-    const { container } = render(
-      <SketchBox className="w-full md:w-1/2">Responsive</SketchBox>
-    )
+    const { container } = render(<SketchBox className="w-full md:w-1/2">Responsive</SketchBox>)
     const box = container.firstChild as HTMLElement
     expect(box).toHaveClass('w-full')
     expect(box).toHaveClass('md:w-1/2')
@@ -122,9 +104,7 @@ describe('SketchBox Component', () => {
   })
 
   it('should support rotation classes for organic feel', () => {
-    const { container } = render(
-      <SketchBox className="rotate-1">Rotated</SketchBox>
-    )
+    const { container } = render(<SketchBox className="rotate-1">Rotated</SketchBox>)
     const box = container.firstChild as HTMLElement
     expect(box).toHaveClass('rotate-1')
   })

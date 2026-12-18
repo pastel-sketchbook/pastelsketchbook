@@ -27,7 +27,14 @@ for (const key of Object.getOwnPropertyNames(win)) {
 // Bun ships a subset of DOM globals (Event, EventTarget, ...). Force the
 // happy-dom implementations so instanceof/dispatchEvent brand checks agree
 // with the happy-dom nodes tests render into.
-for (const key of ['Event', 'CustomEvent', 'EventTarget', 'DOMException', 'document', 'navigator']) {
+for (const key of [
+  'Event',
+  'CustomEvent',
+  'EventTarget',
+  'DOMException',
+  'document',
+  'navigator',
+]) {
   try {
     g[key] = win[key]
   } catch {
@@ -72,7 +79,7 @@ const inertAnimation = () => ({
   removeEventListener() {},
   dispatchEvent() {
     return true
-  }
+  },
 })
 for (const proto of [g.Element?.prototype, g.HTMLElement?.prototype, g.SVGElement?.prototype]) {
   if (proto) {
@@ -99,7 +106,7 @@ const { cleanup } = await import('@testing-library/react')
  * property. This helper encapsulates the single `as any` cast so every
  * test file can call `mockFetch(mock(...))` instead.
  */
-// biome-ignore lint/suspicious/noExplicitAny: single cast to work around Bun fetch namespace
+// eslint-disable-next-line @typescript-eslint/no-explicit-any -- single cast to work around Bun fetch namespace
 export function mockFetch(fn: any): void {
   ;(global as any).fetch = fn
 }
@@ -107,7 +114,7 @@ export function mockFetch(fn: any): void {
 // Suppress happy-dom DOMException noise from iframe/fetch teardowns
 const originalStderrWrite = process.stderr.write.bind(process.stderr)
 process.stderr.write = ((chunk: any, ...args: any[]) => {
-  const str = typeof chunk === 'string' ? chunk : chunk?.toString?.() ?? ''
+  const str = typeof chunk === 'string' ? chunk : (chunk?.toString?.() ?? '')
   if (
     str.includes('DOMException') ||
     str.includes('AbortError') ||
@@ -190,16 +197,16 @@ const mockVideoMetadata = {
       id: 'V2cZl5s4EKU',
       title: 'Test Video 1',
       views: 100,
-      date: '2025-12-26T23:35:15Z'
+      date: '2025-12-26T23:35:15Z',
     },
     {
       id: 'L9sxbq8ugoU',
       title: 'Test Video 2',
       views: 50,
-      date: '2026-01-01T19:49:51Z'
-    }
+      date: '2026-01-01T19:49:51Z',
+    },
   ],
-  timestamp: new Date().toISOString()
+  timestamp: new Date().toISOString(),
 }
 
 mockFetch(
@@ -207,13 +214,13 @@ mockFetch(
     if (url.includes('/api/videos/metadata')) {
       return Promise.resolve({
         ok: true,
-        json: () => Promise.resolve(mockVideoMetadata)
+        json: () => Promise.resolve(mockVideoMetadata),
       })
     }
     if (url.includes('/videos-metadata.json')) {
       return Promise.resolve({
         ok: true,
-        json: () => Promise.resolve({ videos: mockVideoMetadata.videos })
+        json: () => Promise.resolve({ videos: mockVideoMetadata.videos }),
       })
     }
     return Promise.reject(new Error('Not mocked'))

@@ -276,8 +276,7 @@ function Nodes({
       meshRef.current.setColorAt(i, tempColor)
     }
     meshRef.current.instanceMatrix.needsUpdate = true
-    if (meshRef.current.instanceColor)
-      meshRef.current.instanceColor.needsUpdate = true
+    if (meshRef.current.instanceColor) meshRef.current.instanceColor.needsUpdate = true
 
     // Recompute bounding sphere to encompass all instance positions.
     // Without this, the first raycast caches a tiny sphere from
@@ -299,15 +298,7 @@ const POPUP_WIDTH = 320
 const POPUP_HEIGHT = 280
 const POPUP_OFFSET = 16
 
-function HoverPopup({
-  node,
-  mouseX,
-  mouseY,
-}: {
-  node: GraphNode
-  mouseX: number
-  mouseY: number
-}) {
+function HoverPopup({ node, mouseX, mouseY }: { node: GraphNode; mouseX: number; mouseY: number }) {
   const color = CATEGORY_COLORS[node.category] || '#888'
 
   let left = mouseX + POPUP_OFFSET
@@ -324,10 +315,7 @@ function HoverPopup({
   top = Math.max(8, Math.min(top, window.innerHeight - POPUP_HEIGHT - 8))
 
   return (
-    <div
-      className="fixed z-50 pointer-events-none"
-      style={{ left, top, width: POPUP_WIDTH }}
-    >
+    <div className="fixed z-50 pointer-events-none" style={{ left, top, width: POPUP_WIDTH }}>
       <div className="bg-white rounded-xl shadow-2xl overflow-hidden border border-[#1e232b]/10">
         {/* Thumbnail */}
         <div className="relative bg-[#f0f0ec]">
@@ -360,7 +348,11 @@ function HoverPopup({
                 viewBox="0 0 24 24"
                 aria-label="Wiki detail available"
               >
-                <path strokeLinecap="round" strokeLinejoin="round" d="M19.5 14.25v-2.625a3.375 3.375 0 00-3.375-3.375h-1.5A1.125 1.125 0 0113.5 7.125v-1.5a3.375 3.375 0 00-3.375-3.375H8.25m0 12.75h7.5m-7.5 3H12M10.5 2.25H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 00-9-9z" />
+                <path
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  d="M19.5 14.25v-2.625a3.375 3.375 0 00-3.375-3.375h-1.5A1.125 1.125 0 0113.5 7.125v-1.5a3.375 3.375 0 00-3.375-3.375H8.25m0 12.75h7.5m-7.5 3H12M10.5 2.25H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 00-9-9z"
+                />
               </svg>
             )}
           </h4>
@@ -384,7 +376,7 @@ function useGraphInteraction(
   nodes: GraphNode[],
   meshRef: React.RefObject<THREE.InstancedMesh | null>,
   cameraRef: React.RefObject<THREE.Camera | null>,
-  glRef: React.RefObject<THREE.WebGLRenderer | null>,
+  glRef: React.RefObject<THREE.WebGLRenderer | null>
 ) {
   const [hoveredNode, setHoveredNode] = useState<GraphNode | null>(null)
   const [selectedVideoId, setSelectedVideoId] = useState<string | null>(null)
@@ -415,7 +407,7 @@ function useGraphInteraction(
       }
       return null
     },
-    [nodes, meshRef, cameraRef, glRef, raycaster, pointer],
+    [nodes, meshRef, cameraRef, glRef, raycaster, pointer]
   )
 
   const handlePointerDown = useCallback((e: React.PointerEvent) => {
@@ -427,22 +419,19 @@ function useGraphInteraction(
       setMousePos({ x: e.clientX, y: e.clientY })
       setHoveredNode(hitTest(e.clientX, e.clientY))
     },
-    [hitTest],
+    [hitTest]
   )
 
   const handleClick = useCallback(
     (e: React.MouseEvent) => {
       const down = downPosRef.current
-      if (
-        down &&
-        Math.hypot(e.clientX - down.x, e.clientY - down.y) > CLICK_SLOP_PX
-      ) {
+      if (down && Math.hypot(e.clientX - down.x, e.clientY - down.y) > CLICK_SLOP_PX) {
         return
       }
       const node = hitTest(e.clientX, e.clientY)
       if (node) setSelectedVideoId(node.id)
     },
-    [hitTest],
+    [hitTest]
   )
 
   return {
@@ -467,9 +456,7 @@ function CategoryLegend({
 }) {
   return (
     <div className="absolute top-4 right-6 z-10 bg-white/70 backdrop-blur-sm rounded-xl p-4 text-xs text-[#1e232b]/70 border border-[#1e232b]/10">
-      <div className="font-bold uppercase tracking-widest text-[#1e232b]/40 mb-2">
-        Categories
-      </div>
+      <div className="font-bold uppercase tracking-widest text-[#1e232b]/40 mb-2">Categories</div>
       <div className="space-y-1.5">
         {Object.keys(CATEGORY_COLORS).map((key) => {
           const isHidden = hiddenCats.has(key)
@@ -480,9 +467,7 @@ function CategoryLegend({
               aria-pressed={!isHidden}
               onClick={() => onToggleCat(key)}
               className={`flex w-full items-center gap-2 text-left transition-all duration-150 ${
-                isHidden
-                  ? 'opacity-30 line-through'
-                  : 'hover:translate-x-0.5 hover:opacity-100'
+                isHidden ? 'opacity-30 line-through' : 'hover:translate-x-0.5 hover:opacity-100'
               }`}
               title={isHidden ? `Show ${catLabel(key)}` : `Hide ${catLabel(key)}`}
             >
@@ -496,7 +481,8 @@ function CategoryLegend({
         })}
       </div>
       <div className="mt-3 pt-3 border-t border-[#1e232b]/10 text-[#1e232b]/40">
-        Click node to open video<br />
+        Click node to open video
+        <br />
         Scroll to zoom, drag to rotate
       </div>
     </div>
@@ -550,10 +536,7 @@ export function WikiGraph({ wiki }: { wiki: WikiBundle }) {
     return { nodes: filteredNodes, edges: filteredEdges }
   }, [fullGraph, hiddenCats])
 
-  const maxViews = useMemo(
-    () => Math.max(...fullGraph.nodes.map((n) => n.views), 1),
-    [fullGraph],
-  )
+  const maxViews = useMemo(() => Math.max(...fullGraph.nodes.map((n) => n.views), 1), [fullGraph])
 
   const toggleCat = useCallback((cat: string) => {
     setHiddenCats((prev) => {
@@ -571,7 +554,7 @@ export function WikiGraph({ wiki }: { wiki: WikiBundle }) {
 
   const { geo: edgeGeo, baseColors } = useMemo(
     () => buildEdgeGeometry(nodes, edges),
-    [nodes, edges],
+    [nodes, edges]
   )
 
   // Manually-created BufferGeometry isn't auto-disposed by R3F.
@@ -639,8 +622,7 @@ export function WikiGraph({ wiki }: { wiki: WikiBundle }) {
       const n = nodes[i]
       tempColor.set(CATEGORY_COLORS[n.category] || '#ffffff')
       if (highlight && !highlight.has(i)) tempColor.multiplyScalar(0.22)
-      else if (hoveredNode && n.id === hoveredNode.id)
-        tempColor.lerp(white, 0.35)
+      else if (hoveredNode && n.id === hoveredNode.id) tempColor.lerp(white, 0.35)
       instanceColor.setXYZ(i, tempColor.r, tempColor.g, tempColor.b)
     }
     instanceColor.needsUpdate = true
@@ -649,21 +631,17 @@ export function WikiGraph({ wiki }: { wiki: WikiBundle }) {
     const arr = colorAttr.array as Float32Array
     for (let i = 0; i < edges.length; i++) {
       const { from, to } = edges[i]
-      const lit =
-        !highlight || highlight.has(from) || highlight.has(to) ? 1 : 0.15
+      const lit = !highlight || highlight.has(from) || highlight.has(to) ? 1 : 0.15
       const offset = i * 6
       for (let k = 0; k < 6; k++) arr[offset + k] = baseColors[offset + k] * lit
     }
     colorAttr.needsUpdate = true
   }, [nodes, edges, edgeGeo, baseColors, query, hoveredNode, idToIndex, adjacency])
 
-  const handleCreated = useCallback(
-    (state: { camera: THREE.Camera; gl: THREE.WebGLRenderer }) => {
-      cameraRef.current = state.camera
-      glRef.current = state.gl
-    },
-    [],
-  )
+  const handleCreated = useCallback((state: { camera: THREE.Camera; gl: THREE.WebGLRenderer }) => {
+    cameraRef.current = state.camera
+    glRef.current = state.gl
+  }, [])
 
   useEffect(() => {
     return () => {
@@ -750,18 +728,9 @@ export function WikiGraph({ wiki }: { wiki: WikiBundle }) {
         {nodes.length} videos · {fmtViews(edges.length)} links
       </div>
 
-      {hoveredNode && (
-        <HoverPopup
-          node={hoveredNode}
-          mouseX={mousePos.x}
-          mouseY={mousePos.y}
-        />
-      )}
+      {hoveredNode && <HoverPopup node={hoveredNode} mouseX={mousePos.x} mouseY={mousePos.y} />}
 
-      <VideoModal
-        videoId={selectedVideoId}
-        onClose={() => setSelectedVideoId(null)}
-      />
+      <VideoModal videoId={selectedVideoId} onClose={() => setSelectedVideoId(null)} />
     </div>
   )
 }
