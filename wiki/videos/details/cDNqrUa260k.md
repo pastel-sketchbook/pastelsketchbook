@@ -35,9 +35,9 @@ Rust 1.96 delivers coordinated upgrades across three core pillars — the langua
 
 ## Related Videos
 
-- [Rust 1.100.0: The Milestone Release](https://youtu.be/mizmm0BAH2w) — Development · 212 views · Nov 13, 2026 · [Details](mizmm0BAH2w.md) (shared: `cargo` · `build` · `directory`)
+- [Rust 1.100.0: The Milestone Release](https://youtu.be/mizmm0BAH2w) — Development · 213 views · Nov 13, 2026 · [Details](mizmm0BAH2w.md) (shared: `cargo` · `build` · `directory`)
 - [melos-rs: Architectural Anatomy](https://youtu.be/WahgsFhj3W0) — Development · 20 views · Mar 1, 2026 · [Details](WahgsFhj3W0.md) (shared: `rust` · `performance` · `optimization`)
-- [Rust, Post-Quantum Cryptography](https://youtu.be/WxkqLrF4KXU) — Development · 16 views · Dec 9, 2026 · [Details](WxkqLrF4KXU.md) (shared: `migration` · `cargo` · `macos`)
+- [Rust, Post-Quantum Cryptography](https://youtu.be/WxkqLrF4KXU) — Development · 22 views · Dec 9, 2026 · [Details](WxkqLrF4KXU.md) (shared: `migration` · `cargo` · `macos`)
 - [Math as the Ultimate Systems Optimization Tool](https://youtu.be/P_ITPKGLbc4) — Development · 64 views · Oct 3, 2026 · [Details](P_ITPKGLbc4.md) (shared: `rust` · `migration` · `optimization`)
 - [Cross-Runtime Development with Rust and napi-rs](https://youtu.be/97zSu6wYF5w) — Development · 96 views · Jul 10, 2026 · [Details](97zSu6wYF5w.md) (shared: `rust` · `macro` · `build`)
 

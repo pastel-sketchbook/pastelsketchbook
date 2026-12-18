@@ -39,10 +39,10 @@ The post-quantum transition has moved from planning to an active Rust ecosystem 
 ## Related Videos
 
 - [Rust 1.96 Ecosystem Release](https://youtu.be/cDNqrUa260k) — Development · 63 views · May 30, 2026 · [Details](cDNqrUa260k.md) (shared: `migration` · `cargo` · `macos`)
+- [The Post-Quantum Pivot: TLS 1.3 & The Mandatory Shift to P-384](https://youtu.be/0A6-BkcUL6A) — Security · 13 views · Dec 16, 2026 · [Details](0A6-BkcUL6A.md) (shared: `post quantum cryptography` · `post` · `quantum`)
 - [Math as the Ultimate Systems Optimization Tool](https://youtu.be/P_ITPKGLbc4) — Development · 64 views · Oct 3, 2026 · [Details](P_ITPKGLbc4.md) (shared: `ring` · `migration`)
-- [Rust 1.100.0: The Milestone Release](https://youtu.be/mizmm0BAH2w) — Development · 212 views · Nov 13, 2026 · [Details](mizmm0BAH2w.md) (shared: `cargo` · `upgrade`)
+- [Rust 1.100.0: The Milestone Release](https://youtu.be/mizmm0BAH2w) — Development · 213 views · Nov 13, 2026 · [Details](mizmm0BAH2w.md) (shared: `cargo` · `upgrade`)
 - [Transcontinental Data Migration](https://youtu.be/lXwe6xeFmAE) — Development · 38 views · Jul 26, 2026 · [Details](lXwe6xeFmAE.md) (shared: `aws` · `migration`)
-- [Emacs Architecture, Neovim Philosophy](https://youtu.be/wKzz0jKiScM) — Development · 308 views · Apr 19, 2026 · [Details](wKzz0jKiScM.md) (shared: `migration`)
 
 ---
 *Auto-generated on Dec 11, 2026. Back to [development](../development.md) · [index](../index.md).*

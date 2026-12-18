@@ -35,7 +35,7 @@ The video introduces the Insight Architects toolkit, a framework of 10 strategic
 
 ## Related Videos
 
-- [The 10-Lens Research Analysis Framework](https://youtu.be/NztD5fYpXcg) — Development · 33 views · Mar 7, 2026 · [Details](NztD5fYpXcg.md) (shared: `evidence` · `synthesis` · `auditing`)
+- [The 10-Lens Research Analysis Framework](https://youtu.be/NztD5fYpXcg) — Development · 35 views · Mar 7, 2026 · [Details](NztD5fYpXcg.md) (shared: `evidence` · `synthesis` · `auditing`)
 - [NotebookLM's Intelligence Flow](https://youtu.be/IF5sNQH-01c) — Development · 48 views · Dec 28, 2025 · [Details](IF5sNQH-01c.md) (shared: `notebooklm`)
 - [The Local SOTA Engine for Your Digital Brain](https://youtu.be/j8lMpSezavQ) — Development · 63 views · Apr 13, 2026 · [Details](j8lMpSezavQ.md) (shared: `knowledge`)
 - [The Calculus of ALOHA Networks](https://youtu.be/s585HlqiyMQ) — Development · 85 views · Apr 10, 2026 · [Details](s585HlqiyMQ.md) (shared: `communication`)

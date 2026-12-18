@@ -31,8 +31,8 @@ A technical blueprint for migrating a SolidJS 1.x application to the `2.0.0-beta
 
 ## Related Videos
 
-- [The Road to SolidJS 2.0](https://youtu.be/00kCzR10M1w) — Development · 471 views · Mar 3, 2026 · [Details](00kCzR10M1w.md) (shared: `signals` · `batching` · `reactivity`)
-- [Native Shell (NSH): Architecture, Performance & Reactivity](https://youtu.be/o0L15bEJvn4) — Development · 86 views · Dec 8, 2026 · [Details](o0L15bEJvn4.md) (shared: `solidjs` · `batching` · `reactivity`)
+- [The Road to SolidJS 2.0](https://youtu.be/00kCzR10M1w) — Development · 477 views · Mar 3, 2026 · [Details](00kCzR10M1w.md) (shared: `signals` · `batching` · `reactivity`)
+- [Native Shell (NSH): Architecture, Performance & Reactivity](https://youtu.be/o0L15bEJvn4) — Development · 128 views · Dec 8, 2026 · [Details](o0L15bEJvn4.md) (shared: `solidjs` · `batching` · `reactivity`)
 - [The Echo Web Framework](https://youtu.be/QOYXBkMcnYk) — Development · 52 views · May 3, 2026 · [Details](QOYXBkMcnYk.md) (shared: `migration` · `lifecycle`)
 - [The Universal Engine for LLM Inference](https://youtu.be/OKXt-PJUuzE) — Development · 101 views · Jun 21, 2026 · [Details](OKXt-PJUuzE.md) (shared: `batching` · `compute`)
 - [Architecting Modern JavaScript Modules](https://youtu.be/Fqokr0P2_ag) — Development · 25 views · May 25, 2026 · [Details](Fqokr0P2_ag.md) (shared: `migration` · `loading`)

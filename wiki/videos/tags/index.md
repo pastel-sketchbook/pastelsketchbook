@@ -1,13 +1,13 @@
 ---
 type: index
-updated: 2026-12-14
+updated: 2026-12-18
 ---
 
 # Topic Index
 
 Auto-generated index of topics extracted from per-video detail pages.
 
-Total topics: 189
+Total topics: 191
 
 ## Topics
 
@@ -161,6 +161,7 @@ Total topics: 189
 - [pluggable storage trait](pluggable-storage-trait.md) (2)
 - [pod disruption budgets](pod-disruption-budgets.md) (2)
 - [portfolio allocation](portfolio-allocation.md) (2)
+- [post quantum cryptography](post-quantum-cryptography.md) (2)
 - [problem decomposition](problem-decomposition.md) (2)
 - [qmd](qmd.md) (2)
 - [quic protocol](quic-protocol.md) (2)
@@ -197,9 +198,10 @@ Total topics: 189
 - [verlet integration](verlet-integration.md) (2)
 - [volatility decay](volatility-decay.md) (2)
 - [wasm](wasm.md) (2)
+- [workflow orchestration](workflow-orchestration.md) (2)
 - [workload archetypes](workload-archetypes.md) (2)
 - [workload identity federation](workload-identity-federation.md) (2)
 - [write-ahead log](write-ahead-log.md) (2)
 
 ---
-*Auto-generated on Dec 13, 2026. Back to [videos index](../index.md).*
+*Auto-generated on Dec 18, 2026. Back to [videos index](../index.md).*

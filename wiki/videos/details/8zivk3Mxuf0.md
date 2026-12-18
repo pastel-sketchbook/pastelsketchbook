@@ -32,7 +32,7 @@ This talk is a retirement tax-planning playbook for the "golden decade" from age
 
 - [The Final 5 Years](https://youtu.be/G-vvSNwm-jE) — Finance · 19 views · Mar 20, 2026 · [Details](G-vvSNwm-jE.md) (shared: `retirement` · `planning` · `strategy`)
 - [The Three Pillars of Financial Freedom](https://youtu.be/K1O4kHjFJaQ) — Finance · 15 views · Jan 23, 2026 · [Details](K1O4kHjFJaQ.md) (shared: `retirement` · `planning` · `social`)
-- [The Architecture of Decumulation](https://youtu.be/_JvTqI4YFeE) — Finance · 6 views · Dec 7, 2026 · [Details](_JvTqI4YFeE.md) (shared: `retirement` · `tax` · `planning`)
+- [The Architecture of Decumulation](https://youtu.be/_JvTqI4YFeE) — Finance · 7 views · Dec 7, 2026 · [Details](_JvTqI4YFeE.md) (shared: `retirement` · `tax` · `planning`)
 - [The Final Five Years](https://youtu.be/HFmkEvxyJE4) — Finance · 16 views · Apr 7, 2026 · [Details](HFmkEvxyJE4.md) (shared: `retirement` · `planning` · `strategy`)
 - [The 2026 Lifecycle ETF Playbook](https://youtu.be/EMXUbohWsWs) — Finance · 9 views · Jan 4, 2026 · [Details](EMXUbohWsWs.md) (shared: `retirement` · `planning` · `strategy`)
 

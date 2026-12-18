@@ -2,7 +2,7 @@
 type: tag
 tags: [kata-containers-isolation]
 sources: 2
-updated: 2026-12-14
+updated: 2026-12-18
 ---
 
 # kata containers isolation
@@ -15,4 +15,4 @@ Videos connected by the topic `kata containers isolation`.
 - [Building The Modern Cloud Virtualization Stack](https://youtu.be/NA70_k873dY) — Kubernetes · 27 views · Oct 16, 2026 · [Details](../details/NA70_k873dY.md)
 
 ---
-*Auto-generated on Dec 13, 2026. Back to [topic index](index.md).*
+*Auto-generated on Dec 18, 2026. Back to [topic index](index.md).*

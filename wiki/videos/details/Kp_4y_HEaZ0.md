@@ -9,11 +9,11 @@ summarized: 2026-06-08T23:05:00.000Z
 
 ## Related Videos
 
-- [The Joy of Cryptography](https://youtu.be/7dsz_yUpvqM) — Security · 67 views · Jul 27, 2026 · [Details](7dsz_yUpvqM.md) (shared: `key` · `resistance`)
+- [The Post-Quantum Pivot: TLS 1.3 & The Mandatory Shift to P-384](https://youtu.be/0A6-BkcUL6A) — Security · 13 views · Dec 16, 2026 · [Details](0A6-BkcUL6A.md) (shared: `cost` · `nist`)
+- [The Joy of Cryptography](https://youtu.be/7dsz_yUpvqM) — Security · 70 views · Jul 27, 2026 · [Details](7dsz_yUpvqM.md) (shared: `key` · `resistance`)
 - [The NIST Cybersecurity Framework 2.0](https://youtu.be/1VjSLqfPf9s) — Security · 28 views · Mar 8, 2026 · [Details](1VjSLqfPf9s.md) (shared: `nist`)
 - [The Strategic Roadmap for Data Classification](https://youtu.be/uhXcsWYhdkA) — Security · 25 views · Mar 2, 2026 · [Details](uhXcsWYhdkA.md) (shared: `nist`)
 - [Escaping the env Ceiling](https://youtu.be/kc1gwl89iyw) — Security · 29 views · Jun 18, 2026 · [Details](kc1gwl89iyw.md) (shared: `entropy`)
-- [Architecting Modern Trust](https://youtu.be/l1LX1D1SAMA) — Security · 10 views · Oct 20, 2026 · [Details](l1LX1D1SAMA.md) (shared: `nist`)
 
 ---
 

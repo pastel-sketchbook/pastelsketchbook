@@ -39,9 +39,9 @@ This session maps the conceptual leap from Kubernetes StatefulSets to serverless
 ## Related Videos
 
 - [Clickhouse is Winning the Observability Wars](https://youtu.be/mf86g5lXfTg) — Kubernetes · 27 views · Jul 16, 2026 · [Details](mf86g5lXfTg.md) (shared: `storage` · `replication` · `architecture`)
-- [Secure Web App with Azure AD/OAuth2 Proxy](https://youtu.be/rgY4KTMFOMs) — Kubernetes · 132 views · Feb 5, 2026 · [Details](rgY4KTMFOMs.md) (shared: `identity` · `architecture`)
+- [Secure Web App with Azure AD/OAuth2 Proxy](https://youtu.be/rgY4KTMFOMs) — Kubernetes · 135 views · Feb 5, 2026 · [Details](rgY4KTMFOMs.md) (shared: `identity` · `architecture`)
 - [Mastering Hybrid CDC Architectures](https://youtu.be/KdLQEv3Tiiw) — Kubernetes · 28 views · Apr 7, 2026 · [Details](KdLQEv3Tiiw.md) (shared: `storage` · `architecture`)
-- [Deploying and Operating ClickHouse on AWS EKS](https://youtu.be/NCL_9PdUCc8) — Kubernetes · 35 views · Aug 19, 2026 · [Details](NCL_9PdUCc8.md) (shared: `replication` · `architecture`)
+- [Deploying and Operating ClickHouse on AWS EKS](https://youtu.be/NCL_9PdUCc8) — Kubernetes · 36 views · Aug 19, 2026 · [Details](NCL_9PdUCc8.md) (shared: `replication` · `architecture`)
 - [Seamless GitOps on Azure](https://youtu.be/9ga0NT3ZohQ) — Kubernetes · 22 views · May 22, 2026 · [Details](9ga0NT3ZohQ.md) (shared: `identity` · `architecture`)
 
 ---

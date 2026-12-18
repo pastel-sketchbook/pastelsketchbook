@@ -37,7 +37,7 @@ This session is a cost-conscious playbook for deploying hybrid AI agent architec
 
 ## Related Videos
 
-- [KAITO: The Kubernetes Al Toolchain Operator](https://youtu.be/kFzdToXTfn8) — Kubernetes · 37 views · Jul 21, 2026 · [Details](kFzdToXTfn8.md) (shared: `gpu` · `inference` · `model`)
+- [KAITO: The Kubernetes Al Toolchain Operator](https://youtu.be/kFzdToXTfn8) — Kubernetes · 38 views · Jul 21, 2026 · [Details](kFzdToXTfn8.md) (shared: `gpu` · `inference` · `model`)
 - [Mastering Hybrid CDC Architectures](https://youtu.be/KdLQEv3Tiiw) — Kubernetes · 28 views · Apr 7, 2026 · [Details](KdLQEv3Tiiw.md) (shared: `cloud` · `hybrid` · `architecture`)
 - [Sovereign Intelligence vs Enterprise Integration](https://youtu.be/fB-YC949wts) — Kubernetes · 10 views · Aug 7, 2026 · [Details](fB-YC949wts.md) (shared: `cloud` · `hybrid` · `inference`)
 - [Securing AI Agents in Kubernetes](https://youtu.be/3ToD8QxIQaI) — Kubernetes · 14 views · Dec 2, 2026 · [Details](3ToD8QxIQaI.md) (shared: `cloud` · `kubernetes` · `egress`)

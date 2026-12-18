@@ -2,7 +2,7 @@
 type: tag
 tags: [zero-trust]
 sources: 7
-updated: 2026-12-14
+updated: 2026-12-18
 ---
 
 # zero trust
@@ -20,4 +20,4 @@ Videos connected by the topic `zero trust`.
 - [The Client's Guide to 'ra-token-authority'](https://youtu.be/0NLj8g2hQNk) — Development · 12 views · Jan 16, 2026 · [Details](../details/0NLj8g2hQNk.md)
 
 ---
-*Auto-generated on Dec 13, 2026. Back to [topic index](index.md).*
+*Auto-generated on Dec 18, 2026. Back to [topic index](index.md).*

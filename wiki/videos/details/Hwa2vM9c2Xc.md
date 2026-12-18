@@ -39,7 +39,7 @@ This session covers building temporary access patterns by integrating AWS Securi
 - [The Strategic Roadmap for Data Classification](https://youtu.be/uhXcsWYhdkA) — Security · 25 views · Mar 2, 2026 · [Details](uhXcsWYhdkA.md) (shared: `trust` · `architecture`)
 - [2025 Global Threat Report](https://youtu.be/1MPD6MILLcQ) — Security · 14 views · Feb 27, 2026 · [Details](1MPD6MILLcQ.md) (shared: `credential` · `session`)
 - [Architecting Modern Trust](https://youtu.be/l1LX1D1SAMA) — Security · 10 views · Oct 20, 2026 · [Details](l1LX1D1SAMA.md) (shared: `trust` · `architecture`)
-- [The Architecture of Identity](https://youtu.be/ykfg8IbeMIk) — Security · 16 views · Nov 27, 2026 · [Details](ykfg8IbeMIk.md) (shared: `token` · `session`)
+- [The Architecture of Identity](https://youtu.be/ykfg8IbeMIk) — Security · 18 views · Nov 27, 2026 · [Details](ykfg8IbeMIk.md) (shared: `token` · `session`)
 
 ---
 *Auto-generated on Jun 30, 2026. Back to [security](../security.md) · [index](../index.md).*

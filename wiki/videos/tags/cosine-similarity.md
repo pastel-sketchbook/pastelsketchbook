@@ -2,7 +2,7 @@
 type: tag
 tags: [cosine-similarity]
 sources: 2
-updated: 2026-12-14
+updated: 2026-12-18
 ---
 
 # cosine similarity
@@ -15,4 +15,4 @@ Videos connected by the topic `cosine similarity`.
 - [The Architecture of Similarity](https://youtu.be/GERT8PoS9Qk) — Development · 31 views · Apr 29, 2026 · [Details](../details/GERT8PoS9Qk.md)
 
 ---
-*Auto-generated on Dec 13, 2026. Back to [topic index](index.md).*
+*Auto-generated on Dec 18, 2026. Back to [topic index](index.md).*

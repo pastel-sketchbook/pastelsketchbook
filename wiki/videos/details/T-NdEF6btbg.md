@@ -35,11 +35,11 @@ Oh My Open Agent (OMO) is a multi-model orchestrator designed to replace single-
 
 ## Related Videos
 
-- [Stitch Agent Skills](https://youtu.be/fv61JXUCbeo) — Development · 308 views · Apr 5, 2026 · [Details](fv61JXUCbeo.md) (shared: `orchestration` · `model context protocol (mcp)` · `model context protocol`)
-- [Parallel Agents in Zed](https://youtu.be/0wth_46Vtmo) — Development · 384 views · Aug 4, 2026 · [Details](0wth_46Vtmo.md) (shared: `model context protocol` · `model` · `context`)
+- [Stitch Agent Skills](https://youtu.be/fv61JXUCbeo) — Development · 310 views · Apr 5, 2026 · [Details](fv61JXUCbeo.md) (shared: `orchestration` · `model context protocol (mcp)` · `model context protocol`)
+- [Parallel Agents in Zed](https://youtu.be/0wth_46Vtmo) — Development · 391 views · Aug 4, 2026 · [Details](0wth_46Vtmo.md) (shared: `model context protocol` · `model` · `context`)
 - [The Complete Guide to Building Skills for Claude](https://youtu.be/JeqaHMmSh1s) — Development · 746 views · Feb 27, 2026 · [Details](JeqaHMmSh1s.md) (shared: `model context protocol` · `model` · `context`)
 - [Unifying AI, Copilot & Power BI](https://youtu.be/9oSUtndLto4) — Development · 13 views · Jan 10, 2026 · [Details](9oSUtndLto4.md) (shared: `model context protocol` · `model` · `context`)
-- [Agentic Data Analytics with Claude & Databricks](https://youtu.be/RtvziV3-l5M) — Development · 1 views · Dec 13, 2026 · [Details](RtvziV3-l5M.md) (shared: `model context protocol` · `mcp` · `model`)
+- [Agentic Data Analytics with Claude & Databricks](https://youtu.be/RtvziV3-l5M) — Development · 9 views · Dec 13, 2026 · [Details](RtvziV3-l5M.md) (shared: `model context protocol` · `mcp` · `model`)
 
 ---
 *Auto-generated on Apr 14, 2026. Back to [development](../development.md) · [index](../index.md).*

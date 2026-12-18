@@ -2,7 +2,7 @@
 type: tag
 tags: [cache-locality]
 sources: 2
-updated: 2026-12-14
+updated: 2026-12-18
 ---
 
 # cache locality
@@ -11,8 +11,8 @@ Videos connected by the topic `cache locality`.
 
 ## Videos
 
-- [Advancing Go Garbage Collection with Green Tea](https://youtu.be/yCJDmGrk8sM) — Development · 254 views · Mar 24, 2026 · [Details](../details/yCJDmGrk8sM.md)
+- [Advancing Go Garbage Collection with Green Tea](https://youtu.be/yCJDmGrk8sM) — Development · 256 views · Mar 24, 2026 · [Details](../details/yCJDmGrk8sM.md)
 - [The Pragmatics of Order](https://youtu.be/guwVjGsg3h4) — Development · 13 views · Mar 8, 2026 · [Details](../details/guwVjGsg3h4.md)
 
 ---
-*Auto-generated on Dec 13, 2026. Back to [topic index](index.md).*
+*Auto-generated on Dec 18, 2026. Back to [topic index](index.md).*

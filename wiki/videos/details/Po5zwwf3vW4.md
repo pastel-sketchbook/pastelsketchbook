@@ -39,7 +39,7 @@ This session engineers a high-density agent sandbox architecture on GKE Agent Su
 - [Securing AI Agents in Kubernetes](https://youtu.be/3ToD8QxIQaI) — Kubernetes · 14 views · Dec 2, 2026 · [Details](3ToD8QxIQaI.md) (shared: `agent` · `kata` · `containers`)
 - [Powering Open Infrastructure for Autonomous Agents](https://youtu.be/QaqZcVKUcBQ) — Kubernetes · 63 views · Nov 11, 2026 · [Details](QaqZcVKUcBQ.md) (shared: `sandbox` · `gke` · `agent`)
 - [Enterprise Infrastructure as Code for Al Agents](https://youtu.be/quD4pyCwKB4) — Kubernetes · 70 views · Apr 25, 2026 · [Details](quD4pyCwKB4.md) (shared: `architecture` · `agent` · `code`)
-- [Amp Orbs: The Architectural Blueprint](https://youtu.be/wvErp3B-75E) — Kubernetes · 69 views · Nov 7, 2026 · [Details](wvErp3B-75E.md) (shared: `agent` · `substrate` · `execution`)
+- [Amp Orbs: The Architectural Blueprint](https://youtu.be/wvErp3B-75E) — Kubernetes · 70 views · Nov 7, 2026 · [Details](wvErp3B-75E.md) (shared: `agent` · `substrate` · `execution`)
 
 ---
 *Auto-generated on Oct 7, 2026. Back to [kubernetes](../kubernetes.md) · [index](../index.md).*

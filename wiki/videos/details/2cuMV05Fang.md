@@ -34,7 +34,7 @@ A performance comparison of Zsh (paired with the Antidote plugin manager) versus
 - [Emulating the Server Push](https://youtu.be/wZC8NL32yfg) — Development · 17 views · Apr 19, 2026 · [Details](wZC8NL32yfg.md) (shared: `latency` · `compatibility`)
 - [Why uv, ruff, and ty are mandatory](https://youtu.be/i8wjbDfxZTY) — Development · 165 views · Jun 2, 2026 · [Details](i8wjbDfxZTY.md) (shared: `manager` · `static`)
 - [Integrating symbolic control flows](https://youtu.be/usWTuPnEc8M) — Development · 49 views · Sep 25, 2026 · [Details](usWTuPnEc8M.md) (shared: `latency` · `compilation`)
-- [Go vs. Rust: The Architectural Decision Guide](https://youtu.be/wz7yECSYIh4) — Development · 123 views · Dec 1, 2026 · [Details](wz7yECSYIh4.md) (shared: `tax` · `compilation`)
+- [Go vs. Rust: The Architectural Decision Guide](https://youtu.be/wz7yECSYIh4) — Development · 129 views · Dec 1, 2026 · [Details](wz7yECSYIh4.md) (shared: `tax` · `compilation`)
 
 ---
 *Auto-generated on Jul 23, 2026. Back to [development](../development.md) · [index](../index.md).*

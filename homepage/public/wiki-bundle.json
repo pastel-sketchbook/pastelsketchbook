@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T03:51:44.816Z",
-  "totalVideos": 574,
+  "generatedAt": "2026-12-18T15:25:57.313Z",
+  "totalVideos": 578,
   "categories": [
     {
       "name": "korea",
@@ -1456,12 +1456,12 @@
         "korea",
         "development"
       ],
-      "videoCount": 68,
-      "totalViews": 1725,
+      "videoCount": 69,
+      "totalViews": 1740,
       "topTags": [
         {
           "tag": "curiosity",
-          "count": 48
+          "count": 49
         },
         {
           "tag": "ai",
@@ -2430,7 +2430,7 @@
             {
               "id": "_JvTqI4YFeE",
               "title": "The Architecture of Decumulation",
-              "views": 6,
+              "views": 7,
               "date": "2026-12-08T00:00:00Z",
               "category": "finance",
               "tags": [
@@ -3205,9 +3205,87 @@
       ],
       "videos": [
         {
+          "id": "Kdxv_lk6JgY",
+          "title": "Navigating U.S. Cross-Border Taxation",
+          "views": 11,
+          "date": "2026-12-15T00:00:18Z",
+          "category": "finance",
+          "tags": [
+            "curiosity"
+          ],
+          "detail": {
+            "summary": "Cross-border tax exposure sits on three layers: domestic U.S. rules for capital gains and dividends, America's citizenship-based worldwide reporting, and bilateral treaties that coordinate the two. Qualified dividends - held more than 60 days inside a 121-day window around the ex-dividend date - are taxed at 0/15/20%, while ordinary dividends from REITs, money market funds, and short holds face 10-37%. Stacking the 3.8% net investment income tax above $200,000 MAGI and state rates (0% in Florida, Texas, or Washington; 13.3% in California) pushes a California top earner's effective maximum to 37.1% on qualified and 54.1% on ordinary dividends. Abroad, the U.S. and Eritrea remain the rare citizenship-based regimes, so expats choose between the Foreign Earned Income Exclusion (Form 2555, up to $132,900 of earned income) and the Foreign Tax Credit (Form 1116), and they face FBAR, FATCA, and Section 877A exit-tax obligations. The 1979 U.S.-Korea treaty caps withholding at 15% on portfolio dividends and 10% on direct holdings above 10%, but its saving clause lets the U.S. tax its own citizens as if the treaty did not exist.",
+            "takeaways": [
+              "Three frameworks overlap: domestic U.S. taxation of capital gains and dividends across federal and state levels, citizenship-based worldwide reporting, and bilateral treaties plus the saving clause that bridges domestic and foreign residency rules.",
+              "Qualified dividends require U.S. or eligible foreign corporate payers and more than 60 days of holding within the 121-day window around the ex-dividend date; they are taxed at 0/15/20%, with the top 20% rate starting around $545,000 of taxable income for single filers.",
+              "Ordinary or non-qualified dividends include REIT and money market distributions and any shares that missed the holding period; they are taxed at 10-37%, with top brackets near $640,000, and brokers report the split on Form 1099-DIV boxes 1a (total) and 1b (qualified).",
+              "Headline rates understate the load: the 3.8% net investment income tax applies above $200,000 MAGI, zero-income-tax states add nothing, and California's 13.3% with no qualified-dividend preference produces effective maxima of 37.1% on qualified and 54.1% on ordinary dividends.",
+              "The U.S. is one of only two countries (with Eritrea) that taxes on citizenship rather than residence, so citizens and green card holders file Form 1040 on worldwide income no matter where they live.",
+              "Expats prevent double taxation with either the FEIE (Form 2555, up to $132,900 of earned income, requiring bona fide residence or 330 days of physical presence abroad, and unavailable for passive income) or the FTC (Form 1116, dollar-for-dollar credit that also covers dividends and interest and is the better fit in high-tax jurisdictions).",
+              "Annual disclosure is broad and punitive when missed: FinCEN Form 114 (FBAR) at $10,000 aggregate foreign account balance, FATCA Form 8938 at thresholds such as $200,000 for single filers abroad, and information returns 5471, 8865, and 3520 for foreign corporations, partnerships, and trusts.",
+              "Expatriation triggers Section 877A: covered expatriates are those with worldwide net worth above $2 million or average five-year tax liability near $211,000, and all global assets are marked to market the day before expatriation, with unrealized gains above roughly $910,000 taxed immediately.",
+              "The 1979 U.S.-Korea convention caps portfolio dividend withholding at 15%, direct corporate holdings above 10% at 10%, interest at 12% (with governmental and central bank exemptions), and royalties at 10-15%, while capital gains are generally taxed only in the residence country.",
+              "Treaty benefits are not automatic: Korean residents must file Form W-8BEN through their broker to get the 15% dividend rate instead of the statutory 30%.",
+              "Article 4(4)'s saving clause reserves the right to tax U.S. citizens as if the treaty did not exist, so American expats cannot use the treaty to exempt income or lower their bracket and must rely on the Form 1116 foreign tax credit instead.",
+              "The contrast is stark: a non-citizen Korean resident pays at most 15% U.S. withholding on dividends and zero U.S. capital gains tax after filing W-8BEN, while a U.S. citizen in Korea faces worldwide taxation, Form 1040, Form 1116, FBAR and FATCA filings, federal rates up to 37% plus NIIT, and must use foreign tax credits to offset overlapping Korean levies.",
+              "The compliance checklist is to classify qualified versus ordinary dividends and track ex-dividend holding periods, keep a valid W-8BEN on file, audit foreign account balances against the $10,000 FBAR and $200,000 FATCA triggers while optimizing Form 1116 credits, and model Section 877A before surrendering citizenship or a long-term green card."
+            ],
+            "topics": [
+              "us cross-border taxation",
+              "qualified dividends",
+              "net investment income tax",
+              "citizenship-based taxation",
+              "foreign earned income exclusion",
+              "foreign tax credit",
+              "fbar fincen 114",
+              "fatca form 8938",
+              "section 877a exit tax",
+              "us korea tax treaty",
+              "saving clause",
+              "w-8ben withholding"
+            ],
+            "related": [
+              {
+                "id": "_JvTqI4YFeE",
+                "sharedTopics": [
+                  "income",
+                  "tax"
+                ]
+              },
+              {
+                "id": "8zivk3Mxuf0",
+                "sharedTopics": [
+                  "income",
+                  "tax"
+                ]
+              },
+              {
+                "id": "6zindyvo088",
+                "sharedTopics": [
+                  "cross-border",
+                  "foreign"
+                ]
+              },
+              {
+                "id": "DMfE_eElLAc",
+                "sharedTopics": [
+                  "income",
+                  "tax"
+                ]
+              },
+              {
+                "id": "G-vvSNwm-jE",
+                "sharedTopics": [
+                  "income"
+                ]
+              }
+            ]
+          }
+        },
+        {
           "id": "_JvTqI4YFeE",
           "title": "The Architecture of Decumulation",
-          "views": 6,
+          "views": 7,
           "date": "2026-12-08T00:00:00Z",
           "category": "finance",
           "tags": [
@@ -3631,7 +3709,7 @@
         {
           "id": "BxBO6CSx-C8",
           "title": "2026 Asset Performance & All-Weather Portfolio Design",
-          "views": 19,
+          "views": 20,
           "date": "2026-11-03T00:00:25Z",
           "category": "finance",
           "tags": [
@@ -6912,7 +6990,7 @@
         {
           "id": "_LrmdP64y6A",
           "title": "The Pomology Field Guide",
-          "views": 63,
+          "views": 65,
           "date": "2026-03-19T22:13:16Z",
           "category": "finance",
           "tags": [
@@ -7906,7 +7984,7 @@
         "development"
       ],
       "videoCount": 121,
-      "totalViews": 5372,
+      "totalViews": 5402,
       "topTags": [
         {
           "tag": "aks",
@@ -8711,7 +8789,7 @@
             {
               "id": "3hSdKvqPcSE",
               "title": "Architecting AKS Node Auto-Provisioning",
-              "views": 90,
+              "views": 93,
               "date": "2026-02-25T23:24:20Z",
               "category": "kubernetes",
               "tags": [
@@ -8859,7 +8937,7 @@
             {
               "id": "rgY4KTMFOMs",
               "title": "Secure Web App with Azure AD/OAuth2 Proxy",
-              "views": 132,
+              "views": 135,
               "date": "2026-02-05T14:29:16Z",
               "category": "kubernetes",
               "tags": [
@@ -9326,7 +9404,7 @@
             {
               "id": "C5HqbzLRYZ0",
               "title": "K8s Services  AKS & Istio",
-              "views": 103,
+              "views": 107,
               "date": "2026-01-10T16:26:22Z",
               "category": "kubernetes",
               "tags": [
@@ -9408,7 +9486,7 @@
             {
               "id": "A7eoKD5m6Ek",
               "title": "Securely Exposing AKS Applications",
-              "views": 10,
+              "views": 11,
               "date": "2026-01-08T08:17:48Z",
               "category": "kubernetes",
               "tags": [
@@ -9805,7 +9883,7 @@
             {
               "id": "wT_Ki0KnL5I",
               "title": "Stateful Architectures at the Edge",
-              "views": 40,
+              "views": 41,
               "date": "2026-11-19T00:00:11Z",
               "category": "kubernetes",
               "tags": [
@@ -10696,7 +10774,7 @@
             {
               "id": "5Ztm7JNVa8E",
               "title": "Drasi: The Future of Change-Driven Architecture",
-              "views": 54,
+              "views": 56,
               "date": "2026-02-17T21:28:39Z",
               "category": "kubernetes",
               "tags": [
@@ -11164,7 +11242,7 @@
             {
               "id": "kFzdToXTfn8",
               "title": "KAITO: The Kubernetes Al Toolchain Operator",
-              "views": 37,
+              "views": 38,
               "date": "2026-07-21T23:00:18Z",
               "category": "kubernetes",
               "tags": [
@@ -12222,7 +12300,7 @@
             {
               "id": "sZRIbxwHSCo",
               "title": "Engineering High-Performance Distributed Systems with Rust and AWS",
-              "views": 36,
+              "views": 40,
               "date": "2026-06-10T23:45:04Z",
               "category": "kubernetes",
               "tags": [
@@ -12944,7 +13022,7 @@
             {
               "id": "1rE1YjZjoFQ",
               "title": "Designing and Deploying Helm Charts",
-              "views": 24,
+              "views": 25,
               "date": "2026-12-07T00:00:11Z",
               "category": "kubernetes",
               "tags": [
@@ -14172,7 +14250,7 @@
             {
               "id": "rgY4KTMFOMs",
               "title": "Secure Web App with Azure AD/OAuth2 Proxy",
-              "views": 132,
+              "views": 135,
               "date": "2026-02-05T14:29:16Z",
               "category": "kubernetes",
               "tags": [
@@ -14331,7 +14409,7 @@
             {
               "id": "4b-H6ZaoNUE",
               "title": "Zero Trust in Kubernetes",
-              "views": 52,
+              "views": 53,
               "date": "2026-01-17T18:21:53Z",
               "category": "kubernetes",
               "tags": [
@@ -14564,7 +14642,7 @@
             {
               "id": "A7eoKD5m6Ek",
               "title": "Securely Exposing AKS Applications",
-              "views": 10,
+              "views": 11,
               "date": "2026-01-08T08:17:48Z",
               "category": "kubernetes",
               "tags": [
@@ -15021,7 +15099,7 @@
             {
               "id": "sZRIbxwHSCo",
               "title": "Engineering High-Performance Distributed Systems with Rust and AWS",
-              "views": 36,
+              "views": 40,
               "date": "2026-06-10T23:45:04Z",
               "category": "kubernetes",
               "tags": [
@@ -15103,7 +15181,7 @@
             {
               "id": "LxI5YjCUswI",
               "title": "Introducing ExtendDB",
-              "views": 74,
+              "views": 75,
               "date": "2026-05-24T19:34:44Z",
               "category": "kubernetes",
               "tags": [
@@ -15343,7 +15421,7 @@
             {
               "id": "4b-H6ZaoNUE",
               "title": "Zero Trust in Kubernetes",
-              "views": 52,
+              "views": 53,
               "date": "2026-01-17T18:21:53Z",
               "category": "kubernetes",
               "tags": [
@@ -15953,7 +16031,7 @@
             {
               "id": "eI2DXGISpbk",
               "title": "BadgerDB: The Go-Native Key-Value Store",
-              "views": 123,
+              "views": 124,
               "date": "2026-02-13T00:09:38Z",
               "category": "kubernetes",
               "tags": [
@@ -17154,7 +17232,7 @@
             {
               "id": "C5HqbzLRYZ0",
               "title": "K8s Services  AKS & Istio",
-              "views": 103,
+              "views": 107,
               "date": "2026-01-10T16:26:22Z",
               "category": "kubernetes",
               "tags": [
@@ -17800,7 +17878,7 @@
             {
               "id": "eI2DXGISpbk",
               "title": "BadgerDB: The Go-Native Key-Value Store",
-              "views": 123,
+              "views": 124,
               "date": "2026-02-13T00:09:38Z",
               "category": "kubernetes",
               "tags": [
@@ -18318,7 +18396,7 @@
             {
               "id": "rgY4KTMFOMs",
               "title": "Secure Web App with Azure AD/OAuth2 Proxy",
-              "views": 132,
+              "views": 135,
               "date": "2026-02-05T14:29:16Z",
               "category": "kubernetes",
               "tags": [
@@ -18399,7 +18477,7 @@
             {
               "id": "4b-H6ZaoNUE",
               "title": "Zero Trust in Kubernetes",
-              "views": 52,
+              "views": 53,
               "date": "2026-01-17T18:21:53Z",
               "category": "kubernetes",
               "tags": [
@@ -19251,7 +19329,7 @@
         {
           "id": "1rE1YjZjoFQ",
           "title": "Designing and Deploying Helm Charts",
-          "views": 24,
+          "views": 25,
           "date": "2026-12-07T00:00:11Z",
           "category": "kubernetes",
           "tags": [
@@ -19638,7 +19716,7 @@
         {
           "id": "wT_Ki0KnL5I",
           "title": "Stateful Architectures at the Edge",
-          "views": 40,
+          "views": 41,
           "date": "2026-11-19T00:00:11Z",
           "category": "kubernetes",
           "tags": [
@@ -19874,7 +19952,7 @@
         {
           "id": "wvErp3B-75E",
           "title": "Amp Orbs: The Architectural Blueprint",
-          "views": 69,
+          "views": 70,
           "date": "2026-11-08T00:00:21Z",
           "category": "kubernetes",
           "tags": [
@@ -20331,7 +20409,7 @@
         {
           "id": "W00kh8zdQqc",
           "title": "The Architect's Guide to Microsoft Cloud Workstations",
-          "views": 39,
+          "views": 40,
           "date": "2026-10-09T23:00:19Z",
           "category": "kubernetes",
           "tags": [
@@ -20870,7 +20948,7 @@
         {
           "id": "LgFYohNPByM",
           "title": "Modernizing Kubernetes Secrets Management",
-          "views": 49,
+          "views": 50,
           "date": "2026-09-06T23:00:14Z",
           "category": "kubernetes",
           "detail": {
@@ -21307,7 +21385,7 @@
         {
           "id": "Itjb_eppRG0",
           "title": "Kubernetes v1.37",
-          "views": 217,
+          "views": 218,
           "date": "2026-08-28T23:00:21Z",
           "category": "kubernetes",
           "tags": [
@@ -21661,7 +21739,7 @@
         {
           "id": "NCL_9PdUCc8",
           "title": "Deploying and Operating ClickHouse on AWS EKS",
-          "views": 35,
+          "views": 36,
           "date": "2026-08-19T23:00:35Z",
           "category": "kubernetes",
           "tags": [
@@ -22292,7 +22370,7 @@
         {
           "id": "kFzdToXTfn8",
           "title": "KAITO: The Kubernetes Al Toolchain Operator",
-          "views": 37,
+          "views": 38,
           "date": "2026-07-21T23:00:18Z",
           "category": "kubernetes",
           "tags": [
@@ -22456,7 +22534,7 @@
         {
           "id": "XKTtea0xGsA",
           "title": "Mastering Batch Workload Orchestration on Kubernetes",
-          "views": 28,
+          "views": 29,
           "date": "2026-07-17T23:00:26Z",
           "category": "kubernetes",
           "tags": [
@@ -22965,7 +23043,7 @@
         {
           "id": "sZRIbxwHSCo",
           "title": "Engineering High-Performance Distributed Systems with Rust and AWS",
-          "views": 36,
+          "views": 40,
           "date": "2026-06-10T23:45:04Z",
           "category": "kubernetes",
           "tags": [
@@ -23122,7 +23200,7 @@
         {
           "id": "LxI5YjCUswI",
           "title": "Introducing ExtendDB",
-          "views": 74,
+          "views": 75,
           "date": "2026-05-24T19:34:44Z",
           "category": "kubernetes",
           "tags": [
@@ -23823,7 +23901,7 @@
         {
           "id": "2ksi8K7wg3I",
           "title": "Kubernetes 1.36 (Haru)",
-          "views": 114,
+          "views": 115,
           "date": "2026-04-23T22:03:32Z",
           "category": "kubernetes",
           "tags": [
@@ -25886,7 +25964,7 @@
         {
           "id": "3hSdKvqPcSE",
           "title": "Architecting AKS Node Auto-Provisioning",
-          "views": 90,
+          "views": 93,
           "date": "2026-02-25T23:24:20Z",
           "category": "kubernetes",
           "tags": [
@@ -26308,7 +26386,7 @@
         {
           "id": "5Ztm7JNVa8E",
           "title": "Drasi: The Future of Change-Driven Architecture",
-          "views": 54,
+          "views": 56,
           "date": "2026-02-17T21:28:39Z",
           "category": "kubernetes",
           "tags": [
@@ -26534,7 +26612,7 @@
         {
           "id": "eI2DXGISpbk",
           "title": "BadgerDB: The Go-Native Key-Value Store",
-          "views": 123,
+          "views": 124,
           "date": "2026-02-13T00:09:38Z",
           "category": "kubernetes",
           "tags": [
@@ -26680,7 +26758,7 @@
         {
           "id": "rgY4KTMFOMs",
           "title": "Secure Web App with Azure AD/OAuth2 Proxy",
-          "views": 132,
+          "views": 135,
           "date": "2026-02-05T14:29:16Z",
           "category": "kubernetes",
           "tags": [
@@ -27052,7 +27130,7 @@
         {
           "id": "4b-H6ZaoNUE",
           "title": "Zero Trust in Kubernetes",
-          "views": 52,
+          "views": 53,
           "date": "2026-01-17T18:21:53Z",
           "category": "kubernetes",
           "tags": [
@@ -27819,7 +27897,7 @@
         {
           "id": "C5HqbzLRYZ0",
           "title": "K8s Services  AKS & Istio",
-          "views": 103,
+          "views": 107,
           "date": "2026-01-10T16:26:22Z",
           "category": "kubernetes",
           "tags": [
@@ -27973,7 +28051,7 @@
         {
           "id": "A7eoKD5m6Ek",
           "title": "Securely Exposing AKS Applications",
-          "views": 10,
+          "views": 11,
           "date": "2026-01-08T08:17:48Z",
           "category": "kubernetes",
           "tags": [
@@ -28277,8 +28355,8 @@
         "programming",
         "security"
       ],
-      "videoCount": 327,
-      "totalViews": 49013,
+      "videoCount": 329,
+      "totalViews": 49849,
       "topTags": [
         {
           "tag": "rust",
@@ -28368,7 +28446,7 @@
             {
               "id": "WxkqLrF4KXU",
               "title": "Rust, Post-Quantum Cryptography",
-              "views": 16,
+              "views": 22,
               "date": "2026-12-10T00:00:14Z",
               "category": "development",
               "tags": [
@@ -28409,6 +28487,16 @@
                     ]
                   },
                   {
+                    "id": "0A6-BkcUL6A",
+                    "sharedTopics": [
+                      "post quantum cryptography",
+                      "post",
+                      "quantum",
+                      "cryptography",
+                      "migration"
+                    ]
+                  },
+                  {
                     "id": "P_ITPKGLbc4",
                     "sharedTopics": [
                       "ring",
@@ -28428,12 +28516,6 @@
                       "aws",
                       "migration"
                     ]
-                  },
-                  {
-                    "id": "wKzz0jKiScM",
-                    "sharedTopics": [
-                      "migration"
-                    ]
                   }
                 ]
               }
@@ -28441,7 +28523,7 @@
             {
               "id": "o0L15bEJvn4",
               "title": "Native Shell (NSH): Architecture, Performance & Reactivity",
-              "views": 86,
+              "views": 128,
               "date": "2026-12-09T00:00:34Z",
               "category": "development",
               "tags": [
@@ -28519,7 +28601,7 @@
             {
               "id": "dhAiZW-Umds",
               "title": "RVolP Architecture & Implementation",
-              "views": 8,
+              "views": 9,
               "date": "2026-12-05T00:00:34Z",
               "category": "development",
               "tags": [
@@ -28592,7 +28674,7 @@
             {
               "id": "wz7yECSYIh4",
               "title": "Go vs. Rust: The Architectural Decision Guide",
-              "views": 123,
+              "views": 129,
               "date": "2026-12-02T00:00:29Z",
               "category": "development",
               "tags": [
@@ -28670,7 +28752,7 @@
             {
               "id": "TieF7B7Eakc",
               "title": "Jiff vs Chrono in Rust",
-              "views": 32,
+              "views": 34,
               "date": "2026-11-20T00:00:11Z",
               "category": "development",
               "tags": [
@@ -28745,7 +28827,7 @@
             {
               "id": "Ab6T48OMVVk",
               "title": "Frontier AI Engineering Playbook",
-              "views": 47,
+              "views": 59,
               "date": "2026-11-18T00:00:16Z",
               "category": "development",
               "tags": [
@@ -28817,7 +28899,7 @@
             {
               "id": "mizmm0BAH2w",
               "title": "Rust 1.100.0: The Milestone Release",
-              "views": 212,
+              "views": 213,
               "date": "2026-11-14T00:00:17Z",
               "category": "development",
               "tags": [
@@ -29038,7 +29120,7 @@
             {
               "id": "ooFl27dIomY",
               "title": "Rust for C#/NET Developers",
-              "views": 1483,
+              "views": 1551,
               "date": "2026-10-07T22:46:56Z",
               "category": "development",
               "tags": [
@@ -29185,7 +29267,7 @@
             {
               "id": "O8yq5uB2hXY",
               "title": "Pushing the Boundary of Server Applications with Rust",
-              "views": 216,
+              "views": 217,
               "date": "2026-10-02T23:00:31Z",
               "category": "development",
               "tags": [
@@ -29775,7 +29857,7 @@
             {
               "id": "33odiiNMGzQ",
               "title": "The Rust SPNEGO Hub",
-              "views": 37,
+              "views": 38,
               "date": "2026-07-03T23:00:26Z",
               "category": "development",
               "tags": [
@@ -29926,7 +30008,7 @@
             {
               "id": "gPnrk5TNKWg",
               "title": "The Rust Robotics Paradigm",
-              "views": 247,
+              "views": 253,
               "date": "2026-06-27T23:00:21Z",
               "category": "development",
               "tags": [
@@ -30171,7 +30253,7 @@
             {
               "id": "fWuJSwkdH6I",
               "title": "Quinn: A Pure-Rust QUIC Protocol Implementation",
-              "views": 171,
+              "views": 173,
               "date": "2026-06-09T23:00:25Z",
               "category": "development",
               "tags": [
@@ -30391,7 +30473,7 @@
             {
               "id": "3jMQWDNqsro",
               "title": "Architecting Ledger Systems in Rust",
-              "views": 58,
+              "views": 60,
               "date": "2026-06-05T23:00:10Z",
               "category": "development",
               "tags": [
@@ -31255,7 +31337,7 @@
             {
               "id": "B7MMdnv3y1M",
               "title": "The Burn Book",
-              "views": 41,
+              "views": 42,
               "date": "2026-05-21T21:46:02Z",
               "category": "development",
               "tags": [
@@ -31418,7 +31500,7 @@
             {
               "id": "KR188eZ9gRE",
               "title": "Blueprinting Machine Learning in Rust",
-              "views": 48,
+              "views": 49,
               "date": "2026-05-20T15:26:31Z",
               "category": "development",
               "tags": [
@@ -31571,7 +31653,7 @@
             {
               "id": "htpvlYnX77w",
               "title": "Mastering Machine Learning in Rust",
-              "views": 185,
+              "views": 192,
               "date": "2026-05-19T06:00:38Z",
               "category": "development",
               "tags": [
@@ -31730,7 +31812,7 @@
             {
               "id": "9HUPNhA3OrI",
               "title": "The Tokio Architecture Blueprint",
-              "views": 75,
+              "views": 76,
               "date": "2026-05-15T21:12:14Z",
               "category": "development",
               "tags": [
@@ -32040,7 +32122,7 @@
             {
               "id": "B81dHVYOYJA",
               "title": "Inside the Typst Compiler Engine",
-              "views": 245,
+              "views": 247,
               "date": "2026-05-11T00:02:22Z",
               "category": "development",
               "tags": [
@@ -32111,7 +32193,7 @@
             {
               "id": "8PaVKQoDReY",
               "title": "Candle: A Minimalist Framework for Serverless ML Inference",
-              "views": 183,
+              "views": 184,
               "date": "2026-05-09T22:08:03Z",
               "category": "development",
               "tags": [
@@ -32285,7 +32367,7 @@
             {
               "id": "_bFOZ51Q55Y",
               "title": "Burn: The Rust Deep Learning Framework",
-              "views": 2131,
+              "views": 2141,
               "date": "2026-05-09T02:40:33Z",
               "category": "development",
               "tags": [
@@ -32694,7 +32776,7 @@
             {
               "id": "DwAOCljoNoc",
               "title": "Hyper: The Foundation of Fast HTTP in Rust",
-              "views": 126,
+              "views": 127,
               "date": "2026-05-02T18:35:37Z",
               "category": "development",
               "tags": [
@@ -33099,7 +33181,7 @@
             {
               "id": "NhYb7QkBdMs",
               "title": "Rusty Object Notation (RON)",
-              "views": 209,
+              "views": 220,
               "date": "2026-04-24T06:12:06Z",
               "category": "development",
               "tags": [
@@ -33466,7 +33548,7 @@
             {
               "id": "54lO6XE-AeQ",
               "title": "The Zero-Copy Architecture",
-              "views": 4667,
+              "views": 4669,
               "date": "2026-04-03T12:29:02Z",
               "category": "development",
               "tags": [
@@ -33700,7 +33782,7 @@
             {
               "id": "vep9hSKc9I0",
               "title": "Dial9 Demo - Deep Observability in Async Rust",
-              "views": 160,
+              "views": 163,
               "date": "2026-03-22T10:40:21Z",
               "category": "development",
               "tags": [
@@ -33930,7 +34012,7 @@
             {
               "id": "_zJ3_d1CODg",
               "title": "Bevy-Demo",
-              "views": 318,
+              "views": 322,
               "date": "2026-03-19T00:18:34Z",
               "category": "development",
               "tags": [
@@ -34225,7 +34307,7 @@
             {
               "id": "WdK7PED1ug8",
               "title": "A Guide to Rust Smart Pointers",
-              "views": 87,
+              "views": 88,
               "date": "2026-02-26T09:38:48Z",
               "category": "development",
               "tags": [
@@ -34454,7 +34536,7 @@
             {
               "id": "SpNfrWmI8iE",
               "title": "Architecting Scalable Rust Backends",
-              "views": 113,
+              "views": 118,
               "date": "2026-02-22T10:43:18Z",
               "category": "development",
               "tags": [
@@ -34534,7 +34616,7 @@
             {
               "id": "kQc99Io3pCo",
               "title": "HelixDB: The Unified Graph-Vector Database",
-              "views": 505,
+              "views": 523,
               "date": "2026-02-14T22:47:13Z",
               "category": "development",
               "tags": [
@@ -34598,7 +34680,7 @@
             {
               "id": "joYJ6rPN3UI",
               "title": "Burn: The Rust Deep Learning Framework",
-              "views": 1523,
+              "views": 1584,
               "date": "2026-02-13T15:08:23Z",
               "category": "development",
               "tags": [
@@ -34976,7 +35058,7 @@
             {
               "id": "RDa6WtZmW8E",
               "title": "Mastering Serde in Rust ",
-              "views": 179,
+              "views": 180,
               "date": "2026-01-29T05:20:28Z",
               "category": "development",
               "tags": [
@@ -35130,7 +35212,7 @@
             {
               "id": "cJl2cchaHL8",
               "title": "pastel-hn",
-              "views": 66,
+              "views": 67,
               "date": "2026-01-25T05:05:15Z",
               "category": "development",
               "tags": [
@@ -35279,7 +35361,7 @@
             {
               "id": "xVmoqBYlQMU",
               "title": "Mastering Rust Feature Flags",
-              "views": 63,
+              "views": 65,
               "date": "2026-01-19T17:09:56Z",
               "category": "development",
               "tags": [
@@ -35832,7 +35914,7 @@
             {
               "id": "Ab6T48OMVVk",
               "title": "Frontier AI Engineering Playbook",
-              "views": 47,
+              "views": 59,
               "date": "2026-11-18T00:00:16Z",
               "category": "development",
               "tags": [
@@ -36183,7 +36265,7 @@
             {
               "id": "WCqusmhtteU",
               "title": "The Blueprint for Al-Augmented Agile",
-              "views": 51,
+              "views": 53,
               "date": "2026-09-20T23:00:13Z",
               "category": "development",
               "tags": [
@@ -36896,6 +36978,16 @@
                 ],
                 "related": [
                   {
+                    "id": "f4iBSrp1fbA",
+                    "sharedTopics": [
+                      "sdk",
+                      "agentic",
+                      "json-rpc",
+                      "agent",
+                      "lifecycle"
+                    ]
+                  },
+                  {
                     "id": "JMk8y25qo2M",
                     "sharedTopics": [
                       "github",
@@ -36928,14 +37020,6 @@
                       "github",
                       "copilot",
                       "cli"
-                    ]
-                  },
-                  {
-                    "id": "z_W9dX6fliM",
-                    "sharedTopics": [
-                      "agentic orchestration",
-                      "agentic",
-                      "orchestration"
                     ]
                   }
                 ]
@@ -37255,7 +37339,7 @@
             {
               "id": "B7MMdnv3y1M",
               "title": "The Burn Book",
-              "views": 41,
+              "views": 42,
               "date": "2026-05-21T21:46:02Z",
               "category": "development",
               "tags": [
@@ -37418,7 +37502,7 @@
             {
               "id": "KR188eZ9gRE",
               "title": "Blueprinting Machine Learning in Rust",
-              "views": 48,
+              "views": 49,
               "date": "2026-05-20T15:26:31Z",
               "category": "development",
               "tags": [
@@ -37571,7 +37655,7 @@
             {
               "id": "htpvlYnX77w",
               "title": "Mastering Machine Learning in Rust",
-              "views": 185,
+              "views": 192,
               "date": "2026-05-19T06:00:38Z",
               "category": "development",
               "tags": [
@@ -37649,7 +37733,7 @@
             {
               "id": "8PaVKQoDReY",
               "title": "Candle: A Minimalist Framework for Serverless ML Inference",
-              "views": 183,
+              "views": 184,
               "date": "2026-05-09T22:08:03Z",
               "category": "development",
               "tags": [
@@ -37963,7 +38047,7 @@
             {
               "id": "BQ4wab0UtLg",
               "title": "From Louvain to Leiden",
-              "views": 321,
+              "views": 324,
               "date": "2026-04-26T15:40:42Z",
               "category": "development",
               "tags": [
@@ -38180,10 +38264,11 @@
                     ]
                   },
                   {
-                    "id": "3ybGkjogcFQ",
+                    "id": "f4iBSrp1fbA",
                     "sharedTopics": [
-                      "tanstack",
-                      "architecture"
+                      "sse",
+                      "server-sent",
+                      "events"
                     ]
                   }
                 ]
@@ -38702,7 +38787,7 @@
             {
               "id": "TEGFwsAcxK8",
               "title": "Agent Skills for Flutter",
-              "views": 1479,
+              "views": 1492,
               "date": "2026-04-10T13:02:35Z",
               "category": "development",
               "tags": [
@@ -38778,7 +38863,7 @@
             {
               "id": "BzvpasWYESU",
               "title": "The LLM Wiki Paradigm",
-              "views": 3018,
+              "views": 3020,
               "date": "2026-04-09T22:17:25Z",
               "category": "development",
               "tags": [
@@ -38853,7 +38938,7 @@
             {
               "id": "fv61JXUCbeo",
               "title": "Stitch Agent Skills",
-              "views": 308,
+              "views": 310,
               "date": "2026-04-05T21:24:52Z",
               "category": "development",
               "tags": [
@@ -40721,9 +40806,96 @@
           "name": "Architecture",
           "videos": [
             {
+              "id": "CZYjm3CrxEc",
+              "title": "Agent-to-Agent Architecture with NATS",
+              "views": 12,
+              "date": "2026-12-18T00:00:26Z",
+              "category": "development",
+              "tags": [
+                "a2a",
+                "nats"
+              ],
+              "detail": {
+                "summary": "Autonomous agents talk through a centralized NATS cluster that supplies low-latency messaging with back pressure, TTL-based cleanup at both broker and application level, and deterministic dead-letter handling so no task is silently lost. A canonical topology has agent A producing work, agent B consuming and re-publishing intermediate steps, and agent C finalizing, all on subjects such as `a2a.research.plan.v1`. Four patterns cover the interactions: fire-and-forget over core NATS with short TTL, request-reply with 5-30 second windows, work queues on JetStream pull consumers with queue groups, and orchestrated multi-step workflows with per-step TTLs. Messages carry a four-part envelope - identity (UUIDv7, correlation ID, causation ID), routing (workflow ID, step, from/to), timing (created timestamp, expiresAt, TTLms), and observability (retry count, W3C trace) - and the architecture rests on five rules: JetStream with durable pull consumers, short TTLs, dual TTL enforcement, a standard envelope, and a dedicated DLQ stream.",
+                "takeaways": [
+                  "A centralized NATS bus gives agent systems three properties: reliable low-latency communication with built-in back pressure, automatic cleanup of stale messages through broker and application TTLs, and clear ownership through deterministic dead-letter handling and orchestrated retries.",
+                  "The reference topology is agent A as producer, agent B as both consumer and producer for intermediate steps, and agent C as the final stage, with the NATS cluster owning persistence, consumer groups, and dead-letter subjects.",
+                  "Enforce a subject convention such as `a2a.research.plan.v1` so routing stays structured and scalable as agents are added.",
+                  "Fire-and-forget fits notifications and events using core NATS with a short message TTL; request-reply fits synchronous handoffs with a 5-30 second TTL in both directions; work queues fit durable processing using JetStream queue groups with pull consumers and combined message TTL plus stream max-age; orchestrated workflows fit multi-step pipelines using JetStream, chained subjects, and per-step TTLs scaled to task complexity.",
+                  "Choose core NATS for ephemeral fan-out and maximum throughput where loss on disconnect is tolerable, and JetStream for production A2A work that needs at-least-once delivery, redelivery timeouts, consumer groups, replay, and per-stream retention.",
+                  "The envelope separates identity (UUIDv7, correlation ID, causation ID), routing (workflow ID, current step, from/to agent), timing (creation timestamp, absolute `expiresAt`, relative `TTLms`), and observability (`metadata.retryCount`, W3C `metadata.trace`), which keeps workflows traceable across agent boundaries.",
+                  "The lifecycle is plan-and-publish with a 30-second clock, execute-consume-validate where agent B checks the TTL and either publishes the next step or increments the retry count, and complete-and-finalize at agent C; expired or retry-exhausted messages route to the DLQ.",
+                  "JetStream durable pool consumers let multiple agent instances bind to the same durable name for server-side load balancing, tuned by `ackWait` (time before redelivery), `maxDeliver` (attempts before poison), and `maxAckPending` (in-flight back pressure).",
+                  "TTL enforcement is defense in depth: core NATS header-based drop for messages expiring in transit or in buffers, JetStream `maxAge` plus discard-old so the broker prunes stale data, and an application check of `expiresAt` on receipt that aborts processing and routes to the DLQ with reason `ttl_expired`.",
+                  "A DLQ should be a separate JetStream stream with long retention and a limits policy; the final worker must publish to the DLQ before issuing a terminal ack on the original message, and the DLQ envelope must preserve the payload plus delivery counts, failure reasons, worker IDs, and raw errors.",
+                  "Reprocessing options are manual selective replay (the safe production default), bulk requeue after a systemic fix (fast but risks poison messages), replay with modification for malformed upstream data, and automatic retry through delayed workers only with strict loop prevention.",
+                  "Failure handling maps cleanly: agent crashes are recovered by `ackWait` redelivery, slow downstream APIs are absorbed by `maxAckPending` back pressure and longer downstream TTLs, network partitions are survived by durable pull consumers catching up with zero loss, and repeated execution loops exhaust `maxDeliver` into the DLQ.",
+                  "The five golden rules are JetStream durable pull consumers for stateful at-least-once isolation, short per-message TTLs, dual broker-and-application TTL enforcement, a standard envelope with correlation ID, workflow ID, and `expiresAt`, and always routing exhausted messages to a dedicated DLQ stream instead of dropping them."
+                ],
+                "topics": [
+                  "agent to agent messaging",
+                  "nats jetstream",
+                  "a2a envelope",
+                  "dead letter queue",
+                  "ttl enforcement",
+                  "durable pull consumers",
+                  "consumer groups",
+                  "back pressure",
+                  "message replay",
+                  "workflow orchestration",
+                  "w3c tracing",
+                  "poison messages"
+                ],
+                "related": [
+                  {
+                    "id": "CXtHwJQphLI",
+                    "sharedTopics": [
+                      "dead",
+                      "letter",
+                      "message",
+                      "tracing"
+                    ]
+                  },
+                  {
+                    "id": "IYfTi_HNDl4",
+                    "sharedTopics": [
+                      "messaging",
+                      "queue",
+                      "message"
+                    ]
+                  },
+                  {
+                    "id": "JMk8y25qo2M",
+                    "sharedTopics": [
+                      "pull",
+                      "orchestration",
+                      "w3c",
+                      "tracing"
+                    ]
+                  },
+                  {
+                    "id": "xlwu0YwE3_Q",
+                    "sharedTopics": [
+                      "workflow orchestration",
+                      "workflow",
+                      "orchestration"
+                    ]
+                  },
+                  {
+                    "id": "xiTVDbJscik",
+                    "sharedTopics": [
+                      "agent",
+                      "durable",
+                      "orchestration"
+                    ]
+                  }
+                ]
+              }
+            },
+            {
               "id": "o0L15bEJvn4",
               "title": "Native Shell (NSH): Architecture, Performance & Reactivity",
-              "views": 86,
+              "views": 128,
               "date": "2026-12-09T00:00:34Z",
               "category": "development",
               "tags": [
@@ -40801,7 +40973,7 @@
             {
               "id": "dhAiZW-Umds",
               "title": "RVolP Architecture & Implementation",
-              "views": 8,
+              "views": 9,
               "date": "2026-12-05T00:00:34Z",
               "category": "development",
               "tags": [
@@ -40874,7 +41046,7 @@
             {
               "id": "HZD0de2MbY4",
               "title": "The Modern Compression Architecture",
-              "views": 178,
+              "views": 181,
               "date": "2026-11-25T00:00:10Z",
               "category": "development",
               "tags": [
@@ -40940,7 +41112,7 @@
             {
               "id": "AvbeQaGFbRc",
               "title": "The Hidden Architecture of Localhost",
-              "views": 18,
+              "views": 19,
               "date": "2026-11-21T00:00:22Z",
               "category": "development",
               "tags": [
@@ -41241,7 +41413,7 @@
             {
               "id": "lQrNKSfK1EM",
               "title": "Migrating Enterprise Microservices: Java to Go",
-              "views": 29,
+              "views": 30,
               "date": "2026-09-28T23:00:16Z",
               "category": "development",
               "tags": [
@@ -41523,7 +41695,7 @@
             {
               "id": "sSIDBOrX_Ig",
               "title": "The Architecture of KataGo",
-              "views": 172,
+              "views": 180,
               "date": "2026-09-10T23:00:14Z",
               "category": "development",
               "tags": [
@@ -41670,7 +41842,7 @@
             {
               "id": "nSMpZpj6Jzc",
               "title": "DwarfStar DS4 Technical Architecture",
-              "views": 100,
+              "views": 101,
               "date": "2026-08-14T23:00:22Z",
               "category": "development",
               "tags": [
@@ -41915,7 +42087,7 @@
             {
               "id": "RJGNh8L-8rw",
               "title": "Clean Architecture in Angular",
-              "views": 76,
+              "views": 77,
               "date": "2026-06-23T11:00:37Z",
               "category": "development",
               "tags": [
@@ -42077,7 +42249,7 @@
             {
               "id": "KXx_6BhzOFE",
               "title": "The PyTorch Architecture Blueprint",
-              "views": 90,
+              "views": 92,
               "date": "2026-06-13T21:47:29Z",
               "category": "development",
               "tags": [
@@ -42928,7 +43100,7 @@
             {
               "id": "9HUPNhA3OrI",
               "title": "The Tokio Architecture Blueprint",
-              "views": 75,
+              "views": 76,
               "date": "2026-05-15T21:12:14Z",
               "category": "development",
               "tags": [
@@ -43247,7 +43419,7 @@
             {
               "id": "eJlXFaZNP6g",
               "title": "TigerStyle: The Architecture of Elegance",
-              "views": 66,
+              "views": 67,
               "date": "2026-05-06T02:19:03Z",
               "category": "development",
               "tags": [
@@ -44093,7 +44265,7 @@
             {
               "id": "54lO6XE-AeQ",
               "title": "The Zero-Copy Architecture",
-              "views": 4667,
+              "views": 4669,
               "date": "2026-04-03T12:29:02Z",
               "category": "development",
               "tags": [
@@ -44406,7 +44578,7 @@
             {
               "id": "IZX3_9rZeMU",
               "title": "The Hybrid TUI Architecture",
-              "views": 577,
+              "views": 579,
               "date": "2026-02-10T10:11:11Z",
               "category": "development",
               "tags": [
@@ -44490,7 +44662,7 @@
             {
               "id": "wz7yECSYIh4",
               "title": "Go vs. Rust: The Architectural Decision Guide",
-              "views": 123,
+              "views": 129,
               "date": "2026-12-02T00:00:29Z",
               "category": "development",
               "tags": [
@@ -44568,7 +44740,7 @@
             {
               "id": "dnzuFvBCRDQ",
               "title": "Scaling Al Code with Mathematical Rigor",
-              "views": 117,
+              "views": 118,
               "date": "2026-11-30T00:00:19Z",
               "category": "development",
               "tags": [
@@ -44789,7 +44961,7 @@
             {
               "id": "lQrNKSfK1EM",
               "title": "Migrating Enterprise Microservices: Java to Go",
-              "views": 29,
+              "views": 30,
               "date": "2026-09-28T23:00:16Z",
               "category": "development",
               "tags": [
@@ -45075,7 +45247,7 @@
             {
               "id": "sSIDBOrX_Ig",
               "title": "The Architecture of KataGo",
-              "views": 172,
+              "views": 180,
               "date": "2026-09-10T23:00:14Z",
               "category": "development",
               "tags": [
@@ -45369,7 +45541,7 @@
             {
               "id": "33odiiNMGzQ",
               "title": "The Rust SPNEGO Hub",
-              "views": 37,
+              "views": 38,
               "date": "2026-07-03T23:00:26Z",
               "category": "development",
               "tags": [
@@ -45442,7 +45614,7 @@
             {
               "id": "4q9gLzti6Lk",
               "title": "Building Autonomous Agents with the Antigravity SDK",
-              "views": 431,
+              "views": 437,
               "date": "2026-06-22T23:00:39Z",
               "category": "development",
               "tags": [
@@ -46271,7 +46443,7 @@
             {
               "id": "yCJDmGrk8sM",
               "title": "Advancing Go Garbage Collection with Green Tea",
-              "views": 254,
+              "views": 256,
               "date": "2026-03-24T22:59:50Z",
               "category": "development",
               "tags": [
@@ -47071,7 +47243,7 @@
             {
               "id": "uqZ-mwxGf2c",
               "title": "Modern Observability in Go",
-              "views": 175,
+              "views": 180,
               "date": "2026-03-01T14:36:52Z",
               "category": "development",
               "tags": [
@@ -47305,7 +47477,7 @@
             {
               "id": "SpNfrWmI8iE",
               "title": "Architecting Scalable Rust Backends",
-              "views": 113,
+              "views": 118,
               "date": "2026-02-22T10:43:18Z",
               "category": "development",
               "tags": [
@@ -47888,7 +48060,7 @@
             {
               "id": "6PnRBvLiQCs",
               "title": "Agent Mode in DuckDB v2.0",
-              "views": 112,
+              "views": 114,
               "date": "2026-10-21T23:00:36Z",
               "category": "development",
               "tags": [
@@ -48518,7 +48690,7 @@
             {
               "id": "ZBW6YozOu78",
               "title": "Serverless Analytics with DuckDB & Python",
-              "views": 113,
+              "views": 115,
               "date": "2026-03-15T01:12:59Z",
               "category": "development",
               "tags": [
@@ -48663,7 +48835,7 @@
             {
               "id": "kQc99Io3pCo",
               "title": "HelixDB: The Unified Graph-Vector Database",
-              "views": 505,
+              "views": 523,
               "date": "2026-02-14T22:47:13Z",
               "category": "development",
               "tags": [
@@ -48795,6 +48967,93 @@
         {
           "name": "Messaging",
           "videos": [
+            {
+              "id": "CZYjm3CrxEc",
+              "title": "Agent-to-Agent Architecture with NATS",
+              "views": 12,
+              "date": "2026-12-18T00:00:26Z",
+              "category": "development",
+              "tags": [
+                "a2a",
+                "nats"
+              ],
+              "detail": {
+                "summary": "Autonomous agents talk through a centralized NATS cluster that supplies low-latency messaging with back pressure, TTL-based cleanup at both broker and application level, and deterministic dead-letter handling so no task is silently lost. A canonical topology has agent A producing work, agent B consuming and re-publishing intermediate steps, and agent C finalizing, all on subjects such as `a2a.research.plan.v1`. Four patterns cover the interactions: fire-and-forget over core NATS with short TTL, request-reply with 5-30 second windows, work queues on JetStream pull consumers with queue groups, and orchestrated multi-step workflows with per-step TTLs. Messages carry a four-part envelope - identity (UUIDv7, correlation ID, causation ID), routing (workflow ID, step, from/to), timing (created timestamp, expiresAt, TTLms), and observability (retry count, W3C trace) - and the architecture rests on five rules: JetStream with durable pull consumers, short TTLs, dual TTL enforcement, a standard envelope, and a dedicated DLQ stream.",
+                "takeaways": [
+                  "A centralized NATS bus gives agent systems three properties: reliable low-latency communication with built-in back pressure, automatic cleanup of stale messages through broker and application TTLs, and clear ownership through deterministic dead-letter handling and orchestrated retries.",
+                  "The reference topology is agent A as producer, agent B as both consumer and producer for intermediate steps, and agent C as the final stage, with the NATS cluster owning persistence, consumer groups, and dead-letter subjects.",
+                  "Enforce a subject convention such as `a2a.research.plan.v1` so routing stays structured and scalable as agents are added.",
+                  "Fire-and-forget fits notifications and events using core NATS with a short message TTL; request-reply fits synchronous handoffs with a 5-30 second TTL in both directions; work queues fit durable processing using JetStream queue groups with pull consumers and combined message TTL plus stream max-age; orchestrated workflows fit multi-step pipelines using JetStream, chained subjects, and per-step TTLs scaled to task complexity.",
+                  "Choose core NATS for ephemeral fan-out and maximum throughput where loss on disconnect is tolerable, and JetStream for production A2A work that needs at-least-once delivery, redelivery timeouts, consumer groups, replay, and per-stream retention.",
+                  "The envelope separates identity (UUIDv7, correlation ID, causation ID), routing (workflow ID, current step, from/to agent), timing (creation timestamp, absolute `expiresAt`, relative `TTLms`), and observability (`metadata.retryCount`, W3C `metadata.trace`), which keeps workflows traceable across agent boundaries.",
+                  "The lifecycle is plan-and-publish with a 30-second clock, execute-consume-validate where agent B checks the TTL and either publishes the next step or increments the retry count, and complete-and-finalize at agent C; expired or retry-exhausted messages route to the DLQ.",
+                  "JetStream durable pool consumers let multiple agent instances bind to the same durable name for server-side load balancing, tuned by `ackWait` (time before redelivery), `maxDeliver` (attempts before poison), and `maxAckPending` (in-flight back pressure).",
+                  "TTL enforcement is defense in depth: core NATS header-based drop for messages expiring in transit or in buffers, JetStream `maxAge` plus discard-old so the broker prunes stale data, and an application check of `expiresAt` on receipt that aborts processing and routes to the DLQ with reason `ttl_expired`.",
+                  "A DLQ should be a separate JetStream stream with long retention and a limits policy; the final worker must publish to the DLQ before issuing a terminal ack on the original message, and the DLQ envelope must preserve the payload plus delivery counts, failure reasons, worker IDs, and raw errors.",
+                  "Reprocessing options are manual selective replay (the safe production default), bulk requeue after a systemic fix (fast but risks poison messages), replay with modification for malformed upstream data, and automatic retry through delayed workers only with strict loop prevention.",
+                  "Failure handling maps cleanly: agent crashes are recovered by `ackWait` redelivery, slow downstream APIs are absorbed by `maxAckPending` back pressure and longer downstream TTLs, network partitions are survived by durable pull consumers catching up with zero loss, and repeated execution loops exhaust `maxDeliver` into the DLQ.",
+                  "The five golden rules are JetStream durable pull consumers for stateful at-least-once isolation, short per-message TTLs, dual broker-and-application TTL enforcement, a standard envelope with correlation ID, workflow ID, and `expiresAt`, and always routing exhausted messages to a dedicated DLQ stream instead of dropping them."
+                ],
+                "topics": [
+                  "agent to agent messaging",
+                  "nats jetstream",
+                  "a2a envelope",
+                  "dead letter queue",
+                  "ttl enforcement",
+                  "durable pull consumers",
+                  "consumer groups",
+                  "back pressure",
+                  "message replay",
+                  "workflow orchestration",
+                  "w3c tracing",
+                  "poison messages"
+                ],
+                "related": [
+                  {
+                    "id": "CXtHwJQphLI",
+                    "sharedTopics": [
+                      "dead",
+                      "letter",
+                      "message",
+                      "tracing"
+                    ]
+                  },
+                  {
+                    "id": "IYfTi_HNDl4",
+                    "sharedTopics": [
+                      "messaging",
+                      "queue",
+                      "message"
+                    ]
+                  },
+                  {
+                    "id": "JMk8y25qo2M",
+                    "sharedTopics": [
+                      "pull",
+                      "orchestration",
+                      "w3c",
+                      "tracing"
+                    ]
+                  },
+                  {
+                    "id": "xlwu0YwE3_Q",
+                    "sharedTopics": [
+                      "workflow orchestration",
+                      "workflow",
+                      "orchestration"
+                    ]
+                  },
+                  {
+                    "id": "xiTVDbJscik",
+                    "sharedTopics": [
+                      "agent",
+                      "durable",
+                      "orchestration"
+                    ]
+                  }
+                ]
+              }
+            },
             {
               "id": "wQz-f42wIKE",
               "title": "AWS vs Azure Cloud Messaging Blueprint",
@@ -49197,7 +49456,7 @@
             {
               "id": "wyIhJ3LMnRg",
               "title": "W3C Trace Context",
-              "views": 436,
+              "views": 448,
               "date": "2026-03-21T13:19:14Z",
               "category": "development",
               "tags": [
@@ -49663,7 +49922,7 @@
             {
               "id": "33odiiNMGzQ",
               "title": "The Rust SPNEGO Hub",
-              "views": 37,
+              "views": 38,
               "date": "2026-07-03T23:00:26Z",
               "category": "development",
               "tags": [
@@ -50115,7 +50374,7 @@
             {
               "id": "OeBgces_2_0",
               "title": "Networking Fundamentals: 0.0.0.0 vs. 127.0.0.1",
-              "views": 260,
+              "views": 267,
               "date": "2026-07-18T23:00:29Z",
               "category": "development",
               "tags": [
@@ -50266,9 +50525,190 @@
       ],
       "videos": [
         {
+          "id": "CZYjm3CrxEc",
+          "title": "Agent-to-Agent Architecture with NATS",
+          "views": 12,
+          "date": "2026-12-18T00:00:26Z",
+          "category": "development",
+          "tags": [
+            "a2a",
+            "nats"
+          ],
+          "detail": {
+            "summary": "Autonomous agents talk through a centralized NATS cluster that supplies low-latency messaging with back pressure, TTL-based cleanup at both broker and application level, and deterministic dead-letter handling so no task is silently lost. A canonical topology has agent A producing work, agent B consuming and re-publishing intermediate steps, and agent C finalizing, all on subjects such as `a2a.research.plan.v1`. Four patterns cover the interactions: fire-and-forget over core NATS with short TTL, request-reply with 5-30 second windows, work queues on JetStream pull consumers with queue groups, and orchestrated multi-step workflows with per-step TTLs. Messages carry a four-part envelope - identity (UUIDv7, correlation ID, causation ID), routing (workflow ID, step, from/to), timing (created timestamp, expiresAt, TTLms), and observability (retry count, W3C trace) - and the architecture rests on five rules: JetStream with durable pull consumers, short TTLs, dual TTL enforcement, a standard envelope, and a dedicated DLQ stream.",
+            "takeaways": [
+              "A centralized NATS bus gives agent systems three properties: reliable low-latency communication with built-in back pressure, automatic cleanup of stale messages through broker and application TTLs, and clear ownership through deterministic dead-letter handling and orchestrated retries.",
+              "The reference topology is agent A as producer, agent B as both consumer and producer for intermediate steps, and agent C as the final stage, with the NATS cluster owning persistence, consumer groups, and dead-letter subjects.",
+              "Enforce a subject convention such as `a2a.research.plan.v1` so routing stays structured and scalable as agents are added.",
+              "Fire-and-forget fits notifications and events using core NATS with a short message TTL; request-reply fits synchronous handoffs with a 5-30 second TTL in both directions; work queues fit durable processing using JetStream queue groups with pull consumers and combined message TTL plus stream max-age; orchestrated workflows fit multi-step pipelines using JetStream, chained subjects, and per-step TTLs scaled to task complexity.",
+              "Choose core NATS for ephemeral fan-out and maximum throughput where loss on disconnect is tolerable, and JetStream for production A2A work that needs at-least-once delivery, redelivery timeouts, consumer groups, replay, and per-stream retention.",
+              "The envelope separates identity (UUIDv7, correlation ID, causation ID), routing (workflow ID, current step, from/to agent), timing (creation timestamp, absolute `expiresAt`, relative `TTLms`), and observability (`metadata.retryCount`, W3C `metadata.trace`), which keeps workflows traceable across agent boundaries.",
+              "The lifecycle is plan-and-publish with a 30-second clock, execute-consume-validate where agent B checks the TTL and either publishes the next step or increments the retry count, and complete-and-finalize at agent C; expired or retry-exhausted messages route to the DLQ.",
+              "JetStream durable pool consumers let multiple agent instances bind to the same durable name for server-side load balancing, tuned by `ackWait` (time before redelivery), `maxDeliver` (attempts before poison), and `maxAckPending` (in-flight back pressure).",
+              "TTL enforcement is defense in depth: core NATS header-based drop for messages expiring in transit or in buffers, JetStream `maxAge` plus discard-old so the broker prunes stale data, and an application check of `expiresAt` on receipt that aborts processing and routes to the DLQ with reason `ttl_expired`.",
+              "A DLQ should be a separate JetStream stream with long retention and a limits policy; the final worker must publish to the DLQ before issuing a terminal ack on the original message, and the DLQ envelope must preserve the payload plus delivery counts, failure reasons, worker IDs, and raw errors.",
+              "Reprocessing options are manual selective replay (the safe production default), bulk requeue after a systemic fix (fast but risks poison messages), replay with modification for malformed upstream data, and automatic retry through delayed workers only with strict loop prevention.",
+              "Failure handling maps cleanly: agent crashes are recovered by `ackWait` redelivery, slow downstream APIs are absorbed by `maxAckPending` back pressure and longer downstream TTLs, network partitions are survived by durable pull consumers catching up with zero loss, and repeated execution loops exhaust `maxDeliver` into the DLQ.",
+              "The five golden rules are JetStream durable pull consumers for stateful at-least-once isolation, short per-message TTLs, dual broker-and-application TTL enforcement, a standard envelope with correlation ID, workflow ID, and `expiresAt`, and always routing exhausted messages to a dedicated DLQ stream instead of dropping them."
+            ],
+            "topics": [
+              "agent to agent messaging",
+              "nats jetstream",
+              "a2a envelope",
+              "dead letter queue",
+              "ttl enforcement",
+              "durable pull consumers",
+              "consumer groups",
+              "back pressure",
+              "message replay",
+              "workflow orchestration",
+              "w3c tracing",
+              "poison messages"
+            ],
+            "related": [
+              {
+                "id": "CXtHwJQphLI",
+                "sharedTopics": [
+                  "dead",
+                  "letter",
+                  "message",
+                  "tracing"
+                ]
+              },
+              {
+                "id": "IYfTi_HNDl4",
+                "sharedTopics": [
+                  "messaging",
+                  "queue",
+                  "message"
+                ]
+              },
+              {
+                "id": "JMk8y25qo2M",
+                "sharedTopics": [
+                  "pull",
+                  "orchestration",
+                  "w3c",
+                  "tracing"
+                ]
+              },
+              {
+                "id": "xlwu0YwE3_Q",
+                "sharedTopics": [
+                  "workflow orchestration",
+                  "workflow",
+                  "orchestration"
+                ]
+              },
+              {
+                "id": "xiTVDbJscik",
+                "sharedTopics": [
+                  "agent",
+                  "durable",
+                  "orchestration"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "f4iBSrp1fbA",
+          "title": "The Standard Language for Multi-Agent Collaboration",
+          "views": 19,
+          "date": "2026-12-16T00:00:29Z",
+          "category": "development",
+          "tags": [
+            "a2a",
+            "agents",
+            "sdk",
+            "protocol"
+          ],
+          "detail": {
+            "summary": "A2A v1.0 is the interoperability protocol for multi-agent systems, drawing a clean line against MCP: MCP connects an agent to its tools, data, and utility functions, while A2A connects an agent to external specialized agents so stateful work can be delegated without exposing internal prompts, memory, or proprietary logic. Agents act as black boxes across company boundaries, languages, and deployment environments, relying only on declared capabilities. Discovery starts at `/.well-known/agent-card.json`, an unauthenticated card describing identity, interfaces (JSON-RPC, gRPC, REST and versions), features such as streaming and push notifications, and default modalities; skills are descriptive metadata for routing, never invocation targets. Work runs as a stateful task that moves from submitted to working through interrupted states like input-required and auth-required, ending in completed, failed, canceled, or rejected, with outputs returned as artifacts rather than chat messages. Transport options are JSON-RPC 2.0 over HTTP, REST, gRPC, and SLIM RPC, with Go and Rust SDKs and a CLI.",
+            "takeaways": [
+              "The connectivity matrix separates MCP (agent to tools, data access, and utility functions inside one agent's environment) from A2A (agent to external specialized agents, delegating stateful tasks without sharing prompts, memory, or proprietary logic).",
+              "Client and server agents are complete black boxes to each other: they share no internal state, memory, or prompts, and communicate across company boundaries, programming languages, and deployment environments through declared capabilities rather than hard-coded vendor frameworks.",
+              "Discovery begins at the well-known URI `/.well-known/agent-card.json`; the card is deliberately unauthenticated so clients can inspect suitability and capabilities before committing to a secure connection.",
+              "The agent card has four parts: identity (name, description, version), interfaces (endpoints, protocol bindings such as JSON-RPC, gRPC, REST, and protocol versions), features (streaming, push notifications, extended card schemas), and modalities (default input and output MIME types such as `text/plain` and `application/json`).",
+              "Skills are purely descriptive metadata for human or algorithmic routing - there is no A2A operation that invokes a skill by identifier; the client reads the skills array (names, descriptions, tags) and sends a standard message so the remote agent decides how to handle it.",
+              "Individual skills can declare their own input/output MIME types or security requirements, overriding the agent card defaults.",
+              "A task provides a stateful, auditable lifecycle for asynchronous execution, contrasting with a stateless message used for immediate conversational exchange; tasks track message history, current status, and produced artifacts.",
+              "A completed task cannot be restarted; refinements create a new task that typically shares the previous context ID.",
+              "Tasks start in `submitted`, move to `working`, may pause at `input-required` or `auth-required`, and end in one of four terminal states: `completed`, `failed`, `canceled`, or `rejected`.",
+              "Messages carry dialogue - instructions, questions, intermediate status, requests for input - while artifacts carry authoritative deliverables such as documents, images, code, and structured JSON; protocol mandate requires task outputs to be artifacts, never stuffed into conversation.",
+              "Both messages and artifacts are built from four modular part types - `text`, `raw` inline binary, `url` references, and `data` structured JSON - which keeps the protocol modality agnostic.",
+              "Streaming uses server-sent events: the first update has `append=false` to establish the artifact, later updates set `append=true` to add parts to the same artifact ID, and the final chunk sets both `append=true` and `lastChunk=true`; the remote agent card must declare streaming support.",
+              "The worked example has a LangGraph agent discover a traffic-aware route optimizer skill exposed by a Go SDK agent, spawn a task in `submitted`, pause on an input-required question about tolls, and finish by streaming a JSON map artifact.",
+              "Four transports cover different infrastructures: JSON-RPC 2.0 over HTTP/HTTPS as the primary standard, HTTP with JSON/REST as a stateless wire-compatible alternative, gRPC with Protobuf for low-latency backends, and SLIM RPC for constrained or specialized agent environments.",
+              "The Go SDK offers high-level `A2A server` and `A2A client` APIs, pluggable transports, authentication middleware, and messaging backends, plus an A2A CLI for discovery, messaging, task inspection, and wrapping local shell scripts as A2A agents.",
+              "The Rust workspace splits into `a2a-server`/`a2a-client` on Axum with REST and JSON-RPC bindings, `a2a-grpc`/`a2a-pb` on tonic for Protobuf and gRPC, and `a2a-slimrpc` for SLIM bindings including the Go CLI transport plugin.",
+              "The protocol was announced in April 2025, integrated across Google Cloud ADK, Microsoft Foundry, AWS Bedrock AgentCore, and Salesforce Agentforce, and is an Apache 2.0 open standard governed as a growth-stage project in the Agentic AI Foundation under the Linux Foundation."
+            ],
+            "topics": [
+              "a2a protocol",
+              "agent card discovery",
+              "mcp vs a2a",
+              "task lifecycle",
+              "artifacts and messages",
+              "streaming server-sent events",
+              "json-rpc grpc rest transports",
+              "go sdk",
+              "rust workspace",
+              "agent interoperability",
+              "agentic ai foundation"
+            ],
+            "related": [
+              {
+                "id": "Jf1VkCXsmwU",
+                "sharedTopics": [
+                  "agent",
+                  "lifecycle",
+                  "json-rpc",
+                  "sdk",
+                  "agentic"
+                ]
+              },
+              {
+                "id": "L9ypC5863yA",
+                "sharedTopics": [
+                  "streaming",
+                  "grpc",
+                  "rest",
+                  "rust"
+                ]
+              },
+              {
+                "id": "o3ba6XdMQA0",
+                "sharedTopics": [
+                  "sse",
+                  "streaming",
+                  "grpc",
+                  "rest"
+                ]
+              },
+              {
+                "id": "xiTVDbJscik",
+                "sharedTopics": [
+                  "agent",
+                  "streaming",
+                  "grpc"
+                ]
+              },
+              {
+                "id": "xvqZFPf5X60",
+                "sharedTopics": [
+                  "sse",
+                  "server-sent",
+                  "events"
+                ]
+              }
+            ]
+          }
+        },
+        {
           "id": "RtvziV3-l5M",
           "title": "Agentic Data Analytics with Claude & Databricks",
-          "views": 1,
+          "views": 9,
           "date": "2026-12-14T00:00:25Z",
           "category": "development",
           "tags": [
@@ -50358,7 +50798,7 @@
         {
           "id": "iseyg9ZDmW0",
           "title": "Blood Systems Programming Language",
-          "views": 541,
+          "views": 910,
           "date": "2026-12-12T00:00:25Z",
           "category": "development",
           "tags": [
@@ -50517,7 +50957,7 @@
         {
           "id": "WxkqLrF4KXU",
           "title": "Rust, Post-Quantum Cryptography",
-          "views": 16,
+          "views": 22,
           "date": "2026-12-10T00:00:14Z",
           "category": "development",
           "tags": [
@@ -50558,6 +50998,16 @@
                 ]
               },
               {
+                "id": "0A6-BkcUL6A",
+                "sharedTopics": [
+                  "post quantum cryptography",
+                  "post",
+                  "quantum",
+                  "cryptography",
+                  "migration"
+                ]
+              },
+              {
                 "id": "P_ITPKGLbc4",
                 "sharedTopics": [
                   "ring",
@@ -50577,12 +51027,6 @@
                   "aws",
                   "migration"
                 ]
-              },
-              {
-                "id": "wKzz0jKiScM",
-                "sharedTopics": [
-                  "migration"
-                ]
               }
             ]
           }
@@ -50590,7 +51034,7 @@
         {
           "id": "o0L15bEJvn4",
           "title": "Native Shell (NSH): Architecture, Performance & Reactivity",
-          "views": 86,
+          "views": 128,
           "date": "2026-12-09T00:00:34Z",
           "category": "development",
           "tags": [
@@ -50668,7 +51112,7 @@
         {
           "id": "dhAiZW-Umds",
           "title": "RVolP Architecture & Implementation",
-          "views": 8,
+          "views": 9,
           "date": "2026-12-05T00:00:34Z",
           "category": "development",
           "tags": [
@@ -50741,7 +51185,7 @@
         {
           "id": "-jU97Oym2Rg",
           "title": "Unkernel Native Linux in the Browser",
-          "views": 401,
+          "views": 414,
           "date": "2026-12-04T00:00:38Z",
           "category": "development",
           "tags": [
@@ -50814,7 +51258,7 @@
         {
           "id": "wz7yECSYIh4",
           "title": "Go vs. Rust: The Architectural Decision Guide",
-          "views": 123,
+          "views": 129,
           "date": "2026-12-02T00:00:29Z",
           "category": "development",
           "tags": [
@@ -50892,7 +51336,7 @@
         {
           "id": "dnzuFvBCRDQ",
           "title": "Scaling Al Code with Mathematical Rigor",
-          "views": 117,
+          "views": 118,
           "date": "2026-11-30T00:00:19Z",
           "category": "development",
           "tags": [
@@ -51034,7 +51478,7 @@
         {
           "id": "HZD0de2MbY4",
           "title": "The Modern Compression Architecture",
-          "views": 178,
+          "views": 181,
           "date": "2026-11-25T00:00:10Z",
           "category": "development",
           "tags": [
@@ -51100,7 +51544,7 @@
         {
           "id": "AvbeQaGFbRc",
           "title": "The Hidden Architecture of Localhost",
-          "views": 18,
+          "views": 19,
           "date": "2026-11-21T00:00:22Z",
           "category": "development",
           "tags": [
@@ -51168,7 +51612,7 @@
         {
           "id": "TieF7B7Eakc",
           "title": "Jiff vs Chrono in Rust",
-          "views": 32,
+          "views": 34,
           "date": "2026-11-20T00:00:11Z",
           "category": "development",
           "tags": [
@@ -51243,7 +51687,7 @@
         {
           "id": "Ab6T48OMVVk",
           "title": "Frontier AI Engineering Playbook",
-          "views": 47,
+          "views": 59,
           "date": "2026-11-18T00:00:16Z",
           "category": "development",
           "tags": [
@@ -51393,7 +51837,7 @@
         {
           "id": "mizmm0BAH2w",
           "title": "Rust 1.100.0: The Milestone Release",
-          "views": 212,
+          "views": 213,
           "date": "2026-11-14T00:00:17Z",
           "category": "development",
           "tags": [
@@ -51972,10 +52416,10 @@
                 ]
               },
               {
-                "id": "jOw6d5zH658",
+                "id": "f4iBSrp1fbA",
                 "sharedTopics": [
                   "agent",
-                  "comparison"
+                  "task"
                 ]
               }
             ]
@@ -52193,7 +52637,7 @@
         {
           "id": "6PnRBvLiQCs",
           "title": "Agent Mode in DuckDB v2.0",
-          "views": 112,
+          "views": 114,
           "date": "2026-10-21T23:00:36Z",
           "category": "development",
           "tags": [
@@ -52701,7 +53145,7 @@
         {
           "id": "ooFl27dIomY",
           "title": "Rust for C#/NET Developers",
-          "views": 1483,
+          "views": 1551,
           "date": "2026-10-07T22:46:56Z",
           "category": "development",
           "tags": [
@@ -52923,7 +53367,7 @@
         {
           "id": "O8yq5uB2hXY",
           "title": "Pushing the Boundary of Server Applications with Rust",
-          "views": 216,
+          "views": 217,
           "date": "2026-10-02T23:00:31Z",
           "category": "development",
           "tags": [
@@ -53137,7 +53581,7 @@
         {
           "id": "lQrNKSfK1EM",
           "title": "Migrating Enterprise Microservices: Java to Go",
-          "views": 29,
+          "views": 30,
           "date": "2026-09-28T23:00:16Z",
           "category": "development",
           "tags": [
@@ -53566,7 +54010,7 @@
         {
           "id": "WCqusmhtteU",
           "title": "The Blueprint for Al-Augmented Agile",
-          "views": 51,
+          "views": 53,
           "date": "2026-09-20T23:00:13Z",
           "category": "development",
           "tags": [
@@ -53847,7 +54291,7 @@
         {
           "id": "oGI2VjtqZ4w",
           "title": "The Modern Architect's Blueprint",
-          "views": 90,
+          "views": 92,
           "date": "2026-09-13T23:00:26Z",
           "category": "development",
           "tags": [
@@ -53997,7 +54441,7 @@
         {
           "id": "sSIDBOrX_Ig",
           "title": "The Architecture of KataGo",
-          "views": 172,
+          "views": 180,
           "date": "2026-09-10T23:00:14Z",
           "category": "development",
           "tags": [
@@ -54575,7 +55019,7 @@
         {
           "id": "nSMpZpj6Jzc",
           "title": "DwarfStar DS4 Technical Architecture",
-          "views": 100,
+          "views": 101,
           "date": "2026-08-14T23:00:22Z",
           "category": "development",
           "tags": [
@@ -54730,7 +55174,7 @@
         {
           "id": "0wth_46Vtmo",
           "title": "Parallel Agents in Zed",
-          "views": 384,
+          "views": 391,
           "date": "2026-08-04T23:00:17Z",
           "category": "development",
           "detail": {
@@ -55101,7 +55545,7 @@
         {
           "id": "OeBgces_2_0",
           "title": "Networking Fundamentals: 0.0.0.0 vs. 127.0.0.1",
-          "views": 260,
+          "views": 267,
           "date": "2026-07-18T23:00:29Z",
           "category": "development",
           "tags": [
@@ -55690,7 +56134,7 @@
         {
           "id": "33odiiNMGzQ",
           "title": "The Rust SPNEGO Hub",
-          "views": 37,
+          "views": 38,
           "date": "2026-07-03T23:00:26Z",
           "category": "development",
           "tags": [
@@ -55841,7 +56285,7 @@
         {
           "id": "gPnrk5TNKWg",
           "title": "The Rust Robotics Paradigm",
-          "views": 247,
+          "views": 253,
           "date": "2026-06-27T23:00:21Z",
           "category": "development",
           "tags": [
@@ -56086,7 +56530,7 @@
         {
           "id": "RJGNh8L-8rw",
           "title": "Clean Architecture in Angular",
-          "views": 76,
+          "views": 77,
           "date": "2026-06-23T11:00:37Z",
           "category": "development",
           "tags": [
@@ -56170,7 +56614,7 @@
         {
           "id": "4q9gLzti6Lk",
           "title": "Building Autonomous Agents with the Antigravity SDK",
-          "views": 431,
+          "views": 437,
           "date": "2026-06-22T23:00:39Z",
           "category": "development",
           "tags": [
@@ -56627,7 +57071,7 @@
         {
           "id": "240fOdSvnpk",
           "title": "The End of the Functional Programming Tax",
-          "views": 79,
+          "views": 80,
           "date": "2026-06-14T22:00:33Z",
           "category": "development",
           "tags": [
@@ -56706,7 +57150,7 @@
         {
           "id": "KXx_6BhzOFE",
           "title": "The PyTorch Architecture Blueprint",
-          "views": 90,
+          "views": 92,
           "date": "2026-06-13T21:47:29Z",
           "category": "development",
           "tags": [
@@ -56856,7 +57300,7 @@
         {
           "id": "fWuJSwkdH6I",
           "title": "Quinn: A Pure-Rust QUIC Protocol Implementation",
-          "views": 171,
+          "views": 173,
           "date": "2026-06-09T23:00:25Z",
           "category": "development",
           "tags": [
@@ -57076,7 +57520,7 @@
         {
           "id": "3jMQWDNqsro",
           "title": "Architecting Ledger Systems in Rust",
-          "views": 58,
+          "views": 60,
           "date": "2026-06-05T23:00:10Z",
           "category": "development",
           "tags": [
@@ -57757,7 +58201,7 @@
         {
           "id": "L4YBdUVCFd4",
           "title": "Migrating to SolidJS 2.0",
-          "views": 644,
+          "views": 648,
           "date": "2026-05-30T22:00:08Z",
           "category": "development",
           "tags": [
@@ -58100,6 +58544,16 @@
             ],
             "related": [
               {
+                "id": "f4iBSrp1fbA",
+                "sharedTopics": [
+                  "sdk",
+                  "agentic",
+                  "json-rpc",
+                  "agent",
+                  "lifecycle"
+                ]
+              },
+              {
                 "id": "JMk8y25qo2M",
                 "sharedTopics": [
                   "github",
@@ -58132,14 +58586,6 @@
                   "github",
                   "copilot",
                   "cli"
-                ]
-              },
-              {
-                "id": "z_W9dX6fliM",
-                "sharedTopics": [
-                  "agentic orchestration",
-                  "agentic",
-                  "orchestration"
                 ]
               }
             ]
@@ -59056,7 +59502,7 @@
         {
           "id": "B7MMdnv3y1M",
           "title": "The Burn Book",
-          "views": 41,
+          "views": 42,
           "date": "2026-05-21T21:46:02Z",
           "category": "development",
           "tags": [
@@ -59219,7 +59665,7 @@
         {
           "id": "KR188eZ9gRE",
           "title": "Blueprinting Machine Learning in Rust",
-          "views": 48,
+          "views": 49,
           "date": "2026-05-20T15:26:31Z",
           "category": "development",
           "tags": [
@@ -59372,7 +59818,7 @@
         {
           "id": "htpvlYnX77w",
           "title": "Mastering Machine Learning in Rust",
-          "views": 185,
+          "views": 192,
           "date": "2026-05-19T06:00:38Z",
           "category": "development",
           "tags": [
@@ -59829,7 +60275,7 @@
         {
           "id": "9HUPNhA3OrI",
           "title": "The Tokio Architecture Blueprint",
-          "views": 75,
+          "views": 76,
           "date": "2026-05-15T21:12:14Z",
           "category": "development",
           "tags": [
@@ -60368,7 +60814,7 @@
         {
           "id": "B81dHVYOYJA",
           "title": "Inside the Typst Compiler Engine",
-          "views": 245,
+          "views": 247,
           "date": "2026-05-11T00:02:22Z",
           "category": "development",
           "tags": [
@@ -60523,7 +60969,7 @@
         {
           "id": "8PaVKQoDReY",
           "title": "Candle: A Minimalist Framework for Serverless ML Inference",
-          "views": 183,
+          "views": 184,
           "date": "2026-05-09T22:08:03Z",
           "category": "development",
           "tags": [
@@ -60608,7 +61054,7 @@
         {
           "id": "jOw6d5zH658",
           "title": "Engineering Al Agent Mastery with Waza",
-          "views": 595,
+          "views": 600,
           "date": "2026-05-09T14:32:47Z",
           "category": "development",
           "tags": [
@@ -60775,7 +61221,7 @@
         {
           "id": "_bFOZ51Q55Y",
           "title": "Burn: The Rust Deep Learning Framework",
-          "views": 2131,
+          "views": 2141,
           "date": "2026-05-09T02:40:33Z",
           "category": "development",
           "tags": [
@@ -61166,7 +61612,7 @@
         {
           "id": "eJlXFaZNP6g",
           "title": "TigerStyle: The Architecture of Elegance",
-          "views": 66,
+          "views": 67,
           "date": "2026-05-06T02:19:03Z",
           "category": "development",
           "tags": [
@@ -61721,7 +62167,7 @@
         {
           "id": "DwAOCljoNoc",
           "title": "Hyper: The Foundation of Fast HTTP in Rust",
-          "views": 126,
+          "views": 127,
           "date": "2026-05-02T18:35:37Z",
           "category": "development",
           "tags": [
@@ -62195,7 +62641,7 @@
         {
           "id": "4aAyFYemYD8",
           "title": "The Strangler Fig Pattern",
-          "views": 201,
+          "views": 208,
           "date": "2026-04-29T00:49:39Z",
           "category": "development",
           "tags": [
@@ -62513,7 +62959,7 @@
         {
           "id": "BQ4wab0UtLg",
           "title": "From Louvain to Leiden",
-          "views": 321,
+          "views": 324,
           "date": "2026-04-26T15:40:42Z",
           "category": "development",
           "tags": [
@@ -62730,10 +63176,11 @@
                 ]
               },
               {
-                "id": "3ybGkjogcFQ",
+                "id": "f4iBSrp1fbA",
                 "sharedTopics": [
-                  "tanstack",
-                  "architecture"
+                  "sse",
+                  "server-sent",
+                  "events"
                 ]
               }
             ]
@@ -62978,7 +63425,7 @@
         {
           "id": "NhYb7QkBdMs",
           "title": "Rusty Object Notation (RON)",
-          "views": 209,
+          "views": 220,
           "date": "2026-04-24T06:12:06Z",
           "category": "development",
           "tags": [
@@ -63909,7 +64356,7 @@
         {
           "id": "X65YHZUnFq0",
           "title": "OpenFeature: The Standard for Feature Flagging",
-          "views": 55,
+          "views": 56,
           "date": "2026-04-16T17:02:54Z",
           "category": "development",
           "tags": [
@@ -64537,7 +64984,7 @@
         {
           "id": "TEGFwsAcxK8",
           "title": "Agent Skills for Flutter",
-          "views": 1479,
+          "views": 1492,
           "date": "2026-04-10T13:02:35Z",
           "category": "development",
           "tags": [
@@ -64613,7 +65060,7 @@
         {
           "id": "BzvpasWYESU",
           "title": "The LLM Wiki Paradigm",
-          "views": 3018,
+          "views": 3020,
           "date": "2026-04-09T22:17:25Z",
           "category": "development",
           "tags": [
@@ -65051,7 +65498,7 @@
         {
           "id": "fv61JXUCbeo",
           "title": "Stitch Agent Skills",
-          "views": 308,
+          "views": 310,
           "date": "2026-04-05T21:24:52Z",
           "category": "development",
           "tags": [
@@ -65362,7 +65809,7 @@
         {
           "id": "54lO6XE-AeQ",
           "title": "The Zero-Copy Architecture",
-          "views": 4667,
+          "views": 4669,
           "date": "2026-04-03T12:29:02Z",
           "category": "development",
           "tags": [
@@ -66084,7 +66531,7 @@
         {
           "id": "yCJDmGrk8sM",
           "title": "Advancing Go Garbage Collection with Green Tea",
-          "views": 254,
+          "views": 256,
           "date": "2026-03-24T22:59:50Z",
           "category": "development",
           "tags": [
@@ -66394,7 +66841,7 @@
         {
           "id": "vep9hSKc9I0",
           "title": "Dial9 Demo - Deep Observability in Async Rust",
-          "views": 160,
+          "views": 163,
           "date": "2026-03-22T10:40:21Z",
           "category": "development",
           "tags": [
@@ -66472,7 +66919,7 @@
         {
           "id": "wyIhJ3LMnRg",
           "title": "W3C Trace Context",
-          "views": 436,
+          "views": 448,
           "date": "2026-03-21T13:19:14Z",
           "category": "development",
           "tags": [
@@ -66844,7 +67291,7 @@
         {
           "id": "_zJ3_d1CODg",
           "title": "Bevy-Demo",
-          "views": 318,
+          "views": 322,
           "date": "2026-03-19T00:18:34Z",
           "category": "development",
           "tags": [
@@ -67121,7 +67568,7 @@
         {
           "id": "ZBW6YozOu78",
           "title": "Serverless Analytics with DuckDB & Python",
-          "views": 113,
+          "views": 115,
           "date": "2026-03-15T01:12:59Z",
           "category": "development",
           "tags": [
@@ -68067,7 +68514,7 @@
         {
           "id": "NztD5fYpXcg",
           "title": "The 10-Lens Research Analysis Framework",
-          "views": 33,
+          "views": 35,
           "date": "2026-03-07T19:42:12Z",
           "category": "development",
           "tags": [
@@ -68492,7 +68939,7 @@
         {
           "id": "00kCzR10M1w",
           "title": "The Road to SolidJS 2.0",
-          "views": 471,
+          "views": 477,
           "date": "2026-03-04T00:40:36Z",
           "category": "development",
           "tags": [
@@ -68708,7 +69155,7 @@
         {
           "id": "uqZ-mwxGf2c",
           "title": "Modern Observability in Go",
-          "views": 175,
+          "views": 180,
           "date": "2026-03-01T14:36:52Z",
           "category": "development",
           "tags": [
@@ -69013,7 +69460,7 @@
         {
           "id": "Wa0EHhhKV8Q",
           "title": "Architecting Action: 10 NotebookLM Prompts",
-          "views": 227,
+          "views": 229,
           "date": "2026-02-27T12:49:18Z",
           "category": "development",
           "tags": [
@@ -69156,7 +69603,7 @@
         {
           "id": "WdK7PED1ug8",
           "title": "A Guide to Rust Smart Pointers",
-          "views": 87,
+          "views": 88,
           "date": "2026-02-26T09:38:48Z",
           "category": "development",
           "tags": [
@@ -69528,7 +69975,7 @@
         {
           "id": "SpNfrWmI8iE",
           "title": "Architecting Scalable Rust Backends",
-          "views": 113,
+          "views": 118,
           "date": "2026-02-22T10:43:18Z",
           "category": "development",
           "tags": [
@@ -69757,7 +70204,7 @@
         {
           "id": "QBUQvfZJpaM",
           "title": "Modern Cryptography Standards: A Guide to AEAD",
-          "views": 348,
+          "views": 357,
           "date": "2026-02-18T23:24:48Z",
           "category": "development",
           "tags": [
@@ -69963,7 +70410,7 @@
         {
           "id": "kQc99Io3pCo",
           "title": "HelixDB: The Unified Graph-Vector Database",
-          "views": 505,
+          "views": 523,
           "date": "2026-02-14T22:47:13Z",
           "category": "development",
           "tags": [
@@ -70181,7 +70628,7 @@
         {
           "id": "joYJ6rPN3UI",
           "title": "Burn: The Rust Deep Learning Framework",
-          "views": 1523,
+          "views": 1584,
           "date": "2026-02-13T15:08:23Z",
           "category": "development",
           "tags": [
@@ -70338,7 +70785,7 @@
         {
           "id": "cEwAbu6FFRo",
           "title": "Compound Engineering",
-          "views": 295,
+          "views": 298,
           "date": "2026-02-11T13:08:01Z",
           "category": "development",
           "tags": [
@@ -70407,7 +70854,7 @@
         {
           "id": "IZX3_9rZeMU",
           "title": "The Hybrid TUI Architecture",
-          "views": 577,
+          "views": 579,
           "date": "2026-02-10T10:11:11Z",
           "category": "development",
           "tags": [
@@ -70847,7 +71294,7 @@
         {
           "id": "TmlqoKqMD2Y",
           "title": "Jujutsu (jj) for Git-compatible Workflow",
-          "views": 438,
+          "views": 439,
           "date": "2026-02-06T00:14:00Z",
           "category": "development",
           "tags": [
@@ -71222,7 +71669,7 @@
         {
           "id": "TDWC1fFhn9g",
           "title": "A DeepDive into SIMD & Zig",
-          "views": 150,
+          "views": 151,
           "date": "2026-01-31T19:35:42Z",
           "category": "development",
           "tags": [
@@ -71440,7 +71887,7 @@
         {
           "id": "o9yaniXkM-0",
           "title": "Practical Data Oriented Design in Zig",
-          "views": 143,
+          "views": 144,
           "date": "2026-01-30T01:28:52Z",
           "category": "development",
           "tags": [
@@ -71519,7 +71966,7 @@
         {
           "id": "RDa6WtZmW8E",
           "title": "Mastering Serde in Rust ",
-          "views": 179,
+          "views": 180,
           "date": "2026-01-29T05:20:28Z",
           "category": "development",
           "tags": [
@@ -72057,7 +72504,7 @@
         {
           "id": "cJl2cchaHL8",
           "title": "pastel-hn",
-          "views": 66,
+          "views": 67,
           "date": "2026-01-25T05:05:15Z",
           "category": "development",
           "tags": [
@@ -72572,7 +73019,7 @@
         {
           "id": "xVmoqBYlQMU",
           "title": "Mastering Rust Feature Flags",
-          "views": 63,
+          "views": 65,
           "date": "2026-01-19T17:09:56Z",
           "category": "development",
           "tags": [
@@ -74316,7 +74763,7 @@
         {
           "id": "olsB3bJxA2A",
           "title": "Let's check about Zig",
-          "views": 365,
+          "views": 366,
           "date": "2025-12-28T09:28:00Z",
           "category": "development",
           "tags": [
@@ -74606,8 +75053,8 @@
         "kubernetes",
         "development"
       ],
-      "videoCount": 29,
-      "totalViews": 1496,
+      "videoCount": 30,
+      "totalViews": 1520,
       "topTags": [
         {
           "tag": "idp",
@@ -74666,6 +75113,18 @@
           "count": 2
         },
         {
+          "tag": "pqc",
+          "count": 1
+        },
+        {
+          "tag": "tls",
+          "count": 1
+        },
+        {
+          "tag": "p-384",
+          "count": 1
+        },
+        {
           "tag": "oidc",
           "count": 1
         },
@@ -74675,18 +75134,6 @@
         },
         {
           "tag": "openshell",
-          "count": 1
-        },
-        {
-          "tag": "autonomous",
-          "count": 1
-        },
-        {
-          "tag": "nvidia",
-          "count": 1
-        },
-        {
-          "tag": "aig",
           "count": 1
         }
       ],
@@ -74840,12 +75287,11 @@
                     ]
                   },
                   {
-                    "id": "rgY4KTMFOMs",
+                    "id": "0A6-BkcUL6A",
                     "sharedTopics": [
-                      "zero trust architecture",
-                      "zero",
                       "trust",
-                      "architecture"
+                      "nist",
+                      "migration"
                     ]
                   }
                 ]
@@ -75175,6 +75621,13 @@
                 ],
                 "related": [
                   {
+                    "id": "0A6-BkcUL6A",
+                    "sharedTopics": [
+                      "cost",
+                      "nist"
+                    ]
+                  },
+                  {
                     "id": "7dsz_yUpvqM",
                     "sharedTopics": [
                       "key",
@@ -75197,12 +75650,6 @@
                     "id": "kc1gwl89iyw",
                     "sharedTopics": [
                       "entropy"
-                    ]
-                  },
-                  {
-                    "id": "l1LX1D1SAMA",
-                    "sharedTopics": [
-                      "nist"
                     ]
                   }
                 ]
@@ -76159,12 +76606,11 @@
                     ]
                   },
                   {
-                    "id": "rgY4KTMFOMs",
+                    "id": "0A6-BkcUL6A",
                     "sharedTopics": [
-                      "zero trust architecture",
-                      "zero",
                       "trust",
-                      "architecture"
+                      "nist",
+                      "migration"
                     ]
                   }
                 ]
@@ -76472,7 +76918,7 @@
             {
               "id": "ykfg8IbeMIk",
               "title": "The Architecture of Identity",
-              "views": 16,
+              "views": 18,
               "date": "2026-11-28T00:00:16Z",
               "category": "security",
               "tags": [
@@ -76606,12 +77052,11 @@
                     ]
                   },
                   {
-                    "id": "rgY4KTMFOMs",
+                    "id": "0A6-BkcUL6A",
                     "sharedTopics": [
-                      "zero trust architecture",
-                      "zero",
                       "trust",
-                      "architecture"
+                      "nist",
+                      "migration"
                     ]
                   }
                 ]
@@ -76805,6 +77250,13 @@
                 ],
                 "related": [
                   {
+                    "id": "0A6-BkcUL6A",
+                    "sharedTopics": [
+                      "cost",
+                      "nist"
+                    ]
+                  },
+                  {
                     "id": "7dsz_yUpvqM",
                     "sharedTopics": [
                       "key",
@@ -76828,12 +77280,6 @@
                     "sharedTopics": [
                       "entropy"
                     ]
-                  },
-                  {
-                    "id": "l1LX1D1SAMA",
-                    "sharedTopics": [
-                      "nist"
-                    ]
                   }
                 ]
               }
@@ -76841,7 +77287,7 @@
             {
               "id": "MFiVlaMYmwM",
               "title": "Microsoft Agent Governance Toolkit",
-              "views": 392,
+              "views": 394,
               "date": "2026-05-23T04:44:12Z",
               "category": "security",
               "tags": [
@@ -76924,9 +77370,93 @@
       ],
       "videos": [
         {
+          "id": "0A6-BkcUL6A",
+          "title": "The Post-Quantum Pivot: TLS 1.3 & The Mandatory Shift to P-384",
+          "views": 13,
+          "date": "2026-12-17T00:00:32Z",
+          "category": "security",
+          "tags": [
+            "pqc",
+            "tls",
+            "p-384"
+          ],
+          "detail": {
+            "summary": "A December 2026 cryptographic inflection point forces a move from ECDSA P-256 to P-384 under TLS 1.3 with post-quantum hybrid key exchange. NIST IR 8547 deprecates P-256 and P-384 after 2030, NSA mandates TLS 1.3 plus PQ hybrid KEX with P-384 as the CNSA 1.0 classical floor, and Chrome, Edge, and Mozilla deprecate P-256 CA keys - with full-page interstitials on March 15, 2027. The hidden trap is December 15, 2026: a newly issued 90-day P-256 certificate outlives that trust deadline. P-384 is a bridge, not the destination: it provides 192-bit classical security now, at roughly 6-9x slower signing (about 9,700 vs 87,000 sig/s on OpenSSL), before CNSA 2.0 moves to ML-KEM and ML-DSA. The recommended Q4 2026 profile is TLS 1.3 with one-RTT PFS, PQ hybrid key exchange (X25519 or secp384r1), P-384 certificate chains, AES-256-GCM-SHA384, and 0-RTT disabled, with handshake overhead cooled by HTTP/2, connection pooling, and TLS 1.3 PSK resumption.",
+            "takeaways": [
+              "The pivot is driven by frontier AI math advances and an OECD/NSA/CISA joint statement urging rapid upgrades even without an immediate widespread threat; the NSA mandate is to migrate immediately to TLS 1.3 with post-quantum hybrid key exchange, using CNSA 1.0 P-384 as the absolute classical floor.",
+              "The cascading deadlines are October 27, 2026 (NIST IR 8547 formally deprecates P-256 and P-384 for use beyond 2030), December 1-4 (NSA alerts and official browser deadlines), December 15, 2026 (the 90-day overlap trap, when a newly issued 90-day P-256 certificate fatally outlives the trust deadline), and March 15, 2027 at midnight, when Chrome and Edge enforce full-page interstitials on any site whose chain uses a P-256 CA key.",
+              "The migration path is a bridge, not a destination: ECDSA P-256 (quantum-vulnerable and browser-distrusted) to CNSA 1.0 P-384 with TLS 1.3 as safe harbor, then to CNSA 2.0 with ML-KEM and ML-DSA beyond 2030; NIST disallows both P-256 and P-384 after 2035.",
+              "The Q4 2026 target profile has five layers: TLS 1.3 (1-RTT handshakes, mandatory perfect forward secrecy), post-quantum hybrid key exchange first using X25519 or secp384r1 with fallback to secp384r1, ECDSA P-384 authentication end-to-end with RSA 3072+ only for strict legacy clients, AES-256-GCM-SHA384 aligning with CNSA 1.0 and 2.0 symmetric requirements, and 0-RTT early data completely disabled to remove replay risk.",
+              "TLS 1.3 decouples three often-confused layers: certificate signature algorithms are curve-hash coupled (P-384 is locked to SHA-384 as `ecdsa_secp384r1_sha384`), ephemeral key exchange is independent of the certificate (a P-384 certificate can negotiate X25519MLKEM768 or secp256r1), and the bulk cipher suite is independent of both (prefer `TLS_AES_256_GCM_SHA384`).",
+              "Browsers evaluate every CA in the chain, so intermediates matter, and there is a TLS 1.2 fallback trap: if TLS 1.2 stays enabled, P-384 must be included in ECDH curves or TLS 1.2 clients fail the handshake against a P-384 certificate.",
+              "The P-256 vs P-384 tradeoff is security against CPU: P-256 runs about 87,000 signatures/s in OpenSSL versus roughly 9,700 for P-384 (6-9x slower, dropping 52,800 to 6,800 on Arm Neoverse N2 verification), while P-384 gives 192-bit classical security and CNSA 1.0 alignment.",
+              "CPU overhead is concentrated in the initial negotiation, so high-churn ingress is mitigated with HTTP/2 and keep-alive (avoiding teardowns), upstream connection pooling (shielding microservices from connection storms), and TLS 1.3 pre-shared-key session resumption (bypassing asymmetric crypto); benchmark high-churn ingress before a full production cutover.",
+              "The NSA six-step playbook: inventory TLS, IPsec, and Wi-Fi keys and flag non-compliant curves; move to TLS 1.3 with PQ hybrid key exchange and remove weak curves and Diffie-Hellman groups; establish P-384 or RSA 3072+ roots of trust for internal CAs; reissue X.509 leaf certificates with compliant P-384 intermediates; patch infrastructure and disable legacy non-PQ paths; and segment non-upgradable systems while monitoring live traffic for weak chains.",
+              "OpenSSL diagnostics for the migration: `-showcerts` to verify no P-256 intermediates remain in the chain, a TLS 1.3 handshake pinned to groups including X25519MLKEM768 and secp384r1 to confirm hybrid negotiation and P-384 signatures, a classical-only secp384r1 fallback to simulate non-PQ clients, and a TLS 1.2 fallback test to verify legacy ECDH support.",
+              "The deadlines to act against are December 15, 2026 for new certificate issuance and March 15, 2027 for browser enforcement."
+            ],
+            "topics": [
+              "post quantum cryptography",
+              "tls 1.3",
+              "ecdsa p-384",
+              "cnsa 1.0 cnsa 2.0",
+              "ml-kem ml-dsa",
+              "nist ir 8547",
+              "x25519mlkem768",
+              "certificate chain migration",
+              "handshake cpu cost",
+              "session resumption",
+              "openssl diagnostics",
+              "browser trust deadlines"
+            ],
+            "related": [
+              {
+                "id": "WxkqLrF4KXU",
+                "sharedTopics": [
+                  "post quantum cryptography",
+                  "post",
+                  "quantum",
+                  "cryptography",
+                  "migration"
+                ]
+              },
+              {
+                "id": "l1LX1D1SAMA",
+                "sharedTopics": [
+                  "nist",
+                  "migration",
+                  "trust"
+                ]
+              },
+              {
+                "id": "1VjSLqfPf9s",
+                "sharedTopics": [
+                  "2.0",
+                  "nist"
+                ]
+              },
+              {
+                "id": "uhXcsWYhdkA",
+                "sharedTopics": [
+                  "nist",
+                  "trust"
+                ]
+              },
+              {
+                "id": "7dsz_yUpvqM",
+                "sharedTopics": [
+                  "post",
+                  "quantum",
+                  "cryptography"
+                ]
+              }
+            ]
+          }
+        },
+        {
           "id": "ykfg8IbeMIk",
           "title": "The Architecture of Identity",
-          "views": 16,
+          "views": 18,
           "date": "2026-11-28T00:00:16Z",
           "category": "security",
           "tags": [
@@ -77361,12 +77891,11 @@
                 ]
               },
               {
-                "id": "rgY4KTMFOMs",
+                "id": "0A6-BkcUL6A",
                 "sharedTopics": [
-                  "zero trust architecture",
-                  "zero",
                   "trust",
-                  "architecture"
+                  "nist",
+                  "migration"
                 ]
               }
             ]
@@ -77597,7 +78126,7 @@
         {
           "id": "7dsz_yUpvqM",
           "title": "The Joy of Cryptography",
-          "views": 67,
+          "views": 70,
           "date": "2026-07-27T23:00:13Z",
           "category": "security",
           "tags": [
@@ -77636,6 +78165,14 @@
                 ]
               },
               {
+                "id": "0A6-BkcUL6A",
+                "sharedTopics": [
+                  "post",
+                  "quantum",
+                  "cryptography"
+                ]
+              },
+              {
                 "id": "JfGgWiiCTA0",
                 "sharedTopics": [
                   "security",
@@ -77651,13 +78188,6 @@
               },
               {
                 "id": "u8XCBK6lGw0",
-                "sharedTopics": [
-                  "security",
-                  "attack"
-                ]
-              },
-              {
-                "id": "taBP0Fr3uSQ",
                 "sharedTopics": [
                   "security",
                   "attack"
@@ -77810,7 +78340,7 @@
         {
           "id": "MzdV5hjPdsI",
           "title": "The 25519 Cryptographic Family",
-          "views": 82,
+          "views": 86,
           "date": "2026-06-28T23:00:29Z",
           "category": "security",
           "tags": [
@@ -77979,6 +78509,13 @@
             ],
             "related": [
               {
+                "id": "0A6-BkcUL6A",
+                "sharedTopics": [
+                  "cost",
+                  "nist"
+                ]
+              },
+              {
                 "id": "7dsz_yUpvqM",
                 "sharedTopics": [
                   "key",
@@ -78002,12 +78539,6 @@
                 "sharedTopics": [
                   "entropy"
                 ]
-              },
-              {
-                "id": "l1LX1D1SAMA",
-                "sharedTopics": [
-                  "nist"
-                ]
               }
             ]
           }
@@ -78015,7 +78546,7 @@
         {
           "id": "MFiVlaMYmwM",
           "title": "Microsoft Agent Governance Toolkit",
-          "views": 392,
+          "views": 394,
           "date": "2026-05-23T04:44:12Z",
           "category": "security",
           "tags": [
@@ -79026,7 +79557,7 @@
         "development"
       ],
       "videoCount": 9,
-      "totalViews": 330,
+      "totalViews": 331,
       "topTags": [
         {
           "tag": "알고리즘",
@@ -79074,7 +79605,7 @@
         {
           "id": "Qhhnc6xLmSQ",
           "title": "Architecting State in Rust",
-          "views": 79,
+          "views": 80,
           "date": "2026-08-08T23:00:02Z",
           "category": "programming",
           "tags": [
@@ -79707,21 +80238,21 @@
         {
           "id": "iseyg9ZDmW0",
           "title": "Blood Systems Programming Language",
-          "views": 541,
+          "views": 910,
           "date": "2026-12-12T00:00:25Z",
           "category": "development"
         },
         {
           "id": "BQ4wab0UtLg",
           "title": "From Louvain to Leiden",
-          "views": 321,
+          "views": 324,
           "date": "2026-04-26T15:40:42Z",
           "category": "development"
         },
         {
           "id": "sSIDBOrX_Ig",
           "title": "The Architecture of KataGo",
-          "views": 172,
+          "views": 180,
           "date": "2026-09-10T23:00:14Z",
           "category": "development"
         },
@@ -79775,6 +80306,13 @@
           "category": "finance"
         },
         {
+          "id": "7dsz_yUpvqM",
+          "title": "The Joy of Cryptography",
+          "views": 70,
+          "date": "2026-07-27T23:00:13Z",
+          "category": "security"
+        },
+        {
           "id": "J6dRkXZhnIQ",
           "title": "The Confluent Systems Master Plan",
           "views": 69,
@@ -79789,11 +80327,11 @@
           "category": "finance"
         },
         {
-          "id": "7dsz_yUpvqM",
-          "title": "The Joy of Cryptography",
-          "views": 67,
-          "date": "2026-07-27T23:00:13Z",
-          "category": "security"
+          "id": "_LrmdP64y6A",
+          "title": "The Pomology Field Guide",
+          "views": 65,
+          "date": "2026-03-19T22:13:16Z",
+          "category": "finance"
         },
         {
           "id": "P_ITPKGLbc4",
@@ -79803,11 +80341,18 @@
           "category": "development"
         },
         {
-          "id": "_LrmdP64y6A",
-          "title": "The Pomology Field Guide",
-          "views": 63,
-          "date": "2026-03-19T22:13:16Z",
-          "category": "finance"
+          "id": "3jMQWDNqsro",
+          "title": "Architecting Ledger Systems in Rust",
+          "views": 60,
+          "date": "2026-06-05T23:00:10Z",
+          "category": "development"
+        },
+        {
+          "id": "Ab6T48OMVVk",
+          "title": "Frontier AI Engineering Playbook",
+          "views": 59,
+          "date": "2026-11-18T00:00:16Z",
+          "category": "development"
         },
         {
           "id": "yZLe26ZkBT4",
@@ -79815,13 +80360,6 @@
           "views": 58,
           "date": "2026-08-02T23:00:39Z",
           "category": "finance"
-        },
-        {
-          "id": "3jMQWDNqsro",
-          "title": "Architecting Ledger Systems in Rust",
-          "views": 58,
-          "date": "2026-06-05T23:00:10Z",
-          "category": "development"
         },
         {
           "id": "NuAqkcx6u-U",
@@ -79871,13 +80409,6 @@
           "views": 47,
           "date": "2026-04-17T22:28:02Z",
           "category": "finance"
-        },
-        {
-          "id": "Ab6T48OMVVk",
-          "title": "Frontier AI Engineering Playbook",
-          "views": 47,
-          "date": "2026-11-18T00:00:16Z",
-          "category": "development"
         },
         {
           "id": "9lzYsV55CAc",
@@ -80034,6 +80565,13 @@
           "category": "finance"
         },
         {
+          "id": "BxBO6CSx-C8",
+          "title": "2026 Asset Performance & All-Weather Portfolio Design",
+          "views": 20,
+          "date": "2026-11-03T00:00:25Z",
+          "category": "finance"
+        },
+        {
           "id": "6zindyvo088",
           "title": "The Expat Financial Blueprint",
           "views": 20,
@@ -80059,13 +80597,6 @@
           "title": "The Physical Al Ecosystem",
           "views": 20,
           "date": "2026-07-14T22:15:30Z",
-          "category": "finance"
-        },
-        {
-          "id": "BxBO6CSx-C8",
-          "title": "2026 Asset Performance & All-Weather Portfolio Design",
-          "views": 19,
-          "date": "2026-11-03T00:00:25Z",
           "category": "finance"
         },
         {
@@ -80153,6 +80684,13 @@
           "category": "finance"
         },
         {
+          "id": "Kdxv_lk6JgY",
+          "title": "Navigating U.S. Cross-Border Taxation",
+          "views": 11,
+          "date": "2026-12-15T00:00:18Z",
+          "category": "finance"
+        },
+        {
           "id": "XwUIFjLrZcA",
           "title": "The Hydraulic Housing Market",
           "views": 11,
@@ -80202,6 +80740,13 @@
           "category": "finance"
         },
         {
+          "id": "_JvTqI4YFeE",
+          "title": "The Architecture of Decumulation",
+          "views": 7,
+          "date": "2026-12-08T00:00:00Z",
+          "category": "finance"
+        },
+        {
           "id": "md9nXDH1u7Q",
           "title": "Systematic Momentum Execution",
           "views": 7,
@@ -80213,13 +80758,6 @@
           "title": "Structural Pruning in State-Space Abstractions",
           "views": 7,
           "date": "2026-07-07T23:00:33Z",
-          "category": "finance"
-        },
-        {
-          "id": "_JvTqI4YFeE",
-          "title": "The Architecture of Decumulation",
-          "views": 6,
-          "date": "2026-12-08T00:00:00Z",
           "category": "finance"
         },
         {
@@ -80264,7 +80802,7 @@
         {
           "id": "wz7yECSYIh4",
           "title": "Go vs. Rust: The Architectural Decision Guide",
-          "views": 123,
+          "views": 129,
           "date": "2026-12-02T00:00:29Z",
           "category": "development"
         },
@@ -80292,7 +80830,7 @@
         {
           "id": "oGI2VjtqZ4w",
           "title": "The Modern Architect's Blueprint",
-          "views": 90,
+          "views": 92,
           "date": "2026-09-13T23:00:26Z",
           "category": "development"
         },
@@ -80311,18 +80849,18 @@
           "category": "development"
         },
         {
+          "id": "wvErp3B-75E",
+          "title": "Amp Orbs: The Architectural Blueprint",
+          "views": 70,
+          "date": "2026-11-08T00:00:21Z",
+          "category": "kubernetes"
+        },
+        {
           "id": "szwFbJVSQ48",
           "title": "Security  Through the Lens of Tracking",
           "views": 70,
           "date": "2026-09-01T23:00:44Z",
           "category": "security"
-        },
-        {
-          "id": "wvErp3B-75E",
-          "title": "Amp Orbs: The Architectural Blueprint",
-          "views": 69,
-          "date": "2026-11-08T00:00:21Z",
-          "category": "kubernetes"
         },
         {
           "id": "iVb4Pu8CAHE",
@@ -80362,7 +80900,7 @@
         {
           "id": "WCqusmhtteU",
           "title": "The Blueprint for Al-Augmented Agile",
-          "views": 51,
+          "views": 53,
           "date": "2026-09-20T23:00:13Z",
           "category": "development"
         },
@@ -80376,8 +80914,15 @@
         {
           "id": "wT_Ki0KnL5I",
           "title": "Stateful Architectures at the Edge",
-          "views": 40,
+          "views": 41,
           "date": "2026-11-19T00:00:11Z",
+          "category": "kubernetes"
+        },
+        {
+          "id": "W00kh8zdQqc",
+          "title": "The Architect's Guide to Microsoft Cloud Workstations",
+          "views": 40,
+          "date": "2026-10-09T23:00:19Z",
           "category": "kubernetes"
         },
         {
@@ -80386,13 +80931,6 @@
           "views": 40,
           "date": "2026-09-24T23:00:06Z",
           "category": "development"
-        },
-        {
-          "id": "W00kh8zdQqc",
-          "title": "The Architect's Guide to Microsoft Cloud Workstations",
-          "views": 39,
-          "date": "2026-10-09T23:00:19Z",
-          "category": "kubernetes"
         },
         {
           "id": "iroupYYGkwg",
@@ -80409,17 +80947,17 @@
           "category": "kubernetes"
         },
         {
+          "id": "lQrNKSfK1EM",
+          "title": "Migrating Enterprise Microservices: Java to Go",
+          "views": 30,
+          "date": "2026-09-28T23:00:16Z",
+          "category": "development"
+        },
+        {
           "id": "1r6yG6mMoSQ",
           "title": "Designing Fault-Tolerant Systems",
           "views": 29,
           "date": "2026-10-27T23:00:05Z",
-          "category": "development"
-        },
-        {
-          "id": "lQrNKSfK1EM",
-          "title": "Migrating Enterprise Microservices: Java to Go",
-          "views": 29,
-          "date": "2026-09-28T23:00:16Z",
           "category": "development"
         },
         {
@@ -80444,6 +80982,13 @@
           "category": "development"
         },
         {
+          "id": "ykfg8IbeMIk",
+          "title": "The Architecture of Identity",
+          "views": 18,
+          "date": "2026-11-28T00:00:16Z",
+          "category": "security"
+        },
+        {
           "id": "knxE_Pg2JBA",
           "title": "Orchard: An Open Foundation for Agentic Modeling Research",
           "views": 16,
@@ -80456,13 +81001,6 @@
           "views": 16,
           "date": "2026-08-15T23:00:02Z",
           "category": "kubernetes"
-        },
-        {
-          "id": "ykfg8IbeMIk",
-          "title": "The Architecture of Identity",
-          "views": 16,
-          "date": "2026-11-28T00:00:16Z",
-          "category": "security"
         },
         {
           "id": "Ad_lLIeUN2w",
@@ -80506,14 +81044,14 @@
         {
           "id": "BzvpasWYESU",
           "title": "The LLM Wiki Paradigm",
-          "views": 3018,
+          "views": 3020,
           "date": "2026-04-09T22:17:25Z",
           "category": "development"
         },
         {
           "id": "TEGFwsAcxK8",
           "title": "Agent Skills for Flutter",
-          "views": 1479,
+          "views": 1492,
           "date": "2026-04-10T13:02:35Z",
           "category": "development"
         },
@@ -80527,7 +81065,7 @@
         {
           "id": "fv61JXUCbeo",
           "title": "Stitch Agent Skills",
-          "views": 308,
+          "views": 310,
           "date": "2026-04-05T21:24:52Z",
           "category": "development"
         },
@@ -80695,7 +81233,7 @@
         {
           "id": "kFzdToXTfn8",
           "title": "KAITO: The Kubernetes Al Toolchain Operator",
-          "views": 37,
+          "views": 38,
           "date": "2026-07-21T23:00:18Z",
           "category": "kubernetes"
         },
@@ -80832,21 +81370,21 @@
         {
           "id": "_bFOZ51Q55Y",
           "title": "Burn: The Rust Deep Learning Framework",
-          "views": 2131,
+          "views": 2141,
           "date": "2026-05-09T02:40:33Z",
           "category": "development"
         },
         {
           "id": "joYJ6rPN3UI",
           "title": "Burn: The Rust Deep Learning Framework",
-          "views": 1523,
+          "views": 1584,
           "date": "2026-02-13T15:08:23Z",
           "category": "development"
         },
         {
           "id": "ooFl27dIomY",
           "title": "Rust for C#/NET Developers",
-          "views": 1483,
+          "views": 1551,
           "date": "2026-10-07T22:46:56Z",
           "category": "development"
         },
@@ -80867,7 +81405,7 @@
         {
           "id": "kQc99Io3pCo",
           "title": "HelixDB: The Unified Graph-Vector Database",
-          "views": 505,
+          "views": 523,
           "date": "2026-02-14T22:47:13Z",
           "category": "development"
         },
@@ -80881,7 +81419,7 @@
         {
           "id": "_zJ3_d1CODg",
           "title": "Bevy-Demo",
-          "views": 318,
+          "views": 322,
           "date": "2026-03-19T00:18:34Z",
           "category": "development"
         },
@@ -80895,57 +81433,64 @@
         {
           "id": "gPnrk5TNKWg",
           "title": "The Rust Robotics Paradigm",
-          "views": 247,
+          "views": 253,
           "date": "2026-06-27T23:00:21Z",
           "category": "development"
         },
         {
           "id": "B81dHVYOYJA",
           "title": "Inside the Typst Compiler Engine",
-          "views": 245,
+          "views": 247,
           "date": "2026-05-11T00:02:22Z",
+          "category": "development"
+        },
+        {
+          "id": "NhYb7QkBdMs",
+          "title": "Rusty Object Notation (RON)",
+          "views": 220,
+          "date": "2026-04-24T06:12:06Z",
           "category": "development"
         },
         {
           "id": "O8yq5uB2hXY",
           "title": "Pushing the Boundary of Server Applications with Rust",
-          "views": 216,
+          "views": 217,
           "date": "2026-10-02T23:00:31Z",
           "category": "development"
         },
         {
           "id": "mizmm0BAH2w",
           "title": "Rust 1.100.0: The Milestone Release",
-          "views": 212,
+          "views": 213,
           "date": "2026-11-14T00:00:17Z",
-          "category": "development"
-        },
-        {
-          "id": "NhYb7QkBdMs",
-          "title": "Rusty Object Notation (RON)",
-          "views": 209,
-          "date": "2026-04-24T06:12:06Z",
           "category": "development"
         },
         {
           "id": "htpvlYnX77w",
           "title": "Mastering Machine Learning in Rust",
-          "views": 185,
+          "views": 192,
           "date": "2026-05-19T06:00:38Z",
           "category": "development"
         },
         {
           "id": "8PaVKQoDReY",
           "title": "Candle: A Minimalist Framework for Serverless ML Inference",
-          "views": 183,
+          "views": 184,
           "date": "2026-05-09T22:08:03Z",
           "category": "development"
         },
         {
           "id": "RDa6WtZmW8E",
           "title": "Mastering Serde in Rust ",
-          "views": 179,
+          "views": 180,
           "date": "2026-01-29T05:20:28Z",
+          "category": "development"
+        },
+        {
+          "id": "fWuJSwkdH6I",
+          "title": "Quinn: A Pure-Rust QUIC Protocol Implementation",
+          "views": 173,
+          "date": "2026-06-09T23:00:25Z",
           "category": "development"
         },
         {
@@ -80956,16 +81501,9 @@
           "category": "development"
         },
         {
-          "id": "fWuJSwkdH6I",
-          "title": "Quinn: A Pure-Rust QUIC Protocol Implementation",
-          "views": 171,
-          "date": "2026-06-09T23:00:25Z",
-          "category": "development"
-        },
-        {
           "id": "vep9hSKc9I0",
           "title": "Dial9 Demo - Deep Observability in Async Rust",
-          "views": 160,
+          "views": 163,
           "date": "2026-03-22T10:40:21Z",
           "category": "development"
         },
@@ -80991,17 +81529,24 @@
           "category": "development"
         },
         {
-          "id": "DwAOCljoNoc",
-          "title": "Hyper: The Foundation of Fast HTTP in Rust",
-          "views": 126,
-          "date": "2026-05-02T18:35:37Z",
+          "id": "wz7yECSYIh4",
+          "title": "Go vs. Rust: The Architectural Decision Guide",
+          "views": 129,
+          "date": "2026-12-02T00:00:29Z",
           "category": "development"
         },
         {
-          "id": "wz7yECSYIh4",
-          "title": "Go vs. Rust: The Architectural Decision Guide",
-          "views": 123,
-          "date": "2026-12-02T00:00:29Z",
+          "id": "o0L15bEJvn4",
+          "title": "Native Shell (NSH): Architecture, Performance & Reactivity",
+          "views": 128,
+          "date": "2026-12-09T00:00:34Z",
+          "category": "development"
+        },
+        {
+          "id": "DwAOCljoNoc",
+          "title": "Hyper: The Foundation of Fast HTTP in Rust",
+          "views": 127,
+          "date": "2026-05-02T18:35:37Z",
           "category": "development"
         },
         {
@@ -81063,15 +81608,8 @@
         {
           "id": "WdK7PED1ug8",
           "title": "A Guide to Rust Smart Pointers",
-          "views": 87,
+          "views": 88,
           "date": "2026-02-26T09:38:48Z",
-          "category": "development"
-        },
-        {
-          "id": "o0L15bEJvn4",
-          "title": "Native Shell (NSH): Architecture, Performance & Reactivity",
-          "views": 86,
-          "date": "2026-12-09T00:00:34Z",
           "category": "development"
         },
         {
@@ -81091,7 +81629,7 @@
         {
           "id": "Qhhnc6xLmSQ",
           "title": "Architecting State in Rust",
-          "views": 79,
+          "views": 80,
           "date": "2026-08-08T23:00:02Z",
           "category": "programming"
         },
@@ -81110,6 +81648,13 @@
           "category": "development"
         },
         {
+          "id": "9HUPNhA3OrI",
+          "title": "The Tokio Architecture Blueprint",
+          "views": 76,
+          "date": "2026-05-15T21:12:14Z",
+          "category": "development"
+        },
+        {
           "id": "07aDX5YB-ao",
           "title": "Modular Networking Architecture in Rust",
           "views": 76,
@@ -81117,16 +81662,9 @@
           "category": "development"
         },
         {
-          "id": "9HUPNhA3OrI",
-          "title": "The Tokio Architecture Blueprint",
-          "views": 75,
-          "date": "2026-05-15T21:12:14Z",
-          "category": "development"
-        },
-        {
           "id": "LxI5YjCUswI",
           "title": "Introducing ExtendDB",
-          "views": 74,
+          "views": 75,
           "date": "2026-05-24T19:34:44Z",
           "category": "kubernetes"
         },
@@ -81152,6 +81690,13 @@
           "category": "development"
         },
         {
+          "id": "cJl2cchaHL8",
+          "title": "pastel-hn",
+          "views": 67,
+          "date": "2026-01-25T05:05:15Z",
+          "category": "development"
+        },
+        {
           "id": "SNgYSLZ2Ck4",
           "title": "The Architecture of Serde",
           "views": 66,
@@ -81159,10 +81704,10 @@
           "category": "development"
         },
         {
-          "id": "cJl2cchaHL8",
-          "title": "pastel-hn",
-          "views": 66,
-          "date": "2026-01-25T05:05:15Z",
+          "id": "xVmoqBYlQMU",
+          "title": "Mastering Rust Feature Flags",
+          "views": 65,
+          "date": "2026-01-19T17:09:56Z",
           "category": "development"
         },
         {
@@ -81187,17 +81732,17 @@
           "category": "development"
         },
         {
-          "id": "xVmoqBYlQMU",
-          "title": "Mastering Rust Feature Flags",
-          "views": 63,
-          "date": "2026-01-19T17:09:56Z",
+          "id": "3jMQWDNqsro",
+          "title": "Architecting Ledger Systems in Rust",
+          "views": 60,
+          "date": "2026-06-05T23:00:10Z",
           "category": "development"
         },
         {
-          "id": "3jMQWDNqsro",
-          "title": "Architecting Ledger Systems in Rust",
-          "views": 58,
-          "date": "2026-06-05T23:00:10Z",
+          "id": "Ab6T48OMVVk",
+          "title": "Frontier AI Engineering Playbook",
+          "views": 59,
+          "date": "2026-11-18T00:00:16Z",
           "category": "development"
         },
         {
@@ -81243,24 +81788,17 @@
           "category": "development"
         },
         {
-          "id": "d_0swhS1LyQ",
-          "title": "Neural TTS in Pastel-HN",
-          "views": 49,
-          "date": "2026-02-01T12:24:48Z",
-          "category": "development"
-        },
-        {
           "id": "KR188eZ9gRE",
           "title": "Blueprinting Machine Learning in Rust",
-          "views": 48,
+          "views": 49,
           "date": "2026-05-20T15:26:31Z",
           "category": "development"
         },
         {
-          "id": "Ab6T48OMVVk",
-          "title": "Frontier AI Engineering Playbook",
-          "views": 47,
-          "date": "2026-11-18T00:00:16Z",
+          "id": "d_0swhS1LyQ",
+          "title": "Neural TTS in Pastel-HN",
+          "views": 49,
+          "date": "2026-02-01T12:24:48Z",
           "category": "development"
         },
         {
@@ -81280,7 +81818,7 @@
         {
           "id": "B7MMdnv3y1M",
           "title": "The Burn Book",
-          "views": 41,
+          "views": 42,
           "date": "2026-05-21T21:46:02Z",
           "category": "development"
         },
@@ -81299,17 +81837,17 @@
           "category": "development"
         },
         {
+          "id": "33odiiNMGzQ",
+          "title": "The Rust SPNEGO Hub",
+          "views": 38,
+          "date": "2026-07-03T23:00:26Z",
+          "category": "development"
+        },
+        {
           "id": "DTb0syknVSQ",
           "title": "Synthesizing Gleam Syntax with Rust Performance",
           "views": 37,
           "date": "2026-07-15T23:00:25Z",
-          "category": "development"
-        },
-        {
-          "id": "33odiiNMGzQ",
-          "title": "The Rust SPNEGO Hub",
-          "views": 37,
-          "date": "2026-07-03T23:00:26Z",
           "category": "development"
         },
         {
@@ -81334,17 +81872,17 @@
           "category": "development"
         },
         {
+          "id": "TieF7B7Eakc",
+          "title": "Jiff vs Chrono in Rust",
+          "views": 34,
+          "date": "2026-11-20T00:00:11Z",
+          "category": "development"
+        },
+        {
           "id": "ARWkoc3E8uE",
           "title": "Composition by Design",
           "views": 34,
           "date": "2026-02-23T23:33:01Z",
-          "category": "development"
-        },
-        {
-          "id": "TieF7B7Eakc",
-          "title": "Jiff vs Chrono in Rust",
-          "views": 32,
-          "date": "2026-11-20T00:00:11Z",
           "category": "development"
         },
         {
@@ -81432,6 +81970,13 @@
           "category": "kubernetes"
         },
         {
+          "id": "WxkqLrF4KXU",
+          "title": "Rust, Post-Quantum Cryptography",
+          "views": 22,
+          "date": "2026-12-10T00:00:14Z",
+          "category": "development"
+        },
+        {
           "id": "TpyKC8_30xs",
           "title": "The Burn Book App Architecture",
           "views": 22,
@@ -81464,13 +82009,6 @@
           "title": "Modern Microservice Trust",
           "views": 19,
           "date": "2026-01-13T23:06:41Z",
-          "category": "development"
-        },
-        {
-          "id": "WxkqLrF4KXU",
-          "title": "Rust, Post-Quantum Cryptography",
-          "views": 16,
-          "date": "2026-12-10T00:00:14Z",
           "category": "development"
         },
         {
@@ -81509,6 +82047,13 @@
           "category": "development"
         },
         {
+          "id": "dhAiZW-Umds",
+          "title": "RVolP Architecture & Implementation",
+          "views": 9,
+          "date": "2026-12-05T00:00:34Z",
+          "category": "development"
+        },
+        {
           "id": "s6wmtsAWvCw",
           "title": "rt-ado-ci-cd Operations and Architecture",
           "views": 9,
@@ -81520,13 +82065,6 @@
           "title": "The Professional Rust Toolbox",
           "views": 9,
           "date": "2026-01-08T10:19:31Z",
-          "category": "development"
-        },
-        {
-          "id": "dhAiZW-Umds",
-          "title": "RVolP Architecture & Implementation",
-          "views": 8,
-          "date": "2026-12-05T00:00:34Z",
           "category": "development"
         },
         {
@@ -81549,14 +82087,14 @@
         {
           "id": "Itjb_eppRG0",
           "title": "Kubernetes v1.37",
-          "views": 217,
+          "views": 218,
           "date": "2026-08-28T23:00:21Z",
           "category": "kubernetes"
         },
         {
           "id": "2ksi8K7wg3I",
           "title": "Kubernetes 1.36 (Haru)",
-          "views": 114,
+          "views": 115,
           "date": "2026-04-23T22:03:32Z",
           "category": "kubernetes"
         },
@@ -81605,7 +82143,7 @@
         {
           "id": "kFzdToXTfn8",
           "title": "KAITO: The Kubernetes Al Toolchain Operator",
-          "views": 37,
+          "views": 38,
           "date": "2026-07-21T23:00:18Z",
           "category": "kubernetes"
         },
@@ -81631,17 +82169,17 @@
           "category": "kubernetes"
         },
         {
+          "id": "XKTtea0xGsA",
+          "title": "Mastering Batch Workload Orchestration on Kubernetes",
+          "views": 29,
+          "date": "2026-07-17T23:00:26Z",
+          "category": "kubernetes"
+        },
+        {
           "id": "WrZN5AgpaW4",
           "title": "The Anatomy of Kubernetes",
           "views": 29,
           "date": "2026-05-12T18:05:42Z",
-          "category": "kubernetes"
-        },
-        {
-          "id": "XKTtea0xGsA",
-          "title": "Mastering Batch Workload Orchestration on Kubernetes",
-          "views": 28,
-          "date": "2026-07-17T23:00:26Z",
           "category": "kubernetes"
         },
         {
@@ -81713,28 +82251,28 @@
         {
           "id": "TEGFwsAcxK8",
           "title": "Agent Skills for Flutter",
-          "views": 1479,
+          "views": 1492,
           "date": "2026-04-10T13:02:35Z",
           "category": "development"
         },
         {
           "id": "jOw6d5zH658",
           "title": "Engineering Al Agent Mastery with Waza",
-          "views": 595,
+          "views": 600,
           "date": "2026-05-09T14:32:47Z",
           "category": "development"
         },
         {
           "id": "MFiVlaMYmwM",
           "title": "Microsoft Agent Governance Toolkit",
-          "views": 392,
+          "views": 394,
           "date": "2026-05-23T04:44:12Z",
           "category": "security"
         },
         {
           "id": "fv61JXUCbeo",
           "title": "Stitch Agent Skills",
-          "views": 308,
+          "views": 310,
           "date": "2026-04-05T21:24:52Z",
           "category": "development"
         },
@@ -81748,7 +82286,7 @@
         {
           "id": "6PnRBvLiQCs",
           "title": "Agent Mode in DuckDB v2.0",
-          "views": 112,
+          "views": 114,
           "date": "2026-10-21T23:00:36Z",
           "category": "development"
         },
@@ -81880,14 +82418,14 @@
         {
           "id": "sZRIbxwHSCo",
           "title": "Engineering High-Performance Distributed Systems with Rust and AWS",
-          "views": 36,
+          "views": 40,
           "date": "2026-06-10T23:45:04Z",
           "category": "kubernetes"
         },
         {
           "id": "NCL_9PdUCc8",
           "title": "Deploying and Operating ClickHouse on AWS EKS",
-          "views": 35,
+          "views": 36,
           "date": "2026-08-19T23:00:35Z",
           "category": "kubernetes"
         },
@@ -82012,7 +82550,7 @@
         {
           "id": "uqZ-mwxGf2c",
           "title": "Modern Observability in Go",
-          "views": 175,
+          "views": 180,
           "date": "2026-03-01T14:36:52Z",
           "category": "development"
         },
@@ -82210,7 +82748,7 @@
         {
           "id": "ykfg8IbeMIk",
           "title": "The Architecture of Identity",
-          "views": 16,
+          "views": 18,
           "date": "2026-11-28T00:00:16Z",
           "category": "security"
         }
@@ -82226,7 +82764,7 @@
         {
           "id": "gPnrk5TNKWg",
           "title": "The Rust Robotics Paradigm",
-          "views": 247,
+          "views": 253,
           "date": "2026-06-27T23:00:21Z",
           "category": "development"
         },

@@ -30,7 +30,7 @@ This video examines the "retirement red zone" — the critical decade spanning 5
 
 ## Related Videos
 
-- [The Architecture of Decumulation](https://youtu.be/_JvTqI4YFeE) — Finance · 6 views · Dec 7, 2026 · [Details](_JvTqI4YFeE.md) (shared: `retirement red zone` · `retirement` · `red`)
+- [The Architecture of Decumulation](https://youtu.be/_JvTqI4YFeE) — Finance · 7 views · Dec 7, 2026 · [Details](_JvTqI4YFeE.md) (shared: `retirement red zone` · `retirement` · `red`)
 - [The 2026 Lifecycle ETF Playbook](https://youtu.be/EMXUbohWsWs) — Finance · 9 views · Jan 4, 2026 · [Details](EMXUbohWsWs.md) (shared: `retirement` · `strategy` · `sequence of returns risk`)
 - [The Final 5 Years](https://youtu.be/G-vvSNwm-jE) — Finance · 19 views · Mar 20, 2026 · [Details](G-vvSNwm-jE.md) (shared: `retirement` · `strategy` · `sequence of returns risk`)
 - [The 2026 Barbell Strategy](https://youtu.be/bn-Nvmxgur8) — Finance · 48 views · Feb 17, 2026 · [Details](bn-Nvmxgur8.md) (shared: `strategy` · `portfolio` · `risk`)

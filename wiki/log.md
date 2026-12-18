@@ -1193,3 +1193,22 @@ Exported 1 transcript files (single: iseyg9ZDmW0) to `wiki/raw/transcripts`.
 All are full-length (durationSec 486/539/360, none < 120s → not Shorts). For each: raw transcript exported to `wiki/raw/transcripts/{id}.md` (8.6/9.5/6.6KB, well above the ~2.5KB Shorts fallback), public mirror byte-identical (`homepage/public/transcripts/{id}.md`), detail page complete (Summary, Key Takeaways, Topics Covered; `## Related Videos` auto-upserted by `generate-wiki.ts`), and placed in `books.json`. Book placement: yAc0B3OQHuA → Architect's Sketchbook Ch2 (Zero Trust as First Principle, beside "Securing AI Agents in Kubernetes"); RtvziV3-l5M → Architect's Sketchbook Ch3 (The Enterprise AI Pipeline, Azure/Foundry/Databricks siblings); iseyg9ZDmW0 → Internals Companion Ch17 (The Performance-Ergonomics Convergence, language-design/LLVM/memory-ownership siblings).
 Caption note: the yAc0B3OQHuA auto-transcript renders the product as "OpenShift" in several places; the video and repository are about **OpenShell**, so the detail page normalizes the name.
 Bundle: 574 videos, 574 with detail (Missing: 0). Showcase gates pass for all 3 (`allVideoIds` membership, category assigned, `!HIDDEN_VIDEO_IDS.has(id)`, metadata present/non-short, bundle detail present) → each `WILL APPEAR`. Backlog remains clean: every non-hidden video has a detail page, and only `1PH7UB24xps` still lacks a transcript due to `NoCaptionTracks`.
+
+## [2026-12-18] ingest | Video Metadata Sync
+
+Synced 578 videos across 6 categories (korea=20, finance=69, kubernetes=121, development=329, security=30, programming=9).
+
+## [2026-12-18] ingest | Video Transcripts
+
+Exported 1 transcript files (single: Kdxv_lk6JgY) to `wiki/raw/transcripts`.
+
+## [2026-12-18] ingest | 4 new videos (2026-12-14..12-17) — transcripts + detail wikis, released from hidden
+
+- Kdxv_lk6JgY (Navigating U.S. Cross-Border Taxation, finance, 2026-12-15) — curiosity; released from `HIDDEN_VIDEO_IDS`.
+- f4iBSrp1fbA (The Standard Language for Multi-Agent Collaboration, development, 2026-12-16) — a2a/agents/sdk/protocol; released from `HIDDEN_VIDEO_IDS`.
+- 0A6-BkcUL6A (The Post-Quantum Pivot: TLS 1.3 & The Mandatory Shift to P-384, security, 2026-12-17) — pqc/tls/p-384; released from `HIDDEN_VIDEO_IDS`.
+- CZYjm3CrxEc (Agent-to-Agent Architecture with NATS, development, 2026-12-18) — a2a/nats; released from `HIDDEN_VIDEO_IDS`.
+
+All are full-length (durationSec 667/586/596/622, none < 120s → not Shorts). For each: raw transcript exported to `wiki/raw/transcripts/{id}.md` (11.4/9.7/8.9/10.7KB, well above the ~2.5KB Shorts fallback), public mirror byte-identical (`homepage/public/transcripts/{id}.md`), detail page complete (Summary, Key Takeaways, Topics Covered; `## Related Videos` auto-upserted by `generate-wiki.ts`), and placed in `books.json`. Book placement: Kdxv_lk6JgY → Architect's Sketchbook Ch7 (The Architecture of Wealth, finance/retirement siblings); CZYjm3CrxEc → Architect's Sketchbook Ch4 (The Microservices Communication Playbook, messaging siblings); f4iBSrp1fbA → Architect's Sketchbook Ch8 (The 2026 Architectural Standard, ai-agents siblings); 0A6-BkcUL6A → Internals Companion Ch16 (Cryptography Engineering, beside "Rust, Post-Quantum Cryptography").
+Caption note: auto-transcript mangles are normalized in detail pages (crossber→cross-border, FATKA→FATCA, Fininsson 114→FinCEN Form 114, W8BEN→W-8BEN, Eratraa→Eritrea, surtax; TLS names like `TLS_AES_256_GCM_SHA384`, `ecdsa_secp384r1_sha384`, `X25519MLKEM768`, Arm Neoverse N2).
+Bundle: 578 videos, 578 with detail (Missing: 0). Showcase gates pass for all 4 (`allVideoIds` membership, category assigned, `!HIDDEN_VIDEO_IDS.has(id)`, metadata present/non-short, bundle detail present) → each `WILL APPEAR`. Backlog remains clean: every non-hidden video has a detail page, and only `1PH7UB24xps` still lacks a transcript due to `NoCaptionTracks`.

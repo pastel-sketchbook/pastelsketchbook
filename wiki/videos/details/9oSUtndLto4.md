@@ -31,10 +31,10 @@ This video demonstrates how the Model Context Protocol (MCP) bridges AI coding a
 ## Related Videos
 
 - [The Complete Guide to Building Skills for Claude](https://youtu.be/JeqaHMmSh1s) — Development · 746 views · Feb 27, 2026 · [Details](JeqaHMmSh1s.md) (shared: `model context protocol` · `model` · `context`)
-- [Stitch Agent Skills](https://youtu.be/fv61JXUCbeo) — Development · 308 views · Apr 5, 2026 · [Details](fv61JXUCbeo.md) (shared: `model context protocol` · `model` · `context`)
-- [Agentic Data Analytics with Claude & Databricks](https://youtu.be/RtvziV3-l5M) — Development · 1 views · Dec 13, 2026 · [Details](RtvziV3-l5M.md) (shared: `model context protocol` · `model` · `context`)
+- [Stitch Agent Skills](https://youtu.be/fv61JXUCbeo) — Development · 310 views · Apr 5, 2026 · [Details](fv61JXUCbeo.md) (shared: `model context protocol` · `model` · `context`)
+- [Agentic Data Analytics with Claude & Databricks](https://youtu.be/RtvziV3-l5M) — Development · 9 views · Dec 13, 2026 · [Details](RtvziV3-l5M.md) (shared: `model context protocol` · `model` · `context`)
 - [The Open Market of Al Coding](https://youtu.be/T-NdEF6btbg) — Development · 99 views · Apr 5, 2026 · [Details](T-NdEF6btbg.md) (shared: `model context protocol` · `model` · `context`)
-- [Parallel Agents in Zed](https://youtu.be/0wth_46Vtmo) — Development · 384 views · Aug 4, 2026 · [Details](0wth_46Vtmo.md) (shared: `model context protocol` · `model` · `context`)
+- [Parallel Agents in Zed](https://youtu.be/0wth_46Vtmo) — Development · 391 views · Aug 4, 2026 · [Details](0wth_46Vtmo.md) (shared: `model context protocol` · `model` · `context`)
 
 ---
 *Auto-generated on Apr 16, 2026. Back to [development](../development.md) · [index](../index.md).*

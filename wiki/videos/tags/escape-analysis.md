@@ -2,7 +2,7 @@
 type: tag
 tags: [escape-analysis]
 sources: 2
-updated: 2026-12-14
+updated: 2026-12-18
 ---
 
 # escape analysis
@@ -15,4 +15,4 @@ Videos connected by the topic `escape analysis`.
 - [Mastering Go Pointers](https://youtu.be/VHuQi_1t5qQ) — Development · 79 views · Apr 17, 2026 · [Details](../details/VHuQi_1t5qQ.md)
 
 ---
-*Auto-generated on Dec 13, 2026. Back to [topic index](index.md).*
+*Auto-generated on Dec 18, 2026. Back to [topic index](index.md).*

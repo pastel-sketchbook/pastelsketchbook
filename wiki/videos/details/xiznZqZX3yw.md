@@ -35,7 +35,7 @@ Advanced Go mastery means thinking in hardware-aligned runtime mechanics instead
 
 ## Related Videos
 
-- [The Tokio Architecture Blueprint](https://youtu.be/9HUPNhA3OrI) — Development · 75 views · May 15, 2026 · [Details](9HUPNhA3OrI.md) (shared: `scheduler` · `work` · `stealing`)
+- [The Tokio Architecture Blueprint](https://youtu.be/9HUPNhA3OrI) — Development · 76 views · May 15, 2026 · [Details](9HUPNhA3OrI.md) (shared: `scheduler` · `work` · `stealing`)
 - [Mastering Go Pointers](https://youtu.be/VHuQi_1t5qQ) — Development · 79 views · Apr 17, 2026 · [Details](VHuQi_1t5qQ.md) (shared: `escape analysis` · `escape` · `analysis`)
 - [Memory Layout in Zig](https://youtu.be/h31-NtagNoU) — Development · 67 views · Jan 29, 2026 · [Details](h31-NtagNoU.md) (shared: `struct` · `alignment`)
 - [Design Patterns in Go](https://youtu.be/DazzkNtnzec) — Development · 120 views · Feb 24, 2026 · [Details](DazzkNtnzec.md) (shared: `struct` · `interface`)

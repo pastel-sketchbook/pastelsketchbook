@@ -40,7 +40,7 @@ This session announces Google Cloud's donation of Agent Substrate, gVisor, and O
 - [Engineering The Agentic Stack](https://youtu.be/Po5zwwf3vW4) — Kubernetes · 335 views · Oct 4, 2026 · [Details](Po5zwwf3vW4.md) (shared: `agent` · `substrate` · `isolation`)
 - [OpenShell on Kubernetes: The Platform Engineer's Guide](https://youtu.be/yAc0B3OQHuA) — Kubernetes · 27 views · Dec 12, 2026 · [Details](yAc0B3OQHuA.md) (shared: `agent` · `substrate` · `gvisor`)
 - [Orchard: An Open Foundation for Agentic Modeling Research](https://youtu.be/knxE_Pg2JBA) — Kubernetes · 16 views · Aug 27, 2026 · [Details](knxE_Pg2JBA.md) (shared: `isolation` · `python` · `sandbox`)
-- [Amp Orbs: The Architectural Blueprint](https://youtu.be/wvErp3B-75E) — Kubernetes · 69 views · Nov 7, 2026 · [Details](wvErp3B-75E.md) (shared: `agent` · `substrate` · `gvisor`)
+- [Amp Orbs: The Architectural Blueprint](https://youtu.be/wvErp3B-75E) — Kubernetes · 70 views · Nov 7, 2026 · [Details](wvErp3B-75E.md) (shared: `agent` · `substrate` · `gvisor`)
 
 ---
 *Auto-generated on Nov 14, 2026. Back to [kubernetes](../kubernetes.md) · [index](../index.md).*

@@ -2,7 +2,7 @@
 type: tag
 tags: [rabbitmq-quorum-queues]
 sources: 3
-updated: 2026-12-14
+updated: 2026-12-18
 ---
 
 # rabbitmq quorum queues
@@ -16,4 +16,4 @@ Videos connected by the topic `rabbitmq quorum queues`.
 - [Architecting CDC Pipelines](https://youtu.be/JKXsba2_TgY) — Kubernetes · 27 views · Oct 15, 2026 · [Details](../details/JKXsba2_TgY.md)
 
 ---
-*Auto-generated on Dec 13, 2026. Back to [topic index](index.md).*
+*Auto-generated on Dec 18, 2026. Back to [topic index](index.md).*

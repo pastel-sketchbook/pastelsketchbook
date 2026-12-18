@@ -36,7 +36,7 @@ This architectural breakdown of Mojo (v1.0.0b1) explains how Modular's language 
 ## Related Videos
 
 - [Swift Firefly](https://youtu.be/P58Zt8A_1Mc) — Development · 113 views · Jan 24, 2026 · [Details](P58Zt8A_1Mc.md) (shared: `language` · `architecture` · `interop`)
-- [Blood Systems Programming Language](https://youtu.be/iseyg9ZDmW0) — Development · 541 views · Dec 11, 2026 · [Details](iseyg9ZDmW0.md) (shared: `language` · `llvm` · `memory`)
+- [Blood Systems Programming Language](https://youtu.be/iseyg9ZDmW0) — Development · 910 views · Dec 11, 2026 · [Details](iseyg9ZDmW0.md) (shared: `language` · `llvm` · `memory`)
 - [The Memory Management Trilemma](https://youtu.be/axvxGj3yOgA) — Development · 40 views · Jan 6, 2026 · [Details](axvxGj3yOgA.md) (shared: `language` · `memory` · `ownership`)
 - [Zig Algorithms: The Art of Zero-Cost Abstraction](https://youtu.be/A96r5gqwUrI) — Development · 39 views · Feb 6, 2026 · [Details](A96r5gqwUrI.md) (shared: `comptime` · `simd` · `zero-cost`)
 - [React Native vs. Flutter for Enterprise Apps](https://youtu.be/jzjGcFkAnfs) — Development · 36 views · Feb 26, 2026 · [Details](jzjGcFkAnfs.md) (shared: `architecture` · `native` · `compilation`)

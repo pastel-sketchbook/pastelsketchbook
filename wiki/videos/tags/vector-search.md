@@ -2,7 +2,7 @@
 type: tag
 tags: [vector-search]
 sources: 5
-updated: 2026-12-14
+updated: 2026-12-18
 ---
 
 # vector search
@@ -18,4 +18,4 @@ Videos connected by the topic `vector search`.
 - [Integrating LanceDB & Defining Data Engine Roles](https://youtu.be/i2YEYgVx0AA) — Development · 15 views · May 15, 2026 · [Details](../details/i2YEYgVx0AA.md)
 
 ---
-*Auto-generated on Dec 13, 2026. Back to [topic index](index.md).*
+*Auto-generated on Dec 18, 2026. Back to [topic index](index.md).*

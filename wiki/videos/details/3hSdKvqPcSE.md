@@ -30,7 +30,7 @@ This video details the architecture for Azure Kubernetes Service node auto-provi
 
 ## Related Videos
 
-- [Securely Exposing AKS Applications](https://youtu.be/A7eoKD5m6Ek) — Kubernetes · 10 views · Jan 8, 2026 · [Details](A7eoKD5m6Ek.md) (shared: `aks` · `cluster`)
+- [Securely Exposing AKS Applications](https://youtu.be/A7eoKD5m6Ek) — Kubernetes · 11 views · Jan 8, 2026 · [Details](A7eoKD5m6Ek.md) (shared: `aks` · `cluster`)
 - [Kubernetes Version Upgrade Strategy](https://youtu.be/ftODZr2_V5Q) — Kubernetes · 33 views · Dec 26, 2025 · [Details](ftODZr2_V5Q.md) (shared: `aks` · `cluster`)
 - [The Zero Cost Kubernetes Playbook](https://youtu.be/oy3TyFA7Rzk) — Kubernetes · 25 views · Nov 21, 2026 · [Details](oy3TyFA7Rzk.md) (shared: `terraform` · `cluster`)
 - [The Complete Local Azure Environment](https://youtu.be/u_ooo1WDAc8) — Kubernetes · 24 views · May 16, 2026 · [Details](u_ooo1WDAc8.md) (shared: `aks` · `terraform`)

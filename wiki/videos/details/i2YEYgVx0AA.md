@@ -38,7 +38,7 @@ Pastel Levy adopts a dual-store architecture in which PostgreSQL remains the sol
 - [The Architecture of Similarity](https://youtu.be/GERT8PoS9Qk) — Development · 31 views · Apr 29, 2026 · [Details](GERT8PoS9Qk.md) (shared: `vector search` · `vector` · `search`)
 - [Building the Multimodal Al Lakehouse](https://youtu.be/n9Ebc-0E478) — Development · 26 views · May 14, 2026 · [Details](n9Ebc-0E478.md) (shared: `lancedb` · `vector` · `search`)
 - [Architecting the Next Evolution of the Local Database](https://youtu.be/EWwk29GzHgg) — Development · 134 views · Apr 27, 2026 · [Details](EWwk29GzHgg.md) (shared: `vector search` · `vector` · `search`)
-- [Native Shell (NSH): Architecture, Performance & Reactivity](https://youtu.be/o0L15bEJvn4) — Development · 86 views · Dec 8, 2026 · [Details](o0L15bEJvn4.md) (shared: `dual` · `architecture` · `engine`)
+- [Native Shell (NSH): Architecture, Performance & Reactivity](https://youtu.be/o0L15bEJvn4) — Development · 128 views · Dec 8, 2026 · [Details](o0L15bEJvn4.md) (shared: `dual` · `architecture` · `engine`)
 - [Building bt-go: A Closed-Loop Architecture](https://youtu.be/TqGOuGXb2iU) — Development · 74 views · Sep 19, 2026 · [Details](TqGOuGXb2iU.md) (shared: `architecture` · `data` · `engine`)
 
 ---
