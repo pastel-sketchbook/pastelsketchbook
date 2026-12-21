@@ -13,16 +13,9 @@
  *        - Everything else -> `development` ("Development")
  */
 
-export const CATEGORY_ORDER = [
-  'korea',
-  'finance',
-  'kubernetes',
-  'development',
-  'security',
-  'programming',
-] as const
+import { CATEGORY_ORDER, type CategoryName } from '../catalog/categories'
 
-export type CategoryName = (typeof CATEGORY_ORDER)[number]
+export { CATEGORY_ORDER, type CategoryName }
 
 export interface FallbackClassificationInput {
   title?: string | null

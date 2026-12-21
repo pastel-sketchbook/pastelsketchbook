@@ -3,7 +3,8 @@ import { OrbitControls } from '@react-three/drei'
 import { useRef, useMemo, useState, useCallback, useEffect } from 'react'
 import * as THREE from 'three'
 import type { WikiBundle } from '../types/wiki'
-import { CATEGORY_COLORS, catLabel, fmtViews, fmtDate } from '../utils/wiki'
+import { CATEGORY_COLORS, categoryLabel as catLabel } from '../catalog/categories'
+import { fmtViews, fmtDate } from '../catalog/video-formatters'
 import { VideoModal } from './VideoModal'
 
 // -- Types --

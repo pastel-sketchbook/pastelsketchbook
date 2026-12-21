@@ -3,10 +3,12 @@ import { useState } from 'react'
 import { useQuery } from '@tanstack/react-query'
 import { ChunkErrorBoundary } from '../src/components/ui/ChunkErrorBoundary'
 import { motion } from 'framer-motion'
-import { fetchWikiBundle, fmtViews, fmtDate, catLabel } from '../src/utils/wiki'
-import { fetchBooks, buildBookVideoLookup } from '../src/utils/books'
+import { fetchWikiBundle } from '../src/wiki/wiki-bundle-client'
+import { fmtViews, fmtDate } from '../src/catalog/video-formatters'
+import { categoryLabel as catLabel } from '../src/catalog/categories'
+import { fetchBooks } from '../src/books/books-client'
+import { buildBookVideoLookup, type BookRef } from '../src/books/book-index'
 import type { WikiVideo } from '../src/types/wiki'
-import type { BookRef } from '../src/utils/books'
 
 export const Route = createFileRoute('/wiki/video/$id')({
   component: VideoDetailWithErrorBoundary,

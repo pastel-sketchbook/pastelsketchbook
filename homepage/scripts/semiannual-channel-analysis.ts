@@ -1,7 +1,8 @@
 import { existsSync, readFileSync, writeFileSync } from 'fs'
 import { resolve } from 'path'
 import { VIDEO_CONFIG } from '../src/config/videos'
-import { appendWikiLog, fmtDate, fmtViews, isoDate } from './lib/wiki-script-utils'
+import { fmtDate, fmtViews, isoDate } from '../src/catalog/video-formatters'
+import { appendWikiLog } from './lib/wiki-log-writer'
 
 interface VideoMetadata {
   id: string

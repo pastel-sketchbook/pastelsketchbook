@@ -1,3 +1,7 @@
+/**
+ * Pure book/chapter lookup indexes (zero HTTP or filesystem I/O).
+ */
+
 import type { WikiBundle } from '../types/wiki'
 
 export interface BookChapter {
@@ -26,12 +30,6 @@ export interface BookRef {
   bookTitle: string
   chapterNumber: number
   chapterTitle: string
-}
-
-export async function fetchBooks(): Promise<BooksData> {
-  const res = await fetch('/books.json')
-  if (!res.ok) throw new Error(`Failed to load books: ${res.status}`)
-  return res.json()
 }
 
 export function buildBookVideoLookup(books: BooksData): Map<string, BookRef[]> {

@@ -8,10 +8,11 @@ import { VideoSearch } from '../src/components/VideoSearch'
 import { ChunkErrorBoundary } from '../src/components/ui/ChunkErrorBoundary'
 import { motion, AnimatePresence } from 'framer-motion'
 import { allVideoIds, videoCategories, HIDDEN_VIDEO_IDS } from '../src/config/videos'
-import { fetchWikiBundle } from '../src/utils/wiki'
-import { fetchBooks, buildBookVideoLookup } from '../src/utils/books'
-import type { BookRef } from '../src/utils/books'
-import { logger } from '../src/lib/logger'
+import { fetchWikiBundle } from '../src/wiki/wiki-bundle-client'
+import { fetchBooks } from '../src/books/books-client'
+import { buildBookVideoLookup, type BookRef } from '../src/books/book-index'
+import { SHOWCASE_TABS, type ShowcaseTabId } from '../src/catalog/categories'
+import { fetchVideoMetadataCatalog } from '../src/catalog/metadata-client'
 
 export const Route = createFileRoute('/showcase')({
   component: ShowcaseWithErrorBoundary,
@@ -25,87 +26,13 @@ function ShowcaseWithErrorBoundary() {
   )
 }
 
-interface VideoMetadataItem {
-  id: string
-  title: string
-  views: number
-  date: string
-  tags?: string[]
-}
-
-interface MetadataResult {
-  videos: VideoMetadataItem[]
-  source: 'api' | 'fallback' | 'placeholder'
-  error?: string
-}
-
-async function fetchVideoMetadata(): Promise<MetadataResult> {
-  const ids = allVideoIds.join(',')
-
-  try {
-    // 1. Try Vercel serverless API (server-side YouTube API call with caching)
-    const apiResponse = await fetch(`/api/videos/metadata?ids=${ids}`)
-
-    if (apiResponse.ok) {
-      const data = await apiResponse.json()
-      logger.info('Fetched metadata from API', {
-        videoCount: data.videos.length,
-        source: 'api',
-      })
-      return { videos: data.videos, source: 'api' }
-    }
-
-    if (apiResponse.status === 429) {
-      throw new Error('API rate limited - too many requests')
-    }
-
-    throw new Error(`API returned ${apiResponse.status}`)
-  } catch (error) {
-    const errorMsg = error instanceof Error ? error.message : String(error)
-    logger.warn('API route failed, falling back to static metadata', {
-      error: errorMsg,
-    })
-
-    // 2. Fallback: static JSON file
-    try {
-      const fallbackResponse = await fetch('/videos-metadata.json')
-      if (fallbackResponse.ok) {
-        const data = await fallbackResponse.json()
-        logger.info('Using fallback metadata', {
-          videoCount: data.videos.length,
-          source: 'fallback',
-        })
-        return { videos: data.videos, source: 'fallback', error: errorMsg }
-      }
-    } catch (fallbackError) {
-      const fallbackErrorMsg =
-        fallbackError instanceof Error ? fallbackError.message : String(fallbackError)
-      logger.error('Fallback metadata also failed', fallbackErrorMsg)
-    }
-
-    // 3. Last resort: return placeholder data
-    return {
-      videos: allVideoIds.map((videoId) => ({
-        id: videoId,
-        title: 'Metadata unavailable',
-        views: 0,
-        date: new Date().toISOString(),
-      })),
-      source: 'placeholder',
-      error: 'No metadata source available',
-    }
-  }
-}
-
 function formatYouTubeDate(dateString: string): string {
   const parsed = new Date(dateString)
   return isNaN(parsed.getTime()) ? new Date().toISOString() : parsed.toISOString()
 }
 
 function Showcase() {
-  const [activeTab, setActiveTab] = useState<
-    'korea' | 'finance' | 'kubernetes' | 'development' | 'security' | 'programming' | 'all'
-  >('all')
+  const [activeTab, setActiveTab] = useState<ShowcaseTabId>('all')
   const [selectedVideoId, setSelectedVideoId] = useState<string | null>(null)
   const [searchQuery, setSearchQuery] = useState('')
   const [selectedTags, setSelectedTags] = useState<Set<string>>(new Set())
@@ -126,7 +53,7 @@ function Showcase() {
 
   const { data: result, isLoading } = useQuery({
     queryKey: ['videoMetadata'],
-    queryFn: fetchVideoMetadata,
+    queryFn: () => fetchVideoMetadataCatalog(allVideoIds),
     staleTime: 3600000,
   })
 
@@ -196,18 +123,7 @@ function Showcase() {
       return b.views - a.views
     })
 
-  type TabId =
-    'korea' | 'finance' | 'kubernetes' | 'development' | 'security' | 'programming' | 'all'
-
-  const tabs: { id: TabId; label: string }[] = [
-    { id: 'all', label: 'All Seeds' },
-    { id: 'development', label: 'Development' },
-    { id: 'finance', label: 'Finance' },
-    { id: 'kubernetes', label: 'Kubernetes' },
-    { id: 'security', label: 'Security' },
-    { id: 'korea', label: 'Viaje a Corea' },
-    { id: 'programming', label: '프로그래밍' },
-  ]
+  const tabs = SHOWCASE_TABS
 
   return (
     <div className="min-h-screen pt-32 pb-24 px-6">

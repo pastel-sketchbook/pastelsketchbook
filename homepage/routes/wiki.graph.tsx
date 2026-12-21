@@ -2,7 +2,7 @@ import { createFileRoute, Link } from '@tanstack/react-router'
 import { lazy, Suspense } from 'react'
 import { useQuery } from '@tanstack/react-query'
 import { ChunkErrorBoundary } from '../src/components/ui/ChunkErrorBoundary'
-import { fetchWikiBundle } from '../src/utils/wiki'
+import { fetchWikiBundle } from '../src/wiki/wiki-bundle-client'
 
 const WikiGraph = lazy(() =>
   import('../src/components/WikiGraph').then((m) => ({ default: m.WikiGraph }))

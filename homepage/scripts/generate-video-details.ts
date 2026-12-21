@@ -18,21 +18,16 @@
 import { execSync } from 'child_process'
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'fs'
 import { resolve } from 'path'
+import { fmtDate, fmtViews, isoDate } from '../src/catalog/video-formatters'
+import { appendWikiLog, METADATA_PATH, WIKI_ROOT } from './lib/wiki-log-writer'
 import {
-  appendWikiLog,
-  fetchTranscriptWithRetry,
-  fmtDate,
-  fmtViews,
-  isoDate,
-  METADATA_PATH,
   parseWikiCliArgs,
   resolveCategory,
   type ScriptMetadataFile,
   type ScriptVideoMetadata,
   selectWikiVideos,
-  sleep,
-  WIKI_ROOT,
-} from './lib/wiki-script-utils'
+} from './lib/wiki-selection-policy'
+import { fetchTranscriptWithRetry, sleep } from './lib/yt-transcript-gateway'
 
 interface FailedDetailEntry {
   id: string

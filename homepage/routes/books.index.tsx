@@ -4,8 +4,10 @@ import { useMemo, useState } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 import { ChunkErrorBoundary } from '../src/components/ui/ChunkErrorBoundary'
 import { VideoModal } from '../src/components/VideoModal'
-import { fetchWikiBundle, fmtViews, catLabel } from '../src/utils/wiki'
-import { fetchBooks } from '../src/utils/books'
+import { fetchWikiBundle } from '../src/wiki/wiki-bundle-client'
+import { fmtViews } from '../src/catalog/video-formatters'
+import { categoryLabel as catLabel } from '../src/catalog/categories'
+import { fetchBooks } from '../src/books/books-client'
 import type { WikiVideo } from '../src/types/wiki'
 
 // -- Route --

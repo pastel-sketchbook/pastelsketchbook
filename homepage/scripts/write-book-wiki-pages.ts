@@ -7,6 +7,7 @@
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs'
 import { resolve, dirname } from 'node:path'
 import { fileURLToPath } from 'node:url'
+import { categoryLabel as catLabel } from '../src/catalog/categories'
 
 const __dirname = dirname(fileURLToPath(import.meta.url))
 const ROOT = resolve(__dirname, '..')
@@ -51,19 +52,6 @@ for (const entry of classification.classified) {
 // Ensure wiki/books/ exists
 const booksDir = resolve(WIKI, 'books')
 mkdirSync(booksDir, { recursive: true })
-
-// Helper: map category to readable label
-function catLabel(c: string): string {
-  const labels: Record<string, string> = {
-    development: 'Development',
-    kubernetes: 'Kubernetes',
-    finance: 'Finance',
-    security: 'Security',
-    programming: '프로그래밍',
-    korea: 'Learn Spanish',
-  }
-  return labels[c] || c.charAt(0).toUpperCase() + c.slice(1)
-}
 
 // -- Write book index page --
 

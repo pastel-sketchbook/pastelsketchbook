@@ -6,7 +6,15 @@
 import { readFileSync, writeFileSync } from 'node:fs'
 import { resolve, dirname } from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { fmtViews } from '../src/utils/wiki'
+import {
+  type ChapterVote,
+  jaccardFiltered,
+  selectBestChapterVote,
+  tagTokens,
+  tokenizeText as tokenize,
+} from '../src/books/book-classifier'
+import type { BooksData } from '../src/books/book-index'
+import { fmtViews } from '../src/catalog/video-formatters'
 
 const __dirname = dirname(fileURLToPath(import.meta.url))
 const ROOT = resolve(__dirname, '..')
@@ -50,124 +58,6 @@ interface WikiBundle {
   }[]
 }
 
-interface BookChapter {
-  number: number
-  title: string
-  summary: string
-  videoIds: string[]
-  tags: string[]
-}
-
-interface Book {
-  id: string
-  title: string
-  subtitle: string
-  description: string
-  chapters: BookChapter[]
-}
-
-interface BooksData {
-  generatedAt: string
-  books: Book[]
-}
-
-const STOP_WORDS = new Set([
-  'this',
-  'that',
-  'the',
-  'and',
-  'for',
-  'with',
-  'from',
-  'into',
-  'via',
-  'but',
-  'not',
-  'are',
-  'was',
-  'has',
-  'its',
-  'can',
-  'how',
-  'new',
-  'one',
-  'two',
-  'three',
-  'four',
-  'five',
-  'six',
-  'seven',
-  'eight',
-  'nine',
-  'ten',
-  'first',
-  'second',
-  'layer',
-  'level',
-  'old',
-  'end',
-  'era',
-  'age',
-  'world',
-  'core',
-  'over',
-  'each',
-  'does',
-  'set',
-  'our',
-  'out',
-  'key',
-  'big',
-  'top',
-  'low',
-  'far',
-  'get',
-  'way',
-  'make',
-  'made',
-  'case',
-  'code',
-  'deep',
-  'true',
-  'real',
-  'best',
-  'some',
-  'than',
-  'more',
-  'most',
-  'much',
-  'also',
-  'even',
-  'just',
-  'well',
-  'part',
-  'role',
-  'kind',
-  'form',
-  'year',
-  'years',
-  'time',
-  'long',
-  'very',
-  'still',
-  'across',
-  'within',
-  'without',
-  'high',
-  'between',
-  'through',
-  'during',
-  'before',
-  'after',
-  'above',
-  'below',
-  'under',
-  'about',
-  'around',
-  'every',
-  'where',
-])
-
 const CATEGORY_CHAPTER_MAP: Record<string, Set<number>> = {
   kubernetes: new Set([1, 2, 3, 4, 5, 8, 9, 10]),
   development: new Set([3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]),
@@ -175,37 +65,6 @@ const CATEGORY_CHAPTER_MAP: Record<string, Set<number>> = {
   security: new Set([2, 16]),
   programming: new Set([10, 11, 17]),
   korea: new Set([]),
-}
-
-// -- Normalize helpers --
-
-function norm(s: string): string {
-  return s
-    .toLowerCase()
-    .replace(/[-_\s]+/g, ' ')
-    .trim()
-}
-
-function tokenize(s: string): string[] {
-  return norm(s)
-    .split(/[\s,;:.!?()/\\&]+/)
-    .filter((t) => t.length > 2 && !STOP_WORDS.has(t))
-}
-
-function tagTokens(s: string): string[] {
-  return norm(s)
-    .split(/[-_\s]+/)
-    .filter((t) => t.length > 1 && !STOP_WORDS.has(t))
-}
-
-function jaccardFiltered(a: Set<string>, b: Set<string>): number {
-  if (a.size === 0 || b.size === 0) return 0
-  let intersection = 0
-  for (const item of a) {
-    if (b.has(item)) intersection++
-  }
-  const union = a.size + b.size - intersection
-  return union === 0 ? 0 : intersection / union
 }
 
 // -- Load data --
@@ -814,15 +673,6 @@ function classifyVideo(v: WikiVideo): ClassifiedVideo | null {
   }
 
   // Tally chapter votes
-  interface ChapterVote {
-    bookTitle: string
-    chapterNumber: number
-    chapterTitle: string
-    bookId: string
-    score: number
-    reasons: string[]
-  }
-
   const votes: ChapterVote[] = []
 
   // Method 1: Jaccard on filtered sigs
@@ -904,18 +754,10 @@ function classifyVideo(v: WikiVideo): ClassifiedVideo | null {
     }
   }
 
-  // Apply category filter
+  // Apply category filter and pick best
   const allowedChapters = CATEGORY_CHAPTER_MAP[v.category] || new Set<number>()
-  const filtered = votes.filter(
-    (v) => allowedChapters.size === 0 || allowedChapters.has(v.chapterNumber)
-  )
-
-  if (filtered.length === 0) return null
-
-  // Pick best
-  filtered.sort((a, b) => b.score - a.score)
-
-  const best = filtered[0]
+  const best = selectBestChapterVote(votes, allowedChapters)
+  if (!best) return null
   const allReasons = Array.from(
     new Set(best.reasons.flatMap((r) => r.split('; ').map((s) => s.trim())))
   )

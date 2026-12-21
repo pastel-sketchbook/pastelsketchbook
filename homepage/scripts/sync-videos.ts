@@ -18,7 +18,7 @@
 
 import { readFileSync, writeFileSync } from 'fs'
 import { resolve } from 'path'
-import { allVideoIds, videoCategories } from '../src/config/videos'
+import { allVideoIds, videoCategories, type VideoCatalogFile } from '../src/config/videos'
 import {
   buildPublicVideoMetadata,
   CATEGORY_ORDER,
@@ -246,11 +246,6 @@ function readExistingMetadataCount(outputPath: string): number {
   }
 }
 
-function formatIdArray(ids: readonly string[]): string {
-  if (ids.length === 0) return '[]'
-  return `[\n    ${ids.map((id) => `'${id}'`).join(',\n    ')},\n  ]`
-}
-
 async function syncVideos() {
   loadEnv()
   const apiKey = process.env.VITE_YOUTUBE_API_KEY
@@ -330,19 +325,12 @@ async function syncVideos() {
 
   console.log('📡 Fetching playlists & channel uploads...\n')
 
-  // Read current committed config so existing categories are always preserved
-  const configPath = resolve('src/config/videos.ts')
-  const currentConfig = readFileSync(configPath, 'utf-8')
-
+  // Read current committed catalog JSON so existing categories are always preserved
+  const catalogPath = resolve('src/config/video-catalog.json')
+  const currentCatalog = JSON.parse(readFileSync(catalogPath, 'utf-8')) as VideoCatalogFile
   const currentByCategory: Partial<Record<CategoryName, string[]>> = {}
   for (const cat of CATEGORY_ORDER) {
-    const regex = new RegExp(`${cat}:\\s*\\[([^\\]]*)\\]`, 's')
-    const match = currentConfig.match(regex)
-    if (match) {
-      currentByCategory[cat] = (match[1].match(/'[^']+'/g) ?? []).map((s) => s.slice(1, -1))
-    } else {
-      currentByCategory[cat] = []
-    }
+    currentByCategory[cat] = [...(currentCatalog.categories[cat] ?? [])]
   }
 
   // Fetch remaining live playlists (removed playlists are skipped; committed IDs preserved)
@@ -453,12 +441,7 @@ async function syncVideos() {
   }
 
   // Preserve manual HIDDEN entries (staged full videos not yet released), plus private + Shorts
-  const manualHiddenRegex = /HIDDEN_VIDEO_IDS[^[]*\[([^\]]*)\]/s
-  const manualMatch = currentConfig.match(manualHiddenRegex)
-  // Extract only quoted string literals (real video IDs) from the HIDDEN block.
-  const existingHiddenIds = manualMatch
-    ? (manualMatch[1].match(/'[^']+'/g) ?? []).map((s) => s.slice(1, -1))
-    : []
+  const existingHiddenIds = [...(currentCatalog.hiddenVideoIds ?? [])]
   const allHiddenIds = [...new Set([...hiddenIds, ...shortIds, ...existingHiddenIds])]
 
   // Assemble public metadata deterministically in category order, excluding Shorts & non-public
@@ -480,7 +463,7 @@ async function syncVideos() {
     return
   }
 
-  // Update config if there are new videos, playlist moves, or hidden IDs changed
+  // Update catalog JSON if there are new videos, playlist moves, or hidden IDs changed
   const prevHiddenSorted = [...existingHiddenIds].sort().join(',')
   const nextHiddenSorted = [...allHiddenIds].sort().join(',')
   const configNeedsUpdate =
@@ -494,79 +477,24 @@ async function syncVideos() {
     ]
       .filter(Boolean)
       .join(', ')
-    console.log(`\n📝 Updating video config (${reason || 'hidden set changed'})...`)
+    console.log(`\n📝 Updating video catalog (${reason || 'hidden set changed'})...`)
 
-    const newConfig = `/**
- * Centralized video configuration
- * Single source of truth for all video IDs across the app
- */
+    const nextCatalog: VideoCatalogFile = {
+      categories: {
+        korea: playlistData.korea,
+        finance: playlistData.finance,
+        kubernetes: playlistData.kubernetes,
+        development: playlistData.development,
+        security: playlistData.security,
+        programming: playlistData.programming,
+      },
+      hiddenVideoIds: allHiddenIds,
+    }
 
-import { z } from 'zod'
-
-// Schema for validating video metadata responses
-export const VideoMetadataSchema = z.object({
-  id: z.string(),
-  title: z.string(),
-  views: z.number().nonnegative(),
-  date: z.string().datetime(),
-  tags: z.array(z.string()).optional(),
-  /** Duration in seconds from YouTube contentDetails (authoritative Shorts signal). */
-  durationSec: z.number().nonnegative().optional(),
-  /** True when classified as a YouTube Short (duration < 2 min). */
-  isShort: z.boolean().optional(),
-})
-
-export const VideoMetadataResponseSchema = z.object({
-  videos: z.array(VideoMetadataSchema),
-  source: z.enum(['api', 'fallback', 'placeholder']).optional(),
-  timestamp: z.string().datetime().optional(),
-})
-
-export type VideoMetadata = z.infer<typeof VideoMetadataSchema>
-export type VideoMetadataResponse = z.infer<typeof VideoMetadataResponseSchema>
-
-export const VIDEO_CONFIG = {
-  korea: ${formatIdArray(playlistData.korea)},
-  finance: ${formatIdArray(playlistData.finance)},
-  kubernetes: ${formatIdArray(playlistData.kubernetes)},
-  development: ${formatIdArray(playlistData.development)},
-  security: ${formatIdArray(playlistData.security)},
-  programming: ${formatIdArray(playlistData.programming)},
-} as const
-
-/**
- * Videos to hide from the showcase regardless of YouTube privacy status.
- * Auto-synced by sync-videos.ts:
- *   - private/deleted videos
- *   - YouTube Shorts (duration < 2 min via contentDetails — title tags are NOT reliable)
- * Manual IDs may also be added for staged full videos not yet released to the wiki.
- */
-export const HIDDEN_VIDEO_IDS: ReadonlySet<string> = new Set([
-${allHiddenIds.map((id) => `  '${id}',`).join('\n')}
-])
-
-export const allVideoIds = [
-  ...VIDEO_CONFIG.korea,
-  ...VIDEO_CONFIG.finance,
-  ...VIDEO_CONFIG.kubernetes,
-  ...VIDEO_CONFIG.development,
-  ...VIDEO_CONFIG.security,
-  ...VIDEO_CONFIG.programming,
-].filter((id) => !HIDDEN_VIDEO_IDS.has(id))
-
-export const videoCategories: Record<string, keyof typeof VIDEO_CONFIG> = {}
-
-Object.entries(VIDEO_CONFIG).forEach(([category, ids]) => {
-  ids.forEach((id) => {
-    videoCategories[id] = category as keyof typeof VIDEO_CONFIG
-  })
-})
-`
-
-    writeFileSync(configPath, newConfig)
-    console.log('  ✓ Updated src/config/videos.ts')
+    writeFileSync(catalogPath, `${JSON.stringify(nextCatalog, null, 2)}\n`)
+    console.log('  ✓ Updated src/config/video-catalog.json')
   } else {
-    console.log('\n✓ Config is up to date (no new videos, no hidden changes)')
+    console.log('\n✓ Catalog is up to date (no new videos, no hidden changes)')
   }
 
   // Save public metadata (exclude Shorts — they live only in HIDDEN_VIDEO_IDS)
