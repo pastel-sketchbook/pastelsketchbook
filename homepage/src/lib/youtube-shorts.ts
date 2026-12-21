@@ -61,26 +61,25 @@ export const SHORTS_MAX_TRANSCRIPT_BYTES = 2_500
  * 2. transcriptBytes            — offline heuristic
  * 3. legacy title hashtags      — last resort
  */
-export function isYouTubeShort(input: ShortsDetectionInput): boolean {
-  const fromIso =
-    input.durationSec == null || !Number.isFinite(input.durationSec)
-      ? parseIso8601Duration(input.durationIso ?? undefined)
-      : null
-  const durationSec =
-    input.durationSec != null && Number.isFinite(input.durationSec) ? input.durationSec : fromIso
+function isFiniteNumber(value: number | null | undefined): value is number {
+  return typeof value === 'number' && Number.isFinite(value)
+}
 
-  if (durationSec != null && durationSec > 0) {
+export function isYouTubeShort(input: ShortsDetectionInput): boolean {
+  const fromIso = !isFiniteNumber(input.durationSec)
+    ? parseIso8601Duration(input.durationIso ?? undefined)
+    : null
+  const durationSec = isFiniteNumber(input.durationSec) ? input.durationSec : fromIso
+
+  if (isFiniteNumber(durationSec) && durationSec > 0) {
     // Strictly under 2 minutes (durationSec < 120)
     return durationSec < SHORTS_MAX_DURATION_SEC
   }
 
-  if (
-    input.transcriptBytes != null &&
-    Number.isFinite(input.transcriptBytes) &&
-    input.transcriptBytes > 0 &&
-    input.transcriptBytes < SHORTS_MAX_TRANSCRIPT_BYTES
-  ) {
-    return true
+  if (isFiniteNumber(input.transcriptBytes) && input.transcriptBytes > 0) {
+    if (input.transcriptBytes < SHORTS_MAX_TRANSCRIPT_BYTES) {
+      return true
+    }
   }
 
   if (input.title && LEGACY_SHORTS_TITLE_TAGS.test(input.title)) {

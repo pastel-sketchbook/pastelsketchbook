@@ -25,7 +25,6 @@ function GraphPage() {
     data: wiki,
     isLoading,
     isError,
-    error,
     refetch,
   } = useQuery({
     queryKey: ['wikiBundle'],

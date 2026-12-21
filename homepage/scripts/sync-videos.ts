@@ -217,7 +217,7 @@ async function fetchVideoMetadata(videoIds: string[], apiKey: string): Promise<F
           views: Number(item.statistics.viewCount) || 0,
           date: item.snippet.publishedAt || new Date().toISOString(),
           tags,
-          ...(durationSec != null ? { durationSec } : {}),
+          ...(durationSec !== undefined ? { durationSec } : {}),
           isShort: short,
         })
       }

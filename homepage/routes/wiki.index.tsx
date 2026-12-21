@@ -34,7 +34,6 @@ function Wiki() {
     data: wiki,
     isLoading,
     isError,
-    error,
     refetch,
   } = useQuery({
     queryKey: ['wikiBundle'],

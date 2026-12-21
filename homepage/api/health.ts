@@ -1,6 +1,5 @@
 import type { VercelRequest, VercelResponse } from '@vercel/node'
 import { logger } from '../src/lib/logger'
-import { VideoMetadataResponseSchema } from '../src/config/videos'
 
 interface HealthStatus {
   status: 'healthy' | 'degraded' | 'unhealthy'

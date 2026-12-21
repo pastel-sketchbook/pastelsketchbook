@@ -1,4 +1,4 @@
-import { render, screen, fireEvent } from '@testing-library/react'
+import { render, screen } from '@testing-library/react'
 import { describe, it, expect, mock, beforeEach, afterEach } from 'bun:test'
 import { PodcastPlayer } from '../src/components/PodcastPlayer'
 

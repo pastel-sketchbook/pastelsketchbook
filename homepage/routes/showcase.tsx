@@ -11,9 +11,7 @@ import { allVideoIds, videoCategories, HIDDEN_VIDEO_IDS } from '../src/config/vi
 import { fetchWikiBundle } from '../src/utils/wiki'
 import { fetchBooks, buildBookVideoLookup } from '../src/utils/books'
 import type { BookRef } from '../src/utils/books'
-import { logger, MetricsLogger } from '../src/lib/logger'
-
-const metricsLogger = MetricsLogger.getInstance()
+import { logger } from '../src/lib/logger'
 
 export const Route = createFileRoute('/showcase')({
   component: ShowcaseWithErrorBoundary,

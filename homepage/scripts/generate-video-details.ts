@@ -15,27 +15,24 @@
  *   bun scripts/generate-video-details.ts --force      # regenerate existing
  */
 
+import { execSync } from 'child_process'
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'fs'
 import { resolve } from 'path'
-import { execSync } from 'child_process'
-import { HIDDEN_VIDEO_IDS, VIDEO_CONFIG } from '../src/config/videos'
-import { isYouTubeShort } from '../src/lib/youtube-shorts'
-
-interface VideoMetadata {
-  id: string
-  title: string
-  views: number
-  date: string
-  tags?: string[]
-  durationSec?: number
-  isShort?: boolean
-}
-
-interface MetadataFile {
-  videos: VideoMetadata[]
-  generatedAt: string
-  count: number
-}
+import {
+  appendWikiLog,
+  fetchTranscriptWithRetry,
+  fmtDate,
+  fmtViews,
+  isoDate,
+  METADATA_PATH,
+  parseWikiCliArgs,
+  resolveCategory,
+  type ScriptMetadataFile,
+  type ScriptVideoMetadata,
+  selectWikiVideos,
+  sleep,
+  WIKI_ROOT,
+} from './lib/wiki-script-utils'
 
 interface FailedDetailEntry {
   id: string
@@ -44,47 +41,13 @@ interface FailedDetailEntry {
   reason: string
 }
 
-const WIKI_ROOT = resolve('..', 'wiki')
 const WIKI_DETAILS = resolve(WIKI_ROOT, 'videos', 'details')
 const RAW_TRANSCRIPTS_DIR = resolve(WIKI_ROOT, 'raw', 'transcripts')
 const FAILED_REPORT_PATH = resolve(WIKI_DETAILS, '_failed.json')
-const METADATA_PATH = resolve('public', 'videos-metadata.json')
 
 const MAX_TRANSCRIPT_CHARS = 30_000
 
-const TRANSCRIPT_RETRIES = 3
-const TRANSCRIPT_RETRY_DELAY = 2000
-
 // -- Helpers --
-
-function isoDate(iso: string): string {
-  return iso.split('T')[0]
-}
-
-function fmtDate(iso: string): string {
-  return new Date(iso).toLocaleDateString('en-US', {
-    year: 'numeric',
-    month: 'short',
-    day: 'numeric',
-  })
-}
-
-function fmtViews(n: number): string {
-  if (n >= 1_000_000) return `${(n / 1_000_000).toFixed(1)}M`
-  if (n >= 1_000) return `${(n / 1_000).toFixed(1)}K`
-  return n.toString()
-}
-
-function resolveCategory(videoId: string): string {
-  for (const [category, ids] of Object.entries(VIDEO_CONFIG)) {
-    if ((ids as readonly string[]).includes(videoId)) return category
-  }
-  return 'uncategorized'
-}
-
-function sleep(ms: number): Promise<void> {
-  return new Promise((r) => setTimeout(r, ms))
-}
 
 function writeFailedReport(
   failed: FailedDetailEntry[],
@@ -142,69 +105,17 @@ function hasFullDetailContent(detailPath: string): boolean {
   )
 }
 
-function parseArgs(): {
-  top: number
-  all: boolean
-  category?: string
-  id?: string
-  force: boolean
-} {
-  const args = process.argv.slice(2)
-  const result = { top: 10, all: false, force: false } as ReturnType<typeof parseArgs>
-
-  for (let i = 0; i < args.length; i++) {
-    if (args[i] === '--top' && args[i + 1]) {
-      result.top = Number.parseInt(args[i + 1], 10)
-      i++
-    } else if (args[i] === '--all') {
-      result.all = true
-    } else if (args[i] === '--category' && args[i + 1]) {
-      result.category = args[i + 1]
-      i++
-    } else if (args[i] === '--id' && args[i + 1]) {
-      result.id = args[i + 1]
-      i++
-    } else if (args[i] === '--force') {
-      result.force = true
-    }
-  }
-
-  return result
-}
-
 // -- Transcript --
 
-const YT_TRANSCRIPT_BIN = resolve('..', 'tools', 'yt-transcript', 'zig-out', 'bin', 'yt-transcript')
-
 async function getTranscript(videoId: string): Promise<string | null> {
-  for (let attempt = 1; attempt <= TRANSCRIPT_RETRIES; attempt++) {
-    try {
-      const result = execSync(
-        `${YT_TRANSCRIPT_BIN} ${videoId} --max-chars ${MAX_TRANSCRIPT_CHARS}`,
-        { encoding: 'utf-8', timeout: 30_000, stdio: ['pipe', 'pipe', 'pipe'] }
-      )
-      return result.trim()
-    } catch (err) {
-      const msg = err instanceof Error ? err.message : String(err)
-      if (attempt < TRANSCRIPT_RETRIES) {
-        console.warn(
-          `    [warn] Transcript attempt ${attempt}/${TRANSCRIPT_RETRIES} failed: ${msg}`
-        )
-        await sleep(TRANSCRIPT_RETRY_DELAY * attempt)
-      } else {
-        console.warn(
-          `    [warn] Transcript unavailable after ${TRANSCRIPT_RETRIES} attempts: ${msg}`
-        )
-      }
-    }
-  }
-  return null
+  const { transcript } = await fetchTranscriptWithRetry(videoId, MAX_TRANSCRIPT_CHARS)
+  return transcript
 }
 
 // -- Page Generation --
 
 function generateDetailPage(
-  video: VideoMetadata,
+  video: ScriptVideoMetadata,
   category: string,
   transcriptAvailable: boolean,
   transcript: string | null
@@ -272,15 +183,11 @@ function generateDetailPage(
 // -- Log --
 
 function appendLog(count: number, label: string) {
-  const logPath = resolve(WIKI_ROOT, 'log.md')
   const date = isoDate(new Date().toISOString())
-  const entry = `## [${date}] ingest | Video Details\n\nGenerated ${count} video detail pages (${label}).\n`
-
-  if (existsSync(logPath)) {
-    const existing = readFileSync(logPath, 'utf-8')
-    if (existing.includes(`## [${date}] ingest | Video Details`)) return
-    writeFileSync(logPath, `${existing}\n${entry}`)
-  }
+  appendWikiLog(
+    `## [${date}] ingest | Video Details`,
+    `Generated ${count} video detail pages (${label}).`
+  )
 }
 
 // -- Main --
@@ -291,45 +198,9 @@ async function main() {
     process.exit(1)
   }
 
-  const metadata: MetadataFile = JSON.parse(readFileSync(METADATA_PATH, 'utf-8'))
-  const args = parseArgs()
-
-  /** Shorts + HIDDEN — never generate detail pages (duration is authoritative; tags are not). */
-  const isExcluded = (v: VideoMetadata): boolean => {
-    if (HIDDEN_VIDEO_IDS.has(v.id)) return true
-    if (v.isShort === true) return true
-    return isYouTubeShort({
-      durationSec: v.durationSec,
-      title: v.title,
-    })
-  }
-
-  // Select videos to process
-  let selected: VideoMetadata[]
-  let runLabel: string
-  let excludedShorts = 0
-
-  if (args.id) {
-    const pool = metadata.videos.filter((v) => v.id === args.id)
-    selected = pool.filter((v) => !isExcluded(v))
-    excludedShorts = pool.length - selected.length
-    runLabel = `single: ${args.id}`
-  } else if (args.category) {
-    const catIds = new Set<string>(VIDEO_CONFIG[args.category as keyof typeof VIDEO_CONFIG] || [])
-    const pool = metadata.videos.filter((v) => catIds.has(v.id))
-    selected = pool.filter((v) => !isExcluded(v)).sort((a, b) => b.views - a.views)
-    excludedShorts = pool.length - selected.length
-    runLabel = `category: ${args.category}`
-  } else if (args.all) {
-    selected = metadata.videos.filter((v) => !isExcluded(v)).sort((a, b) => b.views - a.views)
-    excludedShorts = metadata.videos.length - selected.length
-    runLabel = 'all videos (excl. shorts/hidden)'
-  } else {
-    const pool = metadata.videos.filter((v) => !isExcluded(v)).sort((a, b) => b.views - a.views)
-    excludedShorts = metadata.videos.length - pool.length
-    selected = pool.slice(0, args.top)
-    runLabel = `top ${args.top} by views (excl. shorts/hidden)`
-  }
+  const metadata: ScriptMetadataFile = JSON.parse(readFileSync(METADATA_PATH, 'utf-8'))
+  const args = parseWikiCliArgs(MAX_TRANSCRIPT_CHARS)
+  const { selected, runLabel, excludedShorts } = selectWikiVideos(metadata.videos, args)
 
   if (excludedShorts > 0) {
     console.log(

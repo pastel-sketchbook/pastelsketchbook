@@ -19,6 +19,7 @@
 import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'fs'
 import { resolve } from 'path'
 import { VIDEO_CONFIG } from '../src/config/videos'
+import { appendWikiLog, fmtDate, fmtViews, isoDate } from './lib/wiki-script-utils'
 
 interface VideoMetadata {
   id: string
@@ -196,24 +197,6 @@ function buildLookup(videos: VideoMetadata[]): Map<string, VideoMetadata> {
   const m = new Map<string, VideoMetadata>()
   for (const v of videos) m.set(v.id, v)
   return m
-}
-
-function isoDate(iso: string): string {
-  return iso.split('T')[0]
-}
-
-function fmtDate(iso: string): string {
-  return new Date(iso).toLocaleDateString('en-US', {
-    year: 'numeric',
-    month: 'short',
-    day: 'numeric',
-  })
-}
-
-function fmtViews(n: number): string {
-  if (n >= 1_000_000) return `${(n / 1_000_000).toFixed(1)}M`
-  if (n >= 1_000) return `${(n / 1_000).toFixed(1)}K`
-  return n.toString()
 }
 
 function label(s: string): string {
@@ -580,27 +563,15 @@ function appendLog(
   totalVideos: number,
   categoryCounts: Record<string, number>
 ): void {
-  const logPath = resolve(WIKI_ROOT, 'log.md')
   const date = isoDate(generatedAt)
   const breakdown = Object.entries(categoryCounts)
     .map(([cat, count]) => `${cat}=${count}`)
     .join(', ')
 
-  const entry = `## [${date}] ingest | Video Metadata Sync\n\nSynced ${totalVideos} videos across ${Object.keys(categoryCounts).length} categories (${breakdown}).\n`
-
-  if (existsSync(logPath)) {
-    const existing = readFileSync(logPath, 'utf-8')
-    // Avoid duplicate entries for the same date+operation
-    if (existing.includes(`## [${date}] ingest | Video Metadata Sync`)) {
-      return
-    }
-    writeFileSync(logPath, `${existing}\n${entry}`)
-  } else {
-    writeFileSync(
-      logPath,
-      `---\ntype: log\n---\n\n# Wiki Log\n\nAppend-only chronological record of wiki operations.\n\n${entry}`
-    )
-  }
+  appendWikiLog(
+    `## [${date}] ingest | Video Metadata Sync`,
+    `Synced ${totalVideos} videos across ${Object.keys(categoryCounts).length} categories (${breakdown}).`
+  )
 }
 
 function buildIdToCategory(): Map<string, string> {

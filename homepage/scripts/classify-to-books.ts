@@ -6,6 +6,7 @@
 import { readFileSync, writeFileSync } from 'node:fs'
 import { resolve, dirname } from 'node:path'
 import { fileURLToPath } from 'node:url'
+import { fmtViews } from '../src/utils/wiki'
 
 const __dirname = dirname(fileURLToPath(import.meta.url))
 const ROOT = resolve(__dirname, '..')
@@ -1036,9 +1037,3 @@ const output = {
 const outPath = resolve(ROOT, 'public', 'book-classification.json')
 writeFileSync(outPath, JSON.stringify(output, null, 2))
 console.log(`\n\nDetailed JSON written to public/book-classification.json`)
-
-function fmtViews(n: number): string {
-  if (n >= 1_000_000) return `${(n / 1_000_000).toFixed(1)}M`
-  if (n >= 1_000) return `${(n / 1_000).toFixed(1)}K`
-  return n.toString()
-}

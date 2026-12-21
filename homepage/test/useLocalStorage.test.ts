@@ -185,6 +185,7 @@ describe('useLocalStorage hook', () => {
 
   it('should sync across multiple hook instances with same key', () => {
     const { result: result1 } = renderHook(() => useLocalStorage('shared', 'initial'))
+    expect(result1.current[0]).toBe('initial')
 
     localStorage.setItem('shared', JSON.stringify('external update'))
 

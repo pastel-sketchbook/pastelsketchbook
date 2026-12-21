@@ -5,9 +5,8 @@ import { motion, AnimatePresence } from 'framer-motion'
 import { ChunkErrorBoundary } from '../src/components/ui/ChunkErrorBoundary'
 import { VideoModal } from '../src/components/VideoModal'
 import { fetchWikiBundle, fmtViews, catLabel } from '../src/utils/wiki'
-import { fetchBooks, buildBookVideoLookup } from '../src/utils/books'
+import { fetchBooks } from '../src/utils/books'
 import type { WikiVideo } from '../src/types/wiki'
-import type { BookChapter, Book, BooksData, BookRef } from '../src/utils/books'
 
 // -- Route --
 

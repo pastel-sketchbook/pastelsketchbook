@@ -164,7 +164,9 @@ function LearningPlanPage() {
       else next.add(id)
       try {
         localStorage.setItem('ps-learning-completed', JSON.stringify([...next]))
-      } catch {}
+      } catch (err) {
+        console.warn('Failed to persist learning plan progress:', err)
+      }
       return next
     })
   }

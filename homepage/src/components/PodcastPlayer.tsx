@@ -90,16 +90,6 @@ export function PodcastPlayer({
     }
   }, [activeIndex])
 
-  const togglePlay = () => {
-    if (audioRef.current) {
-      if (isPlaying) {
-        audioRef.current.pause()
-      } else {
-        audioRef.current.play()
-      }
-    }
-  }
-
   const seekTo = (time: number) => {
     if (audioRef.current) {
       audioRef.current.currentTime = time

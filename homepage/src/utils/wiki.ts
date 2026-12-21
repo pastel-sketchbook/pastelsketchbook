@@ -32,6 +32,10 @@ export function fmtDate(iso: string): string {
   })
 }
 
+export function isoDate(iso: string): string {
+  return iso.split('T')[0]
+}
+
 export function catLabel(name: string): string {
   return CATEGORY_LABELS[name] || name.charAt(0).toUpperCase() + name.slice(1)
 }

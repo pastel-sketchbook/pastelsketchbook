@@ -123,10 +123,7 @@ describe('API Routes: /api/videos/metadata', () => {
     })
 
     it('should return 400 for too many video IDs (>50)', async () => {
-      const tooManyIds = Array(51)
-        .fill(null)
-        .map((_, i) => `dQw4w9WgXcQ`)
-        .join(',')
+      const tooManyIds = Array(51).fill('dQw4w9WgXcQ').join(',')
 
       const req = createMockRequest({
         query: { ids: tooManyIds },

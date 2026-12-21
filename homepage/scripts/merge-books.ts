@@ -126,13 +126,6 @@ console.log()
 
 // Per-book breakdown
 for (const book of books.books) {
-  const bookAdded = additions.filter((a) => {
-    const chapters = bookLookup.get(book.id)
-    return chapters?.has(
-      classification.classified.find((c: { videoId: string }) => c.videoId === a.videoId)
-        ?.chapterNumber ?? 0
-    )
-  })
   const chBreakdown = book.chapters
     .map((ch: BookChapter) => {
       const chAdditions = additions.filter((a) => {

@@ -4,7 +4,7 @@ import type { VercelRequest, VercelResponse } from '@vercel/node'
  * Simple structured logging for API monitoring
  * Used in serverless environment without importing client logger
  */
-function logApiCall(message: string, metadata?: Record<string, any>) {
+function logApiCall(message: string, metadata?: Record<string, unknown>) {
   const logEntry = {
     timestamp: new Date().toISOString(),
     level: 'info',
@@ -14,7 +14,7 @@ function logApiCall(message: string, metadata?: Record<string, any>) {
   console.log(JSON.stringify(logEntry))
 }
 
-function logApiError(message: string, error?: Error | string, metadata?: Record<string, any>) {
+function logApiError(message: string, error?: Error | string, metadata?: Record<string, unknown>) {
   const logEntry = {
     timestamp: new Date().toISOString(),
     level: 'error',
@@ -96,12 +96,6 @@ interface YouTubeApiItem {
   status?: {
     privacyStatus: string
   }
-}
-
-interface ApiResponse {
-  videos: YouTubeVideo[]
-  cached?: boolean
-  timestamp: string
 }
 
 /**

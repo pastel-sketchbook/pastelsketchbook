@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react'
+import { useCallback, useEffect, useState } from 'react'
 import { useNavigate } from '@tanstack/react-router'
 import { motion, AnimatePresence } from 'framer-motion'
 import { VIDEO_MODAL_CONFIG } from '../config/modal'
@@ -39,13 +39,13 @@ export function VideoModal({ videoId, onClose }: VideoModalProps) {
   const backgroundOpacity =
     MIN_OPACITY + ((scale - MIN_SCALE) / (MAX_SCALE - MIN_SCALE)) * (MAX_OPACITY - MIN_OPACITY)
 
-  const handleZoomIn = () => {
+  const handleZoomIn = useCallback(() => {
     setScale((prev) => Math.min(prev + SCALE_STEP, MAX_SCALE))
-  }
+  }, [SCALE_STEP, MAX_SCALE])
 
-  const handleZoomOut = () => {
+  const handleZoomOut = useCallback(() => {
     setScale((prev) => Math.max(prev - SCALE_STEP, MIN_SCALE))
-  }
+  }, [SCALE_STEP, MIN_SCALE])
 
   useEffect(() => {
     const handleKeydown = (e: KeyboardEvent) => {
@@ -65,7 +65,7 @@ export function VideoModal({ videoId, onClose }: VideoModalProps) {
     }
     window.addEventListener('keydown', handleKeydown)
     return () => window.removeEventListener('keydown', handleKeydown)
-  }, [onClose])
+  }, [handleZoomIn, handleZoomOut, onClose])
 
   return (
     <AnimatePresence>

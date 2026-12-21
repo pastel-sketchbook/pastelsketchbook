@@ -1,5 +1,5 @@
 import { createRootRoute, Outlet, Link, useLocation } from '@tanstack/react-router'
-import { useState, useEffect, Suspense } from 'react'
+import { useState, Suspense } from 'react'
 import { motion } from 'framer-motion'
 import { ScrollToTop } from '../src/components/ui/ScrollToTop'
 import { isLocalAppHost } from '../src/lib/is-local-host'

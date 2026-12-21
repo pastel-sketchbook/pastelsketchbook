@@ -11,14 +11,14 @@ export interface LogEntry {
   timestamp: string
   level: LogLevel
   message: string
-  metadata?: Record<string, any>
+  metadata?: Record<string, unknown>
   stack?: string
 }
 
 class Logger {
   private isDevelopment = typeof process !== 'undefined' && process.env.NODE_ENV === 'development'
 
-  private format(level: LogLevel, message: string, metadata?: Record<string, any>): LogEntry {
+  private format(level: LogLevel, message: string, metadata?: Record<string, unknown>): LogEntry {
     return {
       timestamp: new Date().toISOString(),
       level,
@@ -52,22 +52,22 @@ class Logger {
     return colors[level]
   }
 
-  debug(message: string, metadata?: Record<string, any>) {
+  debug(message: string, metadata?: Record<string, unknown>) {
     const entry = this.format('debug', message, metadata)
     this.output(entry)
   }
 
-  info(message: string, metadata?: Record<string, any>) {
+  info(message: string, metadata?: Record<string, unknown>) {
     const entry = this.format('info', message, metadata)
     this.output(entry)
   }
 
-  warn(message: string, metadata?: Record<string, any>) {
+  warn(message: string, metadata?: Record<string, unknown>) {
     const entry = this.format('warn', message, metadata)
     this.output(entry)
   }
 
-  error(message: string, error?: Error | string, metadata?: Record<string, any>) {
+  error(message: string, error?: Error | string, metadata?: Record<string, unknown>) {
     const errorType = this.detectErrorType(error)
     const entry = this.format('error', message, {
       ...metadata,

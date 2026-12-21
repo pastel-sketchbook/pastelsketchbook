@@ -1,6 +1,7 @@
 import { existsSync, readFileSync, writeFileSync } from 'fs'
 import { resolve } from 'path'
 import { VIDEO_CONFIG } from '../src/config/videos'
+import { appendWikiLog, fmtDate, fmtViews, isoDate } from './lib/wiki-script-utils'
 
 interface VideoMetadata {
   id: string
@@ -24,24 +25,6 @@ const LATEST_PATH = resolve(WIKI_ROOT, 'channel-analysis.md')
 
 function padMonth(month: number): string {
   return String(month).padStart(2, '0')
-}
-
-function isoDate(iso: string): string {
-  return iso.split('T')[0]
-}
-
-function fmtDate(iso: string): string {
-  return new Date(iso).toLocaleDateString('en-US', {
-    year: 'numeric',
-    month: 'short',
-    day: 'numeric',
-  })
-}
-
-function fmtViews(n: number): string {
-  if (n >= 1_000_000) return `${(n / 1_000_000).toFixed(1)}M`
-  if (n >= 1_000) return `${(n / 1_000).toFixed(1)}K`
-  return n.toString()
 }
 
 function loadMetadata(): MetadataFile {
@@ -78,17 +61,11 @@ function isRunMonth(now: Date): boolean {
 
 function appendLog(dateIso: string, period: string, count: number): void {
   const heading = `## [${dateIso}] enrich | Semiannual Channel Analysis (${period})`
-  const body = `${heading}\n\nGenerated channel analysis for ${period} from \`videos-metadata.json\` and category pages. Wrote \`wiki/channel-analysis-${period}.md\` and refreshed \`wiki/channel-analysis.md\` (${count} videos).\n`
-
-  if (!existsSync(LOG_PATH)) {
-    const seed = `---\ntype: log\n---\n\n# Wiki Log\n\nAppend-only chronological record of wiki operations.\n\n`
-    writeFileSync(LOG_PATH, `${seed}${body}`)
-    return
-  }
-
-  const existing = readFileSync(LOG_PATH, 'utf-8')
-  if (existing.includes(heading)) return
-  writeFileSync(LOG_PATH, `${existing}\n${body}`)
+  appendWikiLog(
+    heading,
+    `Generated channel analysis for ${period} from \`videos-metadata.json\` and category pages. Wrote \`wiki/channel-analysis-${period}.md\` and refreshed \`wiki/channel-analysis.md\` (${count} videos).`,
+    LOG_PATH
+  )
 }
 
 function buildMarkdown(

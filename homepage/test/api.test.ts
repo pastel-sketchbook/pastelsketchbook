@@ -162,10 +162,10 @@ describe('YouTube Metadata API', () => {
 
   describe('Input Validation', () => {
     it('should validate that ids parameter exists', () => {
-      let ids: string | undefined
-      const isValid = Boolean(ids && typeof ids === 'string' && ids.trim().length > 0)
+      const validate = (ids: string | undefined) =>
+        Boolean(ids && typeof ids === 'string' && ids.trim().length > 0)
 
-      expect(isValid).toBe(false)
+      expect(validate(undefined)).toBe(false)
     })
 
     it('should validate ids is string', () => {
@@ -207,10 +207,10 @@ describe('YouTube Metadata API', () => {
     })
 
     it('should return 400 for missing ids parameter', () => {
-      let ids: string | undefined
-      const isValid = Boolean(ids && typeof ids === 'string' && ids.trim().length > 0)
+      const validate = (ids: string | undefined) =>
+        Boolean(ids && typeof ids === 'string' && ids.trim().length > 0)
 
-      expect(isValid).toBe(false)
+      expect(validate(undefined)).toBe(false)
     })
 
     it('should return 500 if API key not configured', () => {

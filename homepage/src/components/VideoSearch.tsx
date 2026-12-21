@@ -1,5 +1,3 @@
-import { motion } from 'framer-motion'
-
 interface VideoSearchProps {
   searchQuery: string
   setSearchQuery: (query: string) => void

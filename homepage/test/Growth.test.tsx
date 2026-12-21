@@ -1,10 +1,13 @@
+import type { ReactNode } from 'react'
 import { describe, it, expect, mock } from 'bun:test'
 import { render, screen } from '@testing-library/react'
 import { Growth } from '../src/components/Growth'
 
 // Mock lazy import for Recharts
 mock.module('recharts', () => ({
-  AreaChart: ({ children, data }: any) => <div data-testid="area-chart">{children}</div>,
+  AreaChart: ({ children }: { children?: ReactNode }) => (
+    <div data-testid="area-chart">{children}</div>
+  ),
   CartesianGrid: () => <div />,
   XAxis: () => <div />,
   YAxis: () => <div />,
