@@ -1,20 +1,32 @@
 /**
- * Sync videos from YouTube playlists and update all metadata
+ * Sync videos from YouTube playlists + channel uploads and update all metadata
  *
  * This script:
- * 1. Fetches all videos from configured playlists
- * 2. Updates src/config/videos.ts with any new video IDs
- * 3. Generates fresh metadata and saves to public/videos-metadata.json
+ * 1. Fetches videos from configured live playlists
+ * 2. Preserves all existing committed video IDs in src/config/videos.ts (never disrupting
+ *    categories for videos from removed playlists such as "Development" and "Viaje a Corea")
+ * 3. Discovers any channel uploads missing from playlists via the channel's uploads playlist,
+ *    routing Spanish videos to `korea` ("Viaje a Corea") and all others to `development`
+ * 4. Updates src/config/videos.ts when new videos or hidden IDs change
+ * 5. Generates fresh metadata and saves to public/videos-metadata.json
  *
  * Usage: bun scripts/sync-videos.ts
  *
  * Environment Variables:
- * - VITE_YOUTUBE_API_KEY: YouTube Data API key (required)
+ * - VITE_YOUTUBE_API_KEY: YouTube Data API key (required for online sync)
  */
 
 import { readFileSync, writeFileSync } from 'fs'
 import { resolve } from 'path'
 import { allVideoIds, videoCategories } from '../src/config/videos'
+import {
+  buildPublicVideoMetadata,
+  CATEGORY_ORDER,
+  type CategoryName,
+  type FallbackClassificationInput,
+  mergeCategoryPlaylists,
+  type UploadCandidate,
+} from '../src/lib/playlist-fallback'
 import { isYouTubeShort, parseIso8601Duration } from '../src/lib/youtube-shorts'
 
 // Load env variables from .env.local
@@ -37,13 +49,15 @@ function loadEnv() {
 }
 
 interface PlaylistConfig {
-  id: string
-  name: string
+  /** YouTube playlist ID, or null when the playlist has been removed on YouTube. */
+  id: string | null
+  name: CategoryName
 }
 
 interface PlaylistVideo {
   id: string
   title: string
+  description?: string
 }
 
 interface VideoMetadata {
@@ -58,11 +72,21 @@ interface VideoMetadata {
   isShort?: boolean
 }
 
+/**
+ * Uploads playlist for @ChrisH-v4e (channel UCJvNRhBQIzYO5bOUQvvev3A).
+ * Used to discover videos that are not in any remaining playlist.
+ */
+const CHANNEL_UPLOADS_PLAYLIST_ID = 'UUJvNRhBQIzYO5bOUQvvev3A'
+
 const PLAYLISTS: PlaylistConfig[] = [
-  { id: 'PLOZ1_i7WA_ED7Bdhz48-YqxpeZ4qszwvK', name: 'korea' },
+  // Removed on YouTube (Dec 2026); existing IDs preserved from src/config/videos.ts
+  // and uncategorized Spanish channel uploads fall back here ("Viaje a Corea").
+  { id: null, name: 'korea' },
   { id: 'PLOZ1_i7WA_ECACxs7BkfGh_ZxTSwQ_s7y', name: 'finance' },
   { id: 'PLOZ1_i7WA_EAeKcYgHWr9MjHlK8JCDJKr', name: 'kubernetes' },
-  { id: 'PLOZ1_i7WA_EC7ePuZp2f1TPtjdyIdKwtc', name: 'development' },
+  // Removed on YouTube (Dec 2026); existing IDs preserved from src/config/videos.ts
+  // and uncategorized non-Spanish channel uploads fall back here ("Development").
+  { id: null, name: 'development' },
   { id: 'PLOZ1_i7WA_EC5yyJi_oSJ44bA2Ek7JcD0', name: 'security' },
   { id: 'PLOZ1_i7WA_EDVKibanO4XgyJJxa1ryWbE', name: 'programming' },
 ]
@@ -95,8 +119,9 @@ async function fetchPlaylistVideos(playlistId: string, apiKey: string): Promise<
       for (const item of items) {
         const videoId = item.snippet?.resourceId?.videoId
         const title = item.snippet?.title
+        const description = item.snippet?.description
         if (videoId && title) {
-          videos.push({ id: videoId, title })
+          videos.push({ id: videoId, title, description })
         }
       }
 
@@ -115,6 +140,8 @@ async function fetchPlaylistVideos(playlistId: string, apiKey: string): Promise<
 
 interface FetchResult {
   metadata: VideoMetadata[]
+  /** Extra snippet language/description signals used only for fallback category routing. */
+  classificationInfo: Map<string, FallbackClassificationInput>
   /** Private/deleted/missing IDs — always hidden. */
   hiddenIds: string[]
   /** YouTube Shorts detected via duration < 2 min — always hidden from wiki pipeline. */
@@ -122,17 +149,21 @@ interface FetchResult {
 }
 
 async function fetchVideoMetadata(videoIds: string[], apiKey: string): Promise<FetchResult> {
-  if (videoIds.length === 0) return { metadata: [], hiddenIds: [], shortIds: [] }
+  const uniqueIds = [...new Set(videoIds)]
+  if (uniqueIds.length === 0) {
+    return { metadata: [], classificationInfo: new Map(), hiddenIds: [], shortIds: [] }
+  }
 
   const allMetadata: VideoMetadata[] = []
+  const classificationInfo = new Map<string, FallbackClassificationInput>()
   const returnedIds = new Set<string>()
   const nonPublicIds: string[] = []
   const shortIds: string[] = []
   const BATCH_SIZE = 50 // YouTube API max is 50 per request
 
   try {
-    for (let i = 0; i < videoIds.length; i += BATCH_SIZE) {
-      const batch = videoIds.slice(i, i + BATCH_SIZE)
+    for (let i = 0; i < uniqueIds.length; i += BATCH_SIZE) {
+      const batch = uniqueIds.slice(i, i + BATCH_SIZE)
       const ids = batch.join(',')
       // contentDetails.duration is the authoritative Shorts signal (title tags are optional)
       const url = `https://www.googleapis.com/youtube/v3/videos?part=snippet,statistics,status,contentDetails&id=${ids}&key=${apiKey}`
@@ -153,6 +184,16 @@ async function fetchVideoMetadata(videoIds: string[], apiKey: string): Promise<F
         returnedIds.add(item.id)
         const privacy = item.status?.privacyStatus
 
+        const title = item.snippet?.title || ''
+        const tags = (item.snippet?.tags || []).map((tag: string) => tag.toLowerCase())
+        classificationInfo.set(item.id, {
+          title,
+          description: item.snippet?.description,
+          tags,
+          defaultAudioLanguage: item.snippet?.defaultAudioLanguage,
+          defaultLanguage: item.snippet?.defaultLanguage,
+        })
+
         if (privacy && privacy !== 'public') {
           nonPublicIds.push(item.id)
           console.log(`    ⊘ Skipping non-public video ${item.id} (${privacy})`)
@@ -161,7 +202,6 @@ async function fetchVideoMetadata(videoIds: string[], apiKey: string): Promise<F
 
         const durationIso = item.contentDetails?.duration as string | undefined
         const durationSec = parseIso8601Duration(durationIso) ?? undefined
-        const title = item.snippet.title || ''
         const short = isYouTubeShort({ durationSec, durationIso, title })
 
         if (short) {
@@ -176,7 +216,7 @@ async function fetchVideoMetadata(videoIds: string[], apiKey: string): Promise<F
           title,
           views: Number(item.statistics.viewCount) || 0,
           date: item.snippet.publishedAt || new Date().toISOString(),
-          tags: (item.snippet.tags || []).map((tag: string) => tag.toLowerCase()),
+          tags,
           ...(durationSec != null ? { durationSec } : {}),
           isShort: short,
         })
@@ -184,17 +224,31 @@ async function fetchVideoMetadata(videoIds: string[], apiKey: string): Promise<F
     }
 
     // Videos requested but not returned by YouTube are deleted/private
-    const missingIds = videoIds.filter((id) => !returnedIds.has(id))
+    const missingIds = uniqueIds.filter((id) => !returnedIds.has(id))
     if (missingIds.length > 0) {
       console.log(`    ⊘ ${missingIds.length} videos not returned by YouTube (deleted/private)`)
     }
 
     const hiddenIds = [...nonPublicIds, ...missingIds]
-    return { metadata: allMetadata, hiddenIds, shortIds }
+    return { metadata: allMetadata, classificationInfo, hiddenIds, shortIds }
   } catch (error) {
     console.error('Failed to fetch video metadata:', error instanceof Error ? error.message : error)
-    return { metadata: [], hiddenIds: [], shortIds: [] }
+    return { metadata: [], classificationInfo: new Map(), hiddenIds: [], shortIds: [] }
   }
+}
+
+function readExistingMetadataCount(outputPath: string): number {
+  try {
+    const parsed = JSON.parse(readFileSync(outputPath, 'utf-8')) as { videos?: unknown[] }
+    return Array.isArray(parsed.videos) ? parsed.videos.length : 0
+  } catch {
+    return 0
+  }
+}
+
+function formatIdArray(ids: readonly string[]): string {
+  if (ids.length === 0) return '[]'
+  return `[\n    ${ids.map((id) => `'${id}'`).join(',\n    ')},\n  ]`
 }
 
 async function syncVideos() {
@@ -211,7 +265,7 @@ async function syncVideos() {
     const outputPath = resolve('public/videos-metadata.json')
     const wikiRawDir = resolve('..', 'wiki', 'raw', 'transcripts')
 
-    let existing: { videos: VideoMetadata[] } | null = null
+    let existing: { videos: VideoMetadata[] }
     try {
       existing = JSON.parse(readFileSync(outputPath, 'utf-8')) as { videos: VideoMetadata[] }
     } catch {
@@ -274,77 +328,116 @@ async function syncVideos() {
     return
   }
 
-  console.log('📡 Fetching playlists...\n')
+  console.log('📡 Fetching playlists & channel uploads...\n')
 
-  const playlistData: Record<string, string[]> = {}
-  const newVideosFound: Record<string, string[]> = {}
-
-  // Read current config
+  // Read current committed config so existing categories are always preserved
   const configPath = resolve('src/config/videos.ts')
   const currentConfig = readFileSync(configPath, 'utf-8')
 
-  // Extract current video IDs
-  const currentIds: Record<string, Set<string>> = {}
-  for (const playlist of PLAYLISTS) {
-    const regex = new RegExp(`${playlist.name}:\\s*\\[([^\\]]+)\\]`, 's')
+  const currentByCategory: Partial<Record<CategoryName, string[]>> = {}
+  for (const cat of CATEGORY_ORDER) {
+    const regex = new RegExp(`${cat}:\\s*\\[([^\\]]*)\\]`, 's')
     const match = currentConfig.match(regex)
     if (match) {
-      const ids = match[1]
-        .split(',')
-        .map((id) => id.trim().replace(/['"]/g, ''))
-        .filter(Boolean)
-      currentIds[playlist.name] = new Set(ids)
+      currentByCategory[cat] = (match[1].match(/'[^']+'/g) ?? []).map((s) => s.slice(1, -1))
+    } else {
+      currentByCategory[cat] = []
     }
   }
 
-  // Fetch all playlists
+  // Fetch remaining live playlists (removed playlists are skipped; committed IDs preserved)
+  const fetchedByPlaylist: Partial<Record<CategoryName, string[]>> = {}
   for (const playlist of PLAYLISTS) {
+    if (!playlist.id) {
+      const existingCount = currentByCategory[playlist.name]?.length ?? 0
+      console.log(
+        `  Skipping removed ${playlist.name} playlist (preserving ${existingCount} existing videos; uncategorized uploads will fall back here)`
+      )
+      fetchedByPlaylist[playlist.name] = []
+      continue
+    }
+
     console.log(`  Fetching ${playlist.name} playlist...`)
     const videos = await fetchPlaylistVideos(playlist.id, apiKey)
-    const videoIds = videos.map((v) => v.id)
-    playlistData[playlist.name] = videoIds
+    fetchedByPlaylist[playlist.name] = videos.map((v) => v.id)
+    console.log(`    ✓ Found ${videos.length} videos`)
+  }
 
-    const current = currentIds[playlist.name] || new Set()
-    const newIds = videoIds.filter((id) => !current.has(id))
+  // Fetch channel uploads playlist so videos missing from any playlist are still discovered
+  console.log(`  Fetching channel uploads (${CHANNEL_UPLOADS_PLAYLIST_ID})...`)
+  const channelUploadItems = await fetchPlaylistVideos(CHANNEL_UPLOADS_PLAYLIST_ID, apiKey)
+  console.log(`    ✓ Found ${channelUploadItems.length} channel uploads`)
 
-    if (newIds.length > 0) {
-      newVideosFound[playlist.name] = newIds
-      console.log(`    ✓ Found ${videos.length} videos (${newIds.length} new)`)
-    } else {
-      console.log(`    ✓ Found ${videos.length} videos (no new)`)
+  // Gather all IDs to fetch metadata for (existing committed + live playlists + channel uploads)
+  const allCandidateIds = [
+    ...new Set([
+      ...CATEGORY_ORDER.flatMap((cat) => [
+        ...(fetchedByPlaylist[cat] ?? []),
+        ...(currentByCategory[cat] ?? []),
+      ]),
+      ...channelUploadItems.map((u) => u.id),
+    ]),
+  ]
+
+  // Fetch metadata for all videos before finalizing fallback routing & config write
+  console.log('\n🎥 Fetching video metadata (incl. contentDetails.duration for Shorts)...')
+  const {
+    metadata: videos,
+    classificationInfo,
+    hiddenIds,
+    shortIds,
+  } = await fetchVideoMetadata(allCandidateIds, apiKey)
+
+  if (videos.length === 0) {
+    console.warn('⚠️  No video metadata fetched — keeping existing config and metadata untouched')
+    return
+  }
+
+  // Enrich channel uploads with YouTube snippet language/tags/description for fallback routing
+  const enrichedUploads: UploadCandidate[] = channelUploadItems.map((item) => {
+    const info = classificationInfo.get(item.id)
+    return {
+      id: item.id,
+      title: info?.title ?? item.title,
+      description: info?.description ?? item.description,
+      tags: info?.tags,
+      defaultAudioLanguage: info?.defaultAudioLanguage,
+      defaultLanguage: info?.defaultLanguage,
+    }
+  })
+
+  const {
+    merged: playlistData,
+    newByCategory: newVideosFound,
+    movedByCategory,
+    preservedByCategory,
+    fallbackByCategory,
+  } = mergeCategoryPlaylists({
+    currentByCategory,
+    fetchedByPlaylist,
+    channelUploads: enrichedUploads,
+  })
+
+  for (const cat of CATEGORY_ORDER) {
+    const moved = movedByCategory[cat]
+    if (moved && moved.length > 0) {
+      console.log(`    ↪ Honored live ${cat} playlist for ${moved.length} moved video(s)`)
+    }
+    const preserved = preservedByCategory[cat]
+    if (preserved && preserved.length > 0) {
+      console.log(`    ⊕ Preserved ${preserved.length} existing ${cat} videos not in live playlist`)
+    }
+  }
+  for (const target of ['korea', 'development'] as const) {
+    const routed = fallbackByCategory[target]
+    if (routed && routed.length > 0) {
+      const label = target === 'korea' ? 'Viaje a Corea (Spanish)' : 'Development (default)'
+      console.log(`    ↪ Routed ${routed.length} uncategorized upload(s) -> ${label}`)
     }
   }
 
   const totalNewVideos = Object.values(newVideosFound).reduce((sum, arr) => sum + arr.length, 0)
-
-  // Preserve videos from committed config that aren't in any playlist (manual additions)
-  const manualIds: Record<string, string[]> = {}
-  for (const pl of PLAYLISTS) {
-    const current = currentIds[pl.name] || new Set()
-    const playlistIds = playlistData[pl.name] || []
-    const notInPlaylist = [...current].filter((id) => !playlistIds.includes(id))
-    if (notInPlaylist.length > 0) {
-      manualIds[pl.name] = notInPlaylist
-      playlistData[pl.name] = [...playlistIds, ...notInPlaylist]
-      console.log(`    ⊕ Preserved ${notInPlaylist.length} manual videos not in playlist`)
-    }
-  }
-
-  const allManualIds = Object.values(manualIds).flat()
-
-  // Fetch metadata for all videos (do this before config write to detect hidden IDs + Shorts)
-  console.log('\n🎥 Fetching video metadata (incl. contentDetails.duration for Shorts)...')
-  const allPlaylistVideoIds = Object.values(playlistData).flat()
-  const {
-    metadata: videos,
-    hiddenIds,
-    shortIds,
-  } = await fetchVideoMetadata(allPlaylistVideoIds, apiKey)
-
-  if (videos.length === 0) {
-    console.warn('⚠️  No video metadata fetched')
-    return
-  }
+  const totalMovedVideos = Object.values(movedByCategory).reduce((sum, arr) => sum + arr.length, 0)
 
   if (hiddenIds.length > 0) {
     console.log(`\n🔒 ${hiddenIds.length} non-public/missing videos:`)
@@ -363,25 +456,39 @@ async function syncVideos() {
   const manualHiddenRegex = /HIDDEN_VIDEO_IDS[^[]*\[([^\]]*)\]/s
   const manualMatch = currentConfig.match(manualHiddenRegex)
   // Extract only quoted string literals (real video IDs) from the HIDDEN block.
-  // Splitting on commas is unsafe because comment lines (e.g. the "Released full
-  // videos" tracking comment) contain commas and unquoted IDs — those would be
-  // treated as hidden IDs, re-hiding released videos and corrupting the rewritten
-  // file with comment-text "IDs" that break syntax.
   const existingHiddenIds = manualMatch
     ? (manualMatch[1].match(/'[^']+'/g) ?? []).map((s) => s.slice(1, -1))
     : []
   const allHiddenIds = [...new Set([...hiddenIds, ...shortIds, ...existingHiddenIds])]
 
-  // Public metadata excludes Shorts and non-public (they stay in HIDDEN_VIDEO_IDS only)
-  const publicVideos = videos.filter((v) => !shortIds.includes(v.id) && !hiddenIds.includes(v.id))
+  // Assemble public metadata deterministically in category order, excluding Shorts & non-public
+  const orderedIds = CATEGORY_ORDER.flatMap((cat) => playlistData[cat])
+  const publicVideos = buildPublicVideoMetadata({
+    fetched: videos,
+    orderedIds,
+    hiddenIds: new Set(hiddenIds),
+    shortIds: new Set(shortIds),
+  })
 
-  // Update config if there are new videos or hidden IDs changed
+  // Guard against partial API outages clobbering existing metadata
+  const outputPath = resolve('public/videos-metadata.json')
+  const existingMetadataCount = readExistingMetadataCount(outputPath)
+  if (existingMetadataCount > 0 && publicVideos.length < Math.floor(existingMetadataCount * 0.8)) {
+    console.error(
+      `⚠️  Refusing to overwrite metadata: fetched ${publicVideos.length} public videos vs ${existingMetadataCount} existing.`
+    )
+    return
+  }
+
+  // Update config if there are new videos, playlist moves, or hidden IDs changed
   const prevHiddenSorted = [...existingHiddenIds].sort().join(',')
   const nextHiddenSorted = [...allHiddenIds].sort().join(',')
-  const configNeedsUpdate = totalNewVideos > 0 || prevHiddenSorted !== nextHiddenSorted
+  const configNeedsUpdate =
+    totalNewVideos > 0 || totalMovedVideos > 0 || prevHiddenSorted !== nextHiddenSorted
   if (configNeedsUpdate) {
     const reason = [
       totalNewVideos > 0 ? `${totalNewVideos} new videos` : null,
+      totalMovedVideos > 0 ? `${totalMovedVideos} playlist moves` : null,
       shortIds.length > 0 ? `${shortIds.length} shorts` : null,
       hiddenIds.length > 0 ? `${hiddenIds.length} non-public` : null,
     ]
@@ -406,35 +513,25 @@ export const VideoMetadataSchema = z.object({
   /** Duration in seconds from YouTube contentDetails (authoritative Shorts signal). */
   durationSec: z.number().nonnegative().optional(),
   /** True when classified as a YouTube Short (duration < 2 min). */
-  isShort: z.boolean().optional()
+  isShort: z.boolean().optional(),
 })
 
 export const VideoMetadataResponseSchema = z.object({
   videos: z.array(VideoMetadataSchema),
   source: z.enum(['api', 'fallback', 'placeholder']).optional(),
-  timestamp: z.string().datetime().optional()
+  timestamp: z.string().datetime().optional(),
 })
 
 export type VideoMetadata = z.infer<typeof VideoMetadataSchema>
 export type VideoMetadataResponse = z.infer<typeof VideoMetadataResponseSchema>
 
 export const VIDEO_CONFIG = {
-  korea: [
-    ${playlistData.korea.map((id) => `'${id}'`).join(',\n    ')}
-  ],
-  finance: [
-    ${playlistData.finance.map((id) => `'${id}'`).join(',\n    ')}
-  ],
-  kubernetes: [${playlistData.kubernetes.map((id) => `'${id}'`).join(', ')}],
-  development: [
-    ${playlistData.development.map((id) => `'${id}'`).join(',\n    ')}
-  ],
-  security: [
-    ${playlistData.security.map((id) => `'${id}'`).join(',\n    ')}
-  ],
-  programming: [
-    ${playlistData.programming.map((id) => `'${id}'`).join(',\n    ')}
-  ]
+  korea: ${formatIdArray(playlistData.korea)},
+  finance: ${formatIdArray(playlistData.finance)},
+  kubernetes: ${formatIdArray(playlistData.kubernetes)},
+  development: ${formatIdArray(playlistData.development)},
+  security: ${formatIdArray(playlistData.security)},
+  programming: ${formatIdArray(playlistData.programming)},
 } as const
 
 /**
@@ -454,7 +551,7 @@ export const allVideoIds = [
   ...VIDEO_CONFIG.kubernetes,
   ...VIDEO_CONFIG.development,
   ...VIDEO_CONFIG.security,
-  ...VIDEO_CONFIG.programming
+  ...VIDEO_CONFIG.programming,
 ].filter((id) => !HIDDEN_VIDEO_IDS.has(id))
 
 export const videoCategories: Record<string, keyof typeof VIDEO_CONFIG> = {}
@@ -473,7 +570,6 @@ Object.entries(VIDEO_CONFIG).forEach(([category, ids]) => {
   }
 
   // Save public metadata (exclude Shorts — they live only in HIDDEN_VIDEO_IDS)
-  const outputPath = resolve('public/videos-metadata.json')
   const output = {
     videos: publicVideos,
     generatedAt: new Date().toISOString(),
@@ -489,9 +585,9 @@ Object.entries(VIDEO_CONFIG).forEach(([category, ids]) => {
   // Print summary
   console.log('\n✅ Sync complete!')
   if (totalNewVideos > 0) {
-    console.log(`\nNew videos by playlist:`)
-    for (const [playlist, ids] of Object.entries(newVideosFound)) {
-      console.log(`  ${playlist}: ${ids.length} new`)
+    console.log(`\nNew videos by category:`)
+    for (const [category, ids] of Object.entries(newVideosFound)) {
+      console.log(`  ${category}: ${ids.length} new`)
       ids.forEach((id) => console.log(`    - ${id}`))
     }
   }
