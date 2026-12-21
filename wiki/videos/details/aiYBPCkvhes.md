@@ -33,8 +33,8 @@ This video introduces kube-log-viewer, a 100% Rust terminal UI for streaming and
 - [yp: The Terminal User Interface Renaissance](https://youtu.be/vSjgNxi7W-4) — Development · 71 views · Mar 6, 2026 · [Details](vSjgNxi7W-4.md) (shared: `rust tui` · `rust` · `tui`)
 - [Kubernetes Cluster Architecture](https://youtu.be/rJTUB-u8U2Y) — Kubernetes · 13 views · Jan 9, 2026 · [Details](rJTUB-u8U2Y.md) (shared: `kubernetes` · `pod`)
 - [Kubernetes Auto-Scaling Strategies](https://youtu.be/y3WwL48DLYw) — Kubernetes · 30 views · Feb 23, 2026 · [Details](y3WwL48DLYw.md) (shared: `kubernetes` · `pod`)
+- [The Modern JVM Architectural Playbook](https://youtu.be/GRzdDdWXRGY) — Kubernetes · 10 views · Dec 18, 2026 · [Details](GRzdDdWXRGY.md) (shared: `kubernetes` · `logging` · `pod`)
 - [minikv: Distributed Systems Meets Data Science](https://youtu.be/a8heWpae5p0) — Kubernetes · 26 views · Apr 11, 2026 · [Details](a8heWpae5p0.md) (shared: `kubernetes` · `log`)
-- [Orchestrating Distributed Al on Kubernetes](https://youtu.be/W_rZivDmMRY) — Kubernetes · 21 views · Jul 30, 2026 · [Details](W_rZivDmMRY.md) (shared: `kubernetes` · `pod` · `log`)
 
 ---
 *Auto-generated on Apr 16, 2026. Back to [kubernetes](../kubernetes.md) · [index](../index.md).*

@@ -30,8 +30,8 @@ This talk is a tour of provable security from Mike Rosulek's open-access textboo
 
 ## Related Videos
 
-- [The 25519 Cryptographic Family](https://youtu.be/MzdV5hjPdsI) — Security · 86 views · Jun 28, 2026 · [Details](MzdV5hjPdsI.md) (shared: `time` · `key` · `exchange`)
-- [The Post-Quantum Pivot: TLS 1.3 & The Mandatory Shift to P-384](https://youtu.be/0A6-BkcUL6A) — Security · 13 views · Dec 16, 2026 · [Details](0A6-BkcUL6A.md) (shared: `post` · `quantum` · `cryptography`)
+- [The 25519 Cryptographic Family](https://youtu.be/MzdV5hjPdsI) — Security · 90 views · Jun 28, 2026 · [Details](MzdV5hjPdsI.md) (shared: `time` · `key` · `exchange`)
+- [The Post-Quantum Pivot: TLS 1.3 & The Mandatory Shift to P-384](https://youtu.be/0A6-BkcUL6A) — Security · 20 views · Dec 16, 2026 · [Details](0A6-BkcUL6A.md) (shared: `post` · `quantum` · `cryptography`)
 - [Shannon: Autonomous Penetration Testing](https://youtu.be/JfGgWiiCTA0) — Security · 92 views · Feb 14, 2026 · [Details](JfGgWiiCTA0.md) (shared: `security` · `proof`)
 - [The Strategic Roadmap for Data Classification](https://youtu.be/uhXcsWYhdkA) — Security · 25 views · Mar 2, 2026 · [Details](uhXcsWYhdkA.md) (shared: `security` · `zero`)
 - [Custom Graphs in Microsoft Sentinel (Preview)](https://youtu.be/u8XCBK6lGw0) — Security · 67 views · Apr 11, 2026 · [Details](u8XCBK6lGw0.md) (shared: `security` · `attack`)

@@ -31,7 +31,7 @@ Orchard is an open foundation for agentic modeling research centered on a Kubern
 
 ## Related Videos
 
-- [OpenShell on Kubernetes: The Platform Engineer's Guide](https://youtu.be/yAc0B3OQHuA) — Kubernetes · 27 views · Dec 12, 2026 · [Details](yAc0B3OQHuA.md) (shared: `platform` · `kubernetes` · `sandbox`)
+- [OpenShell on Kubernetes: The Platform Engineer's Guide](https://youtu.be/yAc0B3OQHuA) — Kubernetes · 30 views · Dec 12, 2026 · [Details](yAc0B3OQHuA.md) (shared: `platform` · `kubernetes` · `sandbox`)
 - [The Kubernetes Agent Operating System](https://youtu.be/wZUGqLOEEuA) — Kubernetes · 85 views · Sep 8, 2026 · [Details](wZUGqLOEEuA.md) (shared: `sandbox` · `isolation` · `snapshots`)
 - [Engineering The Agentic Stack](https://youtu.be/Po5zwwf3vW4) — Kubernetes · 335 views · Oct 4, 2026 · [Details](Po5zwwf3vW4.md) (shared: `agentic` · `sandbox` · `isolation`)
 - [Securing AI Agents in Kubernetes](https://youtu.be/3ToD8QxIQaI) — Kubernetes · 14 views · Dec 2, 2026 · [Details](3ToD8QxIQaI.md) (shared: `kubernetes` · `network` · `isolation`)

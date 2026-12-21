@@ -2,7 +2,7 @@
 type: tag
 tags: [comptime]
 sources: 2
-updated: 2026-12-18
+updated: 2026-12-21
 ---
 
 # comptime
@@ -15,4 +15,4 @@ Videos connected by the topic `comptime`.
 - [Let's check about Zig](https://youtu.be/olsB3bJxA2A) — Development · 366 views · Dec 28, 2025 · [Details](../details/olsB3bJxA2A.md)
 
 ---
-*Auto-generated on Dec 18, 2026. Back to [topic index](index.md).*
+*Auto-generated on Dec 21, 2026. Back to [topic index](index.md).*

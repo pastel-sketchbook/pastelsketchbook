@@ -41,11 +41,11 @@ A December 2026 cryptographic inflection point forces a move from ECDSA P-256 to
 
 ## Related Videos
 
-- [Rust, Post-Quantum Cryptography](https://youtu.be/WxkqLrF4KXU) — Development · 22 views · Dec 9, 2026 · [Details](WxkqLrF4KXU.md) (shared: `post quantum cryptography` · `post` · `quantum`)
+- [Rust, Post-Quantum Cryptography](https://youtu.be/WxkqLrF4KXU) — Development · 24 views · Dec 9, 2026 · [Details](WxkqLrF4KXU.md) (shared: `post quantum cryptography` · `post` · `quantum`)
 - [Architecting Modern Trust](https://youtu.be/l1LX1D1SAMA) — Security · 10 views · Oct 20, 2026 · [Details](l1LX1D1SAMA.md) (shared: `nist` · `migration` · `trust`)
 - [The NIST Cybersecurity Framework 2.0](https://youtu.be/1VjSLqfPf9s) — Security · 28 views · Mar 8, 2026 · [Details](1VjSLqfPf9s.md) (shared: `2.0` · `nist`)
 - [The Strategic Roadmap for Data Classification](https://youtu.be/uhXcsWYhdkA) — Security · 25 views · Mar 2, 2026 · [Details](uhXcsWYhdkA.md) (shared: `nist` · `trust`)
-- [The Joy of Cryptography](https://youtu.be/7dsz_yUpvqM) — Security · 70 views · Jul 27, 2026 · [Details](7dsz_yUpvqM.md) (shared: `post` · `quantum` · `cryptography`)
+- [The Joy of Cryptography](https://youtu.be/7dsz_yUpvqM) — Security · 71 views · Jul 27, 2026 · [Details](7dsz_yUpvqM.md) (shared: `post` · `quantum` · `cryptography`)
 
 ---
 *Auto-generated on Dec 18, 2026. Back to [security](../security.md) · [index](../index.md).*

@@ -43,10 +43,10 @@ Autonomous agents talk through a centralized NATS cluster that supplies low-late
 
 ## Related Videos
 
-- [Production-Ready RabbitMQ in Go](https://youtu.be/CXtHwJQphLI) — Development · 230 views · Mar 19, 2026 · [Details](CXtHwJQphLI.md) (shared: `dead` · `letter` · `message`)
-- [Building Production-Grade RabbitMQ in Go](https://youtu.be/IYfTi_HNDl4) — Development · 103 views · Apr 6, 2026 · [Details](IYfTi_HNDl4.md) (shared: `messaging` · `queue` · `message`)
+- [Production-Ready RabbitMQ in Go](https://youtu.be/CXtHwJQphLI) — Development · 233 views · Mar 19, 2026 · [Details](CXtHwJQphLI.md) (shared: `dead` · `letter` · `message`)
+- [Building Production-Grade RabbitMQ in Go](https://youtu.be/IYfTi_HNDl4) — Development · 105 views · Apr 6, 2026 · [Details](IYfTi_HNDl4.md) (shared: `messaging` · `queue` · `message`)
 - [Copilot-Backed Code Review Architecture](https://youtu.be/JMk8y25qo2M) — Development · 21 views · Jun 2, 2026 · [Details](JMk8y25qo2M.md) (shared: `pull` · `orchestration` · `w3c`)
-- [The Compensating Transaction Pattern](https://youtu.be/xlwu0YwE3_Q) — Development · 63 views · Apr 30, 2026 · [Details](xlwu0YwE3_Q.md) (shared: `workflow orchestration` · `workflow` · `orchestration`)
+- [The Compensating Transaction Pattern](https://youtu.be/xlwu0YwE3_Q) — Development · 64 views · Apr 30, 2026 · [Details](xlwu0YwE3_Q.md) (shared: `workflow orchestration` · `workflow` · `orchestration`)
 - [AX: The Distributed Agent Runtime](https://youtu.be/xiTVDbJscik) — Development · 97 views · May 23, 2026 · [Details](xiTVDbJscik.md) (shared: `agent` · `durable` · `orchestration`)
 
 ---

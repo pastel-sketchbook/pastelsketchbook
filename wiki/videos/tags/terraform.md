@@ -2,7 +2,7 @@
 type: tag
 tags: [terraform]
 sources: 2
-updated: 2026-12-18
+updated: 2026-12-21
 ---
 
 # terraform
@@ -11,8 +11,8 @@ Videos connected by the topic `terraform`.
 
 ## Videos
 
-- [Architecting AKS Node Auto-Provisioning](https://youtu.be/3hSdKvqPcSE) — Kubernetes · 93 views · Feb 25, 2026 · [Details](../details/3hSdKvqPcSE.md)
+- [Architecting AKS Node Auto-Provisioning](https://youtu.be/3hSdKvqPcSE) — Kubernetes · 95 views · Feb 25, 2026 · [Details](../details/3hSdKvqPcSE.md)
 - [Modern Hybrid Identity ](https://youtu.be/nJ10P-fRqZQ) — Kubernetes · 8 views · Mar 17, 2026 · [Details](../details/nJ10P-fRqZQ.md)
 
 ---
-*Auto-generated on Dec 18, 2026. Back to [topic index](index.md).*
+*Auto-generated on Dec 21, 2026. Back to [topic index](index.md).*

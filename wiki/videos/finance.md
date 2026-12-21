@@ -3,7 +3,7 @@ type: category
 category: finance
 tags: [curiosity, ai, aidc, robotics, roi, gpu, idp, k8s, subscription, taco]
 sources: 69
-updated: 2026-12-18
+updated: 2026-12-21
 ---
 
 # Finance
@@ -44,7 +44,7 @@ updated: 2026-12-18
 - [The Architecture of Artificial Intelligence](https://youtu.be/mMVWnnAqPQk) -- 20 views, Aug 5, 2026 · [Details](details/mMVWnnAqPQk.md)
 - [Global Gigawatt: The Engineering & Architecture of Mega-Scale Al Data Centers](https://youtu.be/BZm2J9sLEp8) -- 53 views, Jul 29, 2026 · [Details](details/BZm2J9sLEp8.md)
 - [The Architecture of Opportunity](https://youtu.be/8vJLWsfheRE) -- 29 views, Jun 7, 2026 · [Details](details/8vJLWsfheRE.md)
-- [The Architecture of Insurance Pricing](https://youtu.be/P-QVC5lOMbU) -- 52 views, Jun 3, 2026 · [Details](details/P-QVC5lOMbU.md)
+- [The Architecture of Insurance Pricing](https://youtu.be/P-QVC5lOMbU) -- 53 views, Jun 3, 2026 · [Details](details/P-QVC5lOMbU.md)
 - [The 10-Year Al Investing Architecture](https://youtu.be/3bcmjx5F5Xs) -- 44 views, May 25, 2026 · [Details](details/3bcmjx5F5Xs.md)
 - [The Architecture of Al Subscriptions](https://youtu.be/Dx8pFmojxL4) -- 9 views, May 20, 2026 · [Details](details/Dx8pFmojxL4.md)
 - [The Architecture of Fulfillment](https://youtu.be/hnMR8rdGCnU) -- 47 views, Mar 26, 2026 · [Details](details/hnMR8rdGCnU.md)
@@ -54,7 +54,7 @@ updated: 2026-12-18
 
 | # | Title | Views | Published | Link | Detail |
 |---|-------|-------|-----------|------|--------|
-| 1 | Navigating U.S. Cross-Border Taxation | 11 | Dec 14, 2026 | [Watch](https://youtu.be/Kdxv_lk6JgY) | [Wiki](details/Kdxv_lk6JgY.md) |
+| 1 | Navigating U.S. Cross-Border Taxation | 13 | Dec 14, 2026 | [Watch](https://youtu.be/Kdxv_lk6JgY) | [Wiki](details/Kdxv_lk6JgY.md) |
 | 2 | The Architecture of Decumulation | 7 | Dec 7, 2026 | [Watch](https://youtu.be/_JvTqI4YFeE) | [Wiki](details/_JvTqI4YFeE.md) |
 | 3 | The 2026 Autonomous Trading Blueprint | 18 | Nov 30, 2026 | [Watch](https://youtu.be/Qv42tUxottQ) | [Wiki](details/Qv42tUxottQ.md) |
 | 4 | The Modern Strategic Ledger | 17 | Nov 28, 2026 | [Watch](https://youtu.be/cgSO0G8annc) | [Wiki](details/cgSO0G8annc.md) |
@@ -92,7 +92,7 @@ updated: 2026-12-18
 | 36 | Japan's Sovereign Cloud Blueprint | 42 | Jun 16, 2026 | [Watch](https://youtu.be/ZQyL7MT7k60) | [Wiki](details/ZQyL7MT7k60.md) |
 | 37 | The Architecture of Opportunity | 29 | Jun 7, 2026 | [Watch](https://youtu.be/8vJLWsfheRE) | [Wiki](details/8vJLWsfheRE.md) |
 | 38 | Cognitive Lenses in Modern Design | 27 | Jun 5, 2026 | [Watch](https://youtu.be/GmUKi-ZPOYU) | [Wiki](details/GmUKi-ZPOYU.md) |
-| 39 | The Architecture of Insurance Pricing | 52 | Jun 3, 2026 | [Watch](https://youtu.be/P-QVC5lOMbU) | [Wiki](details/P-QVC5lOMbU.md) |
+| 39 | The Architecture of Insurance Pricing | 53 | Jun 3, 2026 | [Watch](https://youtu.be/P-QVC5lOMbU) | [Wiki](details/P-QVC5lOMbU.md) |
 | 40 | The Strategic Guide to Annuities | 38 | May 28, 2026 | [Watch](https://youtu.be/UGQ-ItKwJNw) | [Wiki](details/UGQ-ItKwJNw.md) |
 | 41 | The 10-Year Al Investing Architecture | 44 | May 25, 2026 | [Watch](https://youtu.be/3bcmjx5F5Xs) | [Wiki](details/3bcmjx5F5Xs.md) |
 | 42 | The 2026 Enterprise AI Blueprint | 36 | May 21, 2026 | [Watch](https://youtu.be/9xDzB24tO4I) | [Wiki](details/9xDzB24tO4I.md) |
@@ -108,7 +108,7 @@ updated: 2026-12-18
 | 52 | The Final Five Years | 16 | Apr 7, 2026 | [Watch](https://youtu.be/HFmkEvxyJE4) | [Wiki](details/HFmkEvxyJE4.md) |
 | 53 | The Architecture of Fulfillment | 47 | Mar 26, 2026 | [Watch](https://youtu.be/hnMR8rdGCnU) | [Wiki](details/hnMR8rdGCnU.md) |
 | 54 | The Final 5 Years | 19 | Mar 20, 2026 | [Watch](https://youtu.be/G-vvSNwm-jE) | [Wiki](details/G-vvSNwm-jE.md) |
-| 55 | The Pomology Field Guide | 65 | Mar 19, 2026 | [Watch](https://youtu.be/_LrmdP64y6A) | [Wiki](details/_LrmdP64y6A.md) |
+| 55 | The Pomology Field Guide | 70 | Mar 19, 2026 | [Watch](https://youtu.be/_LrmdP64y6A) | [Wiki](details/_LrmdP64y6A.md) |
 | 56 | The 2026 Market Barbell | 9 | Mar 16, 2026 | [Watch](https://youtu.be/2NoJVXPpcco) | [Wiki](details/2NoJVXPpcco.md) |
 | 57 | The Mathematics of Human Capital Compounding | 14 | Mar 5, 2026 | [Watch](https://youtu.be/_4BC0zHGYTw) | [Wiki](details/_4BC0zHGYTw.md) |
 | 58 | Navigating the Al Capital Cycle: 2026 & Beyond | 92 | Feb 17, 2026 | [Watch](https://youtu.be/9z6mOWQgU84) | [Wiki](details/9z6mOWQgU84.md) |
@@ -136,4 +136,4 @@ updated: 2026-12-18
 - [Security](security.md) -- shared tags: `curiosity`, `idp`, `ai`
 
 ---
-*Auto-generated on Dec 18, 2026. Back to [index](index.md).*
+*Auto-generated on Dec 21, 2026. Back to [index](index.md).*

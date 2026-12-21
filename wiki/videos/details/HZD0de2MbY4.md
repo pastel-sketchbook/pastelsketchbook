@@ -39,7 +39,7 @@ The modern compression architecture splits lossless and lossy codecs, then choos
 - [Guiding Al to Build the Modern Web](https://youtu.be/nwAdb-PyRlo) — Development · 133 views · May 24, 2026 · [Details](nwAdb-PyRlo.md) (shared: `coding` · `web`)
 - [The Center Has a Bias](https://youtu.be/a1hIA6KQUFE) — Development · 38 views · Apr 13, 2026 · [Details](a1hIA6KQUFE.md) (shared: `coding`)
 - [The 2026 State of Al Agents](https://youtu.be/BAxPZdgmgRQ) — Development · 4 views · Jan 8, 2026 · [Details](BAxPZdgmgRQ.md) (shared: `coding`)
-- [Engineering the Overnight Researcher in Zig](https://youtu.be/7yqkfHo8Mwk) — Development · 78 views · Mar 9, 2026 · [Details](7yqkfHo8Mwk.md) (shared: `training`)
+- [Engineering the Overnight Researcher in Zig](https://youtu.be/7yqkfHo8Mwk) — Development · 79 views · Mar 9, 2026 · [Details](7yqkfHo8Mwk.md) (shared: `training`)
 
 ---
 *Auto-generated on Nov 26, 2026. Back to [development](../development.md) · [index](../index.md).*

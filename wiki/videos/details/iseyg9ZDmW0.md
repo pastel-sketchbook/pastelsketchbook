@@ -41,7 +41,7 @@ Blood is a pre-release systems language that fuses four borrowed paradigms - Kok
 
 - [High-Performance Compute Meets Developer Ergonomics](https://youtu.be/Z_TABCzmoQ0) — Development · 93 views · Jun 15, 2026 · [Details](Z_TABCzmoQ0.md) (shared: `language` · `memory` · `compiler`)
 - [Swift Firefly](https://youtu.be/P58Zt8A_1Mc) — Development · 113 views · Jan 24, 2026 · [Details](P58Zt8A_1Mc.md) (shared: `language` · `memory` · `linear`)
-- [Synthesizing Gleam Syntax with Rust Performance](https://youtu.be/DTb0syknVSQ) — Development · 37 views · Jul 15, 2026 · [Details](DTb0syknVSQ.md) (shared: `code` · `compiler` · `llvm`)
+- [Synthesizing Gleam Syntax with Rust Performance](https://youtu.be/DTb0syknVSQ) — Development · 38 views · Jul 15, 2026 · [Details](DTb0syknVSQ.md) (shared: `code` · `compiler` · `llvm`)
 - [Mastering Memory in Rust](https://youtu.be/43UjmZtW2JU) — Development · 55 views · Jan 27, 2026 · [Details](43UjmZtW2JU.md) (shared: `memory` · `safety`)
 - [Let's check about Zig](https://youtu.be/olsB3bJxA2A) — Development · 366 views · Dec 28, 2025 · [Details](olsB3bJxA2A.md) (shared: `memory` · `safety`)
 

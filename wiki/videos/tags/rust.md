@@ -2,7 +2,7 @@
 type: tag
 tags: [rust]
 sources: 5
-updated: 2026-12-18
+updated: 2026-12-21
 ---
 
 # rust
@@ -15,7 +15,7 @@ Videos connected by the topic `rust`.
 - [Building vibe-rust](https://youtu.be/BT08SXPvV6U) — Development · 70 views · Apr 4, 2026 · [Details](../details/BT08SXPvV6U.md)
 - [hexcap: Elevating Terminal Packet Capture](https://youtu.be/FM6zp63maS8) — Development · 64 views · Apr 20, 2026 · [Details](../details/FM6zp63maS8.md)
 - [The Flight Recorder for Tokio](https://youtu.be/lY5TU8qHduM) — Development · 35 views · Mar 20, 2026 · [Details](../details/lY5TU8qHduM.md)
-- [Beat - Anatomy of a Real-Time Visualizer](https://youtu.be/lin_ycbQGtE) — Development · 28 views · Mar 20, 2026 · [Details](../details/lin_ycbQGtE.md)
+- [Beat - Anatomy of a Real-Time Visualizer](https://youtu.be/lin_ycbQGtE) — Development · 29 views · Mar 20, 2026 · [Details](../details/lin_ycbQGtE.md)
 
 ---
-*Auto-generated on Dec 18, 2026. Back to [topic index](index.md).*
+*Auto-generated on Dec 21, 2026. Back to [topic index](index.md).*

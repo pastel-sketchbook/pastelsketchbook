@@ -34,7 +34,7 @@ This presentation showcases how Zig achieves zero-cost abstractions through comp
 - [zig-duckdb-ext](https://youtu.be/ymYtSum-2qc) — Development · 72 views · Mar 24, 2026 · [Details](ymYtSum-2qc.md) (shared: `zig` · `comptime` · `zero-cost`)
 - [A DeepDive into SIMD & Zig](https://youtu.be/TDWC1fFhn9g) — Development · 151 views · Jan 31, 2026 · [Details](TDWC1fFhn9g.md) (shared: `zig` · `simd` · `optimization`)
 - [High-Performance Compute Meets Developer Ergonomics](https://youtu.be/Z_TABCzmoQ0) — Development · 93 views · Jun 15, 2026 · [Details](Z_TABCzmoQ0.md) (shared: `comptime` · `zero-cost` · `simd`)
-- [OpenCV Library Architecture and Capabilities](https://youtu.be/ZfAc2pqcS-4) — Development · 59 views · May 11, 2026 · [Details](ZfAc2pqcS-4.md) (shared: `abstraction` · `simd` · `optimization`)
+- [OpenCV Library Architecture and Capabilities](https://youtu.be/ZfAc2pqcS-4) — Development · 61 views · May 11, 2026 · [Details](ZfAc2pqcS-4.md) (shared: `abstraction` · `simd` · `optimization`)
 
 ---
 *Auto-generated on Apr 16, 2026. Back to [development](../development.md) · [index](../index.md).*

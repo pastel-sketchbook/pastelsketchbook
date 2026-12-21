@@ -2,7 +2,7 @@
 type: tag
 tags: [ratatui-terminal-ui]
 sources: 2
-updated: 2026-12-18
+updated: 2026-12-21
 ---
 
 # ratatui terminal ui
@@ -15,4 +15,4 @@ Videos connected by the topic `ratatui terminal ui`.
 - [The Burn Book App Architecture](https://youtu.be/TpyKC8_30xs) — Development · 22 views · May 23, 2026 · [Details](../details/TpyKC8_30xs.md)
 
 ---
-*Auto-generated on Dec 18, 2026. Back to [topic index](index.md).*
+*Auto-generated on Dec 21, 2026. Back to [topic index](index.md).*

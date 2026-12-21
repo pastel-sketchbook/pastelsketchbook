@@ -1212,3 +1212,21 @@ Exported 1 transcript files (single: Kdxv_lk6JgY) to `wiki/raw/transcripts`.
 All are full-length (durationSec 667/586/596/622, none < 120s → not Shorts). For each: raw transcript exported to `wiki/raw/transcripts/{id}.md` (11.4/9.7/8.9/10.7KB, well above the ~2.5KB Shorts fallback), public mirror byte-identical (`homepage/public/transcripts/{id}.md`), detail page complete (Summary, Key Takeaways, Topics Covered; `## Related Videos` auto-upserted by `generate-wiki.ts`), and placed in `books.json`. Book placement: Kdxv_lk6JgY → Architect's Sketchbook Ch7 (The Architecture of Wealth, finance/retirement siblings); CZYjm3CrxEc → Architect's Sketchbook Ch4 (The Microservices Communication Playbook, messaging siblings); f4iBSrp1fbA → Architect's Sketchbook Ch8 (The 2026 Architectural Standard, ai-agents siblings); 0A6-BkcUL6A → Internals Companion Ch16 (Cryptography Engineering, beside "Rust, Post-Quantum Cryptography").
 Caption note: auto-transcript mangles are normalized in detail pages (crossber→cross-border, FATKA→FATCA, Fininsson 114→FinCEN Form 114, W8BEN→W-8BEN, Eratraa→Eritrea, surtax; TLS names like `TLS_AES_256_GCM_SHA384`, `ecdsa_secp384r1_sha384`, `X25519MLKEM768`, Arm Neoverse N2).
 Bundle: 578 videos, 578 with detail (Missing: 0). Showcase gates pass for all 4 (`allVideoIds` membership, category assigned, `!HIDDEN_VIDEO_IDS.has(id)`, metadata present/non-short, bundle detail present) → each `WILL APPEAR`. Backlog remains clean: every non-hidden video has a detail page, and only `1PH7UB24xps` still lacks a transcript due to `NoCaptionTracks`.
+
+## [2026-12-21] ingest | Video Metadata Sync
+
+Synced 581 videos across 6 categories (korea=20, finance=69, kubernetes=123, development=330, security=30, programming=9).
+
+## [2026-12-21] ingest | Video Transcripts
+
+Exported 1 transcript files (single: vZdx5dhAbBU) to `wiki/raw/transcripts`.
+
+## [2026-12-21] ingest | 3 new videos (2026-12-18..12-20) — transcripts + detail wikis, released from hidden
+
+- GRzdDdWXRGY (The Modern JVM Architectural Playbook, kubernetes, 2026-12-19) — idp/jvm; released from `hiddenVideoIds` (`src/config/video-catalog.json`).
+- mQ8rLXQo8so (Blueprint for the DevOps Ecosystem, development, 2026-12-20) — ado; released from `hiddenVideoIds`.
+- vZdx5dhAbBU (The Fully Automated Kubernetes Edge, kubernetes, 2026-12-21) — idp/terraform/aws; released from `hiddenVideoIds`.
+
+All are full-length (durationSec 850/529/617, none < 120s → not Shorts). For each: raw transcript exported to `wiki/raw/transcripts/{id}.md` (14.4/9.1/10.0KB, well above the ~2.5KB Shorts fallback), public mirror byte-identical (`homepage/public/transcripts/{id}.md`), detail page complete (Summary, Key Takeaways, Topics Covered; `## Related Videos` auto-upserted by `generate-wiki.ts`), and placed in `books.json`. Book placement: GRzdDdWXRGY → Architect's Sketchbook Ch1 (The Control Plane and the Worker, Kubernetes workload & runtime sizing siblings); vZdx5dhAbBU → Architect's Sketchbook Ch5 (The AKS Networking Deep Dive, ingress/DNS/edge networking siblings); mQ8rLXQo8so → Architect's Sketchbook Ch6 (The Modern Delivery Flywheel, DevOps/CI-CD/ADO siblings).
+Caption note: auto-transcript mangles normalized in detail pages (JVM flags `-Xmx`/`-Xms`/`-Xss512k`, `-XX:+UseZGC`, `-XX:+ZGenerational`, `-XX:MaxRAMPercentage`, `-XX:SoftMaxHeapSize`, `-XX:+UseNUMA`, `-XX:+UseLargePages`, `-XX:ConcGCThreads`, `-XX:+ParallelRefProcEnabled`, `-Xlog:gc*:stdout:time,level,tags`, OOMKilled, CRUD, DNS-01, CALs).
+Bundle: 581 videos, 581 with detail (Missing: 0). Showcase gates pass for all 3 (`allVideoIds` membership, category assigned, `!HIDDEN_VIDEO_IDS.has(id)`, metadata present/non-short, bundle detail present) → each `WILL APPEAR`. Backlog remains clean: every non-hidden video has a detail page, and only `1PH7UB24xps` still lacks a transcript due to `NoCaptionTracks`.
