@@ -256,7 +256,7 @@
     {
       "id": "Qv42tUxottQ",
       "title": "The 2026 Autonomous Trading Blueprint",
-      "views": 18,
+      "views": 23,
       "date": "2026-12-01T00:00:17Z",
       "tags": [
         "curiosity"
@@ -533,7 +533,7 @@
     {
       "id": "BZm2J9sLEp8",
       "title": "Global Gigawatt: The Engineering & Architecture of Mega-Scale Al Data Centers",
-      "views": 53,
+      "views": 54,
       "date": "2026-07-29T23:00:04Z",
       "tags": [
         "curiosity",
@@ -669,7 +669,7 @@
     {
       "id": "P-QVC5lOMbU",
       "title": "The Architecture of Insurance Pricing",
-      "views": 53,
+      "views": 54,
       "date": "2026-06-03T11:00:02Z",
       "tags": [
         "curiosity"
@@ -882,7 +882,7 @@
     {
       "id": "bn-Nvmxgur8",
       "title": "The 2026 Barbell Strategy",
-      "views": 48,
+      "views": 49,
       "date": "2026-02-17T14:24:35Z",
       "tags": [],
       "durationSec": 699,
@@ -982,9 +982,20 @@
       "isShort": false
     },
     {
+      "id": "mdfthL8OZc8",
+      "title": "The Hidden Capital of AI",
+      "views": 9,
+      "date": "2026-12-22T00:00:15Z",
+      "tags": [
+        "curiosity"
+      ],
+      "durationSec": 339,
+      "isShort": false
+    },
+    {
       "id": "yAc0B3OQHuA",
       "title": "OpenShell on Kubernetes: The Platform Engineer's Guide",
-      "views": 30,
+      "views": 31,
       "date": "2026-12-13T00:00:23Z",
       "tags": [
         "k8s",
@@ -1024,7 +1035,7 @@
     {
       "id": "3ToD8QxIQaI",
       "title": "Securing AI Agents in Kubernetes",
-      "views": 14,
+      "views": 16,
       "date": "2026-12-03T00:00:39Z",
       "tags": [
         "k8s",
@@ -1089,7 +1100,7 @@
     {
       "id": "QaqZcVKUcBQ",
       "title": "Powering Open Infrastructure for Autonomous Agents",
-      "views": 63,
+      "views": 64,
       "date": "2026-11-12T00:00:31Z",
       "tags": [
         "substrate",
@@ -1102,7 +1113,7 @@
     {
       "id": "wvErp3B-75E",
       "title": "Amp Orbs: The Architectural Blueprint",
-      "views": 72,
+      "views": 73,
       "date": "2026-11-08T00:00:21Z",
       "tags": [
         "idp",
@@ -1128,7 +1139,7 @@
     {
       "id": "CxmIhfEWmNU",
       "title": "LiteBox Security Architecture",
-      "views": 380,
+      "views": 386,
       "date": "2026-11-04T00:00:24Z",
       "tags": [
         "library os",
@@ -1194,7 +1205,7 @@
     {
       "id": "Po5zwwf3vW4",
       "title": "Engineering The Agentic Stack",
-      "views": 335,
+      "views": 336,
       "date": "2026-10-04T23:00:17Z",
       "tags": [
         "idp",
@@ -1412,7 +1423,7 @@
     {
       "id": "NCL_9PdUCc8",
       "title": "Deploying and Operating ClickHouse on AWS EKS",
-      "views": 36,
+      "views": 45,
       "date": "2026-08-19T23:00:35Z",
       "tags": [
         "aws",
@@ -1487,7 +1498,7 @@
     {
       "id": "iJnsRUJonzw",
       "title": "The Internal Developer Platform Blueprint",
-      "views": 82,
+      "views": 84,
       "date": "2026-07-25T23:00:22Z",
       "tags": [
         "platform engineering",
@@ -1542,7 +1553,7 @@
     {
       "id": "XKTtea0xGsA",
       "title": "Mastering Batch Workload Orchestration on Kubernetes",
-      "views": 29,
+      "views": 30,
       "date": "2026-07-17T23:00:26Z",
       "tags": [
         "workload",
@@ -1633,7 +1644,7 @@
     {
       "id": "sZRIbxwHSCo",
       "title": "Engineering High-Performance Distributed Systems with Rust and AWS",
-      "views": 42,
+      "views": 43,
       "date": "2026-06-10T23:45:04Z",
       "tags": [
         "aws",
@@ -2528,7 +2539,7 @@
     {
       "id": "C5HqbzLRYZ0",
       "title": "K8s Services  AKS & Istio",
-      "views": 108,
+      "views": 110,
       "date": "2026-01-10T16:26:22Z",
       "tags": [
         "istio",
@@ -2605,7 +2616,7 @@
     {
       "id": "vZdx5dhAbBU",
       "title": "The Fully Automated Kubernetes Edge",
-      "views": 11,
+      "views": 18,
       "date": "2026-12-21T00:00:14Z",
       "tags": [
         "idp",
@@ -2618,7 +2629,7 @@
     {
       "id": "GRzdDdWXRGY",
       "title": "The Modern JVM Architectural Playbook",
-      "views": 10,
+      "views": 13,
       "date": "2026-12-19T00:00:17Z",
       "tags": [
         "idp",
@@ -2628,9 +2639,23 @@
       "isShort": false
     },
     {
+      "id": "6bDTqNUkyBc",
+      "title": "The AI Systems Language Bubble",
+      "views": 14,
+      "date": "2026-12-24T00:00:02Z",
+      "tags": [
+        "blood",
+        "rattle",
+        "language",
+        "2027"
+      ],
+      "durationSec": 533,
+      "isShort": false
+    },
+    {
       "id": "CZYjm3CrxEc",
       "title": "Agent-to-Agent Architecture with NATS",
-      "views": 13,
+      "views": 16,
       "date": "2026-12-18T00:00:26Z",
       "tags": [
         "a2a",
@@ -2656,7 +2681,7 @@
     {
       "id": "RtvziV3-l5M",
       "title": "Agentic Data Analytics with Claude & Databricks",
-      "views": 9,
+      "views": 11,
       "date": "2026-12-14T00:00:25Z",
       "tags": [
         "azure foundry",
@@ -2669,7 +2694,7 @@
     {
       "id": "iseyg9ZDmW0",
       "title": "Blood Systems Programming Language",
-      "views": 994,
+      "views": 1478,
       "date": "2026-12-12T00:00:25Z",
       "tags": [
         "blood",
@@ -2709,7 +2734,7 @@
     {
       "id": "o0L15bEJvn4",
       "title": "Native Shell (NSH): Architecture, Performance & Reactivity",
-      "views": 205,
+      "views": 248,
       "date": "2026-12-09T00:00:34Z",
       "tags": [
         "nsh",
@@ -2736,7 +2761,7 @@
     {
       "id": "-jU97Oym2Rg",
       "title": "Unkernel Native Linux in the Browser",
-      "views": 420,
+      "views": 421,
       "date": "2026-12-04T00:00:38Z",
       "tags": [
         "linux",
@@ -2750,7 +2775,7 @@
     {
       "id": "wz7yECSYIh4",
       "title": "Go vs. Rust: The Architectural Decision Guide",
-      "views": 133,
+      "views": 136,
       "date": "2026-12-02T00:00:29Z",
       "tags": [
         "go",
@@ -2763,7 +2788,7 @@
     {
       "id": "dnzuFvBCRDQ",
       "title": "Scaling Al Code with Mathematical Rigor",
-      "views": 118,
+      "views": 119,
       "date": "2026-11-30T00:00:19Z",
       "tags": [
         "pdd",
@@ -2776,7 +2801,7 @@
     {
       "id": "xiznZqZX3yw",
       "title": "The Advanced Go Mindset",
-      "views": 96,
+      "views": 100,
       "date": "2026-11-26T00:00:13Z",
       "tags": [
         "idp",
@@ -2789,7 +2814,7 @@
     {
       "id": "HZD0de2MbY4",
       "title": "The Modern Compression Architecture",
-      "views": 184,
+      "views": 186,
       "date": "2026-11-25T00:00:10Z",
       "tags": [
         "compression",
@@ -2815,7 +2840,7 @@
     {
       "id": "TieF7B7Eakc",
       "title": "Jiff vs Chrono in Rust",
-      "views": 34,
+      "views": 35,
       "date": "2026-11-20T00:00:11Z",
       "tags": [
         "rust",
@@ -2827,7 +2852,7 @@
     {
       "id": "Ab6T48OMVVk",
       "title": "Frontier AI Engineering Playbook",
-      "views": 60,
+      "views": 63,
       "date": "2026-11-18T00:00:16Z",
       "tags": [
         "rust",
@@ -2854,7 +2879,7 @@
     {
       "id": "mizmm0BAH2w",
       "title": "Rust 1.100.0: The Milestone Release",
-      "views": 213,
+      "views": 214,
       "date": "2026-11-14T00:00:17Z",
       "tags": [
         "rust",
@@ -2986,7 +3011,7 @@
     {
       "id": "6PnRBvLiQCs",
       "title": "Agent Mode in DuckDB v2.0",
-      "views": 114,
+      "views": 115,
       "date": "2026-10-21T23:00:36Z",
       "tags": [
         "duckdb",
@@ -3074,7 +3099,7 @@
     {
       "id": "ooFl27dIomY",
       "title": "Rust for C#/NET Developers",
-      "views": 1606,
+      "views": 1646,
       "date": "2026-10-07T22:46:56Z",
       "tags": [
         "rust"
@@ -3126,7 +3151,7 @@
     {
       "id": "CIbmold6mAE",
       "title": "Pastel Sketchbook: 500 Videos. Two Books. One Library.",
-      "views": 145,
+      "views": 147,
       "date": "2026-10-01T22:15:31Z",
       "tags": [
         "esl",
@@ -3164,7 +3189,7 @@
     {
       "id": "vJv79-V9DvA",
       "title": "Mathematics Verified",
-      "views": 520,
+      "views": 526,
       "date": "2026-09-27T23:00:14Z",
       "tags": [
         "python",
@@ -3229,7 +3254,7 @@
     {
       "id": "WCqusmhtteU",
       "title": "The Blueprint for Al-Augmented Agile",
-      "views": 54,
+      "views": 55,
       "date": "2026-09-20T23:00:13Z",
       "tags": [
         "idp",
@@ -3285,7 +3310,7 @@
     {
       "id": "oGI2VjtqZ4w",
       "title": "The Modern Architect's Blueprint",
-      "views": 92,
+      "views": 94,
       "date": "2026-09-13T23:00:26Z",
       "tags": [
         "idp",
@@ -3310,7 +3335,7 @@
     {
       "id": "sSIDBOrX_Ig",
       "title": "The Architecture of KataGo",
-      "views": 181,
+      "views": 182,
       "date": "2026-09-10T23:00:14Z",
       "tags": [
         "curiosity",
@@ -3352,7 +3377,7 @@
     {
       "id": "Au6GKyflvGk",
       "title": "htmx 4.0.0",
-      "views": 1243,
+      "views": 1245,
       "date": "2026-08-29T23:00:32Z",
       "tags": [
         "htmx",
@@ -3442,7 +3467,7 @@
     {
       "id": "0wth_46Vtmo",
       "title": "Parallel Agents in Zed",
-      "views": 391,
+      "views": 395,
       "date": "2026-08-04T23:00:17Z",
       "tags": [],
       "durationSec": 706,
@@ -3501,7 +3526,7 @@
     {
       "id": "OeBgces_2_0",
       "title": "Networking Fundamentals: 0.0.0.0 vs. 127.0.0.1",
-      "views": 271,
+      "views": 275,
       "date": "2026-07-18T23:00:29Z",
       "tags": [
         "network",
@@ -3637,7 +3662,7 @@
     {
       "id": "gPnrk5TNKWg",
       "title": "The Rust Robotics Paradigm",
-      "views": 256,
+      "views": 258,
       "date": "2026-06-27T23:00:21Z",
       "tags": [
         "robotics",
@@ -3680,7 +3705,7 @@
     {
       "id": "RJGNh8L-8rw",
       "title": "Clean Architecture in Angular",
-      "views": 77,
+      "views": 80,
       "date": "2026-06-23T11:00:37Z",
       "tags": [
         "typescript",
@@ -3695,7 +3720,7 @@
     {
       "id": "4q9gLzti6Lk",
       "title": "Building Autonomous Agents with the Antigravity SDK",
-      "views": 444,
+      "views": 451,
       "date": "2026-06-22T23:00:39Z",
       "tags": [
         "go",
@@ -3766,7 +3791,7 @@
     {
       "id": "Z_TABCzmoQ0",
       "title": "High-Performance Compute Meets Developer Ergonomics",
-      "views": 93,
+      "views": 94,
       "date": "2026-06-15T23:00:33Z",
       "tags": [
         "mojo",
@@ -3790,7 +3815,7 @@
     {
       "id": "KXx_6BhzOFE",
       "title": "The PyTorch Architecture Blueprint",
-      "views": 92,
+      "views": 93,
       "date": "2026-06-13T21:47:29Z",
       "tags": [
         "python",
@@ -4069,7 +4094,7 @@
     {
       "id": "7LynLmseNRk",
       "title": "Bumble: A Universal Userspace Bluetooth Stack",
-      "views": 74,
+      "views": 75,
       "date": "2026-05-27T12:37:31Z",
       "tags": [
         "python",
@@ -4204,7 +4229,7 @@
     {
       "id": "V6Ru7YYLneE",
       "title": "Architecting Local Legal Embeddings",
-      "views": 40,
+      "views": 41,
       "date": "2026-05-22T20:52:22Z",
       "tags": [
         "rust",
@@ -4285,7 +4310,7 @@
     {
       "id": "jrD_LGNsJXM",
       "title": "Async 1/0 in Zig 0.16, Today",
-      "views": 419,
+      "views": 420,
       "date": "2026-05-17T19:24:16Z",
       "tags": [
         "zig",
@@ -4380,7 +4405,7 @@
     {
       "id": "ZbZdm5Opbno",
       "title": "The Architectural Blueprint of Apache DataFusion",
-      "views": 71,
+      "views": 72,
       "date": "2026-05-14T22:04:01Z",
       "tags": [
         "datafusion",
@@ -4477,7 +4502,7 @@
     {
       "id": "8PaVKQoDReY",
       "title": "Candle: A Minimalist Framework for Serverless ML Inference",
-      "views": 187,
+      "views": 188,
       "date": "2026-05-09T22:08:03Z",
       "tags": [
         "rust",
@@ -4490,7 +4515,7 @@
     {
       "id": "jOw6d5zH658",
       "title": "Engineering Al Agent Mastery with Waza",
-      "views": 614,
+      "views": 615,
       "date": "2026-05-09T14:32:47Z",
       "tags": [
         "agent",
@@ -4519,7 +4544,7 @@
     {
       "id": "_bFOZ51Q55Y",
       "title": "Burn: The Rust Deep Learning Framework",
-      "views": 2146,
+      "views": 2147,
       "date": "2026-05-09T02:40:33Z",
       "tags": [
         "rust",
@@ -4632,7 +4657,7 @@
     {
       "id": "173Y2uPljgo",
       "title": "The NestJS Architecture Blueprint",
-      "views": 56,
+      "views": 58,
       "date": "2026-05-04T11:44:35Z",
       "tags": [
         "typescript",
@@ -4658,7 +4683,7 @@
     {
       "id": "d1MH4nza95g",
       "title": "Tracing Asynchronous Rust",
-      "views": 135,
+      "views": 136,
       "date": "2026-05-03T16:24:44Z",
       "tags": [
         "rust",
@@ -4819,7 +4844,7 @@
     {
       "id": "BQ4wab0UtLg",
       "title": "From Louvain to Leiden",
-      "views": 329,
+      "views": 335,
       "date": "2026-04-26T15:40:42Z",
       "tags": [
         "curiosity",
@@ -4906,7 +4931,7 @@
     {
       "id": "NhYb7QkBdMs",
       "title": "Rusty Object Notation (RON)",
-      "views": 220,
+      "views": 221,
       "date": "2026-04-24T06:12:06Z",
       "tags": [
         "rust",
@@ -5214,7 +5239,7 @@
     {
       "id": "TEGFwsAcxK8",
       "title": "Agent Skills for Flutter",
-      "views": 1493,
+      "views": 1502,
       "date": "2026-04-10T13:02:35Z",
       "tags": [
         "ai",
@@ -5374,7 +5399,7 @@
     {
       "id": "54lO6XE-AeQ",
       "title": "The Zero-Copy Architecture",
-      "views": 4674,
+      "views": 4679,
       "date": "2026-04-03T12:29:02Z",
       "tags": [
         "zero-copy",
@@ -5515,7 +5540,7 @@
     {
       "id": "yCJDmGrk8sM",
       "title": "Advancing Go Garbage Collection with Green Tea",
-      "views": 256,
+      "views": 257,
       "date": "2026-03-24T22:59:50Z",
       "tags": [
         "go",
@@ -5585,7 +5610,7 @@
     {
       "id": "wyIhJ3LMnRg",
       "title": "W3C Trace Context",
-      "views": 451,
+      "views": 455,
       "date": "2026-03-21T13:19:14Z",
       "tags": [
         "w3c",
@@ -5642,7 +5667,7 @@
     {
       "id": "CXtHwJQphLI",
       "title": "Production-Ready RabbitMQ in Go",
-      "views": 233,
+      "views": 235,
       "date": "2026-03-20T03:40:50Z",
       "tags": [
         "go",
@@ -5711,7 +5736,7 @@
     {
       "id": "ZBW6YozOu78",
       "title": "Serverless Analytics with DuckDB & Python",
-      "views": 115,
+      "views": 116,
       "date": "2026-03-15T01:12:59Z",
       "tags": [
         "python",
@@ -5738,7 +5763,7 @@
     {
       "id": "a2kADxV0kBM",
       "title": "zig-twitter: Anatomy of a Hybrid Terminal Client",
-      "views": 43,
+      "views": 44,
       "date": "2026-03-14T09:13:27Z",
       "tags": [
         "zig",
@@ -6024,7 +6049,7 @@
     {
       "id": "uqZ-mwxGf2c",
       "title": "Modern Observability in Go",
-      "views": 180,
+      "views": 182,
       "date": "2026-03-01T14:36:52Z",
       "tags": [
         "go",
@@ -6110,7 +6135,7 @@
     {
       "id": "WdK7PED1ug8",
       "title": "A Guide to Rust Smart Pointers",
-      "views": 89,
+      "views": 93,
       "date": "2026-02-26T09:38:48Z",
       "tags": [
         "rust",
@@ -6195,7 +6220,7 @@
     {
       "id": "H-gkXATx8r0",
       "title": "Cryptographic Usability & The Tink Library",
-      "views": 29,
+      "views": 30,
       "date": "2026-02-21T15:59:41Z",
       "tags": [
         "crypto",
@@ -6222,7 +6247,7 @@
     {
       "id": "QBUQvfZJpaM",
       "title": "Modern Cryptography Standards: A Guide to AEAD",
-      "views": 357,
+      "views": 360,
       "date": "2026-02-18T23:24:48Z",
       "tags": [
         "aes-256-gcm",
@@ -6264,7 +6289,7 @@
     {
       "id": "kQc99Io3pCo",
       "title": "HelixDB: The Unified Graph-Vector Database",
-      "views": 537,
+      "views": 542,
       "date": "2026-02-14T22:47:13Z",
       "tags": [
         "rust",
@@ -6303,7 +6328,7 @@
     {
       "id": "joYJ6rPN3UI",
       "title": "Burn: The Rust Deep Learning Framework",
-      "views": 1651,
+      "views": 1675,
       "date": "2026-02-13T15:08:23Z",
       "tags": [
         "rust",
@@ -6424,7 +6449,7 @@
     {
       "id": "TmlqoKqMD2Y",
       "title": "Jujutsu (jj) for Git-compatible Workflow",
-      "views": 439,
+      "views": 440,
       "date": "2026-02-06T00:14:00Z",
       "tags": [
         "git",
@@ -6524,7 +6549,7 @@
     {
       "id": "h31-NtagNoU",
       "title": "Memory Layout in Zig",
-      "views": 67,
+      "views": 68,
       "date": "2026-01-30T01:32:57Z",
       "tags": [
         "zig",
@@ -6537,7 +6562,7 @@
     {
       "id": "o9yaniXkM-0",
       "title": "Practical Data Oriented Design in Zig",
-      "views": 144,
+      "views": 145,
       "date": "2026-01-30T01:28:52Z",
       "tags": [
         "dod",
@@ -7107,12 +7132,26 @@
     {
       "id": "mQ8rLXQo8so",
       "title": "Blueprint for the DevOps Ecosystem",
-      "views": 14,
+      "views": 16,
       "date": "2026-12-20T00:00:07Z",
       "tags": [
         "ado"
       ],
       "durationSec": 529,
+      "isShort": false
+    },
+    {
+      "id": "xDd_wAX4x0g",
+      "title": "The Post-Quantum Cryptography Mandate for Go",
+      "views": 22,
+      "date": "2026-12-23T00:00:05Z",
+      "tags": [
+        "go",
+        "pqc",
+        "post quantum",
+        "cryptography"
+      ],
+      "durationSec": 601,
       "isShort": false
     },
     {
@@ -7131,7 +7170,7 @@
     {
       "id": "0A6-BkcUL6A",
       "title": "The Post-Quantum Pivot: TLS 1.3 & The Mandatory Shift to P-384",
-      "views": 20,
+      "views": 27,
       "date": "2026-12-17T00:00:32Z",
       "tags": [
         "pqc",
@@ -7260,7 +7299,7 @@
     {
       "id": "7dsz_yUpvqM",
       "title": "The Joy of Cryptography",
-      "views": 71,
+      "views": 72,
       "date": "2026-07-27T23:00:13Z",
       "tags": [
         "curiosity",
@@ -7301,7 +7340,7 @@
     {
       "id": "MzdV5hjPdsI",
       "title": "The 25519 Cryptographic Family",
-      "views": 90,
+      "views": 92,
       "date": "2026-06-28T23:00:29Z",
       "tags": [
         "gryptographic",
@@ -7343,7 +7382,7 @@
     {
       "id": "MFiVlaMYmwM",
       "title": "Microsoft Agent Governance Toolkit",
-      "views": 396,
+      "views": 398,
       "date": "2026-05-23T04:44:12Z",
       "tags": [
         "agent",
@@ -7418,10 +7457,10 @@
       "views": 87,
       "date": "2026-03-31T22:42:44Z",
       "tags": [
-        "automonmous",
         "llm",
         "ai",
-        "zero-day"
+        "zero-day",
+        "autonomous"
       ],
       "durationSec": 661,
       "isShort": false
@@ -7528,7 +7567,7 @@
     {
       "id": "JfGgWiiCTA0",
       "title": "Shannon: Autonomous Penetration Testing",
-      "views": 92,
+      "views": 95,
       "date": "2026-02-14T10:04:10Z",
       "tags": [
         "agent",
@@ -7637,6 +7676,6 @@
       "isShort": false
     }
   ],
-  "generatedAt": "2026-12-21T17:35:06.237Z",
-  "count": 581
+  "generatedAt": "2026-12-24T16:08:15.450Z",
+  "count": 584
 }

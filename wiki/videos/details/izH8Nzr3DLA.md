@@ -30,11 +30,11 @@ This talk presents the "Sovereign AI Utility" — a vertically integrated bluepr
 
 ## Related Videos
 
-- [Global Gigawatt: The Engineering & Architecture of Mega-Scale Al Data Centers](https://youtu.be/BZm2J9sLEp8) — Finance · 53 views · Jul 29, 2026 · [Details](BZm2J9sLEp8.md) (shared: `behind` · `meter` · `energy`)
+- [Global Gigawatt: The Engineering & Architecture of Mega-Scale Al Data Centers](https://youtu.be/BZm2J9sLEp8) — Finance · 54 views · Jul 29, 2026 · [Details](BZm2J9sLEp8.md) (shared: `behind` · `meter` · `energy`)
+- [The Hidden Capital of AI](https://youtu.be/mdfthL8OZc8) — Finance · 9 views · Dec 21, 2026 · [Details](mdfthL8OZc8.md) (shared: `infrastructure` · `capital` · `financing`)
 - [The Architecture of Al Compute](https://youtu.be/ue0m0p5b41w) — Finance · 18 views · Nov 23, 2026 · [Details](ue0m0p5b41w.md) (shared: `vera` · `rubin` · `supply`)
 - [Navigating the Al Capital Cycle: 2026 & Beyond](https://youtu.be/9z6mOWQgU84) — Finance · 92 views · Feb 17, 2026 · [Details](9z6mOWQgU84.md) (shared: `infrastructure` · `capital` · `data`)
 - [The Texas Al Machine](https://youtu.be/9lzYsV55CAc) — Finance · 44 views · Oct 12, 2026 · [Details](9lzYsV55CAc.md) (shared: `infrastructure` · `financing` · `data`)
-- [Japan's Sovereign Cloud Blueprint](https://youtu.be/ZQyL7MT7k60) — Finance · 42 views · Jun 16, 2026 · [Details](ZQyL7MT7k60.md) (shared: `sovereign` · `infrastructure` · `data`)
 
 ---
 *Auto-generated on Jul 28, 2026. Back to [finance](../finance.md) · [index](../index.md).*

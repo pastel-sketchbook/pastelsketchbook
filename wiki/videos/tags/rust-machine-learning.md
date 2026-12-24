@@ -2,7 +2,7 @@
 type: tag
 tags: [rust-machine-learning]
 sources: 2
-updated: 2026-12-21
+updated: 2026-12-24
 ---
 
 # rust machine learning
@@ -15,4 +15,4 @@ Videos connected by the topic `rust machine learning`.
 - [Blueprinting Machine Learning in Rust](https://youtu.be/KR188eZ9gRE) — Development · 49 views · May 20, 2026 · [Details](../details/KR188eZ9gRE.md)
 
 ---
-*Auto-generated on Dec 21, 2026. Back to [topic index](index.md).*
+*Auto-generated on Dec 24, 2026. Back to [topic index](index.md).*

@@ -2,7 +2,7 @@
 type: tag
 tags: [deployment-frequency]
 sources: 2
-updated: 2026-12-21
+updated: 2026-12-24
 ---
 
 # deployment frequency
@@ -15,4 +15,4 @@ Videos connected by the topic `deployment frequency`.
 - [The Modern Delivery Flywheel](https://youtu.be/B2x09utLjtM) — Development · 9 views · Jan 9, 2026 · [Details](../details/B2x09utLjtM.md)
 
 ---
-*Auto-generated on Dec 21, 2026. Back to [topic index](index.md).*
+*Auto-generated on Dec 24, 2026. Back to [topic index](index.md).*

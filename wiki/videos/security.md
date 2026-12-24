@@ -1,9 +1,9 @@
 ---
 type: category
 category: security
-tags: [idp, security, passwordless, ai, zero trust, fido2, curiosity, agent, sentinel, siem]
+tags: [idp, security, passwordless, ai, zero trust, autonomous, fido2, curiosity, agent, sentinel]
 sources: 30
-updated: 2026-12-21
+updated: 2026-12-24
 ---
 
 # Security
@@ -64,13 +64,13 @@ updated: 2026-12-21
 ### Go (2 videos)
 
 - [Winning the Arms Race in Credential Security](https://youtu.be/Kp_4y_HEaZ0) -- 21 views, Jun 6, 2026 · [Details](details/Kp_4y_HEaZ0.md)
-- [Microsoft Agent Governance Toolkit](https://youtu.be/MFiVlaMYmwM) -- 396 views, May 22, 2026 · [Details](details/MFiVlaMYmwM.md)
+- [Microsoft Agent Governance Toolkit](https://youtu.be/MFiVlaMYmwM) -- 398 views, May 22, 2026 · [Details](details/MFiVlaMYmwM.md)
 
 ## All Videos
 
 | # | Title | Views | Published | Link | Detail |
 |---|-------|-------|-----------|------|--------|
-| 1 | The Post-Quantum Pivot: TLS 1.3 & The Mandatory Shift to P-384 | 20 | Dec 16, 2026 | [Watch](https://youtu.be/0A6-BkcUL6A) | [Wiki](details/0A6-BkcUL6A.md) |
+| 1 | The Post-Quantum Pivot: TLS 1.3 & The Mandatory Shift to P-384 | 27 | Dec 16, 2026 | [Watch](https://youtu.be/0A6-BkcUL6A) | [Wiki](details/0A6-BkcUL6A.md) |
 | 2 | The Architecture of Identity | 18 | Nov 27, 2026 | [Watch](https://youtu.be/ykfg8IbeMIk) | [Wiki](details/ykfg8IbeMIk.md) |
 | 3 | Securing Autonomous Al Agents | 34 | Nov 14, 2026 | [Watch](https://youtu.be/R6Y4f6B5osI) | [Wiki](details/R6Y4f6B5osI.md) |
 | 4 | The Passwordless Future | 64 | Nov 10, 2026 | [Watch](https://youtu.be/w03Swz2xkOY) | [Wiki](details/w03Swz2xkOY.md) |
@@ -80,13 +80,13 @@ updated: 2026-12-21
 | 8 | Securing the Rust Supply Chain | 90 | Sep 18, 2026 | [Watch](https://youtu.be/AX1n6m8iZhQ) | [Wiki](details/AX1n6m8iZhQ.md) |
 | 9 | Security  Through the Lens of Tracking | 70 | Sep 1, 2026 | [Watch](https://youtu.be/szwFbJVSQ48) | [Wiki](details/szwFbJVSQ48.md) |
 | 10 | Unified Passwordless Identity | 11 | Aug 16, 2026 | [Watch](https://youtu.be/LGKBWq8g1u4) | [Wiki](details/LGKBWq8g1u4.md) |
-| 11 | The Joy of Cryptography | 71 | Jul 27, 2026 | [Watch](https://youtu.be/7dsz_yUpvqM) | [Wiki](details/7dsz_yUpvqM.md) |
+| 11 | The Joy of Cryptography | 72 | Jul 27, 2026 | [Watch](https://youtu.be/7dsz_yUpvqM) | [Wiki](details/7dsz_yUpvqM.md) |
 | 12 | The Hardware-Bound Security Blueprint | 21 | Jul 2, 2026 | [Watch](https://youtu.be/neqE9X2kSuY) | [Wiki](details/neqE9X2kSuY.md) |
 | 13 | Architecting Ephemeral Access | 6 | Jun 29, 2026 | [Watch](https://youtu.be/Hwa2vM9c2Xc) | [Wiki](details/Hwa2vM9c2Xc.md) |
-| 14 | The 25519 Cryptographic Family | 90 | Jun 28, 2026 | [Watch](https://youtu.be/MzdV5hjPdsI) | [Wiki](details/MzdV5hjPdsI.md) |
+| 14 | The 25519 Cryptographic Family | 92 | Jun 28, 2026 | [Watch](https://youtu.be/MzdV5hjPdsI) | [Wiki](details/MzdV5hjPdsI.md) |
 | 15 | Escaping the env Ceiling | 29 | Jun 18, 2026 | [Watch](https://youtu.be/kc1gwl89iyw) | [Wiki](details/kc1gwl89iyw.md) |
 | 16 | Winning the Arms Race in Credential Security | 21 | Jun 6, 2026 | [Watch](https://youtu.be/Kp_4y_HEaZ0) | [Wiki](details/Kp_4y_HEaZ0.md) |
-| 17 | Microsoft Agent Governance Toolkit | 396 | May 22, 2026 | [Watch](https://youtu.be/MFiVlaMYmwM) | [Wiki](details/MFiVlaMYmwM.md) |
+| 17 | Microsoft Agent Governance Toolkit | 398 | May 22, 2026 | [Watch](https://youtu.be/MFiVlaMYmwM) | [Wiki](details/MFiVlaMYmwM.md) |
 | 18 | ZAP: Getting Started with Software Security Testing | 25 | Apr 30, 2026 | [Watch](https://youtu.be/infh5ZZwvLU) | [Wiki](details/infh5ZZwvLU.md) |
 | 19 | Azure Sentinel & M365 Defender | 22 | Apr 28, 2026 | [Watch](https://youtu.be/_NXyqfM6TXg) | [Wiki](details/_NXyqfM6TXg.md) |
 | 20 | Designing for Privacy | 44 | Apr 18, 2026 | [Watch](https://youtu.be/_5DCBqOCr8c) | [Wiki](details/_5DCBqOCr8c.md) |
@@ -99,11 +99,11 @@ updated: 2026-12-21
 | 27 | The Strategic Roadmap for Data Classification | 25 | Mar 2, 2026 | [Watch](https://youtu.be/uhXcsWYhdkA) | [Wiki](details/uhXcsWYhdkA.md) |
 | 28 | The Orchestrator's Blueprint | 37 | Feb 28, 2026 | [Watch](https://youtu.be/Oa3jaLNSZvM) | [Wiki](details/Oa3jaLNSZvM.md) |
 | 29 | 2025 Global Threat Report | 14 | Feb 27, 2026 | [Watch](https://youtu.be/1MPD6MILLcQ) | [Wiki](details/1MPD6MILLcQ.md) |
-| 30 | Shannon: Autonomous Penetration Testing | 92 | Feb 14, 2026 | [Watch](https://youtu.be/JfGgWiiCTA0) | [Wiki](details/JfGgWiiCTA0.md) |
+| 30 | Shannon: Autonomous Penetration Testing | 95 | Feb 14, 2026 | [Watch](https://youtu.be/JfGgWiiCTA0) | [Wiki](details/JfGgWiiCTA0.md) |
 
 ## Top Tags
 
-`idp` (4) . `security` (4) . `passwordless` (3) . `ai` (3) . `zero trust` (3) . `fido2` (2) . `curiosity` (2) . `agent` (2) . `sentinel` (2) . `siem` (2) . `soar` (2) . `xdr` (2) . `llm` (2) . `nist` (2) . `pqc` (1) . `tls` (1) . `p-384` (1) . `oidc` (1) . `oauth2` (1) . `openshell` (1)
+`idp` (4) . `security` (4) . `passwordless` (3) . `ai` (3) . `zero trust` (3) . `autonomous` (2) . `fido2` (2) . `curiosity` (2) . `agent` (2) . `sentinel` (2) . `siem` (2) . `soar` (2) . `xdr` (2) . `llm` (2) . `nist` (2) . `pqc` (1) . `tls` (1) . `p-384` (1) . `oidc` (1) . `oauth2` (1)
 
 ## See Also
 
@@ -113,4 +113,4 @@ updated: 2026-12-21
 - [Programming](programming.md) -- shared tags: `rust`
 
 ---
-*Auto-generated on Dec 21, 2026. Back to [index](index.md).*
+*Auto-generated on Dec 24, 2026. Back to [index](index.md).*

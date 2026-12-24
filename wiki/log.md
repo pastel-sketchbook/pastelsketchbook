@@ -1230,3 +1230,21 @@ Exported 1 transcript files (single: vZdx5dhAbBU) to `wiki/raw/transcripts`.
 All are full-length (durationSec 850/529/617, none < 120s → not Shorts). For each: raw transcript exported to `wiki/raw/transcripts/{id}.md` (14.4/9.1/10.0KB, well above the ~2.5KB Shorts fallback), public mirror byte-identical (`homepage/public/transcripts/{id}.md`), detail page complete (Summary, Key Takeaways, Topics Covered; `## Related Videos` auto-upserted by `generate-wiki.ts`), and placed in `books.json`. Book placement: GRzdDdWXRGY → Architect's Sketchbook Ch1 (The Control Plane and the Worker, Kubernetes workload & runtime sizing siblings); vZdx5dhAbBU → Architect's Sketchbook Ch5 (The AKS Networking Deep Dive, ingress/DNS/edge networking siblings); mQ8rLXQo8so → Architect's Sketchbook Ch6 (The Modern Delivery Flywheel, DevOps/CI-CD/ADO siblings).
 Caption note: auto-transcript mangles normalized in detail pages (JVM flags `-Xmx`/`-Xms`/`-Xss512k`, `-XX:+UseZGC`, `-XX:+ZGenerational`, `-XX:MaxRAMPercentage`, `-XX:SoftMaxHeapSize`, `-XX:+UseNUMA`, `-XX:+UseLargePages`, `-XX:ConcGCThreads`, `-XX:+ParallelRefProcEnabled`, `-Xlog:gc*:stdout:time,level,tags`, OOMKilled, CRUD, DNS-01, CALs).
 Bundle: 581 videos, 581 with detail (Missing: 0). Showcase gates pass for all 3 (`allVideoIds` membership, category assigned, `!HIDDEN_VIDEO_IDS.has(id)`, metadata present/non-short, bundle detail present) → each `WILL APPEAR`. Backlog remains clean: every non-hidden video has a detail page, and only `1PH7UB24xps` still lacks a transcript due to `NoCaptionTracks`.
+
+## [2026-12-24] ingest | Video Metadata Sync
+
+Synced 584 videos across 6 categories (korea=20, finance=70, kubernetes=123, development=332, security=30, programming=9).
+
+## [2026-12-24] ingest | Video Transcripts
+
+Exported 1 transcript files (single: mdfthL8OZc8) to `wiki/raw/transcripts`.
+
+## [2026-12-24] ingest | 3 new videos (2026-12-21..12-23) — transcripts + detail wikis, released from hidden
+
+- mdfthL8OZc8 (The Hidden Capital of AI, finance, 2026-12-22) — curiosity; released from `hiddenVideoIds` (`src/config/video-catalog.json`).
+- xDd_wAX4x0g (The Post-Quantum Cryptography Mandate for Go, development, 2026-12-23) — go/pqc/post quantum/cryptography; released from `hiddenVideoIds`.
+- 6bDTqNUkyBc (The AI Systems Language Bubble, development, 2026-12-24) — blood/rattle/language/2027; was already public (never hidden) without transcript or detail page, so both were backfilled.
+
+All are full-length (durationSec 339/601/533, none < 120s → not Shorts). For each: raw transcript exported to `wiki/raw/transcripts/{id}.md` (5.8/9.0/9.6KB, well above the ~2.5KB Shorts fallback), public mirror byte-identical (`homepage/public/transcripts/{id}.md`), detail page complete (Summary, Key Takeaways, Topics Covered; `## Related Videos` auto-upserted by `generate-wiki.ts`), and placed in `books.json`. Book placement: mdfthL8OZc8 → Architect's Sketchbook Ch7 (The Architecture of Wealth, retirement/pension capital siblings); xDd_wAX4x0g → Internals Companion Ch16 (Cryptography Engineering, beside Rust PQC & TLS 1.3 P-384); 6bDTqNUkyBc → Internals Companion Ch17 (The Performance-Ergonomics Convergence, beside Blood Systems Programming Language).
+Caption note: auto-transcript mangles normalized in detail pages (Go PQC `ML-DSA-44` checksum dual-signing, `tls.Config.CurvePreferences`, `GODEBUG` flags `tlskex=no256ecc`/`tlskex=pq`/`tlsdemote256ecc=0`/`tlsauth=no256ecc`/`tlsauth=pq`, `gofips140=v1.26.0`, P-384, Ed25519, LeanTT, libdeflate).
+Bundle: 584 videos, 584 with detail (Missing: 0). Showcase gates pass for all 3 (`allVideoIds` membership, category assigned, `!HIDDEN_VIDEO_IDS.has(id)`, metadata present/non-short, bundle detail present) → each `WILL APPEAR`. Backlog remains clean: every non-hidden video has a detail page, and only `1PH7UB24xps` still lacks a transcript due to `NoCaptionTracks`.

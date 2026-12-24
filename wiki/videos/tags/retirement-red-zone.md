@@ -2,7 +2,7 @@
 type: tag
 tags: [retirement-red-zone]
 sources: 2
-updated: 2026-12-21
+updated: 2026-12-24
 ---
 
 # retirement red zone
@@ -15,4 +15,4 @@ Videos connected by the topic `retirement red zone`.
 - [The Architecture of Decumulation](https://youtu.be/_JvTqI4YFeE) — Finance · 7 views · Dec 7, 2026 · [Details](../details/_JvTqI4YFeE.md)
 
 ---
-*Auto-generated on Dec 21, 2026. Back to [topic index](index.md).*
+*Auto-generated on Dec 24, 2026. Back to [topic index](index.md).*

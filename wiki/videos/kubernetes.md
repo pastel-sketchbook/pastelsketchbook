@@ -3,7 +3,7 @@ type: category
 category: kubernetes
 tags: [aks, k8s, kubernetes, idp, rabbitmq, istio, aws, azure, stateful, rust]
 sources: 123
-updated: 2026-12-21
+updated: 2026-12-24
 ---
 
 # Kubernetes
@@ -15,7 +15,7 @@ updated: 2026-12-21
 | Metric | Value |
 |--------|-------|
 | Videos | 123 |
-| Total Views | 5.4K |
+| Total Views | 5.5K |
 | Most Recent | Dec 20, 2026 |
 | Oldest | Dec 26, 2025 |
 
@@ -41,7 +41,7 @@ updated: 2026-12-21
 - [Securing Service-to-Service Communication in Kubernetes](https://youtu.be/A4-foXsdQiA) -- 24 views, Jan 14, 2026 · [Details](details/A4-foXsdQiA.md)
 - [The Complete Codebase Lifecycle](https://youtu.be/C6wLm6NRZW4) -- 6 views, Jan 14, 2026 · [Details](details/C6wLm6NRZW4.md)
 - [Choosing Your Messaging Fabric on AKS](https://youtu.be/N4nRAfBZ3BE) -- 5 views, Jan 10, 2026 · [Details](details/N4nRAfBZ3BE.md)
-- [K8s Services  AKS & Istio](https://youtu.be/C5HqbzLRYZ0) -- 108 views, Jan 10, 2026 · [Details](details/C5HqbzLRYZ0.md)
+- [K8s Services  AKS & Istio](https://youtu.be/C5HqbzLRYZ0) -- 110 views, Jan 10, 2026 · [Details](details/C5HqbzLRYZ0.md)
 - [Securely Exposing AKS Applications](https://youtu.be/A7eoKD5m6Ek) -- 11 views, Jan 8, 2026 · [Details](details/A7eoKD5m6Ek.md)
 - [Deploying CSR Applications on Vercel Versus AKS](https://youtu.be/snRi_JET1bg) -- 9 views, Jan 6, 2026 · [Details](details/snRi_JET1bg.md)
 - [The Blueprint for Enterprise AI on Azure](https://youtu.be/8ycnldvJmuA) -- 18 views, Jan 2, 2026 · [Details](details/8ycnldvJmuA.md)
@@ -49,11 +49,11 @@ updated: 2026-12-21
 
 ### Architecture (15 videos)
 
-- [OpenShell on Kubernetes: The Platform Engineer's Guide](https://youtu.be/yAc0B3OQHuA) -- 30 views, Dec 12, 2026 · [Details](details/yAc0B3OQHuA.md)
+- [OpenShell on Kubernetes: The Platform Engineer's Guide](https://youtu.be/yAc0B3OQHuA) -- 31 views, Dec 12, 2026 · [Details](details/yAc0B3OQHuA.md)
 - [Stateful Architectures at the Edge](https://youtu.be/wT_Ki0KnL5I) -- 41 views, Nov 18, 2026 · [Details](details/wT_Ki0KnL5I.md)
-- [LiteBox Security Architecture](https://youtu.be/CxmIhfEWmNU) -- 380 views, Nov 3, 2026 · [Details](details/CxmIhfEWmNU.md)
+- [LiteBox Security Architecture](https://youtu.be/CxmIhfEWmNU) -- 386 views, Nov 3, 2026 · [Details](details/CxmIhfEWmNU.md)
 - [The Open Framework for Building Developer Portals](https://youtu.be/qXg3PQ2kUpI) -- 19 views, Aug 21, 2026 · [Details](details/qXg3PQ2kUpI.md)
-- [The Internal Developer Platform Blueprint](https://youtu.be/iJnsRUJonzw) -- 82 views, Jul 25, 2026 · [Details](details/iJnsRUJonzw.md)
+- [The Internal Developer Platform Blueprint](https://youtu.be/iJnsRUJonzw) -- 84 views, Jul 25, 2026 · [Details](details/iJnsRUJonzw.md)
 - [Architecting Al at Global Scale](https://youtu.be/PofJfj6nRuw) -- 5 views, Jun 11, 2026 · [Details](details/PofJfj6nRuw.md)
 - [Mastering Hybrid CDC Architectures](https://youtu.be/KdLQEv3Tiiw) -- 28 views, Apr 7, 2026 · [Details](details/KdLQEv3Tiiw.md)
 - [Advanced Microservices Blueprint on Azure Kubernetes Service](https://youtu.be/BiYKKVsJROk) -- 30 views, Apr 1, 2026 · [Details](details/BiYKKVsJROk.md)
@@ -67,7 +67,7 @@ updated: 2026-12-21
 
 ### AI & ML (15 videos)
 
-- [Securing AI Agents in Kubernetes](https://youtu.be/3ToD8QxIQaI) -- 14 views, Dec 2, 2026 · [Details](details/3ToD8QxIQaI.md)
+- [Securing AI Agents in Kubernetes](https://youtu.be/3ToD8QxIQaI) -- 16 views, Dec 2, 2026 · [Details](details/3ToD8QxIQaI.md)
 - [Architecting Multi-Rail Fabrics for On-Premise AI Inference](https://youtu.be/sQz9WyN2s04) -- 160 views, Sep 4, 2026 · [Details](details/sQz9WyN2s04.md)
 - [Tailscale: The Modular Network Operating System](https://youtu.be/PVwzHpsrVcc) -- 13 views, Aug 10, 2026 · [Details](details/PVwzHpsrVcc.md)
 - [Architecting LLM Inference at Scale](https://youtu.be/WI8yUaPon0w) -- 31 views, Jul 31, 2026 · [Details](details/WI8yUaPon0w.md)
@@ -88,7 +88,7 @@ updated: 2026-12-21
 - [Migrating to RabbitMQ 4.4](https://youtu.be/0QmlJNjUtGY) -- 32 views, Oct 31, 2026 · [Details](details/0QmlJNjUtGY.md)
 - [The Blueprint of Distributed Consensus](https://youtu.be/elpnbTmiuCs) -- 53 views, Sep 11, 2026 · [Details](details/elpnbTmiuCs.md)
 - [RabbitMQ 4.2.8 Plugin Ecosystem](https://youtu.be/6XAbKoeK9JU) -- 23 views, Jul 8, 2026 · [Details](details/6XAbKoeK9JU.md)
-- [Engineering High-Performance Distributed Systems with Rust and AWS](https://youtu.be/sZRIbxwHSCo) -- 42 views, Jun 10, 2026 · [Details](details/sZRIbxwHSCo.md)
+- [Engineering High-Performance Distributed Systems with Rust and AWS](https://youtu.be/sZRIbxwHSCo) -- 43 views, Jun 10, 2026 · [Details](details/sZRIbxwHSCo.md)
 - [From Consensus Physics to Messaging Engineering](https://youtu.be/V9tvg6Yg3m4) -- 47 views, May 7, 2026 · [Details](details/V9tvg6Yg3m4.md)
 - [Mastering Hybrid CDC Architectures](https://youtu.be/KdLQEv3Tiiw) -- 28 views, Apr 7, 2026 · [Details](details/KdLQEv3Tiiw.md)
 - [Architecting Real-Time State](https://youtu.be/WRpjJV4SUKc) -- 78 views, Apr 5, 2026 · [Details](details/WRpjJV4SUKc.md)
@@ -115,7 +115,7 @@ updated: 2026-12-21
 ### Security (11 videos)
 
 - [Enterprise Data Security on a Lean Startup Budget](https://youtu.be/Ad_lLIeUN2w) -- 14 views, Nov 16, 2026 · [Details](details/Ad_lLIeUN2w.md)
-- [LiteBox Security Architecture](https://youtu.be/CxmIhfEWmNU) -- 380 views, Nov 3, 2026 · [Details](details/CxmIhfEWmNU.md)
+- [LiteBox Security Architecture](https://youtu.be/CxmIhfEWmNU) -- 386 views, Nov 3, 2026 · [Details](details/CxmIhfEWmNU.md)
 - [Tailscale: The Modular Network Operating System](https://youtu.be/PVwzHpsrVcc) -- 13 views, Aug 10, 2026 · [Details](details/PVwzHpsrVcc.md)
 - [Architecting Enterprise Secret Management in Rust](https://youtu.be/JrCT7Xu-aGU) -- 22 views, Jun 25, 2026 · [Details](details/JrCT7Xu-aGU.md)
 - [DevSecOps on Azure Kubernetes Service](https://youtu.be/-e7kvcUXxtw) -- 31 views, Apr 29, 2026 · [Details](details/-e7kvcUXxtw.md)
@@ -128,12 +128,12 @@ updated: 2026-12-21
 
 ### Rust (11 videos)
 
-- [LiteBox Security Architecture](https://youtu.be/CxmIhfEWmNU) -- 380 views, Nov 3, 2026 · [Details](details/CxmIhfEWmNU.md)
+- [LiteBox Security Architecture](https://youtu.be/CxmIhfEWmNU) -- 386 views, Nov 3, 2026 · [Details](details/CxmIhfEWmNU.md)
 - [Building The Modern Cloud Virtualization Stack](https://youtu.be/NA70_k873dY) -- 27 views, Oct 16, 2026 · [Details](details/NA70_k873dY.md)
 - [Zero-Trust Database Credentials in Kubernetes](https://youtu.be/nBg53bAuc9A) -- 43 views, Sep 2, 2026 · [Details](details/nBg53bAuc9A.md)
 - [Tailscale: The Modular Network Operating System](https://youtu.be/PVwzHpsrVcc) -- 13 views, Aug 10, 2026 · [Details](details/PVwzHpsrVcc.md)
 - [Architecting Enterprise Secret Management in Rust](https://youtu.be/JrCT7Xu-aGU) -- 22 views, Jun 25, 2026 · [Details](details/JrCT7Xu-aGU.md)
-- [Engineering High-Performance Distributed Systems with Rust and AWS](https://youtu.be/sZRIbxwHSCo) -- 42 views, Jun 10, 2026 · [Details](details/sZRIbxwHSCo.md)
+- [Engineering High-Performance Distributed Systems with Rust and AWS](https://youtu.be/sZRIbxwHSCo) -- 43 views, Jun 10, 2026 · [Details](details/sZRIbxwHSCo.md)
 - [Introducing ExtendDB](https://youtu.be/LxI5YjCUswI) -- 75 views, May 24, 2026 · [Details](details/LxI5YjCUswI.md)
 - [Consuming CDC with ScyllaDB](https://youtu.be/nomIVRSBEG4) -- 80 views, Apr 17, 2026 · [Details](details/nomIVRSBEG4.md)
 - [minikv: Distributed Systems Meets Data Science](https://youtu.be/a8heWpae5p0) -- 26 views, Apr 11, 2026 · [Details](details/a8heWpae5p0.md)
@@ -166,7 +166,7 @@ updated: 2026-12-21
 - [From Stateful to Secure](https://youtu.be/0U-SUJCmKAU) -- 49 views, Jan 16, 2026 · [Details](details/0U-SUJCmKAU.md)
 - [Securing Service-to-Service Communication in Kubernetes](https://youtu.be/A4-foXsdQiA) -- 24 views, Jan 14, 2026 · [Details](details/A4-foXsdQiA.md)
 - [Kubernetes Services & Istio](https://youtu.be/OnwiaDRj1-k) -- 31 views, Jan 12, 2026 · [Details](details/OnwiaDRj1-k.md)
-- [K8s Services  AKS & Istio](https://youtu.be/C5HqbzLRYZ0) -- 108 views, Jan 10, 2026 · [Details](details/C5HqbzLRYZ0.md)
+- [K8s Services  AKS & Istio](https://youtu.be/C5HqbzLRYZ0) -- 110 views, Jan 10, 2026 · [Details](details/C5HqbzLRYZ0.md)
 
 ### Go (10 videos)
 
@@ -209,25 +209,25 @@ updated: 2026-12-21
 
 | # | Title | Views | Published | Link | Detail |
 |---|-------|-------|-----------|------|--------|
-| 1 | The Fully Automated Kubernetes Edge | 11 | Dec 20, 2026 | [Watch](https://youtu.be/vZdx5dhAbBU) | [Wiki](details/vZdx5dhAbBU.md) |
-| 2 | The Modern JVM Architectural Playbook | 10 | Dec 18, 2026 | [Watch](https://youtu.be/GRzdDdWXRGY) | [Wiki](details/GRzdDdWXRGY.md) |
-| 3 | OpenShell on Kubernetes: The Platform Engineer's Guide | 30 | Dec 12, 2026 | [Watch](https://youtu.be/yAc0B3OQHuA) | [Wiki](details/yAc0B3OQHuA.md) |
+| 1 | The Fully Automated Kubernetes Edge | 18 | Dec 20, 2026 | [Watch](https://youtu.be/vZdx5dhAbBU) | [Wiki](details/vZdx5dhAbBU.md) |
+| 2 | The Modern JVM Architectural Playbook | 13 | Dec 18, 2026 | [Watch](https://youtu.be/GRzdDdWXRGY) | [Wiki](details/GRzdDdWXRGY.md) |
+| 3 | OpenShell on Kubernetes: The Platform Engineer's Guide | 31 | Dec 12, 2026 | [Watch](https://youtu.be/yAc0B3OQHuA) | [Wiki](details/yAc0B3OQHuA.md) |
 | 4 | Designing and Deploying Helm Charts | 25 | Dec 6, 2026 | [Watch](https://youtu.be/1rE1YjZjoFQ) | [Wiki](details/1rE1YjZjoFQ.md) |
 | 5 | Infrastructure Governance in 2027 | 30 | Dec 5, 2026 | [Watch](https://youtu.be/QzYWD2scWcc) | [Wiki](details/QzYWD2scWcc.md) |
-| 6 | Securing AI Agents in Kubernetes | 14 | Dec 2, 2026 | [Watch](https://youtu.be/3ToD8QxIQaI) | [Wiki](details/3ToD8QxIQaI.md) |
+| 6 | Securing AI Agents in Kubernetes | 16 | Dec 2, 2026 | [Watch](https://youtu.be/3ToD8QxIQaI) | [Wiki](details/3ToD8QxIQaI.md) |
 | 7 | Mastering StatefulSet Updates | 9 | Nov 26, 2026 | [Watch](https://youtu.be/xPCR3ofxqsg) | [Wiki](details/xPCR3ofxqsg.md) |
 | 8 | The Zero Cost Kubernetes Playbook | 25 | Nov 21, 2026 | [Watch](https://youtu.be/oy3TyFA7Rzk) | [Wiki](details/oy3TyFA7Rzk.md) |
 | 9 | Stateful Architectures at the Edge | 41 | Nov 18, 2026 | [Watch](https://youtu.be/wT_Ki0KnL5I) | [Wiki](details/wT_Ki0KnL5I.md) |
 | 10 | Enterprise Data Security on a Lean Startup Budget | 14 | Nov 16, 2026 | [Watch](https://youtu.be/Ad_lLIeUN2w) | [Wiki](details/Ad_lLIeUN2w.md) |
-| 11 | Powering Open Infrastructure for Autonomous Agents | 63 | Nov 11, 2026 | [Watch](https://youtu.be/QaqZcVKUcBQ) | [Wiki](details/QaqZcVKUcBQ.md) |
-| 12 | Amp Orbs: The Architectural Blueprint | 72 | Nov 7, 2026 | [Watch](https://youtu.be/wvErp3B-75E) | [Wiki](details/wvErp3B-75E.md) |
+| 11 | Powering Open Infrastructure for Autonomous Agents | 64 | Nov 11, 2026 | [Watch](https://youtu.be/QaqZcVKUcBQ) | [Wiki](details/QaqZcVKUcBQ.md) |
+| 12 | Amp Orbs: The Architectural Blueprint | 73 | Nov 7, 2026 | [Watch](https://youtu.be/wvErp3B-75E) | [Wiki](details/wvErp3B-75E.md) |
 | 13 | OpenTelemetry eBPF Instrumentation v1.0 | 50 | Nov 6, 2026 | [Watch](https://youtu.be/ki9Da8R7f5o) | [Wiki](details/ki9Da8R7f5o.md) |
-| 14 | LiteBox Security Architecture | 380 | Nov 3, 2026 | [Watch](https://youtu.be/CxmIhfEWmNU) | [Wiki](details/CxmIhfEWmNU.md) |
+| 14 | LiteBox Security Architecture | 386 | Nov 3, 2026 | [Watch](https://youtu.be/CxmIhfEWmNU) | [Wiki](details/CxmIhfEWmNU.md) |
 | 15 | Migrating to RabbitMQ 4.4 | 32 | Oct 31, 2026 | [Watch](https://youtu.be/0QmlJNjUtGY) | [Wiki](details/0QmlJNjUtGY.md) |
 | 16 | Building The Modern Cloud Virtualization Stack | 27 | Oct 16, 2026 | [Watch](https://youtu.be/NA70_k873dY) | [Wiki](details/NA70_k873dY.md) |
 | 17 | Architecting CDC Pipelines | 27 | Oct 15, 2026 | [Watch](https://youtu.be/JKXsba2_TgY) | [Wiki](details/JKXsba2_TgY.md) |
 | 18 | The Architect's Guide to Microsoft Cloud Workstations | 40 | Oct 9, 2026 | [Watch](https://youtu.be/W00kh8zdQqc) | [Wiki](details/W00kh8zdQqc.md) |
-| 19 | Engineering The Agentic Stack | 335 | Oct 4, 2026 | [Watch](https://youtu.be/Po5zwwf3vW4) | [Wiki](details/Po5zwwf3vW4.md) |
+| 19 | Engineering The Agentic Stack | 336 | Oct 4, 2026 | [Watch](https://youtu.be/Po5zwwf3vW4) | [Wiki](details/Po5zwwf3vW4.md) |
 | 20 | The Economics of Multi-Tenant Al | 11 | Sep 26, 2026 | [Watch](https://youtu.be/Lw9yHvWaXuo) | [Wiki](details/Lw9yHvWaXuo.md) |
 | 21 | Architectural Design Patterns for Kubernetes Extensions | 31 | Sep 17, 2026 | [Watch](https://youtu.be/_ydvFbr5Tdg) | [Wiki](details/_ydvFbr5Tdg.md) |
 | 22 | The Blueprint of Distributed Consensus | 53 | Sep 11, 2026 | [Watch](https://youtu.be/elpnbTmiuCs) | [Wiki](details/elpnbTmiuCs.md) |
@@ -244,24 +244,24 @@ updated: 2026-12-21
 | 33 | Orchestrating Kubernetes Resilience | 31 | Aug 25, 2026 | [Watch](https://youtu.be/ZECKRFPN8BA) | [Wiki](details/ZECKRFPN8BA.md) |
 | 34 | Securing Enterprise Agentic Al at Scale | 66 | Aug 24, 2026 | [Watch](https://youtu.be/iVb4Pu8CAHE) | [Wiki](details/iVb4Pu8CAHE.md) |
 | 35 | The Open Framework for Building Developer Portals | 19 | Aug 21, 2026 | [Watch](https://youtu.be/qXg3PQ2kUpI) | [Wiki](details/qXg3PQ2kUpI.md) |
-| 36 | Deploying and Operating ClickHouse on AWS EKS | 36 | Aug 19, 2026 | [Watch](https://youtu.be/NCL_9PdUCc8) | [Wiki](details/NCL_9PdUCc8.md) |
+| 36 | Deploying and Operating ClickHouse on AWS EKS | 45 | Aug 19, 2026 | [Watch](https://youtu.be/NCL_9PdUCc8) | [Wiki](details/NCL_9PdUCc8.md) |
 | 37 | Engineering Calm | 17 | Aug 15, 2026 | [Watch](https://youtu.be/k6zku1bFzAM) | [Wiki](details/k6zku1bFzAM.md) |
 | 38 | Tailscale: The Modular Network Operating System | 13 | Aug 10, 2026 | [Watch](https://youtu.be/PVwzHpsrVcc) | [Wiki](details/PVwzHpsrVcc.md) |
 | 39 | Sovereign Intelligence vs Enterprise Integration | 10 | Aug 7, 2026 | [Watch](https://youtu.be/fB-YC949wts) | [Wiki](details/fB-YC949wts.md) |
 | 40 | Architecting LLM Inference at Scale | 31 | Jul 31, 2026 | [Watch](https://youtu.be/WI8yUaPon0w) | [Wiki](details/WI8yUaPon0w.md) |
 | 41 | Orchestrating Distributed Al on Kubernetes | 21 | Jul 30, 2026 | [Watch](https://youtu.be/W_rZivDmMRY) | [Wiki](details/W_rZivDmMRY.md) |
-| 42 | The Internal Developer Platform Blueprint | 82 | Jul 25, 2026 | [Watch](https://youtu.be/iJnsRUJonzw) | [Wiki](details/iJnsRUJonzw.md) |
+| 42 | The Internal Developer Platform Blueprint | 84 | Jul 25, 2026 | [Watch](https://youtu.be/iJnsRUJonzw) | [Wiki](details/iJnsRUJonzw.md) |
 | 43 | Deploying Istio Service Mesh on AWS | 9 | Jul 23, 2026 | [Watch](https://youtu.be/hs7CiLpLgnY) | [Wiki](details/hs7CiLpLgnY.md) |
 | 44 | KAITO: The Kubernetes Al Toolchain Operator | 38 | Jul 21, 2026 | [Watch](https://youtu.be/kFzdToXTfn8) | [Wiki](details/kFzdToXTfn8.md) |
 | 45 | Architecting the Modern Cloud Network | 16 | Jul 19, 2026 | [Watch](https://youtu.be/1RqgRdlIO8M) | [Wiki](details/1RqgRdlIO8M.md) |
-| 46 | Mastering Batch Workload Orchestration on Kubernetes | 29 | Jul 17, 2026 | [Watch](https://youtu.be/XKTtea0xGsA) | [Wiki](details/XKTtea0xGsA.md) |
+| 46 | Mastering Batch Workload Orchestration on Kubernetes | 30 | Jul 17, 2026 | [Watch](https://youtu.be/XKTtea0xGsA) | [Wiki](details/XKTtea0xGsA.md) |
 | 47 | Clickhouse is Winning the Observability Wars | 27 | Jul 16, 2026 | [Watch](https://youtu.be/mf86g5lXfTg) | [Wiki](details/mf86g5lXfTg.md) |
 | 48 | RabbitMQ 4.2.8 Plugin Ecosystem | 23 | Jul 8, 2026 | [Watch](https://youtu.be/6XAbKoeK9JU) | [Wiki](details/6XAbKoeK9JU.md) |
 | 49 | Azure Linux 4.0 and the Al-Native Cloud Era | 44 | Jul 5, 2026 | [Watch](https://youtu.be/o9x4daXS4Rk) | [Wiki](details/o9x4daXS4Rk.md) |
 | 50 | Architecting Enterprise Secret Management in Rust | 22 | Jun 25, 2026 | [Watch](https://youtu.be/JrCT7Xu-aGU) | [Wiki](details/JrCT7Xu-aGU.md) |
 | 51 | AWS Database Selection Blueprint | 17 | Jun 12, 2026 | [Watch](https://youtu.be/78Sm363xiIw) | [Wiki](details/78Sm363xiIw.md) |
 | 52 | Architecting Al at Global Scale | 5 | Jun 11, 2026 | [Watch](https://youtu.be/PofJfj6nRuw) | [Wiki](details/PofJfj6nRuw.md) |
-| 53 | Engineering High-Performance Distributed Systems with Rust and AWS | 42 | Jun 10, 2026 | [Watch](https://youtu.be/sZRIbxwHSCo) | [Wiki](details/sZRIbxwHSCo.md) |
+| 53 | Engineering High-Performance Distributed Systems with Rust and AWS | 43 | Jun 10, 2026 | [Watch](https://youtu.be/sZRIbxwHSCo) | [Wiki](details/sZRIbxwHSCo.md) |
 | 54 | Architecting Kubernetes Operators | 21 | May 31, 2026 | [Watch](https://youtu.be/hvkvH7i8NLc) | [Wiki](details/hvkvH7i8NLc.md) |
 | 55 | Introducing ExtendDB | 75 | May 24, 2026 | [Watch](https://youtu.be/LxI5YjCUswI) | [Wiki](details/LxI5YjCUswI.md) |
 | 56 | Seamless GitOps on Azure | 22 | May 22, 2026 | [Watch](https://youtu.be/9ga0NT3ZohQ) | [Wiki](details/9ga0NT3ZohQ.md) |
@@ -326,7 +326,7 @@ updated: 2026-12-21
 | 115 | Kubernetes Services & Istio | 31 | Jan 12, 2026 | [Watch](https://youtu.be/OnwiaDRj1-k) | [Wiki](details/OnwiaDRj1-k.md) |
 | 116 | A Blueprint for Secure Azure Authentication in Go | 20 | Jan 12, 2026 | [Watch](https://youtu.be/R2zktRqz81U) | [Wiki](details/R2zktRqz81U.md) |
 | 117 | Choosing Your Messaging Fabric on AKS | 5 | Jan 10, 2026 | [Watch](https://youtu.be/N4nRAfBZ3BE) | [Wiki](details/N4nRAfBZ3BE.md) |
-| 118 | K8s Services  AKS & Istio | 108 | Jan 10, 2026 | [Watch](https://youtu.be/C5HqbzLRYZ0) | [Wiki](details/C5HqbzLRYZ0.md) |
+| 118 | K8s Services  AKS & Istio | 110 | Jan 10, 2026 | [Watch](https://youtu.be/C5HqbzLRYZ0) | [Wiki](details/C5HqbzLRYZ0.md) |
 | 119 | Kubernetes Cluster Architecture | 13 | Jan 9, 2026 | [Watch](https://youtu.be/rJTUB-u8U2Y) | [Wiki](details/rJTUB-u8U2Y.md) |
 | 120 | Securely Exposing AKS Applications | 11 | Jan 8, 2026 | [Watch](https://youtu.be/A7eoKD5m6Ek) | [Wiki](details/A7eoKD5m6Ek.md) |
 | 121 | Deploying CSR Applications on Vercel Versus AKS | 9 | Jan 6, 2026 | [Watch](https://youtu.be/snRi_JET1bg) | [Wiki](details/snRi_JET1bg.md) |
@@ -340,9 +340,9 @@ updated: 2026-12-21
 ## See Also
 
 - [Security](security.md) -- shared tags: `curiosity`, `idp`, `ai`, `rust`, `agent`, `resilience`, `aws`, `zero trust`, `observability`, `azure`, `shift left`, `oidc`, `openshell`, `secret`, `orchestration`, `governance`, `security`, `oauth2`
-- [Development](development.md) -- shared tags: `curiosity`, `idp`, `ai`, `rust`, `k8s`, `agent`, `resilience`, `aws`, `zero trust`, `observability`, `azure`, `shift left`, `oidc`, `agents`, `kubernetes`, `hybrid`, `rabbitmq`, `cloud`, `cdc`, `event driven`, `inference`, `adr`, `linux`, `db`, `polyglot`, `copilot`, `messaging`, `cloud native`, `go`, `internal`, `cost`, `skill`, `scylladb`, `java`, `pipeline`, `tigerbeetle`, `debezium`, `outbox`, `quic`, `engineering`, `migration`, `identity`, `features`, `duckdb`, `python`, `tui`, `c++`, `composition`, `cqrs`, `melisearch`, `performance`, `modern`, `mtls`, `nats`, `sdk`
+- [Development](development.md) -- shared tags: `curiosity`, `idp`, `ai`, `rust`, `k8s`, `agent`, `resilience`, `aws`, `zero trust`, `observability`, `azure`, `shift left`, `oidc`, `agents`, `kubernetes`, `2027`, `hybrid`, `rabbitmq`, `cloud`, `cdc`, `event driven`, `inference`, `adr`, `linux`, `db`, `polyglot`, `copilot`, `messaging`, `cloud native`, `go`, `internal`, `cost`, `skill`, `scylladb`, `java`, `pipeline`, `tigerbeetle`, `debezium`, `outbox`, `quic`, `engineering`, `migration`, `identity`, `features`, `duckdb`, `python`, `tui`, `c++`, `composition`, `cqrs`, `melisearch`, `performance`, `modern`, `mtls`, `nats`, `sdk`
 - [Finance](finance.md) -- shared tags: `curiosity`, `idp`, `ai`, `k8s`
 - [Programming](programming.md) -- shared tags: `rust`, `vercel`
 
 ---
-*Auto-generated on Dec 21, 2026. Back to [index](index.md).*
+*Auto-generated on Dec 24, 2026. Back to [index](index.md).*

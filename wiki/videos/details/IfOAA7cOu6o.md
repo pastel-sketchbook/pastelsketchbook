@@ -32,9 +32,9 @@ An investment playbook mapping the data-center shift from memory scale-up (HBM) 
 
 - [The 2026 U.S. Fiber Ecosystem](https://youtu.be/QWQcpxHE6E8) — Finance · 8 views · Aug 9, 2026 · [Details](QWQcpxHE6E8.md) (shared: `supercycle` · `fiber` · `co-packaged`)
 - [The Mathematics of Survival](https://youtu.be/J4nERLAJIbs) — Finance · 15 views · Jul 1, 2026 · [Details](J4nERLAJIbs.md) (shared: `risk` · `capital`)
+- [The Hidden Capital of AI](https://youtu.be/mdfthL8OZc8) — Finance · 9 views · Dec 21, 2026 · [Details](mdfthL8OZc8.md) (shared: `hyperscaler` · `capital`)
 - [The Architecture of Artificial Intelligence](https://youtu.be/mMVWnnAqPQk) — Finance · 20 views · Aug 5, 2026 · [Details](mMVWnnAqPQk.md) (shared: `fiber` · `hyperscaler`)
-- [The 2026 Barbell Strategy](https://youtu.be/bn-Nvmxgur8) — Finance · 48 views · Feb 17, 2026 · [Details](bn-Nvmxgur8.md) (shared: `risk`)
-- [An Ambitious Ascent](https://youtu.be/MDNRiJN7aEg) — Finance · 11 views · Dec 29, 2025 · [Details](MDNRiJN7aEg.md) (shared: `risk`)
+- [The 2026 Barbell Strategy](https://youtu.be/bn-Nvmxgur8) — Finance · 49 views · Feb 17, 2026 · [Details](bn-Nvmxgur8.md) (shared: `risk`)
 
 ---
 *Auto-generated on Aug 21, 2026. Back to [finance](../finance.md) · [index](../index.md).*

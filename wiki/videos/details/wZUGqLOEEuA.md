@@ -31,9 +31,9 @@ This video presents Kubernetes as an agent operating system built on two pillars
 ## Related Videos
 
 - [Architecting LLM Inference at Scale](https://youtu.be/WI8yUaPon0w) — Kubernetes · 31 views · Jul 31, 2026 · [Details](WI8yUaPon0w.md) (shared: `disaggregated` · `prefill` · `decode`)
-- [Powering Open Infrastructure for Autonomous Agents](https://youtu.be/QaqZcVKUcBQ) — Kubernetes · 63 views · Nov 11, 2026 · [Details](QaqZcVKUcBQ.md) (shared: `agent` · `substrate` · `gvisor`)
-- [OpenShell on Kubernetes: The Platform Engineer's Guide](https://youtu.be/yAc0B3OQHuA) — Kubernetes · 30 views · Dec 12, 2026 · [Details](yAc0B3OQHuA.md) (shared: `agent` · `substrate` · `gvisor`)
-- [Engineering The Agentic Stack](https://youtu.be/Po5zwwf3vW4) — Kubernetes · 335 views · Oct 4, 2026 · [Details](Po5zwwf3vW4.md) (shared: `agent` · `substrate` · `sandbox`)
+- [Powering Open Infrastructure for Autonomous Agents](https://youtu.be/QaqZcVKUcBQ) — Kubernetes · 64 views · Nov 11, 2026 · [Details](QaqZcVKUcBQ.md) (shared: `agent` · `substrate` · `gvisor`)
+- [OpenShell on Kubernetes: The Platform Engineer's Guide](https://youtu.be/yAc0B3OQHuA) — Kubernetes · 31 views · Dec 12, 2026 · [Details](yAc0B3OQHuA.md) (shared: `agent` · `substrate` · `gvisor`)
+- [Engineering The Agentic Stack](https://youtu.be/Po5zwwf3vW4) — Kubernetes · 336 views · Oct 4, 2026 · [Details](Po5zwwf3vW4.md) (shared: `agent` · `substrate` · `sandbox`)
 - [Architecting Multi-Rail Fabrics for On-Premise AI Inference](https://youtu.be/sQz9WyN2s04) — Kubernetes · 160 views · Sep 4, 2026 · [Details](sQz9WyN2s04.md) (shared: `disaggregated` · `prefill` · `decode`)
 
 ---

@@ -41,7 +41,7 @@ Closing the last-mile infrastructure-as-code gap at the Kubernetes edge means el
 ## Related Videos
 
 - [Deploying Istio Service Mesh on AWS](https://youtu.be/hs7CiLpLgnY) — Kubernetes · 9 views · Jul 23, 2026 · [Details](hs7CiLpLgnY.md) (shared: `aws` · `irsa` · `load`)
-- [Deploying and Operating ClickHouse on AWS EKS](https://youtu.be/NCL_9PdUCc8) — Kubernetes · 36 views · Aug 19, 2026 · [Details](NCL_9PdUCc8.md) (shared: `aws` · `eks` · `tls`)
+- [Deploying and Operating ClickHouse on AWS EKS](https://youtu.be/NCL_9PdUCc8) — Kubernetes · 45 views · Aug 19, 2026 · [Details](NCL_9PdUCc8.md) (shared: `aws` · `eks` · `tls`)
 - [Architecting Kubernetes Operators](https://youtu.be/hvkvH7i8NLc) — Kubernetes · 21 views · May 31, 2026 · [Details](hvkvH7i8NLc.md) (shared: `kubernetes` · `automation` · `controller`)
 - [The 100+ Service Problem](https://youtu.be/_sxPf3tHq3s) — Kubernetes · 27 views · Jan 16, 2026 · [Details](_sxPf3tHq3s.md) (shared: `kubernetes` · `helm`)
 - [Agentic Platform Engineering with GitHub Copilot](https://youtu.be/lexZnOlyml0) — Kubernetes · 78 views · Mar 26, 2026 · [Details](lexZnOlyml0.md) (shared: `automation` · `load`)

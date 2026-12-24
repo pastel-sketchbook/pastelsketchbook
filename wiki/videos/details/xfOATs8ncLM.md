@@ -32,8 +32,8 @@ This video presents a playbook for measuring and optimizing OpenTelemetry overhe
 
 - [Resilient Asynchronous Systems in Go](https://youtu.be/INNKxTAagE4) — Development · 43 views · Mar 23, 2026 · [Details](INNKxTAagE4.md) (shared: `opentelemetry` · `echo`)
 - [RFC 862 and the Echo Protocol](https://youtu.be/ea5lpF3RyzE) — Development · 43 views · Apr 7, 2026 · [Details](ea5lpF3RyzE.md) (shared: `benchmarking` · `echo`)
-- [Modern Observability in Go](https://youtu.be/uqZ-mwxGf2c) — Development · 180 views · Mar 1, 2026 · [Details](uqZ-mwxGf2c.md) (shared: `opentelemetry` · `echo`)
-- [Blueprint for the DevOps Ecosystem](https://youtu.be/mQ8rLXQo8so) — Development · 14 views · Dec 19, 2026 · [Details](mQ8rLXQo8so.md) (shared: `cost` · `server`)
+- [Modern Observability in Go](https://youtu.be/uqZ-mwxGf2c) — Development · 182 views · Mar 1, 2026 · [Details](uqZ-mwxGf2c.md) (shared: `opentelemetry` · `echo`)
+- [Blueprint for the DevOps Ecosystem](https://youtu.be/mQ8rLXQo8so) — Development · 16 views · Dec 19, 2026 · [Details](mQ8rLXQo8so.md) (shared: `cost` · `server`)
 - [Modernizing Kubernetes Backend Architecture](https://youtu.be/iroupYYGkwg) — Development · 39 views · Nov 8, 2026 · [Details](iroupYYGkwg.md) (shared: `echo` · `otel`)
 
 ---
