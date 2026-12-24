@@ -12,13 +12,14 @@ import { afterEach, beforeEach, expect, mock, spyOn } from 'bun:test'
 
 // happy-dom globals, GlobalRegistrator-style: window === globalThis,
 // so stubbing a global (e.g. `location`) also affects `window.*`.
-const win: any = new Window({ url: 'http://localhost:3000/' })
-const g: any = globalThis
+const win = new Window({ url: 'http://localhost:3000/' })
+const winRecord = win as unknown as Record<string, unknown>
+const g = globalThis as unknown as Record<string, unknown>
 for (const key of Object.getOwnPropertyNames(win)) {
   if (key === 'window') continue
   if (!(key in g)) {
     try {
-      g[key] = win[key]
+      g[key] = winRecord[key]
     } catch {
       // Read-only global (e.g. crypto) — keep the runtime's own.
     }
@@ -36,7 +37,7 @@ for (const key of [
   'navigator',
 ]) {
   try {
-    g[key] = win[key]
+    g[key] = winRecord[key]
   } catch {
     // Read-only global — keep the runtime's own.
   }
@@ -81,7 +82,11 @@ const inertAnimation = () => ({
     return true
   },
 })
-for (const proto of [g.Element?.prototype, g.HTMLElement?.prototype, g.SVGElement?.prototype]) {
+for (const proto of [
+  (g.Element as { prototype?: { animate?: () => unknown } } | undefined)?.prototype,
+  (g.HTMLElement as { prototype?: { animate?: () => unknown } } | undefined)?.prototype,
+  (g.SVGElement as { prototype?: { animate?: () => unknown } } | undefined)?.prototype,
+]) {
   if (proto) {
     try {
       proto.animate = function () {
@@ -95,7 +100,7 @@ for (const proto of [g.Element?.prototype, g.HTMLElement?.prototype, g.SVGElemen
 
 // Dynamic imports AFTER globals exist (see note above).
 const matchers = await import('@testing-library/jest-dom/matchers')
-;(expect as any).extend(matchers)
+;(expect as unknown as { extend: (m: unknown) => void }).extend(matchers)
 const { cleanup } = await import('@testing-library/react')
 
 /**
@@ -103,18 +108,20 @@ const { cleanup } = await import('@testing-library/react')
  *
  * Bun types declare a `fetch` namespace with a `preconnect` static method,
  * so `global.fetch = mock(...)` fails because the mock doesn't carry that
- * property. This helper encapsulates the single `as any` cast so every
- * test file can call `mockFetch(mock(...))` instead.
+ * property. This helper encapsulates the cast so every test file can call
+ * `mockFetch(mock(...))` instead.
  */
-// eslint-disable-next-line @typescript-eslint/no-explicit-any -- single cast to work around Bun fetch namespace
-export function mockFetch(fn: any): void {
-  ;(global as any).fetch = fn
+export function mockFetch(fn: unknown): void {
+  globalThis.fetch = fn as typeof globalThis.fetch
 }
 
 // Suppress happy-dom DOMException noise from iframe/fetch teardowns
 const originalStderrWrite = process.stderr.write.bind(process.stderr)
-process.stderr.write = ((chunk: any, ...args: any[]) => {
-  const str = typeof chunk === 'string' ? chunk : (chunk?.toString?.() ?? '')
+process.stderr.write = ((
+  chunk: string | Uint8Array,
+  ...args: Parameters<typeof process.stderr.write> extends [unknown, ...infer Rest] ? Rest : never[]
+) => {
+  const str = typeof chunk === 'string' ? chunk : chunk.toString()
   if (
     str.includes('DOMException') ||
     str.includes('AbortError') ||
@@ -124,37 +131,40 @@ process.stderr.write = ((chunk: any, ...args: any[]) => {
   ) {
     return true
   }
-  return originalStderrWrite(chunk, ...args)
+  return originalStderrWrite(
+    chunk,
+    ...(args as [BufferEncoding | undefined, ((err?: Error | null) => void) | undefined])
+  )
 }) as typeof process.stderr.write
+
+function isAbortErrorReason(reason: unknown): boolean {
+  const errObj =
+    typeof reason === 'object' && reason !== null
+      ? (reason as { message?: unknown; name?: unknown })
+      : null
+  const msg = typeof errObj?.message === 'string' ? errObj.message : String(reason ?? '')
+  const name = typeof errObj?.name === 'string' ? errObj.name : ''
+  return (
+    name === 'AbortError' ||
+    msg.includes('animation was canceled') ||
+    msg.includes('The operation was aborted') ||
+    msg.includes('AbortError')
+  )
+}
 
 // Suppress framer-motion / motion-dom AbortError unhandled rejections in happy-dom
 // These originate from animation cancellation during component unmount and are not test failures.
 if (typeof window !== 'undefined') {
   window.addEventListener('unhandledrejection', (event: PromiseRejectionEvent) => {
-    const reason: any = (event as any).reason
-    const msg = reason?.message ?? String(reason ?? '')
-    const name = reason?.name ?? ''
-    if (
-      name === 'AbortError' ||
-      msg.includes('animation was canceled') ||
-      msg.includes('The operation was aborted') ||
-      msg.includes('AbortError')
-    ) {
+    if (isAbortErrorReason(event.reason)) {
       event.preventDefault()
     }
   })
 }
-if (typeof process !== 'undefined' && (process as any).on) {
+if (typeof process !== 'undefined' && typeof process.on === 'function') {
   // Prevent the runner from exiting on these rejections during tests
-  ;(process as any).on('unhandledRejection', (reason: any) => {
-    const msg = reason?.message ?? String(reason ?? '')
-    const name = reason?.name ?? ''
-    if (
-      name === 'AbortError' ||
-      msg.includes('animation was canceled') ||
-      msg.includes('The operation was aborted') ||
-      msg.includes('AbortError')
-    ) {
+  process.on('unhandledRejection', (reason: unknown) => {
+    if (isAbortErrorReason(reason)) {
       return
     }
   })

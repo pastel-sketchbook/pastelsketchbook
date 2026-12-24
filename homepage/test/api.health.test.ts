@@ -3,6 +3,21 @@ import health from '../api/health'
 import type { VercelRequest, VercelResponse } from '@vercel/node'
 import { mockFetch } from './setup'
 
+interface MockHealthBody {
+  status: string
+  timestamp: string
+  checks: {
+    api: { status: string; responseTime?: number }
+    fallback: { status: string }
+    environment: { status: string; message?: string }
+  }
+}
+
+interface MockResponseData<T> {
+  body: T
+  statusCode?: number
+}
+
 function createMockRequest(overrides: Partial<VercelRequest> = {}): VercelRequest {
   return {
     method: 'GET',
@@ -10,35 +25,42 @@ function createMockRequest(overrides: Partial<VercelRequest> = {}): VercelReques
     query: {},
     socket: {
       remoteAddress: '127.0.0.1',
-    } as any,
+    } as VercelRequest['socket'],
     ...overrides,
   } as VercelRequest
 }
 
-function createMockResponse(): VercelResponse & { _getData: () => any } {
-  const data: any = {}
+function createMockResponse(): VercelResponse & {
+  _getData: () => MockResponseData<MockHealthBody>
+  _getStatusCode: () => number
+} {
+  const data: Partial<MockResponseData<MockHealthBody>> = {}
   let statusCode = 200
 
-  return {
+  const res = {
     setHeader: mock(),
     status: mock((code: number) => {
       statusCode = code
       return {
-        json: mock((body: any) => {
+        json: mock((body: MockHealthBody) => {
           data.body = body
           data.statusCode = statusCode
           return undefined
         }),
-      } as any
+      }
     }),
-    json: mock((body: any) => {
+    json: mock((body: MockHealthBody) => {
       data.body = body
       data.statusCode = statusCode
       return undefined
     }),
-    _getData: () => data,
+    _getData: () => data as MockResponseData<MockHealthBody>,
     _getStatusCode: () => statusCode,
-  } as any
+  }
+  return res as unknown as VercelResponse & {
+    _getData: () => MockResponseData<MockHealthBody>
+    _getStatusCode: () => number
+  }
 }
 
 describe('API Routes: /api/health', () => {
@@ -57,7 +79,7 @@ describe('API Routes: /api/health', () => {
           Promise.resolve({
             ok: true,
             status: 200,
-          } as any)
+          } as Response)
         )
       )
 
@@ -83,7 +105,7 @@ describe('API Routes: /api/health', () => {
           Promise.resolve({
             ok: true,
             status: 200,
-          } as any)
+          } as Response)
         )
       )
 
@@ -141,7 +163,7 @@ describe('API Routes: /api/health', () => {
         mock(() =>
           Promise.resolve({
             ok: true,
-          } as any)
+          } as Response)
         )
       )
 
@@ -166,7 +188,7 @@ describe('API Routes: /api/health', () => {
         mock(() =>
           Promise.resolve({
             ok: true,
-          } as any)
+          } as Response)
         )
       )
 
@@ -189,7 +211,7 @@ describe('API Routes: /api/health', () => {
           Promise.resolve({
             ok: true,
             status: 200,
-          } as any)
+          } as Response)
         )
       )
 
@@ -211,7 +233,7 @@ describe('API Routes: /api/health', () => {
           Promise.resolve({
             ok: false,
             status: 403,
-          } as any)
+          } as Response)
         )
       )
 
@@ -275,7 +297,7 @@ describe('API Routes: /api/health', () => {
         mock(() =>
           Promise.resolve({
             ok: true,
-          } as any)
+          } as Response)
         )
       )
 
@@ -297,7 +319,7 @@ describe('API Routes: /api/health', () => {
         mock(() =>
           Promise.resolve({
             ok: true,
-          } as any)
+          } as Response)
         )
       )
 
@@ -318,7 +340,7 @@ describe('API Routes: /api/health', () => {
         mock(() =>
           Promise.resolve({
             ok: true,
-          } as any)
+          } as Response)
         )
       )
 
@@ -358,7 +380,7 @@ describe('API Routes: /api/health', () => {
         mock(() =>
           Promise.resolve({
             ok: true,
-          } as any)
+          } as Response)
         )
       )
 
@@ -377,7 +399,7 @@ describe('API Routes: /api/health', () => {
         mock(() =>
           Promise.resolve({
             ok: true,
-          } as any)
+          } as Response)
         )
       )
 
@@ -398,7 +420,7 @@ describe('API Routes: /api/health', () => {
         mock(() =>
           Promise.resolve({
             ok: true,
-          } as any)
+          } as Response)
         )
       )
 

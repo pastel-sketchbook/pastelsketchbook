@@ -4,14 +4,15 @@ import { ScrollToTop } from '../src/components/ui/ScrollToTop'
 
 describe('ScrollToTop', () => {
   const originalScrollTo = window.scrollTo
+  const win = window as unknown as { scrollTo: typeof window.scrollTo; pageYOffset: number }
 
   beforeEach(() => {
-    ;(window as any).scrollTo = mock(() => {})
+    win.scrollTo = mock(() => {}) as unknown as typeof window.scrollTo
   })
 
   afterEach(() => {
     window.scrollTo = originalScrollTo
-    ;(window as any).pageYOffset = 0
+    win.pageYOffset = 0
   })
 
   it('is initially hidden', () => {
@@ -25,7 +26,7 @@ describe('ScrollToTop', () => {
 
     // Mock scroll event
     act(() => {
-      ;(window as any).pageYOffset = 400
+      win.pageYOffset = 400
       window.dispatchEvent(new Event('scroll'))
     })
 
@@ -37,7 +38,7 @@ describe('ScrollToTop', () => {
     render(<ScrollToTop />)
 
     act(() => {
-      ;(window as any).pageYOffset = 400
+      win.pageYOffset = 400
       window.dispatchEvent(new Event('scroll'))
     })
 

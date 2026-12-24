@@ -3,6 +3,17 @@ import metadata from '../api/videos/metadata'
 import type { VercelRequest, VercelResponse } from '@vercel/node'
 import { mockFetch } from './setup'
 
+interface MockMetadataBody {
+  error?: string
+  videos: Array<{ id: string; title: string; views: number; date: string }>
+  timestamp?: string
+}
+
+interface MockResponseData<T> {
+  body: T
+  statusCode?: number
+}
+
 // Mock VercelRequest and VercelResponse
 function createMockRequest(overrides: Partial<VercelRequest> = {}): VercelRequest {
   return {
@@ -13,18 +24,22 @@ function createMockRequest(overrides: Partial<VercelRequest> = {}): VercelReques
     query: {},
     socket: {
       remoteAddress: '127.0.0.1',
-    } as any,
+    } as VercelRequest['socket'],
     ...overrides,
   } as VercelRequest
 }
 
-function createMockResponse(): VercelResponse & { _getData: () => any } {
-  const data: any = {}
+function createMockResponse(): VercelResponse & {
+  _getData: () => MockResponseData<MockMetadataBody>
+  _getHeaders: () => Record<string, string>
+  _getStatusCode: () => number
+} {
+  const data: Partial<MockResponseData<MockMetadataBody>> = {}
   const headers: Record<string, string> = {}
   let statusCode = 200
 
   const statusChain = {
-    json: mock((body: any) => {
+    json: mock((body: MockMetadataBody) => {
       data.body = body
       data.statusCode = statusCode
       return statusChain
@@ -35,25 +50,30 @@ function createMockResponse(): VercelResponse & { _getData: () => any } {
     }),
   }
 
-  return {
+  const res = {
     setHeader: mock((key: string, value: string) => {
       headers[key] = value
-      return undefined as any
+      return res
     }),
     status: mock((code: number) => {
       statusCode = code
-      return statusChain as any
+      return statusChain
     }),
-    json: mock((body: any) => {
+    json: mock((body: MockMetadataBody) => {
       data.body = body
       data.statusCode = statusCode
       return undefined
     }),
     end: mock(),
-    _getData: () => data,
+    _getData: () => data as MockResponseData<MockMetadataBody>,
     _getHeaders: () => headers,
     _getStatusCode: () => statusCode,
-  } as any
+  }
+  return res as unknown as VercelResponse & {
+    _getData: () => MockResponseData<MockMetadataBody>
+    _getHeaders: () => Record<string, string>
+    _getStatusCode: () => number
+  }
 }
 
 describe('API Routes: /api/videos/metadata', () => {
@@ -163,7 +183,7 @@ describe('API Routes: /api/videos/metadata', () => {
                   },
                 ],
               }),
-          } as any)
+          } as Response)
         )
       )
 
@@ -186,7 +206,7 @@ describe('API Routes: /api/videos/metadata', () => {
           Promise.resolve({
             ok: true,
             json: () => Promise.resolve({ items: [] }),
-          } as any)
+          } as Response)
         )
       )
 
@@ -249,7 +269,7 @@ describe('API Routes: /api/videos/metadata', () => {
           Promise.resolve({
             ok: true,
             json: () => Promise.resolve({ items: [] }),
-          } as any)
+          } as Response)
         )
       )
 
@@ -273,7 +293,7 @@ describe('API Routes: /api/videos/metadata', () => {
           Promise.resolve({
             ok: true,
             json: () => Promise.resolve({ items: [] }),
-          } as any)
+          } as Response)
         )
       )
 
@@ -322,7 +342,7 @@ describe('API Routes: /api/videos/metadata', () => {
             ok: false,
             status: 403,
             statusText: 'Forbidden',
-          } as any)
+          } as Response)
         )
       )
 
@@ -396,7 +416,7 @@ describe('API Routes: /api/videos/metadata', () => {
                   },
                 ],
               }),
-          } as any)
+          } as Response)
         )
       )
 

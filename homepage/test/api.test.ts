@@ -33,7 +33,7 @@ describe('YouTube Metadata API', () => {
 
   describe('Response Format', () => {
     it('should return videos array with correct schema', () => {
-      const videos = mockYouTubeResponse.items.map((item: any) => ({
+      const videos = mockYouTubeResponse.items.map((item) => ({
         id: item.id,
         title: item.snippet.title || '',
         views: Number(item.statistics.viewCount) || 0,

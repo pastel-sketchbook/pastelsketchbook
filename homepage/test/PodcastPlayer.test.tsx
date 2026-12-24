@@ -1,6 +1,7 @@
 import { render, screen } from '@testing-library/react'
 import { describe, it, expect, mock, beforeEach, afterEach } from 'bun:test'
 import { PodcastPlayer } from '../src/components/PodcastPlayer'
+import { mockFetch } from './setup'
 
 // Mock fetch for transcript
 const mockTranscript = [
@@ -12,17 +13,19 @@ const originalFetch = globalThis.fetch
 const originalScrollIntoView = window.HTMLElement.prototype.scrollIntoView
 
 beforeEach(() => {
-  ;(globalThis as any).fetch = mock(() =>
-    Promise.resolve({
-      json: () => Promise.resolve(mockTranscript),
-    })
+  mockFetch(
+    mock(() =>
+      Promise.resolve({
+        json: () => Promise.resolve(mockTranscript),
+      })
+    )
   )
   // Mock scrollIntoView
-  ;(window.HTMLElement.prototype as any).scrollIntoView = mock(() => {})
+  window.HTMLElement.prototype.scrollIntoView = mock(() => {})
 })
 
 afterEach(() => {
-  ;(globalThis as any).fetch = originalFetch
+  globalThis.fetch = originalFetch
   window.HTMLElement.prototype.scrollIntoView = originalScrollIntoView
 })
 

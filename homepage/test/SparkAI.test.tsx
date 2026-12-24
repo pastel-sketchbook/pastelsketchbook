@@ -5,7 +5,7 @@ import { SparkAI } from '../src/components/SparkAI'
 
 // Mock Google GenAI SDK (dynamically imported by the component on generate)
 mock.module('@google/genai', () => ({
-  GoogleGenAI: mock((_config: any) => ({
+  GoogleGenAI: mock((_config: unknown) => ({
     models: {
       generateContent: mock(async () => ({
         text: JSON.stringify({
