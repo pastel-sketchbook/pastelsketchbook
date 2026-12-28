@@ -5,6 +5,7 @@ import { ChunkErrorBoundary } from '../src/components/ui/ChunkErrorBoundary'
 import { VideoModal } from '../src/components/VideoModal'
 import { fetchWikiBundle } from '../src/wiki/wiki-bundle-client'
 import { fmtViews } from '../src/catalog/video-formatters'
+import { InlineMarkdown } from '../src/components/InlineMarkdown'
 import { categoryLabel as catLabel } from '../src/catalog/categories'
 import { motion, AnimatePresence } from 'framer-motion'
 import type { WikiBundle } from '../src/types/wiki'
@@ -472,7 +473,7 @@ function LearningPlanPage() {
 
                                   {step.summary && (
                                     <p className="text-xs text-[#1B3022]/50 mb-2 line-clamp-2">
-                                      {step.summary}
+                                      <InlineMarkdown text={step.summary} />
                                     </p>
                                   )}
 
@@ -481,7 +482,7 @@ function LearningPlanPage() {
                                       <span className="font-bold uppercase tracking-widest">
                                         Key insight:{' '}
                                       </span>
-                                      {step.takeaways[0]}
+                                      <InlineMarkdown text={step.takeaways[0]} />
                                     </div>
                                   )}
 

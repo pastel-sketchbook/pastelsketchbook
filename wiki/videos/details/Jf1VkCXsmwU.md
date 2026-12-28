@@ -35,7 +35,7 @@ The GitHub Copilot SDK exposes the production-tested agent runtime behind the Co
 
 ## Related Videos
 
-- [The Standard Language for Multi-Agent Collaboration](https://youtu.be/f4iBSrp1fbA) — Development · 19 views · Dec 15, 2026 · [Details](f4iBSrp1fbA.md) (shared: `sdk` · `agentic` · `json-rpc`)
+- [The Standard Language for Multi-Agent Collaboration](https://youtu.be/f4iBSrp1fbA) — Development · 20 views · Dec 15, 2026 · [Details](f4iBSrp1fbA.md) (shared: `sdk` · `agentic` · `json-rpc`)
 - [Copilot-Backed Code Review Architecture](https://youtu.be/JMk8y25qo2M) — Development · 21 views · Jun 2, 2026 · [Details](JMk8y25qo2M.md) (shared: `github` · `copilot` · `sdk`)
 - [The Agent-First Paradigm](https://youtu.be/ElxPa5vX9Kc) — Development · 22 views · Jun 17, 2026 · [Details](ElxPa5vX9Kc.md) (shared: `copilot` · `agentic` · `agent`)
 - [yp: The Terminal User Interface Renaissance](https://youtu.be/vSjgNxi7W-4) — Development · 71 views · Mar 6, 2026 · [Details](vSjgNxi7W-4.md) (shared: `bindings` · `cli` · `patterns`)

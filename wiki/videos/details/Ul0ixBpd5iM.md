@@ -30,7 +30,7 @@ This video introduces Velox, a Swift-first port of the Tauri architecture that e
 
 ## Related Videos
 
-- [pastel-hn](https://youtu.be/cJl2cchaHL8) — Development · 67 views · Jan 24, 2026 · [Details](cJl2cchaHL8.md) (shared: `tauri` · `architecture` · `desktop`)
+- [pastel-hn](https://youtu.be/cJl2cchaHL8) — Development · 71 views · Jan 24, 2026 · [Details](cJl2cchaHL8.md) (shared: `tauri` · `architecture` · `desktop`)
 - [The Burn Book App Architecture](https://youtu.be/TpyKC8_30xs) — Development · 22 views · May 23, 2026 · [Details](TpyKC8_30xs.md) (shared: `tauri` · `architecture` · `desktop`)
 - [React Native vs. Flutter for Enterprise Apps](https://youtu.be/jzjGcFkAnfs) — Development · 36 views · Feb 26, 2026 · [Details](jzjGcFkAnfs.md) (shared: `architecture` · `native` · `bridge`)
 - [Go vs. Rust: The Architectural Decision Guide](https://youtu.be/wz7yECSYIh4) — Development · 136 views · Dec 1, 2026 · [Details](wz7yECSYIh4.md) (shared: `tauri` · `desktop` · `native`)

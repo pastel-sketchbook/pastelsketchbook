@@ -6,6 +6,7 @@ import { VideoModal } from '../src/components/VideoModal'
 import { motion, AnimatePresence } from 'framer-motion'
 import { fetchWikiBundle } from '../src/wiki/wiki-bundle-client'
 import { fmtViews, fmtDate } from '../src/catalog/video-formatters'
+import { InlineMarkdown } from '../src/components/InlineMarkdown'
 import { categoryLabel as catLabel } from '../src/catalog/categories'
 import { fetchBooks } from '../src/books/books-client'
 import { buildCategoryBookLookup, type BookRef } from '../src/books/book-index'
@@ -393,7 +394,7 @@ function Wiki() {
                                     </div>
                                     {v.detail && (
                                       <p className="text-xs text-[#1B3022]/50 mt-1.5 ml-10 line-clamp-2 leading-relaxed">
-                                        {v.detail.summary}
+                                        <InlineMarkdown text={v.detail.summary} />
                                       </p>
                                     )}
                                   </div>
@@ -546,7 +547,7 @@ function Wiki() {
                         </div>
                         {v.detail && (
                           <p className="text-xs text-[#1B3022]/50 mt-1.5 ml-[4.5rem] line-clamp-2 leading-relaxed">
-                            {v.detail.summary}
+                            <InlineMarkdown text={v.detail.summary} />
                           </p>
                         )}
                       </div>

@@ -43,7 +43,7 @@ Cross-border tax exposure sits on three layers: domestic U.S. rules for capital 
 
 ## Related Videos
 
-- [The Architecture of Decumulation](https://youtu.be/_JvTqI4YFeE) — Finance · 7 views · Dec 7, 2026 · [Details](_JvTqI4YFeE.md) (shared: `income` · `tax`)
+- [The Architecture of Decumulation](https://youtu.be/_JvTqI4YFeE) — Finance · 8 views · Dec 7, 2026 · [Details](_JvTqI4YFeE.md) (shared: `income` · `tax`)
 - [Navigating Growth and Taxes from 65 to 75](https://youtu.be/8zivk3Mxuf0) — Finance · 3 views · Aug 13, 2026 · [Details](8zivk3Mxuf0.md) (shared: `income` · `tax`)
 - [The Expat Financial Blueprint](https://youtu.be/6zindyvo088) — Finance · 20 views · Oct 5, 2026 · [Details](6zindyvo088.md) (shared: `cross-border` · `foreign`)
 - [The California vs. Texas Economic Rivalry](https://youtu.be/DMfE_eElLAc) — Finance · 30 views · Aug 3, 2026 · [Details](DMfE_eElLAc.md) (shared: `income` · `tax`)

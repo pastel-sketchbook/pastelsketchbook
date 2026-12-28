@@ -36,10 +36,10 @@ This session presents bt-go, a closed-loop training architecture for building 5Q
 ## Related Videos
 
 - [Integrating LanceDB & Defining Data Engine Roles](https://youtu.be/i2YEYgVx0AA) — Development · 15 views · May 15, 2026 · [Details](i2YEYgVx0AA.md) (shared: `architecture` · `data` · `engine`)
+- [Into the Frames: Architecture & Play](https://youtu.be/Fdkhfj6eUjM) — Development · 20 views · Dec 24, 2026 · [Details](Fdkhfj6eUjM.md) (shared: `architecture` · `data` · `engine`)
 - [Architecting a Modern Robocode Engine](https://youtu.be/d3JxtD__-L0) — Development · 77 views · May 29, 2026 · [Details](d3JxtD__-L0.md) (shared: `architecture` · `engine` · `boundary`)
 - [The Rules and The Rebellion](https://youtu.be/dDtVuJXVYJk) — Development · 35 views · Apr 6, 2026 · [Details](dDtVuJXVYJk.md) (shared: `architecture` · `data`)
 - [Bulletproof Frontend Architecture](https://youtu.be/5Vloo08zQ7o) — Development · 35 views · Feb 16, 2026 · [Details](5Vloo08zQ7o.md) (shared: `architecture` · `data`)
-- [Data Centric Flutter Apps](https://youtu.be/4_mBGmXA244) — Development · 32 views · Jan 9, 2026 · [Details](4_mBGmXA244.md) (shared: `architecture` · `data`)
 
 ---
 *Auto-generated on Sep 24, 2026. Back to [development](../development.md) · [index](../index.md).*

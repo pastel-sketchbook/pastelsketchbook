@@ -39,7 +39,7 @@ Choosing between Azure DevOps Services, Azure DevOps Server, Azure DevOps Server
 ## Related Videos
 
 - [The AI Copilot Era Equation](https://youtu.be/xwEN7oZFvdw) — Development · 53 views · Jun 10, 2026 · [Details](xwEN7oZFvdw.md) (shared: `total` · `cost` · `cloud`)
-- [AWS vs Azure Cloud Messaging Blueprint](https://youtu.be/wQz-f42wIKE) — Development · 6 views · Dec 10, 2026 · [Details](wQz-f42wIKE.md) (shared: `azure` · `cost` · `cloud`)
+- [AWS vs Azure Cloud Messaging Blueprint](https://youtu.be/wQz-f42wIKE) — Development · 7 views · Dec 10, 2026 · [Details](wQz-f42wIKE.md) (shared: `azure` · `cost` · `cloud`)
 - [Enterprise Agentic Al](https://youtu.be/HOetEEw0ogM) — Development · 37 views · Jan 18, 2026 · [Details](HOetEEw0ogM.md) (shared: `azure` · `devops`)
 - [Isolating Observability in Go](https://youtu.be/xfOATs8ncLM) — Development · 19 views · Mar 12, 2026 · [Details](xfOATs8ncLM.md) (shared: `cost` · `server`)
 - [Generative Al at Scale](https://youtu.be/uU46ltIELqk) — Development · 14 views · Mar 27, 2026 · [Details](uU46ltIELqk.md) (shared: `pipeline` · `cloud`)

@@ -2,7 +2,7 @@
 type: tag
 tags: [opentelemetry]
 sources: 4
-updated: 2026-12-24
+updated: 2026-12-28
 ---
 
 # opentelemetry
@@ -17,4 +17,4 @@ Videos connected by the topic `opentelemetry`.
 - [Resilient Asynchronous Systems in Go](https://youtu.be/INNKxTAagE4) — Development · 43 views · Mar 23, 2026 · [Details](../details/INNKxTAagE4.md)
 
 ---
-*Auto-generated on Dec 24, 2026. Back to [topic index](index.md).*
+*Auto-generated on Dec 27, 2026. Back to [topic index](index.md).*

@@ -35,11 +35,11 @@ This session reimagines IBM's classic Java Robocode as a modern, data-driven eng
 
 ## Related Videos
 
+- [Into the Frames: Architecture & Play](https://youtu.be/Fdkhfj6eUjM) — Development · 20 views · Dec 24, 2026 · [Details](Fdkhfj6eUjM.md) (shared: `bevy` · `ecs` · `engine`)
 - [Beat - Anatomy of a Real-Time Visualizer](https://youtu.be/lin_ycbQGtE) — Development · 29 views · Mar 20, 2026 · [Details](lin_ycbQGtE.md) (shared: `bevy` · `engine` · `rust`)
 - [SpaceWasm: Executing WebAssembly in deep space environments](https://youtu.be/NuAqkcx6u-U) — Development · 54 views · Aug 18, 2026 · [Details](NuAqkcx6u-U.md) (shared: `rust` · `wasm` · `deterministic`)
-- [The Rust Robotics Paradigm](https://youtu.be/gPnrk5TNKWg) — Development · 258 views · Jun 27, 2026 · [Details](gPnrk5TNKWg.md) (shared: `bevy` · `ecs` · `rust`)
+- [The Rust Robotics Paradigm](https://youtu.be/gPnrk5TNKWg) — Development · 265 views · Jun 27, 2026 · [Details](gPnrk5TNKWg.md) (shared: `bevy` · `ecs` · `rust`)
 - [RB Simulation Architecture](https://youtu.be/AbCc2yfz2uw) — Development · 8 views · Jun 30, 2026 · [Details](AbCc2yfz2uw.md) (shared: `rust` · `deterministic` · `loop`)
-- [Cross-Runtime Development with Rust and napi-rs](https://youtu.be/97zSu6wYF5w) — Development · 96 views · Jul 10, 2026 · [Details](97zSu6wYF5w.md) (shared: `rust` · `cdylib` · `architecture`)
 
 ---
 *Auto-generated on May 30, 2026. Back to [development](../development.md) · [index](../index.md).*

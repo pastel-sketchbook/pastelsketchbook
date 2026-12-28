@@ -40,11 +40,11 @@ Following December 2, 2026 cryptographic disclosures and an urgent NSA post-quan
 
 ## Related Videos
 
-- [Rust, Post-Quantum Cryptography](https://youtu.be/WxkqLrF4KXU) — Development · 24 views · Dec 9, 2026 · [Details](WxkqLrF4KXU.md) (shared: `post` · `quantum` · `cryptography`)
-- [The Post-Quantum Pivot: TLS 1.3 & The Mandatory Shift to P-384](https://youtu.be/0A6-BkcUL6A) — Security · 27 views · Dec 16, 2026 · [Details](0A6-BkcUL6A.md) (shared: `post` · `quantum` · `cryptography`)
+- [Rust, Post-Quantum Cryptography](https://youtu.be/WxkqLrF4KXU) — Development · 27 views · Dec 9, 2026 · [Details](WxkqLrF4KXU.md) (shared: `post` · `quantum` · `cryptography`)
+- [The Post-Quantum Pivot: TLS 1.3 & The Mandatory Shift to P-384](https://youtu.be/0A6-BkcUL6A) — Security · 28 views · Dec 16, 2026 · [Details](0A6-BkcUL6A.md) (shared: `post` · `quantum` · `cryptography`)
 - [Go 1.27: Future-Proofing the Foundation](https://youtu.be/g0b4WhDKyE8) — Development · 428 views · Aug 20, 2026 · [Details](g0b4WhDKyE8.md) (shared: `ml-dsa` · `fips`)
 - [The Rules and The Rebellion](https://youtu.be/dDtVuJXVYJk) — Development · 35 views · Apr 6, 2026 · [Details](dDtVuJXVYJk.md) (shared: `database`)
-- [Modern Cryptography Standards: A Guide to AEAD](https://youtu.be/QBUQvfZJpaM) — Development · 360 views · Feb 18, 2026 · [Details](QBUQvfZJpaM.md) (shared: `cryptography`)
+- [Modern Cryptography Standards: A Guide to AEAD](https://youtu.be/QBUQvfZJpaM) — Development · 365 views · Feb 18, 2026 · [Details](QBUQvfZJpaM.md) (shared: `cryptography`)
 
 ---
 *Auto-generated on Dec 24, 2026. Back to [development](../development.md) · [index](../index.md).*

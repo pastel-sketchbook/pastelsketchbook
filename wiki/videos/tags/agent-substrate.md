@@ -2,7 +2,7 @@
 type: tag
 tags: [agent-substrate]
 sources: 2
-updated: 2026-12-24
+updated: 2026-12-28
 ---
 
 # agent substrate
@@ -15,4 +15,4 @@ Videos connected by the topic `agent substrate`.
 - [OpenShell on Kubernetes: The Platform Engineer's Guide](https://youtu.be/yAc0B3OQHuA) — Kubernetes · 31 views · Dec 12, 2026 · [Details](../details/yAc0B3OQHuA.md)
 
 ---
-*Auto-generated on Dec 24, 2026. Back to [topic index](index.md).*
+*Auto-generated on Dec 27, 2026. Back to [topic index](index.md).*

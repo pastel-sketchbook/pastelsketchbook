@@ -2,7 +2,7 @@
 type: tag
 tags: [model-context-protocol]
 sources: 6
-updated: 2026-12-24
+updated: 2026-12-28
 ---
 
 # model context protocol
@@ -19,4 +19,4 @@ Videos connected by the topic `model context protocol`.
 - [Agentic Data Analytics with Claude & Databricks](https://youtu.be/RtvziV3-l5M) — Development · 11 views · Dec 13, 2026 · [Details](../details/RtvziV3-l5M.md)
 
 ---
-*Auto-generated on Dec 24, 2026. Back to [topic index](index.md).*
+*Auto-generated on Dec 27, 2026. Back to [topic index](index.md).*

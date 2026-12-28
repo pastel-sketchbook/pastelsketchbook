@@ -33,7 +33,7 @@ This video explores how Go's greatest strength — lightweight, easy-to-spawn go
 - [Architectural Principles of Fearless Concurrency](https://youtu.be/F59lTcC6xJ0) — Development · 52 views · Mar 28, 2026 · [Details](F59lTcC6xJ0.md) (shared: `concurrency` · `data`)
 - [Go vs. Rust: The Architectural Decision Guide](https://youtu.be/wz7yECSYIh4) — Development · 136 views · Dec 1, 2026 · [Details](wz7yECSYIh4.md) (shared: `goroutines` · `data`)
 - [The End of the Functional Programming Tax](https://youtu.be/240fOdSvnpk) — Development · 80 views · Jun 14, 2026 · [Details](240fOdSvnpk.md) (shared: `concurrency` · `data`)
-- [The AI Systems Language Bubble](https://youtu.be/6bDTqNUkyBc) — Development · 14 views · Dec 23, 2026 · [Details](6bDTqNUkyBc.md) (shared: `data` · `systems`)
+- [The AI Systems Language Bubble](https://youtu.be/6bDTqNUkyBc) — Development · 45 views · Dec 23, 2026 · [Details](6bDTqNUkyBc.md) (shared: `data` · `systems`)
 - [Pathways Over Tools](https://youtu.be/84M1mVL0cjo) — Development · 19 views · Mar 9, 2026 · [Details](84M1mVL0cjo.md) (shared: `systems`)
 
 ---

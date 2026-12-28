@@ -1,13 +1,13 @@
 ---
 type: index
-updated: 2026-12-24
+updated: 2026-12-28
 ---
 
 # Topic Index
 
 Auto-generated index of topics extracted from per-video detail pages.
 
-Total topics: 193
+Total topics: 194
 
 ## Topics
 
@@ -83,6 +83,7 @@ Total topics: 193
 - [axum web framework](axum-web-framework.md) (2)
 - [backstage developer portal](backstage-developer-portal.md) (2)
 - [barbell strategy](barbell-strategy.md) (2)
+- [bevy game engine](bevy-game-engine.md) (2)
 - [blood language](blood-language.md) (2)
 - [burn deep learning framework](burn-deep-learning-framework.md) (2)
 - [burn framework](burn-framework.md) (2)
@@ -206,4 +207,4 @@ Total topics: 193
 - [x25519mlkem768](x25519mlkem768.md) (2)
 
 ---
-*Auto-generated on Dec 24, 2026. Back to [videos index](../index.md).*
+*Auto-generated on Dec 27, 2026. Back to [videos index](../index.md).*

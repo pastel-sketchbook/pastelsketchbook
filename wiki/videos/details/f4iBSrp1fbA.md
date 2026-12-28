@@ -47,7 +47,7 @@ A2A v1.0 is the interoperability protocol for multi-agent systems, drawing a cle
 
 ## Related Videos
 
-- [The GitHub Copilot SDK Blueprint](https://youtu.be/Jf1VkCXsmwU) — Development · 149 views · May 28, 2026 · [Details](Jf1VkCXsmwU.md) (shared: `agent` · `lifecycle` · `json-rpc`)
+- [The GitHub Copilot SDK Blueprint](https://youtu.be/Jf1VkCXsmwU) — Development · 150 views · May 28, 2026 · [Details](Jf1VkCXsmwU.md) (shared: `agent` · `lifecycle` · `json-rpc`)
 - [The Microservices Communication Playbook](https://youtu.be/L9ypC5863yA) — Development · 132 views · Apr 24, 2026 · [Details](L9ypC5863yA.md) (shared: `streaming` · `grpc` · `rest`)
 - [Architecture Blueprint: tn-svs](https://youtu.be/o3ba6XdMQA0) — Development · 10 views · Jun 23, 2026 · [Details](o3ba6XdMQA0.md) (shared: `sse` · `streaming` · `grpc`)
 - [AX: The Distributed Agent Runtime](https://youtu.be/xiTVDbJscik) — Development · 97 views · May 23, 2026 · [Details](xiTVDbJscik.md) (shared: `agent` · `streaming` · `grpc`)

@@ -5,6 +5,7 @@ import { ChunkErrorBoundary } from '../src/components/ui/ChunkErrorBoundary'
 import { motion } from 'framer-motion'
 import { fetchWikiBundle } from '../src/wiki/wiki-bundle-client'
 import { fmtViews, fmtDate } from '../src/catalog/video-formatters'
+import { InlineMarkdown } from '../src/components/InlineMarkdown'
 import { categoryLabel as catLabel } from '../src/catalog/categories'
 import { fetchBooks } from '../src/books/books-client'
 import { buildBookVideoLookup, type BookRef } from '../src/books/book-index'
@@ -324,7 +325,9 @@ function VideoDetail() {
                 Summary
               </h2>
               <div className="bg-white rounded-xl sketch-border border-[#1B3022]/5 p-6">
-                <p className="text-[#1B3022] leading-relaxed font-serif">{detail.summary}</p>
+                <p className="text-[#1B3022] leading-relaxed font-serif">
+                  <InlineMarkdown text={detail.summary} />
+                </p>
               </div>
             </section>
 
@@ -343,7 +346,9 @@ function VideoDetail() {
                       <span className="flex-shrink-0 w-7 h-7 rounded-full bg-[#E76F51]/10 text-[#E76F51] text-xs font-bold flex items-center justify-center mt-0.5">
                         {i + 1}
                       </span>
-                      <span className="text-[#1B3022]/80 leading-relaxed">{t}</span>
+                      <span className="text-[#1B3022]/80 leading-relaxed">
+                        <InlineMarkdown text={t} />
+                      </span>
                     </div>
                   ))}
                 </div>

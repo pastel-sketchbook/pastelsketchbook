@@ -2,7 +2,7 @@
 type: tag
 tags: [aks]
 sources: 4
-updated: 2026-12-24
+updated: 2026-12-28
 ---
 
 # aks
@@ -17,4 +17,4 @@ Videos connected by the topic `aks`.
 - [The Complete Codebase Lifecycle](https://youtu.be/C6wLm6NRZW4) — Kubernetes · 6 views · Jan 14, 2026 · [Details](../details/C6wLm6NRZW4.md)
 
 ---
-*Auto-generated on Dec 24, 2026. Back to [topic index](index.md).*
+*Auto-generated on Dec 27, 2026. Back to [topic index](index.md).*

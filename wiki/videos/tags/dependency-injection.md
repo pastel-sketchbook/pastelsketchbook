@@ -2,7 +2,7 @@
 type: tag
 tags: [dependency-injection]
 sources: 5
-updated: 2026-12-24
+updated: 2026-12-28
 ---
 
 # dependency injection
@@ -18,4 +18,4 @@ Videos connected by the topic `dependency injection`.
 - [Backend Patterns in Rust](https://youtu.be/Th5MMOFQbh8) — Development · 55 views · Feb 22, 2026 · [Details](../details/Th5MMOFQbh8.md)
 
 ---
-*Auto-generated on Dec 24, 2026. Back to [topic index](index.md).*
+*Auto-generated on Dec 27, 2026. Back to [topic index](index.md).*

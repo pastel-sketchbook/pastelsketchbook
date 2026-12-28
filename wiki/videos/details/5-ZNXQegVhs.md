@@ -31,7 +31,7 @@ This video argues for unifying shift-left (proactive prevention) and shift-right
 ## Related Videos
 
 - [The AI Copilot Era Equation](https://youtu.be/xwEN7oZFvdw) — Development · 53 views · Jun 10, 2026 · [Details](xwEN7oZFvdw.md) (shared: `cost` · `analysis`)
-- [Blueprint for the DevOps Ecosystem](https://youtu.be/mQ8rLXQo8so) — Development · 16 views · Dec 19, 2026 · [Details](mQ8rLXQo8so.md) (shared: `cost` · `devops`)
+- [Blueprint for the DevOps Ecosystem](https://youtu.be/mQ8rLXQo8so) — Development · 17 views · Dec 19, 2026 · [Details](mQ8rLXQo8so.md) (shared: `cost` · `devops`)
 - [TigerStyle: The Architecture of Elegance](https://youtu.be/eJlXFaZNP6g) — Development · 67 views · May 5, 2026 · [Details](eJlXFaZNP6g.md) (shared: `cost` · `production`)
 - [The 10-Lens Research Analysis Framework](https://youtu.be/NztD5fYpXcg) — Development · 35 views · Mar 7, 2026 · [Details](NztD5fYpXcg.md) (shared: `analysis`)
 - [The Center Has a Bias](https://youtu.be/a1hIA6KQUFE) — Development · 38 views · Apr 13, 2026 · [Details](a1hIA6KQUFE.md) (shared: `cost`)

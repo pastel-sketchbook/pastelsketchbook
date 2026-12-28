@@ -4,6 +4,7 @@ import { useMemo, useState } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 import { ChunkErrorBoundary } from '../src/components/ui/ChunkErrorBoundary'
 import { VideoModal } from '../src/components/VideoModal'
+import { InlineMarkdown } from '../src/components/InlineMarkdown'
 import { fetchWikiBundle } from '../src/wiki/wiki-bundle-client'
 import { fmtViews } from '../src/catalog/video-formatters'
 import { categoryLabel as catLabel } from '../src/catalog/categories'
@@ -361,7 +362,7 @@ function Books() {
                           >
                             <div className="px-5 pb-5 border-t border-[#1B3022]/5">
                               <p className="text-sm text-[#1B3022]/70 leading-relaxed mt-4 mb-4">
-                                {ch.summary}
+                                <InlineMarkdown text={ch.summary} />
                               </p>
                               <div className="flex flex-wrap gap-1.5 mb-4">
                                 {ch.tags.map((tag) => (
@@ -423,7 +424,7 @@ function Books() {
                                       {detail && (
                                         <div className="px-3 pb-3 border-t border-[#1B3022]/5">
                                           <p className="text-[17px] text-[#1B3022] leading-relaxed font-serif font-semibold mt-2 mb-2">
-                                            {detail.summary}
+                                            <InlineMarkdown text={detail.summary} />
                                           </p>
                                           {detail.takeaways.length > 0 && (
                                             <ul className="space-y-1.5">
@@ -435,7 +436,9 @@ function Books() {
                                                   <span className="flex-shrink-0 w-4 h-4 rounded-full bg-[#5F7D61]/10 text-[#5F7D61] text-[11px] font-bold flex items-center justify-center mt-0.5">
                                                     {i + 1}
                                                   </span>
-                                                  <span>{t}</span>
+                                                  <span>
+                                                    <InlineMarkdown text={t} />
+                                                  </span>
                                                 </li>
                                               ))}
                                             </ul>
