@@ -41,9 +41,9 @@ A December 2026 cryptographic inflection point forces a move from ECDSA P-256 to
 
 ## Related Videos
 
-- [Rust, Post-Quantum Cryptography](https://youtu.be/WxkqLrF4KXU) — Development · 27 views · Dec 9, 2026 · [Details](WxkqLrF4KXU.md) (shared: `post quantum cryptography` · `post` · `quantum`)
+- [Rust, Post-Quantum Cryptography](https://youtu.be/WxkqLrF4KXU) — Development · 29 views · Dec 9, 2026 · [Details](WxkqLrF4KXU.md) (shared: `post quantum cryptography` · `post` · `quantum`)
 - [Architecting Modern Trust](https://youtu.be/l1LX1D1SAMA) — Security · 10 views · Oct 20, 2026 · [Details](l1LX1D1SAMA.md) (shared: `nist` · `migration` · `trust`)
-- [The Post-Quantum Cryptography Mandate for Go](https://youtu.be/xDd_wAX4x0g) — Development · 36 views · Dec 22, 2026 · [Details](xDd_wAX4x0g.md) (shared: `post` · `quantum` · `cryptography`)
+- [The Post-Quantum Cryptography Mandate for Go](https://youtu.be/xDd_wAX4x0g) — Development · 38 views · Dec 22, 2026 · [Details](xDd_wAX4x0g.md) (shared: `post` · `quantum` · `cryptography`)
 - [The NIST Cybersecurity Framework 2.0](https://youtu.be/1VjSLqfPf9s) — Security · 28 views · Mar 8, 2026 · [Details](1VjSLqfPf9s.md) (shared: `2.0` · `nist`)
 - [The Strategic Roadmap for Data Classification](https://youtu.be/uhXcsWYhdkA) — Security · 25 views · Mar 2, 2026 · [Details](uhXcsWYhdkA.md) (shared: `nist` · `trust`)
 

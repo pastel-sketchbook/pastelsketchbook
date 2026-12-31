@@ -39,8 +39,8 @@ RVoIP v0.5 and beyond splits a pure-Rust communications stack into three layers:
 - [Dual Core Actor Architecture](https://youtu.be/70lTdNGjhuk) — Development · 42 views · Oct 6, 2026 · [Details](70lTdNGjhuk.md) (shared: `state` · `gateway` · `escalation`)
 - [Modern Dart](https://youtu.be/JBh6rzeS-Qc) — Development · 86 views · Jan 20, 2026 · [Details](JBh6rzeS-Qc.md) (shared: `feature` · `records`)
 - [Go 1.27: Future-Proofing the Foundation](https://youtu.be/g0b4WhDKyE8) — Development · 428 views · Aug 20, 2026 · [Details](g0b4WhDKyE8.md) (shared: `state` · `machine`)
-- [Quinn: A Pure-Rust QUIC Protocol Implementation](https://youtu.be/fWuJSwkdH6I) — Development · 176 views · Jun 9, 2026 · [Details](fWuJSwkdH6I.md) (shared: `state` · `machine`)
-- [The Speed of Text](https://youtu.be/3zbJ96p4k3s) — Development · 19 views · Dec 26, 2026 · [Details](3zbJ96p4k3s.md) (shared: `zero` · `copy`)
+- [Quinn: A Pure-Rust QUIC Protocol Implementation](https://youtu.be/fWuJSwkdH6I) — Development · 178 views · Jun 9, 2026 · [Details](fWuJSwkdH6I.md) (shared: `state` · `machine`)
+- [The Speed of Text](https://youtu.be/3zbJ96p4k3s) — Development · 26 views · Dec 26, 2026 · [Details](3zbJ96p4k3s.md) (shared: `zero` · `copy`)
 
 ---
 *Auto-generated on Dec 5, 2026. Back to [development](../development.md) · [index](../index.md).*

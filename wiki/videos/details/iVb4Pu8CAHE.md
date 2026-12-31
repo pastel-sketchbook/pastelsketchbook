@@ -35,11 +35,11 @@ Introduces ADR (agentic AI detection and response), an enterprise agentic securi
 
 ## Related Videos
 
-- [Enterprise Application Delivery and Load Balancing](https://youtu.be/rbK4voFvPrk) — Kubernetes · 1 views · Dec 27, 2026 · [Details](rbK4voFvPrk.md) (shared: `security` · `enterprise`)
-- [The Kubernetes Agent Operating System](https://youtu.be/wZUGqLOEEuA) — Kubernetes · 85 views · Sep 8, 2026 · [Details](wZUGqLOEEuA.md) (shared: `llm` · `agent`)
+- [Enterprise Application Delivery and Load Balancing](https://youtu.be/rbK4voFvPrk) — Kubernetes · 26 views · Dec 27, 2026 · [Details](rbK4voFvPrk.md) (shared: `security` · `enterprise`)
+- [The Kubernetes Agent Operating System](https://youtu.be/wZUGqLOEEuA) — Kubernetes · 89 views · Sep 8, 2026 · [Details](wZUGqLOEEuA.md) (shared: `llm` · `agent`)
 - [Architecting Al at Global Scale](https://youtu.be/PofJfj6nRuw) — Kubernetes · 5 views · Jun 11, 2026 · [Details](PofJfj6nRuw.md) (shared: `agentic` · `taxonomy`)
 - [Azure Linux 4.0 and the Al-Native Cloud Era](https://youtu.be/o9x4daXS4Rk) — Kubernetes · 44 views · Jul 5, 2026 · [Details](o9x4daXS4Rk.md) (shared: `agentic` · `host`)
-- [Engineering The Agentic Stack](https://youtu.be/Po5zwwf3vW4) — Kubernetes · 336 views · Oct 4, 2026 · [Details](Po5zwwf3vW4.md) (shared: `agentic` · `agent`)
+- [Engineering The Agentic Stack](https://youtu.be/Po5zwwf3vW4) — Kubernetes · 338 views · Oct 4, 2026 · [Details](Po5zwwf3vW4.md) (shared: `agentic` · `agent`)
 
 ---
 *Auto-generated on Aug 28, 2026. Back to [kubernetes](../kubernetes.md) · [index](../index.md).*

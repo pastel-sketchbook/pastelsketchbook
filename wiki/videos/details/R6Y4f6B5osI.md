@@ -37,11 +37,11 @@ This session presents NVIDIA OpenShell, a hardened sandbox architecture for auto
 
 ## Related Videos
 
-- [OpenShell on Kubernetes: The Platform Engineer's Guide](https://youtu.be/yAc0B3OQHuA) — Kubernetes · 31 views · Dec 12, 2026 · [Details](yAc0B3OQHuA.md) (shared: `agent` · `landlock` · `seccomp`)
+- [OpenShell on Kubernetes: The Platform Engineer's Guide](https://youtu.be/yAc0B3OQHuA) — Kubernetes · 34 views · Dec 12, 2026 · [Details](yAc0B3OQHuA.md) (shared: `agent` · `landlock` · `seccomp`)
 - [Containing the Untrusted Agent](https://youtu.be/CA1nlknmR3g) — Security · 34 views · Mar 25, 2026 · [Details](CA1nlknmR3g.md) (shared: `agent` · `network` · `control`)
-- [Microsoft Agent Governance Toolkit](https://youtu.be/MFiVlaMYmwM) — Security · 399 views · May 22, 2026 · [Details](MFiVlaMYmwM.md) (shared: `agent` · `sandboxing` · `policy`)
+- [Microsoft Agent Governance Toolkit](https://youtu.be/MFiVlaMYmwM) — Security · 401 views · May 22, 2026 · [Details](MFiVlaMYmwM.md) (shared: `agent` · `sandboxing` · `policy`)
 - [Architecting the AI Security Stack](https://youtu.be/bkNYrlwcVxo) — Security · 35 views · Nov 1, 2026 · [Details](bkNYrlwcVxo.md) (shared: `agent` · `attack` · `surface`)
-- [Shannon: Autonomous Penetration Testing](https://youtu.be/JfGgWiiCTA0) — Security · 95 views · Feb 14, 2026 · [Details](JfGgWiiCTA0.md) (shared: `autonomous` · `agent`)
+- [Shannon: Autonomous Penetration Testing](https://youtu.be/JfGgWiiCTA0) — Security · 97 views · Feb 14, 2026 · [Details](JfGgWiiCTA0.md) (shared: `autonomous` · `agent`)
 
 ---
 *Auto-generated on Nov 19, 2026. Back to [security](../security.md) · [index](../index.md).*

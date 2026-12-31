@@ -32,7 +32,7 @@ This talk frames physical AI as an ecosystem problem — architecture, orchestra
 ## Related Videos
 
 - [The 10-Year Al Investing Architecture](https://youtu.be/3bcmjx5F5Xs) — Finance · 44 views · May 25, 2026 · [Details](3bcmjx5F5Xs.md) (shared: `ecosystem` · `compute`)
-- [South Korea's $1 Trillion Al & Semiconductor Blueprint](https://youtu.be/K1wUGKw3scU) — Finance · 9 views · Jun 29, 2026 · [Details](K1wUGKw3scU.md) (shared: `semiconductor` · `stack`)
+- [South Korea's $1 Trillion Al & Semiconductor Blueprint](https://youtu.be/K1wUGKw3scU) — Finance · 10 views · Jun 29, 2026 · [Details](K1wUGKw3scU.md) (shared: `semiconductor` · `stack`)
 - [K-Craft Al Innovation](https://youtu.be/2yd4342P-bU) — Finance · 14 views · Dec 25, 2026 · [Details](2yd4342P-bU.md) (shared: `ecosystem` · `robotics`)
 - [2026 Cloud Economics Playbook](https://youtu.be/r_ZsUIfLLEY) — Finance · 12 views · Nov 22, 2026 · [Details](r_ZsUIfLLEY.md) (shared: `orchestration` · `compute`)
 - [The Neuromorphic AI Stack](https://youtu.be/Cmnangq7Ndw) — Finance · 18 views · Aug 12, 2026 · [Details](Cmnangq7Ndw.md) (shared: `compute`)

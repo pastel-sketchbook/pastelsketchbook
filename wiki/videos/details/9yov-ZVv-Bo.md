@@ -32,7 +32,7 @@ This presentation explores building a high-performance Korean text processing en
 
 - [Hangul Typing](https://youtu.be/Pp36ysjfWd8) — Development · 10 views · Jan 22, 2026 · [Details](Pp36ysjfWd8.md) (shared: `hangul` · `korean` · `jamo`)
 - [Micro-Processing the Hippo's Waste](https://youtu.be/z_Ydy_-cI1U) — Development · 3 views · Jan 6, 2026 · [Details](z_Ydy_-cI1U.md) (shared: `processing` · `decomposition`)
-- [The Speed of Text](https://youtu.be/3zbJ96p4k3s) — Development · 19 views · Dec 26, 2026 · [Details](3zbJ96p4k3s.md) (shared: `text` · `unicode` · `performance`)
+- [The Speed of Text](https://youtu.be/3zbJ96p4k3s) — Development · 26 views · Dec 26, 2026 · [Details](3zbJ96p4k3s.md) (shared: `text` · `unicode` · `performance`)
 - [Practical Data Oriented Design in Zig](https://youtu.be/o9yaniXkM-0) — Development · 145 views · Jan 29, 2026 · [Details](o9yaniXkM-0.md) (shared: `engineering` · `performance`)
 - [Cloth Simulation: A Performance Study](https://youtu.be/US7oyxbcJCc) — Development · 19 views · Jan 25, 2026 · [Details](US7oyxbcJCc.md) (shared: `webassembly` · `performance`)
 

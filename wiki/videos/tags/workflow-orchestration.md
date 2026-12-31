@@ -2,7 +2,7 @@
 type: tag
 tags: [workflow-orchestration]
 sources: 2
-updated: 2026-12-28
+updated: 2026-12-31
 ---
 
 # workflow orchestration
@@ -12,7 +12,7 @@ Videos connected by the topic `workflow orchestration`.
 ## Videos
 
 - [The Compensating Transaction Pattern](https://youtu.be/xlwu0YwE3_Q) — Development · 66 views · Apr 30, 2026 · [Details](../details/xlwu0YwE3_Q.md)
-- [Agent-to-Agent Architecture with NATS](https://youtu.be/CZYjm3CrxEc) — Development · 19 views · Dec 17, 2026 · [Details](../details/CZYjm3CrxEc.md)
+- [Agent-to-Agent Architecture with NATS](https://youtu.be/CZYjm3CrxEc) — Development · 20 views · Dec 17, 2026 · [Details](../details/CZYjm3CrxEc.md)
 
 ---
-*Auto-generated on Dec 27, 2026. Back to [topic index](index.md).*
+*Auto-generated on Dec 31, 2026. Back to [topic index](index.md).*

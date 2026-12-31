@@ -37,8 +37,8 @@ This video provides a systematic cross-cloud service mapping across Azure, AWS, 
 - [Migrating Workloads from AWS to Azure](https://youtu.be/RLlEbcXO6k8) — Kubernetes · 16 views · Mar 22, 2026 · [Details](RLlEbcXO6k8.md) (shared: `mapping` · `azure` · `aws`)
 - [Architecting Meilisearch on AKS & Istio](https://youtu.be/MIZ0ATwu7C0) — Kubernetes · 27 views · Feb 10, 2026 · [Details](MIZ0ATwu7C0.md) (shared: `azure` · `storage`)
 - [Kubernetes Services & Istio](https://youtu.be/OnwiaDRj1-k) — Kubernetes · 31 views · Jan 12, 2026 · [Details](OnwiaDRj1-k.md) (shared: `networking` · `services`)
+- [The Blueprint for Resilient Kubernetes-Native PostgreSQL](https://youtu.be/O4Gjs6BPIBw) — Kubernetes · 16 views · Dec 29, 2026 · [Details](O4Gjs6BPIBw.md) (shared: `azure` · `aws` · `storage`)
 - [Building an End-to-End MLOps Pipeline](https://youtu.be/mGMaqTvWrCc) — Kubernetes · 67 views · Apr 14, 2026 · [Details](mGMaqTvWrCc.md) (shared: `azure` · `storage`)
-- [Architecting AKS Networking - Trade-offs](https://youtu.be/F09-7mNt3F4) — Kubernetes · 17 views · Mar 12, 2026 · [Details](F09-7mNt3F4.md) (shared: `azure` · `networking`)
 
 ---
 *Auto-generated on Apr 22, 2026. Back to [kubernetes](../kubernetes.md) · [index](../index.md).*

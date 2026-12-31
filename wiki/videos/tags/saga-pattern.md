@@ -2,7 +2,7 @@
 type: tag
 tags: [saga-pattern]
 sources: 3
-updated: 2026-12-28
+updated: 2026-12-31
 ---
 
 # saga pattern
@@ -16,4 +16,4 @@ Videos connected by the topic `saga pattern`.
 - [Backend Patterns in Rust](https://youtu.be/Th5MMOFQbh8) — Development · 55 views · Feb 22, 2026 · [Details](../details/Th5MMOFQbh8.md)
 
 ---
-*Auto-generated on Dec 27, 2026. Back to [topic index](index.md).*
+*Auto-generated on Dec 31, 2026. Back to [topic index](index.md).*

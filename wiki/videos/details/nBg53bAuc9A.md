@@ -37,9 +37,9 @@ An architectural blueprint for zero-trust database credentials in Kubernetes tha
 
 - [Modernizing Kubernetes Secrets Management](https://youtu.be/LgFYohNPByM) — Kubernetes · 50 views · Sep 6, 2026 · [Details](LgFYohNPByM.md) (shared: `secrets` · `cyberark` · `ccp`)
 - [Zero Trust in Kubernetes](https://youtu.be/4b-H6ZaoNUE) — Kubernetes · 53 views · Jan 17, 2026 · [Details](4b-H6ZaoNUE.md) (shared: `kubernetes` · `workload` · `identity`)
+- [The Blueprint for Resilient Kubernetes-Native PostgreSQL](https://youtu.be/O4Gjs6BPIBw) — Kubernetes · 16 views · Dec 29, 2026 · [Details](O4Gjs6BPIBw.md) (shared: `kubernetes` · `operator` · `workload`)
 - [Architecting Kubernetes Operators](https://youtu.be/hvkvH7i8NLc) — Kubernetes · 21 views · May 31, 2026 · [Details](hvkvH7i8NLc.md) (shared: `kubernetes` · `pattern` · `workload`)
 - [Architecting Enterprise Secret Management in Rust](https://youtu.be/JrCT7Xu-aGU) — Kubernetes · 22 views · Jun 25, 2026 · [Details](JrCT7Xu-aGU.md) (shared: `secrets` · `credential` · `rotation`)
-- [Seamless GitOps on Azure](https://youtu.be/9ga0NT3ZohQ) — Kubernetes · 22 views · May 22, 2026 · [Details](9ga0NT3ZohQ.md) (shared: `kubernetes` · `workload` · `identity`)
 
 ---
 *Auto-generated on Sep 03, 2026. Back to [kubernetes](../kubernetes.md) · [index](../index.md).*

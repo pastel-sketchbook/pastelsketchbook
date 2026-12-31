@@ -32,7 +32,7 @@ This video presents an architectural blueprint for migrating from on-premises Ac
 
 - [2FA Orchestration in PingFederate](https://youtu.be/HxB-cJIbEgE) — Security · 12 views · Mar 29, 2026 · [Details](HxB-cJIbEgE.md) (shared: `active` · `directory` · `identity`)
 - [The Architecture of Modern Identity](https://youtu.be/n-Yt33ZdEHw) — Kubernetes · 62 views · Mar 18, 2026 · [Details](n-Yt33ZdEHw.md) (shared: `identity` · `saml` · `oidc`)
-- [Enterprise Application Delivery and Load Balancing](https://youtu.be/rbK4voFvPrk) — Kubernetes · 1 views · Dec 27, 2026 · [Details](rbK4voFvPrk.md) (shared: `entra` · `migration` · `saml`)
+- [Enterprise Application Delivery and Load Balancing](https://youtu.be/rbK4voFvPrk) — Kubernetes · 26 views · Dec 27, 2026 · [Details](rbK4voFvPrk.md) (shared: `entra` · `migration` · `saml`)
 - [Infrastructure Governance in 2027](https://youtu.be/QzYWD2scWcc) — Kubernetes · 30 views · Dec 5, 2026 · [Details](QzYWD2scWcc.md) (shared: `migration` · `terraform` · `code`)
 - [Seamless GitOps on Azure](https://youtu.be/9ga0NT3ZohQ) — Kubernetes · 22 views · May 22, 2026 · [Details](9ga0NT3ZohQ.md) (shared: `microsoft` · `entra` · `identity`)
 

@@ -35,7 +35,7 @@ Proof-driven development (PDD), synthesized from Microsoft Research's Catalyst L
 
 ## Related Videos
 
-- [The AI Systems Language Bubble](https://youtu.be/6bDTqNUkyBc) — Development · 45 views · Dec 23, 2026 · [Details](6bDTqNUkyBc.md) (shared: `proof` · `formal` · `verification`)
+- [The AI Systems Language Bubble](https://youtu.be/6bDTqNUkyBc) — Development · 48 views · Dec 23, 2026 · [Details](6bDTqNUkyBc.md) (shared: `proof` · `formal` · `verification`)
 - [The Blueprint for Al-Augmented Agile](https://youtu.be/WCqusmhtteU) — Development · 55 views · Sep 20, 2026 · [Details](WCqusmhtteU.md) (shared: `invariants` · `code` · `review`)
 - [How to Kill the Code Review](https://youtu.be/0HEqwk9UMOc) — Development · 146 views · Mar 18, 2026 · [Details](0HEqwk9UMOc.md) (shared: `code` · `review`)
 - [Agent Skills for Flutter](https://youtu.be/TEGFwsAcxK8) — Development · 1.5K views · Apr 10, 2026 · [Details](TEGFwsAcxK8.md) (shared: `development` · `code`)

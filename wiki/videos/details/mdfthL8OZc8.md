@@ -40,7 +40,7 @@ Silicon Valley venture capital captures the headlines, but the physical backbone
 - [Navigating the Al Capital Cycle: 2026 & Beyond](https://youtu.be/9z6mOWQgU84) — Finance · 92 views · Feb 17, 2026 · [Details](9z6mOWQgU84.md) (shared: `infrastructure` · `capital` · `data`)
 - [The Texas Al Machine](https://youtu.be/9lzYsV55CAc) — Finance · 44 views · Oct 12, 2026 · [Details](9lzYsV55CAc.md) (shared: `infrastructure` · `data` · `center`)
 - [The Architecture of Artificial Intelligence](https://youtu.be/mMVWnnAqPQk) — Finance · 20 views · Aug 5, 2026 · [Details](mMVWnnAqPQk.md) (shared: `infrastructure` · `data` · `center`)
-- [The Sovereign AI Utility](https://youtu.be/izH8Nzr3DLA) — Finance · 29 views · Jul 28, 2026 · [Details](izH8Nzr3DLA.md) (shared: `infrastructure` · `capital` · `data`)
+- [The Sovereign AI Utility](https://youtu.be/izH8Nzr3DLA) — Finance · 31 views · Jul 28, 2026 · [Details](izH8Nzr3DLA.md) (shared: `infrastructure` · `capital` · `data`)
 - [The Orbital Compute Blueprint](https://youtu.be/M_NbzCCHFp0) — Finance · 81 views · May 2, 2026 · [Details](M_NbzCCHFp0.md) (shared: `infrastructure` · `data` · `center`)
 
 ---

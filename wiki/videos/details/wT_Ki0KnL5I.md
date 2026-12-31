@@ -38,11 +38,11 @@ This session maps the conceptual leap from Kubernetes StatefulSets to serverless
 
 ## Related Videos
 
+- [The Blueprint for Resilient Kubernetes-Native PostgreSQL](https://youtu.be/O4Gjs6BPIBw) — Kubernetes · 16 views · Dec 29, 2026 · [Details](O4Gjs6BPIBw.md) (shared: `identity` · `storage` · `replication`)
 - [Clickhouse is Winning the Observability Wars](https://youtu.be/mf86g5lXfTg) — Kubernetes · 27 views · Jul 16, 2026 · [Details](mf86g5lXfTg.md) (shared: `storage` · `replication` · `architecture`)
-- [Secure Web App with Azure AD/OAuth2 Proxy](https://youtu.be/rgY4KTMFOMs) — Kubernetes · 140 views · Feb 5, 2026 · [Details](rgY4KTMFOMs.md) (shared: `identity` · `architecture`)
+- [Secure Web App with Azure AD/OAuth2 Proxy](https://youtu.be/rgY4KTMFOMs) — Kubernetes · 141 views · Feb 5, 2026 · [Details](rgY4KTMFOMs.md) (shared: `identity` · `architecture`)
 - [Mastering Hybrid CDC Architectures](https://youtu.be/KdLQEv3Tiiw) — Kubernetes · 28 views · Apr 7, 2026 · [Details](KdLQEv3Tiiw.md) (shared: `storage` · `architecture`)
 - [Deploying and Operating ClickHouse on AWS EKS](https://youtu.be/NCL_9PdUCc8) — Kubernetes · 45 views · Aug 19, 2026 · [Details](NCL_9PdUCc8.md) (shared: `replication` · `architecture`)
-- [Seamless GitOps on Azure](https://youtu.be/9ga0NT3ZohQ) — Kubernetes · 22 views · May 22, 2026 · [Details](9ga0NT3ZohQ.md) (shared: `identity` · `architecture`)
 
 ---
 *Auto-generated on Nov 19, 2026. Back to [kubernetes](../kubernetes.md) · [index](../index.md).*

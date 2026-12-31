@@ -40,7 +40,7 @@ LLMs drove the cost of drafting compiler front ends and LLVM/Wasm backends towar
 ## Related Videos
 
 - [Scaling Al Code with Mathematical Rigor](https://youtu.be/dnzuFvBCRDQ) — Development · 119 views · Nov 29, 2026 · [Details](dnzuFvBCRDQ.md) (shared: `formal` · `verification` · `proof`)
-- [Blood Systems Programming Language](https://youtu.be/iseyg9ZDmW0) — Development · 2.1K views · Dec 11, 2026 · [Details](iseyg9ZDmW0.md) (shared: `language` · `blood language` · `blood`)
+- [Blood Systems Programming Language](https://youtu.be/iseyg9ZDmW0) — Development · 2.3K views · Dec 11, 2026 · [Details](iseyg9ZDmW0.md) (shared: `language` · `blood language` · `blood`)
 - [The Memory Management Trilemma](https://youtu.be/axvxGj3yOgA) — Development · 40 views · Jan 6, 2026 · [Details](axvxGj3yOgA.md) (shared: `systems` · `language` · `rust`)
 - [Burn: The Rust Deep Learning Framework](https://youtu.be/joYJ6rPN3UI) — Development · 1.7K views · Feb 13, 2026 · [Details](joYJ6rPN3UI.md) (shared: `code` · `rust` · `data`)
 - [The Anatomy of a Modern Robot](https://youtu.be/7ygjuzLkdTE) — Development · 50 views · Jun 24, 2026 · [Details](7ygjuzLkdTE.md) (shared: `systems` · `language` · `rust`)

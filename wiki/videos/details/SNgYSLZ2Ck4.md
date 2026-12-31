@@ -35,10 +35,10 @@ Deconstructs Rust's serde framework as a zero-cost data interchange layer that c
 
 ## Related Videos
 
-- [Mastering Serde in Rust ](https://youtu.be/RDa6WtZmW8E) — Development · 183 views · Jan 28, 2026 · [Details](RDa6WtZmW8E.md) (shared: `serde` · `data` · `model`)
+- [Mastering Serde in Rust ](https://youtu.be/RDa6WtZmW8E) — Development · 186 views · Jan 28, 2026 · [Details](RDa6WtZmW8E.md) (shared: `serde` · `data` · `model`)
 - [The Universal Engine for LLM Inference](https://youtu.be/OKXt-PJUuzE) — Development · 101 views · Jun 21, 2026 · [Details](OKXt-PJUuzE.md) (shared: `model` · `strategies` · `format`)
 - [Building the Multimodal Al Lakehouse](https://youtu.be/n9Ebc-0E478) — Development · 26 views · May 14, 2026 · [Details](n9Ebc-0E478.md) (shared: `zero` · `copy` · `format`)
-- [Into the Frames: Architecture & Play](https://youtu.be/Fdkhfj6eUjM) — Development · 20 views · Dec 24, 2026 · [Details](Fdkhfj6eUjM.md) (shared: `data` · `procedural` · `pipeline`)
+- [Into the Frames: Architecture & Play](https://youtu.be/Fdkhfj6eUjM) — Development · 23 views · Dec 24, 2026 · [Details](Fdkhfj6eUjM.md) (shared: `data` · `procedural` · `pipeline`)
 - [The Essential Algorithmic Toolkit](https://youtu.be/nRxqSGBuB4s) — Development · 56 views · Mar 6, 2026 · [Details](nRxqSGBuB4s.md) (shared: `data` · `complexity`)
 
 ---

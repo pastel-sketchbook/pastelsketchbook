@@ -2,7 +2,7 @@
 type: tag
 tags: [dependency-inversion-principle]
 sources: 2
-updated: 2026-12-28
+updated: 2026-12-31
 ---
 
 # dependency inversion principle
@@ -15,4 +15,4 @@ Videos connected by the topic `dependency inversion principle`.
 - [The Architecture of Systemic Decoupling](https://youtu.be/R3n8UxyD7mc) — Development · 65 views · Apr 27, 2026 · [Details](../details/R3n8UxyD7mc.md)
 
 ---
-*Auto-generated on Dec 27, 2026. Back to [topic index](index.md).*
+*Auto-generated on Dec 31, 2026. Back to [topic index](index.md).*

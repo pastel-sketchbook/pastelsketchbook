@@ -40,7 +40,7 @@ This blueprint compares AWS and Azure messaging services on capability, cost cur
 - [Choosing Your Messaging Fabric on AKS](https://youtu.be/N4nRAfBZ3BE) — Kubernetes · 5 views · Jan 10, 2026 · [Details](N4nRAfBZ3BE.md) (shared: `azure` · `messaging` · `service`)
 - [The AI Copilot Era Equation](https://youtu.be/xwEN7oZFvdw) — Development · 53 views · Jun 10, 2026 · [Details](xwEN7oZFvdw.md) (shared: `comparison` · `cost` · `economics`)
 - [Transcontinental Data Migration](https://youtu.be/lXwe6xeFmAE) — Development · 38 views · Jul 26, 2026 · [Details](lXwe6xeFmAE.md) (shared: `aws` · `azure` · `economics`)
-- [Blueprint for the DevOps Ecosystem](https://youtu.be/mQ8rLXQo8so) — Development · 17 views · Dec 19, 2026 · [Details](mQ8rLXQo8so.md) (shared: `azure` · `cost` · `cloud`)
+- [Blueprint for the DevOps Ecosystem](https://youtu.be/mQ8rLXQo8so) — Development · 18 views · Dec 19, 2026 · [Details](mQ8rLXQo8so.md) (shared: `azure` · `cost` · `cloud`)
 - [Building Production-Grade RabbitMQ in Go](https://youtu.be/IYfTi_HNDl4) — Development · 106 views · Apr 6, 2026 · [Details](IYfTi_HNDl4.md) (shared: `messaging` · `queue`)
 
 ---

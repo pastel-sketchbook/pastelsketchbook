@@ -1,7 +1,7 @@
 ---
 type: index
-sources: 588
-updated: 2026-12-28
+sources: 593
+updated: 2026-12-31
 ---
 
 # Video Wiki Index
@@ -13,10 +13,10 @@ The LLM reads this index first to locate relevant pages when answering queries.
 
 | Metric | Value |
 |--------|-------|
-| Total Videos | 588 |
-| Total Views | 61.4K |
+| Total Videos | 593 |
+| Total Views | 62.0K |
 | Categories | 6 |
-| Last Updated | Dec 27, 2026 |
+| Last Updated | Dec 31, 2026 |
 
 ## Categories
 
@@ -24,19 +24,19 @@ The LLM reads this index first to locate relevant pages when answering queries.
 
 ### [Korea](korea.md)
 
-Korean travel vlogs narrated in Spanish, plus Spanish language learning guides. 20 videos, 252 total views.
+Korean travel vlogs narrated in Spanish, plus Spanish language learning guides. 20 videos, 253 total views.
 
 ### [Finance](finance.md)
 
-Videos covering personal finance, investing, and economics. 71 videos, 1.8K total views.
+Videos covering personal finance, investing, and economics. 72 videos, 1.8K total views.
 
 ### [Kubernetes](kubernetes.md)
 
-Videos on Kubernetes, container orchestration, and cloud-native infrastructure. 124 videos, 5.5K total views.
+Videos on Kubernetes, container orchestration, and cloud-native infrastructure. 126 videos, 5.6K total views.
 
 ### [Development](development.md)
 
-Videos about software development, tools, workflows, and engineering practices. 334 videos, 52.0K total views.
+Videos about software development, tools, workflows, and engineering practices. 336 videos, 52.5K total views.
 
 ### [Security](security.md)
 
@@ -69,4 +69,4 @@ Tags appearing in multiple categories (potential synthesis targets):
 | `2026` | [Finance](finance.md), [Development](development.md) |
 
 ---
-*Auto-generated on Dec 27, 2026. See [wiki index](../index.md).*
+*Auto-generated on Dec 31, 2026. See [wiki index](../index.md).*

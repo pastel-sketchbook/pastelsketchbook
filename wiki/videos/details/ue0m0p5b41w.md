@@ -35,8 +35,8 @@ The 2026-2028 AI compute landscape is shifting from an NVIDIA monoculture to a f
 
 ## Related Videos
 
-- [The Sovereign AI Utility](https://youtu.be/izH8Nzr3DLA) — Finance · 29 views · Jul 28, 2026 · [Details](izH8Nzr3DLA.md) (shared: `vera` · `rubin` · `supply`)
-- [South Korea's $1 Trillion Al & Semiconductor Blueprint](https://youtu.be/K1wUGKw3scU) — Finance · 9 views · Jun 29, 2026 · [Details](K1wUGKw3scU.md) (shared: `capacity` · `hbm`)
+- [The Sovereign AI Utility](https://youtu.be/izH8Nzr3DLA) — Finance · 31 views · Jul 28, 2026 · [Details](izH8Nzr3DLA.md) (shared: `vera` · `rubin` · `supply`)
+- [South Korea's $1 Trillion Al & Semiconductor Blueprint](https://youtu.be/K1wUGKw3scU) — Finance · 10 views · Jun 29, 2026 · [Details](K1wUGKw3scU.md) (shared: `capacity` · `hbm`)
 - [The Neuromorphic AI Stack](https://youtu.be/Cmnangq7Ndw) — Finance · 18 views · Aug 12, 2026 · [Details](Cmnangq7Ndw.md) (shared: `bottleneck`)
 - [The Orbital Compute Blueprint](https://youtu.be/M_NbzCCHFp0) — Finance · 81 views · May 2, 2026 · [Details](M_NbzCCHFp0.md) (shared: `capacity`)
 - [Timing the 2026-2030 Optical Super-Cycle](https://youtu.be/IfOAA7cOu6o) — Finance · 23 views · Aug 17, 2026 · [Details](IfOAA7cOu6o.md) (shared: `hyperscaler`)

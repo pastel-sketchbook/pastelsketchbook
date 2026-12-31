@@ -37,9 +37,9 @@ This blueprint presents a first-principles framework for choosing the right AWS 
 
 - [ScyllaDB: The Next-Generation NoSQL Platform](https://youtu.be/mYClRFIlsFc) — Kubernetes · 13 views · Feb 19, 2026 · [Details](mYClRFIlsFc.md) (shared: `database` · `dynamodb`)
 - [The 2026 Architectural Standard](https://youtu.be/WHonjixQgBY) — Kubernetes · 54 views · Jan 31, 2026 · [Details](WHonjixQgBY.md) (shared: `database` · `selection`)
+- [The Blueprint for Resilient Kubernetes-Native PostgreSQL](https://youtu.be/O4Gjs6BPIBw) — Kubernetes · 16 views · Dec 29, 2026 · [Details](O4Gjs6BPIBw.md) (shared: `aws` · `disaster` · `recovery`)
 - [Migrating Workloads from AWS to Azure](https://youtu.be/RLlEbcXO6k8) — Kubernetes · 16 views · Mar 22, 2026 · [Details](RLlEbcXO6k8.md) (shared: `aws` · `migration`)
 - [The Cloud Rosetta Stone](https://youtu.be/PMgUhFxrjPc) — Kubernetes · 26 views · Apr 18, 2026 · [Details](PMgUhFxrjPc.md) (shared: `aws` · `database`)
-- [Architecting Cost Efficiency for Al Workloads](https://youtu.be/eaPXjvB194w) — Kubernetes · 25 views · Apr 25, 2026 · [Details](eaPXjvB194w.md) (shared: `cost` · `modeling`)
 
 ---
 *Auto-generated on Jun 13, 2026. Back to [kubernetes](../kubernetes.md) · [index](../index.md).*

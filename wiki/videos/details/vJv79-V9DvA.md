@@ -35,7 +35,7 @@ This session bridges classical mathematical theory and runnable Python through t
 
 ## Related Videos
 
-- [Into the Frames: Architecture & Play](https://youtu.be/Fdkhfj6eUjM) — Development · 20 views · Dec 24, 2026 · [Details](Fdkhfj6eUjM.md) (shared: `driven` · `task` · `pipeline`)
+- [Into the Frames: Architecture & Play](https://youtu.be/Fdkhfj6eUjM) — Development · 23 views · Dec 24, 2026 · [Details](Fdkhfj6eUjM.md) (shared: `driven` · `task` · `pipeline`)
 - [Why uv, ruff, and ty are mandatory](https://youtu.be/i8wjbDfxZTY) — Development · 165 views · Jun 2, 2026 · [Details](i8wjbDfxZTY.md) (shared: `python` · `ruff`)
 - [Scaling Al Code with Mathematical Rigor](https://youtu.be/dnzuFvBCRDQ) — Development · 119 views · Nov 29, 2026 · [Details](dnzuFvBCRDQ.md) (shared: `driven` · `verification`)
 - [Engineering a Unified Kubernetes Metrics Pipeline](https://youtu.be/00gLyK5Wv_4) — Development · 56 views · Oct 14, 2026 · [Details](00gLyK5Wv_4.md) (shared: `visualization` · `pipeline`)

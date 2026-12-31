@@ -32,9 +32,9 @@ This talk presents KubeRay as the native Kubernetes operator for orchestrating R
 
 - [minikv: Distributed Systems Meets Data Science](https://youtu.be/a8heWpae5p0) — Kubernetes · 26 views · Apr 11, 2026 · [Details](a8heWpae5p0.md) (shared: `operator` · `distributed` · `kubernetes`)
 - [Architecting Kubernetes Operators](https://youtu.be/hvkvH7i8NLc) — Kubernetes · 21 views · May 31, 2026 · [Details](hvkvH7i8NLc.md) (shared: `kubernetes` · `custom` · `resources`)
-- [KAITO: The Kubernetes Al Toolchain Operator](https://youtu.be/kFzdToXTfn8) — Kubernetes · 38 views · Jul 21, 2026 · [Details](kFzdToXTfn8.md) (shared: `operator` · `kubernetes` · `model`)
+- [KAITO: The Kubernetes Al Toolchain Operator](https://youtu.be/kFzdToXTfn8) — Kubernetes · 48 views · Jul 21, 2026 · [Details](kFzdToXTfn8.md) (shared: `operator` · `kubernetes` · `model`)
+- [The 2026 Kubernetes Networking Shift](https://youtu.be/8_WFHS4Pc0o) — Kubernetes · 9 views · Dec 30, 2026 · [Details](8_WFHS4Pc0o.md) (shared: `kubernetes` · `gateway` · `api`)
 - [Istio-Based Weighted Traffic Management on AKS](https://youtu.be/4YsX6tYi5x4) — Kubernetes · 22 views · May 6, 2026 · [Details](4YsX6tYi5x4.md) (shared: `kubernetes` · `pod` · `canary`)
-- [Deploying Istio Service Mesh on AWS](https://youtu.be/hs7CiLpLgnY) — Kubernetes · 9 views · Jul 23, 2026 · [Details](hs7CiLpLgnY.md) (shared: `zero` · `pod` · `gateway`)
 
 ---
 *Auto-generated on Aug 1, 2026. Back to [kubernetes](../kubernetes.md) · [index](../index.md).*

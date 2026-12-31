@@ -30,11 +30,11 @@ This talk presents the modern blueprint for deploying Istio service mesh on AWS,
 
 ## Related Videos
 
+- [The 2026 Kubernetes Networking Shift](https://youtu.be/8_WFHS4Pc0o) — Kubernetes · 9 views · Dec 30, 2026 · [Details](8_WFHS4Pc0o.md) (shared: `istio` · `ambient` · `ztunnel`)
 - [Istio-Based Weighted Traffic Management on AKS](https://youtu.be/4YsX6tYi5x4) — Kubernetes · 22 views · May 6, 2026 · [Details](4YsX6tYi5x4.md) (shared: `istio` · `service` · `mesh`)
-- [Secure Web App with Azure AD/OAuth2 Proxy](https://youtu.be/rgY4KTMFOMs) — Kubernetes · 140 views · Feb 5, 2026 · [Details](rgY4KTMFOMs.md) (shared: `istio` · `service` · `mesh`)
+- [Secure Web App with Azure AD/OAuth2 Proxy](https://youtu.be/rgY4KTMFOMs) — Kubernetes · 141 views · Feb 5, 2026 · [Details](rgY4KTMFOMs.md) (shared: `istio` · `service` · `mesh`)
 - [The Fully Automated Kubernetes Edge](https://youtu.be/vZdx5dhAbBU) — Kubernetes · 21 views · Dec 20, 2026 · [Details](vZdx5dhAbBU.md) (shared: `aws` · `eks` · `load`)
 - [Architecting the Modern Cloud Network](https://youtu.be/1RqgRdlIO8M) — Kubernetes · 16 views · Jul 19, 2026 · [Details](1RqgRdlIO8M.md) (shared: `istio` · `service` · `mesh`)
-- [Architecting Meilisearch on AKS & Istio](https://youtu.be/MIZ0ATwu7C0) — Kubernetes · 27 views · Feb 10, 2026 · [Details](MIZ0ATwu7C0.md) (shared: `istio` · `service` · `mesh`)
 
 ---
 *Auto-generated on Jul 26, 2026. Back to [kubernetes](../kubernetes.md) · [index](../index.md).*

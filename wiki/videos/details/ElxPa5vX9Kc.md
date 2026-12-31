@@ -35,7 +35,7 @@ Microsoft's Build 2026 strategic blueprint for establishing Windows as the trust
 
 ## Related Videos
 
-- [Building Autonomous Agents with the Antigravity SDK](https://youtu.be/4q9gLzti6Lk) — Development · 458 views · Jun 22, 2026 · [Details](4q9gLzti6Lk.md) (shared: `agent` · `runtime` · `local`)
+- [Building Autonomous Agents with the Antigravity SDK](https://youtu.be/4q9gLzti6Lk) — Development · 464 views · Jun 22, 2026 · [Details](4q9gLzti6Lk.md) (shared: `agent` · `runtime` · `local`)
 - [Modular Playbook for Vertical Project Delivery](https://youtu.be/TErzICEXwRQ) — Development · 10 views · Aug 11, 2026 · [Details](TErzICEXwRQ.md) (shared: `platform` · `development` · `integration`)
 - [The GitHub Copilot SDK Blueprint](https://youtu.be/Jf1VkCXsmwU) — Development · 150 views · May 28, 2026 · [Details](Jf1VkCXsmwU.md) (shared: `copilot` · `agent` · `runtime`)
 - [Go vs. Rust: The Architectural Decision Guide](https://youtu.be/wz7yECSYIh4) — Development · 136 views · Dec 1, 2026 · [Details](wz7yECSYIh4.md) (shared: `agent` · `gpu` · `development`)

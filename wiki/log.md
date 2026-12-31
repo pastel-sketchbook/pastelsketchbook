@@ -1252,3 +1252,21 @@ Bundle: 584 videos, 584 with detail (Missing: 0). Showcase gates pass for all 3 
 ## [2026-12-28] ingest | Video Metadata Sync
 
 Synced 588 videos across 6 categories (korea=20, finance=71, kubernetes=124, development=334, security=30, programming=9).
+
+## [2026-12-31] ingest | Video Metadata Sync
+
+Synced 593 videos across 6 categories (korea=20, finance=72, kubernetes=126, development=336, security=30, programming=9).
+
+## [2026-12-31] ingest | 3 new videos (2026-12-29..12-31) — transcripts + detail wikis, released from hidden
+
+- Z4YUeNhDHX4 (The 2027 Al Crucible: From Infrastructure to Monetization, finance, 2026-12-29) — curiosity; released from `hiddenVideoIds` (`src/config/video-catalog.json`).
+- O4Gjs6BPIBw (The Blueprint for Resilient Kubernetes-Native PostgreSQL, kubernetes, 2026-12-30) — k8s/postgresql; released from `hiddenVideoIds`.
+- 8_WFHS4Pc0o (The 2026 Kubernetes Networking Shift, kubernetes, 2026-12-31) — k8s/gateway/istio/ambient mesh; released from `hiddenVideoIds`.
+
+Omitted per request: `76eb2avFaUQ` (Holiday Sphere 77) and `l39zZHaPPPA` (Into the Frames Art Movie), both added to `hiddenVideoIds` (`src/config/video-catalog.json`) so they no longer appear on the showcase. All 3 released videos are full-length (durationSec 538/1007/828, none < 120s → not Shorts). Raw transcripts exported to `wiki/raw/transcripts/{id}.md`, public mirror synced byte-identically to `homepage/public/transcripts/{id}.md` (591 transcripts total), detail pages written (Summary, Key Takeaways, Topics Covered; `## Related Videos` auto-upserted by `generate-wiki.ts`), and placed in `books.json`: Z4YUeNhDHX4 → Architect's Sketchbook Ch7 (The Architecture of Wealth); O4Gjs6BPIBw → Architect's Sketchbook Ch1 (The Control Plane and the Worker); 8_WFHS4Pc0o → Architect's Sketchbook Ch5 (The AKS Networking Deep Dive).
+Caption note: auto-transcript mangles normalized in detail pages (Vertiv; `pg_wal`, `pg_data`, etcd/Consul, PgBouncer, Barman, CNPG-I plugin, `zstd`, `s3:PutObject`/`s3:GetObject`, `inheritFromIAMRole: true`, `inheritFromAzureAD: true`, `kubectl cnpg status`/`backup`; K8s SIG Network, Traefik, `ingress-nginx`, `HBONE`, `ztunnel`, waypoint proxies, `istiod`, `dataplane-mode=ambient`, `targetRefs`, `EnvoyFilter`, `BackendTrafficPolicy`, `ingress2gateway`, Gateway API CRD casing). Note: `Z4YUeNhDHX4` transcript truncates at the beginning of the ROI scorecard section ("Under ROI, we").
+Bundle: 593 videos, 591 with detail (only the 2 omitted videos lack details). Showcase gates pass for all 3 (`allVideoIds` membership, category assigned, `!HIDDEN_VIDEO_IDS.has(id)`, metadata present/non-short, bundle detail present). Only `1PH7UB24xps` previously lacked a raw transcript due to `NoCaptionTracks`.
+
+## [2026-12-31] ingest | Video Transcripts
+
+Exported 1 transcript files (single: O4Gjs6BPIBw) to `wiki/raw/transcripts`.

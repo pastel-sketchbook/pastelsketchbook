@@ -2,7 +2,8 @@ import { Fragment, type ReactNode } from 'react'
 
 // Match inline code first so markdown characters inside backticks stay literal.
 // Then match **bold** and *italic* spans with non-whitespace inner boundaries.
-const INLINE_TOKEN_RE = /(`[^`]+`|\*\*(?!\s)(?:(?!\*\*).)+?(?<!\s)\*\*|\*(?!\s)(?:(?!\*).)+?(?<!\s)\*)/g
+const INLINE_TOKEN_RE =
+  /(`[^`]+`|\*\*(?!\s)(?:(?!\*\*).)+?(?<!\s)\*\*|\*(?!\s)(?:(?!\*).)+?(?<!\s)\*)/g
 
 function renderInlineNodes(text: string, keyPrefix: string): ReactNode[] {
   const nodes: ReactNode[] = []

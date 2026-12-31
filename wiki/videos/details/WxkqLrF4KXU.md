@@ -38,9 +38,9 @@ The post-quantum transition has moved from planning to an active Rust ecosystem 
 
 ## Related Videos
 
-- [The Post-Quantum Cryptography Mandate for Go](https://youtu.be/xDd_wAX4x0g) — Development · 36 views · Dec 22, 2026 · [Details](xDd_wAX4x0g.md) (shared: `post` · `quantum` · `cryptography`)
+- [The Post-Quantum Cryptography Mandate for Go](https://youtu.be/xDd_wAX4x0g) — Development · 38 views · Dec 22, 2026 · [Details](xDd_wAX4x0g.md) (shared: `post` · `quantum` · `cryptography`)
 - [Rust 1.96 Ecosystem Release](https://youtu.be/cDNqrUa260k) — Development · 63 views · May 30, 2026 · [Details](cDNqrUa260k.md) (shared: `migration` · `cargo` · `macos`)
-- [The Post-Quantum Pivot: TLS 1.3 & The Mandatory Shift to P-384](https://youtu.be/0A6-BkcUL6A) — Security · 28 views · Dec 16, 2026 · [Details](0A6-BkcUL6A.md) (shared: `post quantum cryptography` · `post` · `quantum`)
+- [The Post-Quantum Pivot: TLS 1.3 & The Mandatory Shift to P-384](https://youtu.be/0A6-BkcUL6A) — Security · 36 views · Dec 16, 2026 · [Details](0A6-BkcUL6A.md) (shared: `post quantum cryptography` · `post` · `quantum`)
 - [Math as the Ultimate Systems Optimization Tool](https://youtu.be/P_ITPKGLbc4) — Development · 64 views · Oct 3, 2026 · [Details](P_ITPKGLbc4.md) (shared: `ring` · `migration`)
 - [Rust 1.100.0: The Milestone Release](https://youtu.be/mizmm0BAH2w) — Development · 214 views · Nov 13, 2026 · [Details](mizmm0BAH2w.md) (shared: `cargo` · `upgrade`)
 
